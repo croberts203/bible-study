@@ -315,3 +315,9 @@ tr.status-row td:first-child { box-shadow: inset 4px 0 0 var(--sc); padding-left
 .color-key { display: grid; gap: .45rem; }
 .ck-row { display: grid; grid-template-columns: 1.6rem 1fr; gap: .6rem; align-items: start; }
 .ck-sw { width: 1.4rem; height: 1.4rem; border-radius: 6px; display: block; border: 1px solid var(--line); }
+.src-tag { display: inline-block; font: 700 .58rem var(--sans); color: #fff; background: var(--sc); border-radius: 4px; padding: 0 .22rem; margin-top: .15rem; white-space: nowrap; }
+.src-tag.big { font-size: .72rem; padding: .05rem .4rem; margin: .1rem .25rem .1rem 0; }
+.vnum .src-tag { display: block; width: max-content; }
+.cons { font: 600 .78rem var(--sans); border-radius: 999px; padding: .1rem .55rem; border: 1px solid currentColor; }
+.cons-consensus { color: #2e7d32; } .cons-majority { color: #1565c0; } .cons-debated { color: #b7791f; }
+.verse-auth { border-top: 1px solid var(--line); margin-top: .6rem; padding-top: .4rem; }

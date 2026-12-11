@@ -1,0 +1,1330 @@
+{
+ "intro": "The earliest surviving copy of each verse. For many verses the oldest copy is a fragment; when the oldest copy of a book doesn't preserve the verse, the app says so and gives the oldest copy known to contain it. Dates of early papyri are estimated from handwriting and are approximate. For exact verse contents of New Testament manuscripts, see the official register kept by the Institute for New Testament Textual Research (INTF), Münster.",
+ "items": [
+  {
+   "id": "ketef-hinnom",
+   "name": "Ketef Hinnom silver scrolls",
+   "catalog": "KH1 and KH2 (Israel Museum IMJ 80.27.1–2)",
+   "kind": "Silver amulets",
+   "lang": "Hebrew (Paleo-Hebrew script)",
+   "date": "c. 600 BC (late 7th – early 6th century BC)",
+   "y": -600,
+   "contents": [
+    "Num.6.24-26"
+   ],
+   "books": [],
+   "location": "Israel Museum, Jerusalem",
+   "found": {
+    "where": "Burial cave 25, Ketef Hinnom, opposite Mount Zion, Jerusalem",
+    "when": "1979",
+    "who": "Gabriel Barkay (Tel Aviv University) and a 13-year-old volunteer",
+    "context": "Two tiny rolled silver amulets lay in the repository of a family tomb that ancient robbers had missed after the ceiling collapsed. Unrolling them took three years; they carry a version of the Priestly Blessing. Re-photographed with modern imaging in 2004 (West Semitic Research Project, USC), which confirmed the pre-exilic date."
+   },
+   "note": "The oldest known text that matches a passage in the Bible, from before the Babylonian exile.",
+   "links": [
+    "https://en.wikipedia.org/wiki/Ketef_Hinnom"
+   ]
+  },
+  {
+   "id": "1QIsaa",
+   "name": "Great Isaiah Scroll",
+   "catalog": "1QIsaᵃ",
+   "kind": "Leather scroll (7.3 m)",
+   "lang": "Hebrew",
+   "date": "c. 150–100 BC",
+   "y": -125,
+   "contents": [
+    "Isa.1.1-66.24"
+   ],
+   "books": [],
+   "location": "Shrine of the Book, Israel Museum, Jerusalem",
+   "found": {
+    "where": "Qumran Cave 1, near the Dead Sea (then British Mandate Palestine, soon Jordanian territory)",
+    "when": "Winter 1946–47",
+    "who": "Bedouin shepherds of the Ta'amireh tribe (Muhammad edh-Dhib, Jum'a Muhammad and Khalil Musa)",
+    "context": "Looking for a lost goat, the shepherds threw a stone into a cave and heard pottery break. Inside were jars holding seven scrolls. They sold this one and others to the Syrian Orthodox Metropolitan Athanasius Samuel in Jerusalem during the turmoil before the 1948 war; he advertised them in the Wall Street Journal in 1954, and Yigael Yadin bought them for Israel through an intermediary."
+   },
+   "note": "The only complete biblical book among the Dead Sea Scrolls; about 1,000 years older than the oldest complete Hebrew Bible, and in close agreement with it apart from spelling and some 2,600 small variants.",
+   "links": [
+    "https://en.wikipedia.org/wiki/Isaiah_Scroll",
+    "https://www.deadseascrolls.org.il/"
+   ]
+  },
+  {
+   "id": "nash",
+   "name": "Nash Papyrus",
+   "catalog": "Cambridge University Library Or. 233",
+   "kind": "Papyrus sheet",
+   "lang": "Hebrew",
+   "date": "c. 150–100 BC",
+   "y": -125,
+   "contents": [
+    "Exod.20.2-17",
+    "Deut.5.6-21",
+    "Deut.6.4-5"
+   ],
+   "books": [],
+   "location": "Cambridge University Library",
+   "found": {
+    "where": "Bought in Egypt (said to be from the Fayum)",
+    "when": "1898",
+    "who": "W. L. Nash, secretary of the Society of Biblical Archaeology",
+    "context": "A single sheet with the Ten Commandments (mixing Exodus and Deuteronomy wording) followed by the Shema, probably used for worship or teaching. Until the Dead Sea Scrolls it was the oldest Hebrew biblical manuscript known."
+   },
+   "note": "",
+   "links": [
+    "https://en.wikipedia.org/wiki/Nash_Papyrus"
+   ]
+  },
+  {
+   "id": "1QpHab",
+   "name": "Habakkuk Commentary (Pesher)",
+   "catalog": "1QpHab",
+   "kind": "Leather scroll",
+   "lang": "Hebrew",
+   "date": "c. 50–1 BC",
+   "y": -25,
+   "contents": [
+    "Hab.1.1-2.20"
+   ],
+   "books": [],
+   "location": "Shrine of the Book, Israel Museum",
+   "found": {
+    "where": "Qumran Cave 1",
+    "when": "1947",
+    "who": "Ta'amireh Bedouin (one of the first seven scrolls)",
+    "context": "Quotes Habakkuk 1–2 phrase by phrase and applies it to the sect's own history: the 'Teacher of Righteousness', the 'Wicked Priest' and the 'Kittim' (Romans)."
+   },
+   "note": "Shows how a Jewish group read prophecy as about its own time — the same method the New Testament uses.",
+   "links": [
+    "https://en.wikipedia.org/wiki/Pesher_on_Habakkuk"
+   ]
+  },
+  {
+   "id": "11QPsa",
+   "name": "Great Psalms Scroll",
+   "catalog": "11QPsᵃ (11Q5)",
+   "kind": "Leather scroll",
+   "lang": "Hebrew",
+   "date": "c. AD 30–50",
+   "y": 40,
+   "contents": [
+    "Ps.93.1-93.5",
+    "Ps.101.1-150.6"
+   ],
+   "books": [],
+   "location": "Shrine of the Book / Israel Antiquities Authority",
+   "found": {
+    "where": "Qumran Cave 11",
+    "when": "1956",
+    "who": "Ta'amireh Bedouin; unrolled 1961 by James A. Sanders",
+    "context": "Contains Psalms in a different order from the Masoretic Psalter, plus Psalm 151 (known from the Septuagint) and other non-canonical psalms, and a note crediting David with 4,050 compositions."
+   },
+   "note": "Contents are approximate: not every psalm in this range survives in it.",
+   "links": [
+    "https://en.wikipedia.org/wiki/Psalms_scroll"
+   ]
+  },
+  {
+   "id": "dss-books",
+   "name": "Dead Sea Scrolls (fragments of this book)",
+   "catalog": "Qumran caves 1–11 and nearby sites",
+   "kind": "Leather and papyrus scrolls",
+   "lang": "Hebrew, Aramaic, Greek",
+   "date": "c. 250 BC – AD 68",
+   "y": -100,
+   "contents": [],
+   "books": [
+    "Gen",
+    "Exod",
+    "Lev",
+    "Num",
+    "Deut",
+    "Josh",
+    "Judg",
+    "Ruth",
+    "1Sam",
+    "2Sam",
+    "1Kgs",
+    "2Kgs",
+    "1Chr",
+    "2Chr",
+    "Ezra",
+    "Neh",
+    "Job",
+    "Ps",
+    "Prov",
+    "Eccl",
+    "Song",
+    "Isa",
+    "Jer",
+    "Lam",
+    "Ezek",
+    "Dan",
+    "Hos",
+    "Joel",
+    "Amos",
+    "Obad",
+    "Jonah",
+    "Mic",
+    "Nah",
+    "Hab",
+    "Zeph",
+    "Hag",
+    "Zech",
+    "Mal"
+   ],
+   "location": "Shrine of the Book (Israel Museum) and Israel Antiquities Authority, Jerusalem; some in the Jordan Museum, Amman",
+   "found": {
+    "where": "Eleven caves around Khirbet Qumran, on the north-west shore of the Dead Sea",
+    "when": "1947–1956",
+    "who": "Ta'amireh Bedouin and archaeologists led by Roland de Vaux (École Biblique) and G. Lankester Harding (Jordanian Department of Antiquities)",
+    "context": "Cave 4 alone, found in 1952, held about 15,000 fragments of some 500 manuscripts. The scrolls were probably hidden before the Romans destroyed the Qumran settlement in AD 68 during the Jewish revolt. Publication dragged on for decades under a small editorial team until photographs were released in 1991."
+   },
+   "note": "Fragments of every book of the Hebrew Bible except Esther have been found, but most books survive only in pieces: a given verse may not be preserved.",
+   "byBook": {
+    "Gen": "4QGen-Exodᵃ, 4QGenᵇ and some 20 copies (c. 150 BC – AD 50)",
+    "Exod": "4QpaleoExodᵐ in Paleo-Hebrew script (c. 100–25 BC) and some 17 copies",
+    "Lev": "11QpaleoLevᵃ and about 13 copies",
+    "Num": "4QNumᵇ (c. 30 BC – AD 20) and about 8 copies",
+    "Deut": "About 30 copies, including 4QDeutʲ and 4QDeutᑫ (the 'sons of God' readings)",
+    "Josh": "4QJoshᵃ — ends chapter 5 differently from the Masoretic text",
+    "Judg": "4QJudgᵃ (lacks Judg 6:7–10)",
+    "Ruth": "4 copies",
+    "1Sam": "4QSamᵃ (c. 50–25 BC), with Nahash's cruelty passage missing from the Masoretic text before 1 Sam 11",
+    "2Sam": "4QSamᵃ",
+    "1Kgs": "Fragments 4QKgs, 5QKgs, 6QpapKgs",
+    "2Kgs": "Fragments 6QpapKgs",
+    "1Chr": "One small fragment, 4QChr",
+    "2Chr": "4QChr",
+    "Ezra": "4QEzra (one fragment)",
+    "Neh": "No certain copy found (a fragment published in 2008 is unprovenanced and disputed)",
+    "Esth": "Not found among the Dead Sea Scrolls",
+    "Job": "4QJob, 4QpaleoJob, and an Aramaic translation (11QtgJob)",
+    "Ps": "About 36 copies; most-copied book at Qumran",
+    "Prov": "4QProvᵃ ᵇ",
+    "Eccl": "4QQohᵃ (c. 175–150 BC), one of the oldest biblical scrolls",
+    "Song": "4 copies, some abbreviated",
+    "Jer": "4QJerᵃ (c. 200 BC) and 4QJerᵇ ᵈ, matching the shorter Greek edition",
+    "Lam": "4 copies",
+    "Ezek": "6 copies",
+    "Dan": "8 copies, including 4QDanᶜ (c. 125 BC), within about 50 years of composition",
+    "Hos": "4QXII scrolls of the Twelve Prophets",
+    "Joel": "4QXII; Wadi Murabba'at scroll (MurXII)",
+    "Amos": "4QXII; MurXII",
+    "Obad": "MurXII",
+    "Jonah": "4QXII; MurXII",
+    "Mic": "MurXII; 8HevXIIgr (Greek)",
+    "Nah": "4QXII; 4QpNah (commentary)",
+    "Hab": "1QpHab (commentary); MurXII",
+    "Zeph": "4QXII; MurXII",
+    "Hag": "MurXII",
+    "Zech": "4QXIIᵉ; 8HevXIIgr (Greek)",
+    "Mal": "4QXIIᵃ (c. 150 BC)"
+   },
+   "links": [
+    "https://en.wikipedia.org/wiki/Dead_Sea_Scrolls",
+    "https://en.wikipedia.org/wiki/Biblical_manuscript",
+    "https://www.deadseascrolls.org.il/"
+   ]
+  },
+  {
+   "id": "rylands458",
+   "name": "Rylands Papyrus 458",
+   "catalog": "P. Rylands Greek 458 (Rahlfs 957)",
+   "kind": "Papyrus roll fragments",
+   "lang": "Greek (Septuagint)",
+   "date": "c. 150 BC",
+   "y": -150,
+   "contents": [
+    "Deut.23.24-24.3",
+    "Deut.25.1-25.3",
+    "Deut.26.12",
+    "Deut.26.17-26.19",
+    "Deut.28.31-28.33"
+   ],
+   "books": [],
+   "location": "John Rylands Library, Manchester",
+   "found": {
+    "where": "Recovered from mummy wrappings (cartonnage), Egypt",
+    "when": "Acquired 1917; published 1936",
+    "who": "Bought for the John Rylands Library; edited by C. H. Roberts",
+    "context": "Old papyrus was recycled as papier-mâché for mummy cases; this is how many early texts survived."
+   },
+   "note": "Oldest manuscript of the Greek Old Testament.",
+   "links": [
+    "https://en.wikipedia.org/wiki/Papyrus_Rylands_458"
+   ]
+  },
+  {
+   "id": "8HevXIIgr",
+   "name": "Greek Minor Prophets Scroll",
+   "catalog": "8HevXIIgr",
+   "kind": "Leather scroll",
+   "lang": "Greek",
+   "date": "c. 50 BC – AD 50",
+   "y": 0,
+   "contents": [
+    "Jonah.1.14-4.11",
+    "Mic.1.1-5.7",
+    "Nah.1.13-3.19",
+    "Hab.1.5-3.14",
+    "Zeph.1.1-3.7",
+    "Zech.1.1-9.5"
+   ],
+   "books": [],
+   "location": "Israel Antiquities Authority, Jerusalem",
+   "found": {
+    "where": "Cave of Horror, Nahal Hever, west of the Dead Sea",
+    "when": "1952 (by Bedouin) and 1961 (by Israeli archaeologists)",
+    "who": "Bedouin; then Yohanan Aharoni's expedition",
+    "context": "Refugees from the Bar Kokhba revolt (AD 132–135) hid in the caves and died there. The scroll is a Jewish revision of the Septuagint toward the Hebrew, and writes God's name YHWH in old Hebrew letters inside the Greek."
+   },
+   "note": "Contents approximate and fragmentary.",
+   "links": [
+    "https://en.wikipedia.org/wiki/Naḥal_Ḥever"
+   ]
+  },
+  {
+   "id": "aleppo",
+   "name": "Aleppo Codex",
+   "catalog": "Keter Aram Tzova",
+   "kind": "Parchment codex",
+   "lang": "Hebrew (with vowels and accents)",
+   "date": "c. AD 930",
+   "y": 930,
+   "contents": [
+    "Deut.28.17-34.12",
+    "Josh.1.1-Song.3.11"
+   ],
+   "books": [],
+   "location": "Shrine of the Book, Israel Museum",
+   "found": {
+    "where": "Written in Tiberias by the scribe Shlomo ben Buya'a, vowels by Aaron ben Asher; kept in the Great Synagogue of Aleppo, Syria, from the 14th century",
+    "when": "Damaged in anti-Jewish riots of December 1947",
+    "who": "Smuggled to Israel in 1957–58",
+    "context": "About 40% (most of the Torah) went missing in 1947 and has never been recovered; the most authoritative Masoretic manuscript (Maimonides used it)."
+   },
+   "note": "Contents approximate (also missing parts of later books).",
+   "links": [
+    "https://en.wikipedia.org/wiki/Aleppo_Codex"
+   ]
+  },
+  {
+   "id": "leningrad",
+   "name": "Leningrad Codex",
+   "catalog": "St Petersburg, National Library of Russia, Firkovich B 19 A",
+   "kind": "Parchment codex",
+   "lang": "Hebrew (with vowels and accents)",
+   "date": "AD 1008",
+   "y": 1008,
+   "contents": [
+    "Gen.1.1-Mal.4.6"
+   ],
+   "books": [],
+   "location": "National Library of Russia, St Petersburg",
+   "found": {
+    "where": "Copied in Cairo; acquired in Crimea",
+    "when": "Acquired 1838 by the Karaite collector Abraham Firkovich; in the Imperial Library from 1863",
+    "who": "Scribe Samuel ben Jacob",
+    "context": "The oldest complete Hebrew Bible; the basis of modern scholarly editions (Biblia Hebraica Stuttgartensia) and of the WLC text in this app."
+   },
+   "note": "",
+   "links": [
+    "https://en.wikipedia.org/wiki/Leningrad_Codex"
+   ]
+  },
+  {
+   "id": "P52",
+   "name": "Rylands Library Papyrus P52",
+   "catalog": "𝔓52 (P. Rylands Greek 457)",
+   "kind": "Papyrus codex",
+   "lang": "Greek",
+   "date": "c. AD 125–175 (some argue up to c. 200)",
+   "y": 150,
+   "contents": [
+    "John.18.31-18.33",
+    "John.18.37-18.38"
+   ],
+   "books": [],
+   "location": "John Rylands Library, Manchester",
+   "found": {
+    "where": "Egypt (bought from a dealer; probably from the Fayum or Oxyrhynchus)",
+    "when": "Bought 1920; identified and published 1935",
+    "who": "Bernard Grenfell bought it; Colin H. Roberts identified it",
+    "context": "A scrap the size of a credit card with John 18:31–33 on one side and 37–38 on the other. Long called the oldest New Testament fragment; its date is estimated from handwriting alone, and Brent Nongbri (2005) argued the range should be wider."
+   },
+   "note": "Contents listed by the main surviving passages; see the INTF Liste for exact verses.",
+   "links": [
+    "https://en.wikipedia.org/wiki/Rylands_Library_Papyrus_P52",
+    "https://ntvmr.uni-muenster.de/liste"
+   ]
+  },
+  {
+   "id": "P104",
+   "name": "Papyrus 104",
+   "catalog": "𝔓104 (P. Oxy. 4404)",
+   "kind": "Papyrus codex",
+   "lang": "Greek",
+   "date": "c. AD 150–200",
+   "y": 175,
+   "contents": [
+    "Matt.21.34-21.37",
+    "Matt.21.43",
+    "Matt.21.45"
+   ],
+   "books": [],
+   "location": "Sackler Library, Oxford (Egypt Exploration Society)",
+   "found": {
+    "where": "Oxyrhynchus rubbish mounds, Egypt",
+    "when": "Excavated 1896–1907; published 1997",
+    "who": "Bernard Grenfell and Arthur Hunt (University of Oxford)",
+    "context": "Grenfell and Hunt dug the ancient town dumps of Oxyrhynchus and shipped hundreds of thousands of papyrus fragments to Oxford; they are still being published. Verse 44 is absent, as in some other manuscripts."
+   },
+   "note": "Contents listed by the main surviving passages; see the INTF Liste for exact verses.",
+   "links": [
+    "https://en.wikipedia.org/wiki/Papyrus_104",
+    "https://en.wikipedia.org/wiki/Oxyrhynchus_Papyri",
+    "https://ntvmr.uni-muenster.de/liste"
+   ]
+  },
+  {
+   "id": "P90",
+   "name": "Papyrus 90",
+   "catalog": "𝔓90 (P. Oxy. 3523)",
+   "kind": "Papyrus codex",
+   "lang": "Greek",
+   "date": "c. AD 150–200",
+   "y": 175,
+   "contents": [
+    "John.18.36-19.7"
+   ],
+   "books": [],
+   "location": "Sackler Library, Oxford",
+   "found": {
+    "where": "Oxyrhynchus, Egypt",
+    "when": "Excavated 1896–1907; published 1983",
+    "who": "Grenfell and Hunt",
+    "context": "As above."
+   },
+   "note": "Contents listed by the main surviving passages; see the INTF Liste for exact verses.",
+   "links": [
+    "https://en.wikipedia.org/wiki/Papyrus_90",
+    "https://ntvmr.uni-muenster.de/liste"
+   ]
+  },
+  {
+   "id": "P46",
+   "name": "Papyrus 46",
+   "catalog": "𝔓46 (Chester Beatty II; P. Mich. Inv. 6238)",
+   "kind": "Papyrus codex",
+   "lang": "Greek",
+   "date": "c. AD 200 (estimates c. 175–250)",
+   "y": 200,
+   "contents": [
+    "Rom.5.17-6.3",
+    "Rom.6.5-6.14",
+    "Rom.8.15-15.9",
+    "Rom.15.11-16.27",
+    "1Cor.1.1-16.22",
+    "2Cor.1.1-13.13",
+    "Gal.1.1-6.18",
+    "Eph.1.1-6.24",
+    "Phil.1.1-4.23",
+    "Col.1.1-4.18",
+    "1Thess.1.1",
+    "1Thess.1.9-2.3",
+    "1Thess.5.5-5.9",
+    "1Thess.5.23-5.28",
+    "Heb.1.1-13.25"
+   ],
+   "books": [],
+   "location": "Chester Beatty Library, Dublin (56 leaves) and University of Michigan (30 leaves)",
+   "found": {
+    "where": "Egypt (probably the Fayum; dealer's purchase)",
+    "when": "1930–31",
+    "who": "Alfred Chester Beatty and the University of Michigan bought leaves separately",
+    "context": "The oldest collection of Paul's letters: Hebrews comes right after Romans, and the Pastoral Epistles and Philemon are absent (the final pages are lost, but too few remain for them). 'In Ephesus' is missing from Ephesians 1:1."
+   },
+   "note": "Contents listed by the main surviving passages; see the INTF Liste for exact verses.",
+   "links": [
+    "https://en.wikipedia.org/wiki/Papyrus_46",
+    "https://ntvmr.uni-muenster.de/liste"
+   ]
+  },
+  {
+   "id": "P66",
+   "name": "Papyrus 66 (Bodmer II)",
+   "catalog": "𝔓66 (P. Bodmer II)",
+   "kind": "Papyrus codex",
+   "lang": "Greek",
+   "date": "c. AD 200",
+   "y": 200,
+   "contents": [
+    "John.1.1-6.11",
+    "John.6.35-14.26",
+    "John.15.2-15.26",
+    "John.16.10-20.20",
+    "John.20.25-21.9"
+   ],
+   "books": [],
+   "location": "Bodmer Library (Fondation Martin Bodmer), Cologny near Geneva",
+   "found": {
+    "where": "Upper Egypt, near Dishna (part of the 'Bodmer Papyri' find)",
+    "when": "Found c. 1952; published 1956",
+    "who": "Bought by the Swiss collector Martin Bodmer",
+    "context": "The Bodmer papyri apparently came from a monastery library of the Pachomian monks, buried in a jar. P66 is a nearly complete copy of John; it lacks the story of the woman taken in adultery (7:53–8:11)."
+   },
+   "note": "Contents listed by the main surviving passages; see the INTF Liste for exact verses.",
+   "links": [
+    "https://en.wikipedia.org/wiki/Papyrus_66",
+    "https://en.wikipedia.org/wiki/Bodmer_Papyri",
+    "https://ntvmr.uni-muenster.de/liste"
+   ]
+  },
+  {
+   "id": "P75",
+   "name": "Papyrus 75 (Hanna Papyrus 1)",
+   "catalog": "𝔓75 (P. Bodmer XIV–XV)",
+   "kind": "Papyrus codex",
+   "lang": "Greek",
+   "date": "c. AD 200–250 (some c. 175–225)",
+   "y": 215,
+   "contents": [
+    "Luke.3.18-18.18",
+    "Luke.22.4-24.53",
+    "John.1.1-11.45",
+    "John.11.48-13.10",
+    "John.14.8-15.8"
+   ],
+   "books": [],
+   "location": "Vatican Apostolic Library (since 2007)",
+   "found": {
+    "where": "Upper Egypt (Bodmer find)",
+    "when": "Found c. 1952; published 1961",
+    "who": "Bodmer; sold in 2006 and donated to the Vatican",
+    "context": "The oldest copy of Luke; its text is very close to Codex Vaticanus, showing that Vaticanus' text existed a century earlier."
+   },
+   "note": "Contents listed by the main surviving passages; see the INTF Liste for exact verses.",
+   "links": [
+    "https://en.wikipedia.org/wiki/Papyrus_75",
+    "https://ntvmr.uni-muenster.de/liste"
+   ]
+  },
+  {
+   "id": "P64",
+   "name": "Magdalen Papyrus",
+   "catalog": "𝔓64 + 𝔓67 (Magdalen Gr. 17; P. Barc. 1)",
+   "kind": "Papyrus codex",
+   "lang": "Greek",
+   "date": "c. AD 200",
+   "y": 200,
+   "contents": [
+    "Matt.3.9",
+    "Matt.3.15",
+    "Matt.5.20-5.22",
+    "Matt.5.25-5.28",
+    "Matt.26.7-26.8",
+    "Matt.26.10",
+    "Matt.26.14-26.15",
+    "Matt.26.22-26.23",
+    "Matt.26.31-26.33"
+   ],
+   "books": [],
+   "location": "Magdalen College, Oxford, and the Abbey of Montserrat, Barcelona",
+   "found": {
+    "where": "Luxor, Egypt (bought by a chaplain)",
+    "when": "1901",
+    "who": "Rev. Charles Huleatt gave the Oxford fragments to Magdalen College",
+    "context": "In 1994 Carsten Thiede claimed a 1st-century date, which papyrologists rejected; the standard date is c. 200."
+   },
+   "note": "Contents listed by the main surviving passages; see the INTF Liste for exact verses.",
+   "links": [
+    "https://en.wikipedia.org/wiki/Magdalen_papyrus",
+    "https://ntvmr.uni-muenster.de/liste"
+   ]
+  },
+  {
+   "id": "P4",
+   "name": "Papyrus 4",
+   "catalog": "𝔓4 (Paris, BnF Suppl. Gr. 1120)",
+   "kind": "Papyrus codex",
+   "lang": "Greek",
+   "date": "c. AD 200",
+   "y": 200,
+   "contents": [
+    "Luke.1.58-1.59",
+    "Luke.1.62-2.1",
+    "Luke.2.6-2.7",
+    "Luke.3.8-4.2",
+    "Luke.4.29-4.32",
+    "Luke.4.34-4.35",
+    "Luke.5.3-5.8",
+    "Luke.5.30-6.16"
+   ],
+   "books": [],
+   "location": "Bibliothèque nationale de France, Paris",
+   "found": {
+    "where": "Coptos (Qift), Egypt — used as binding in a codex of Philo",
+    "when": "1889",
+    "who": "Found by Vincent Scheil",
+    "context": "Many scholars think it came from the same book as 𝔓64/67, a four-Gospel codex."
+   },
+   "note": "Contents listed by the main surviving passages; see the INTF Liste for exact verses.",
+   "links": [
+    "https://en.wikipedia.org/wiki/Papyrus_4",
+    "https://ntvmr.uni-muenster.de/liste"
+   ]
+  },
+  {
+   "id": "P32",
+   "name": "Papyrus 32",
+   "catalog": "𝔓32 (P. Rylands Greek 5)",
+   "kind": "Papyrus codex",
+   "lang": "Greek",
+   "date": "c. AD 200",
+   "y": 200,
+   "contents": [
+    "Titus.1.11-1.15",
+    "Titus.2.3-2.8"
+   ],
+   "books": [],
+   "location": "John Rylands Library, Manchester",
+   "found": {
+    "where": "Egypt (dealer's purchase)",
+    "when": "Acquired early 20th century; published 1911",
+    "who": "Arthur Hunt",
+    "context": "Oldest surviving text of any Pastoral Epistle."
+   },
+   "note": "Contents listed by the main surviving passages; see the INTF Liste for exact verses.",
+   "links": [
+    "https://en.wikipedia.org/wiki/Papyrus_32",
+    "https://ntvmr.uni-muenster.de/liste"
+   ]
+  },
+  {
+   "id": "P87",
+   "name": "Papyrus 87",
+   "catalog": "𝔓87 (P. Köln 4)",
+   "kind": "Papyrus codex",
+   "lang": "Greek",
+   "date": "c. AD 200–250",
+   "y": 225,
+   "contents": [
+    "Phlm.1.13-1.15",
+    "Phlm.1.24-1.25"
+   ],
+   "books": [],
+   "location": "University of Cologne, Institut für Altertumskunde",
+   "found": {
+    "where": "Egypt",
+    "when": "Published 1982",
+    "who": "Cologne papyrus collection",
+    "context": "Oldest witness to Philemon."
+   },
+   "note": "Contents listed by the main surviving passages; see the INTF Liste for exact verses.",
+   "links": [
+    "https://en.wikipedia.org/wiki/Papyrus_87",
+    "https://ntvmr.uni-muenster.de/liste"
+   ]
+  },
+  {
+   "id": "P45",
+   "name": "Papyrus 45 (Chester Beatty I)",
+   "catalog": "𝔓45 (P. Chester Beatty I)",
+   "kind": "Papyrus codex",
+   "lang": "Greek",
+   "date": "c. AD 250",
+   "y": 250,
+   "contents": [
+    "Matt.20.24-20.32",
+    "Matt.21.13-21.19",
+    "Matt.25.41-26.39",
+    "Mark.4.36-4.40",
+    "Mark.5.15-5.26",
+    "Mark.5.38-6.3",
+    "Mark.6.16-6.25",
+    "Mark.6.36-6.50",
+    "Mark.7.3-7.15",
+    "Mark.7.25-8.1",
+    "Mark.8.10-8.26",
+    "Mark.8.34-9.9",
+    "Mark.9.18-9.31",
+    "Mark.11.27-12.1",
+    "Mark.12.5-12.8",
+    "Mark.12.13-12.19",
+    "Mark.12.24-12.28",
+    "Luke.6.31-7.7",
+    "Luke.9.26-14.33",
+    "John.10.7-10.25",
+    "John.10.30-11.10",
+    "John.11.18-11.36",
+    "John.11.42-11.57",
+    "Acts.4.27-17.17"
+   ],
+   "books": [],
+   "location": "Chester Beatty Library, Dublin, and Austrian National Library, Vienna",
+   "found": {
+    "where": "Egypt (probably the Fayum)",
+    "when": "1930–31",
+    "who": "Alfred Chester Beatty",
+    "context": "The oldest copy of the four Gospels and Acts together in one book (in the order Matthew, John, Luke, Mark, Acts). Very fragmentary; the oldest witness to most of Mark."
+   },
+   "note": "Many small gaps inside the listed ranges; see the INTF Liste.",
+   "links": [
+    "https://en.wikipedia.org/wiki/Papyrus_45",
+    "https://ntvmr.uni-muenster.de/liste"
+   ]
+  },
+  {
+   "id": "P47",
+   "name": "Papyrus 47 (Chester Beatty III)",
+   "catalog": "𝔓47 (P. Chester Beatty III)",
+   "kind": "Papyrus codex",
+   "lang": "Greek",
+   "date": "c. AD 250",
+   "y": 250,
+   "contents": [
+    "Rev.9.10-17.2"
+   ],
+   "books": [],
+   "location": "Chester Beatty Library, Dublin",
+   "found": {
+    "where": "Egypt",
+    "when": "1930–31",
+    "who": "Alfred Chester Beatty",
+    "context": "Oldest substantial copy of Revelation."
+   },
+   "note": "Contents listed by the main surviving passages; see the INTF Liste for exact verses.",
+   "links": [
+    "https://en.wikipedia.org/wiki/Papyrus_47",
+    "https://ntvmr.uni-muenster.de/liste"
+   ]
+  },
+  {
+   "id": "P98",
+   "name": "Papyrus 98",
+   "catalog": "𝔓98 (P. IFAO inv. 237b)",
+   "kind": "Papyrus codex",
+   "lang": "Greek",
+   "date": "Late 2nd century (debated)",
+   "y": 190,
+   "contents": [
+    "Rev.1.13-1.20"
+   ],
+   "books": [],
+   "location": "Institut français d'archéologie orientale, Cairo",
+   "found": {
+    "where": "Egypt",
+    "when": "Published 1971",
+    "who": "IFAO",
+    "context": "Written on the back of a used document; date debated."
+   },
+   "note": "Contents listed by the main surviving passages; see the INTF Liste for exact verses.",
+   "links": [
+    "https://en.wikipedia.org/wiki/Papyrus_98",
+    "https://ntvmr.uni-muenster.de/liste"
+   ]
+  },
+  {
+   "id": "P115",
+   "name": "Papyrus 115",
+   "catalog": "𝔓115 (P. Oxy. 4499)",
+   "kind": "Papyrus codex",
+   "lang": "Greek",
+   "date": "c. AD 225–275",
+   "y": 250,
+   "contents": [
+    "Rev.2.1-2.3",
+    "Rev.2.13-2.15",
+    "Rev.2.27-2.29",
+    "Rev.3.10-3.12",
+    "Rev.5.8-5.9",
+    "Rev.6.5-6.6",
+    "Rev.8.3-8.8",
+    "Rev.8.11-9.5",
+    "Rev.9.7-9.16",
+    "Rev.9.18-10.4",
+    "Rev.10.8-11.5",
+    "Rev.11.8-11.15",
+    "Rev.11.18-12.5",
+    "Rev.12.8-12.10",
+    "Rev.12.12-13.1",
+    "Rev.13.3-13.13",
+    "Rev.13.15-13.18",
+    "Rev.14.3-14.5",
+    "Rev.14.7-14.10",
+    "Rev.14.13-14.15",
+    "Rev.14.18-15.1",
+    "Rev.15.4-15.7"
+   ],
+   "books": [],
+   "location": "Sackler Library, Oxford",
+   "found": {
+    "where": "Oxyrhynchus, Egypt",
+    "when": "Published 2011",
+    "who": "Grenfell and Hunt excavations",
+    "context": "Reads the number of the beast as 616 instead of 666 (13:18), a variant Irenaeus already knew."
+   },
+   "note": "Contents listed by the main surviving passages; see the INTF Liste for exact verses.",
+   "links": [
+    "https://en.wikipedia.org/wiki/Papyrus_115",
+    "https://ntvmr.uni-muenster.de/liste"
+   ]
+  },
+  {
+   "id": "P13",
+   "name": "Papyrus 13",
+   "catalog": "𝔓13 (P. Oxy. 657)",
+   "kind": "Papyrus codex",
+   "lang": "Greek",
+   "date": "c. AD 225–250",
+   "y": 240,
+   "contents": [
+    "Heb.2.14-5.5",
+    "Heb.10.8-10.22",
+    "Heb.10.29-11.13",
+    "Heb.11.28-12.17"
+   ],
+   "books": [],
+   "location": "British Library, London; Laurentian Library, Florence",
+   "found": {
+    "where": "Oxyrhynchus, Egypt",
+    "when": "1903",
+    "who": "Grenfell and Hunt",
+    "context": "Written on the back of a scroll of Livy's history."
+   },
+   "note": "Contents listed by the main surviving passages; see the INTF Liste for exact verses.",
+   "links": [
+    "https://en.wikipedia.org/wiki/Papyrus_13",
+    "https://ntvmr.uni-muenster.de/liste"
+   ]
+  },
+  {
+   "id": "P72",
+   "name": "Papyrus 72 (Bodmer VII–VIII)",
+   "catalog": "𝔓72 (P. Bodmer VII–VIII)",
+   "kind": "Papyrus codex",
+   "lang": "Greek",
+   "date": "c. AD 300",
+   "y": 300,
+   "contents": [
+    "1Pet.1.1-5.14",
+    "2Pet.1.1-3.18",
+    "Jude.1.1-1.25"
+   ],
+   "books": [],
+   "location": "Vatican Library (1–2 Peter, since 1969) and Bodmer Library, Cologny (Jude)",
+   "found": {
+    "where": "Upper Egypt (Bodmer find)",
+    "when": "c. 1952",
+    "who": "Martin Bodmer",
+    "context": "Part of a miscellaneous codex also containing the Nativity of Mary, Melito's homily on Passover and Psalms 33–34."
+   },
+   "note": "Contents listed by the main surviving passages; see the INTF Liste for exact verses.",
+   "links": [
+    "https://en.wikipedia.org/wiki/Papyrus_72",
+    "https://ntvmr.uni-muenster.de/liste"
+   ]
+  },
+  {
+   "id": "P23",
+   "name": "Papyrus 23",
+   "catalog": "𝔓23 (P. Oxy. 1229)",
+   "kind": "Papyrus codex",
+   "lang": "Greek",
+   "date": "c. AD 200–250",
+   "y": 225,
+   "contents": [
+    "Jas.1.10-1.12",
+    "Jas.1.15-1.18"
+   ],
+   "books": [],
+   "location": "Spurlock Museum, University of Illinois",
+   "found": {
+    "where": "Oxyrhynchus, Egypt",
+    "when": "Published 1912",
+    "who": "Grenfell and Hunt",
+    "context": "Oldest witness to James."
+   },
+   "note": "Contents listed by the main surviving passages; see the INTF Liste for exact verses.",
+   "links": [
+    "https://en.wikipedia.org/wiki/Papyrus_23",
+    "https://ntvmr.uni-muenster.de/liste"
+   ]
+  },
+  {
+   "id": "P20",
+   "name": "Papyrus 20",
+   "catalog": "𝔓20 (P. Oxy. 1171)",
+   "kind": "Papyrus codex",
+   "lang": "Greek",
+   "date": "3rd century",
+   "y": 250,
+   "contents": [
+    "Jas.2.19-3.9"
+   ],
+   "books": [],
+   "location": "Princeton University Library",
+   "found": {
+    "where": "Oxyrhynchus, Egypt",
+    "when": "Published 1911",
+    "who": "Grenfell and Hunt",
+    "context": ""
+   },
+   "note": "Contents listed by the main surviving passages; see the INTF Liste for exact verses.",
+   "links": [
+    "https://en.wikipedia.org/wiki/Papyrus_20",
+    "https://ntvmr.uni-muenster.de/liste"
+   ]
+  },
+  {
+   "id": "P9",
+   "name": "Papyrus 9",
+   "catalog": "𝔓9 (P. Oxy. 402)",
+   "kind": "Papyrus codex",
+   "lang": "Greek",
+   "date": "3rd century",
+   "y": 250,
+   "contents": [
+    "1John.4.11-4.12",
+    "1John.4.14-4.17"
+   ],
+   "books": [],
+   "location": "Houghton Library, Harvard University",
+   "found": {
+    "where": "Oxyrhynchus, Egypt",
+    "when": "Published 1903",
+    "who": "Grenfell and Hunt",
+    "context": "Oldest witness to 1 John."
+   },
+   "note": "Contents listed by the main surviving passages; see the INTF Liste for exact verses.",
+   "links": [
+    "https://en.wikipedia.org/wiki/Papyrus_9",
+    "https://ntvmr.uni-muenster.de/liste"
+   ]
+  },
+  {
+   "id": "P78",
+   "name": "Papyrus 78",
+   "catalog": "𝔓78 (P. Oxy. 2684)",
+   "kind": "Papyrus codex",
+   "lang": "Greek",
+   "date": "c. AD 300",
+   "y": 300,
+   "contents": [
+    "Jude.1.4-1.5",
+    "Jude.1.7-1.8"
+   ],
+   "books": [],
+   "location": "Sackler Library, Oxford",
+   "found": {
+    "where": "Oxyrhynchus, Egypt",
+    "when": "Published 1968",
+    "who": "",
+    "context": "A tiny codex, perhaps worn as an amulet."
+   },
+   "note": "Contents listed by the main surviving passages; see the INTF Liste for exact verses.",
+   "links": [
+    "https://en.wikipedia.org/wiki/Papyrus_78",
+    "https://ntvmr.uni-muenster.de/liste"
+   ]
+  },
+  {
+   "id": "P53",
+   "name": "Papyrus 53",
+   "catalog": "𝔓53 (P. Mich. inv. 6652)",
+   "kind": "Papyrus codex",
+   "lang": "Greek",
+   "date": "c. AD 250",
+   "y": 250,
+   "contents": [
+    "Matt.26.29-26.40",
+    "Acts.9.33-10.1"
+   ],
+   "books": [],
+   "location": "University of Michigan Library",
+   "found": {
+    "where": "Egypt",
+    "when": "Published 1937",
+    "who": "University of Michigan collection",
+    "context": ""
+   },
+   "note": "Contents listed by the main surviving passages; see the INTF Liste for exact verses.",
+   "links": [
+    "https://en.wikipedia.org/wiki/Papyrus_53",
+    "https://ntvmr.uni-muenster.de/liste"
+   ]
+  },
+  {
+   "id": "P30",
+   "name": "Papyrus 30",
+   "catalog": "𝔓30 (P. Oxy. 1598)",
+   "kind": "Papyrus codex",
+   "lang": "Greek",
+   "date": "3rd century",
+   "y": 250,
+   "contents": [
+    "1Thess.4.12-4.13",
+    "1Thess.4.16-4.17",
+    "1Thess.5.3",
+    "1Thess.5.8-5.10",
+    "1Thess.5.12-5.18",
+    "1Thess.5.25-5.28",
+    "2Thess.1.1-1.2"
+   ],
+   "books": [],
+   "location": "Ghent University Library",
+   "found": {
+    "where": "Oxyrhynchus, Egypt",
+    "when": "Published 1919",
+    "who": "Grenfell and Hunt",
+    "context": "Oldest witness to 2 Thessalonians."
+   },
+   "note": "Contents listed by the main surviving passages; see the INTF Liste for exact verses.",
+   "links": [
+    "https://en.wikipedia.org/wiki/Papyrus_30",
+    "https://ntvmr.uni-muenster.de/liste"
+   ]
+  },
+  {
+   "id": "P49",
+   "name": "Papyrus 49",
+   "catalog": "𝔓49 (P. Yale 415)",
+   "kind": "Papyrus codex",
+   "lang": "Greek",
+   "date": "3rd century",
+   "y": 250,
+   "contents": [
+    "Eph.4.16-4.29",
+    "Eph.4.31-5.13"
+   ],
+   "books": [],
+   "location": "Yale University, Beinecke Library",
+   "found": {
+    "where": "Egypt",
+    "when": "Published 1958",
+    "who": "",
+    "context": ""
+   },
+   "note": "Contents listed by the main surviving passages; see the INTF Liste for exact verses.",
+   "links": [
+    "https://en.wikipedia.org/wiki/Papyrus_49",
+    "https://ntvmr.uni-muenster.de/liste"
+   ]
+  },
+  {
+   "id": "P1",
+   "name": "Papyrus 1",
+   "catalog": "𝔓1 (P. Oxy. 2)",
+   "kind": "Papyrus codex",
+   "lang": "Greek",
+   "date": "c. AD 250",
+   "y": 250,
+   "contents": [
+    "Matt.1.1-1.9",
+    "Matt.1.12",
+    "Matt.1.14-1.20"
+   ],
+   "books": [],
+   "location": "Penn Museum, University of Pennsylvania",
+   "found": {
+    "where": "Oxyrhynchus, Egypt",
+    "when": "1896",
+    "who": "Grenfell and Hunt",
+    "context": "The first New Testament papyrus listed in the catalogue."
+   },
+   "note": "Contents listed by the main surviving passages; see the INTF Liste for exact verses.",
+   "links": [
+    "https://en.wikipedia.org/wiki/Papyrus_1",
+    "https://ntvmr.uni-muenster.de/liste"
+   ]
+  },
+  {
+   "id": "P5",
+   "name": "Papyrus 5",
+   "catalog": "𝔓5 (P. Oxy. 208 + 1781)",
+   "kind": "Papyrus codex",
+   "lang": "Greek",
+   "date": "3rd century",
+   "y": 250,
+   "contents": [
+    "John.1.23-1.31",
+    "John.1.33-1.40",
+    "John.16.14-16.30",
+    "John.20.11-20.17",
+    "John.20.19-20.20",
+    "John.20.22-20.25"
+   ],
+   "books": [],
+   "location": "British Library, London",
+   "found": {
+    "where": "Oxyrhynchus, Egypt",
+    "when": "1896–1907",
+    "who": "Grenfell and Hunt",
+    "context": ""
+   },
+   "note": "Contents listed by the main surviving passages; see the INTF Liste for exact verses.",
+   "links": [
+    "https://en.wikipedia.org/wiki/Papyrus_5",
+    "https://ntvmr.uni-muenster.de/liste"
+   ]
+  },
+  {
+   "id": "P27",
+   "name": "Papyrus 27",
+   "catalog": "𝔓27 (P. Oxy. 1355)",
+   "kind": "Papyrus codex",
+   "lang": "Greek",
+   "date": "3rd century",
+   "y": 250,
+   "contents": [
+    "Rom.8.12-8.22",
+    "Rom.8.24-8.27",
+    "Rom.8.33-9.3",
+    "Rom.9.5-9.9"
+   ],
+   "books": [],
+   "location": "Cambridge University Library",
+   "found": {
+    "where": "Oxyrhynchus, Egypt",
+    "when": "Published 1915",
+    "who": "Grenfell and Hunt",
+    "context": ""
+   },
+   "note": "Contents listed by the main surviving passages; see the INTF Liste for exact verses.",
+   "links": [
+    "https://en.wikipedia.org/wiki/Papyrus_27",
+    "https://ntvmr.uni-muenster.de/liste"
+   ]
+  },
+  {
+   "id": "P15",
+   "name": "Papyrus 15",
+   "catalog": "𝔓15 (P. Oxy. 1008)",
+   "kind": "Papyrus codex",
+   "lang": "Greek",
+   "date": "3rd century",
+   "y": 250,
+   "contents": [
+    "1Cor.7.18-8.4"
+   ],
+   "books": [],
+   "location": "Egyptian Museum, Cairo",
+   "found": {
+    "where": "Oxyrhynchus, Egypt",
+    "when": "Published 1910",
+    "who": "Grenfell and Hunt",
+    "context": ""
+   },
+   "note": "Contents listed by the main surviving passages; see the INTF Liste for exact verses.",
+   "links": [
+    "https://en.wikipedia.org/wiki/Papyrus_15",
+    "https://ntvmr.uni-muenster.de/liste"
+   ]
+  },
+  {
+   "id": "P91",
+   "name": "Papyrus 91",
+   "catalog": "𝔓91 (P. Mil. Vogl. inv. 1224 + P. Macquarie inv. 360)",
+   "kind": "Papyrus codex",
+   "lang": "Greek",
+   "date": "3rd century",
+   "y": 250,
+   "contents": [
+    "Acts.2.30-2.37",
+    "Acts.2.46-3.2"
+   ],
+   "books": [],
+   "location": "Macquarie University, Sydney, and University of Milan",
+   "found": {
+    "where": "Egypt",
+    "when": "Published 1982",
+    "who": "",
+    "context": ""
+   },
+   "note": "Contents listed by the main surviving passages; see the INTF Liste for exact verses.",
+   "links": [
+    "https://en.wikipedia.org/wiki/Papyrus_91",
+    "https://ntvmr.uni-muenster.de/liste"
+   ]
+  },
+  {
+   "id": "P29",
+   "name": "Papyrus 29",
+   "catalog": "𝔓29 (P. Oxy. 1597)",
+   "kind": "Papyrus codex",
+   "lang": "Greek",
+   "date": "3rd century",
+   "y": 250,
+   "contents": [
+    "Acts.26.7-26.8",
+    "Acts.26.20"
+   ],
+   "books": [],
+   "location": "Bodleian Library, Oxford",
+   "found": {
+    "where": "Oxyrhynchus, Egypt",
+    "when": "Published 1919",
+    "who": "Grenfell and Hunt",
+    "context": ""
+   },
+   "note": "Contents listed by the main surviving passages; see the INTF Liste for exact verses.",
+   "links": [
+    "https://en.wikipedia.org/wiki/Papyrus_29",
+    "https://ntvmr.uni-muenster.de/liste"
+   ]
+  },
+  {
+   "id": "P38",
+   "name": "Papyrus 38",
+   "catalog": "𝔓38 (P. Mich. inv. 1571)",
+   "kind": "Papyrus codex",
+   "lang": "Greek",
+   "date": "c. AD 300",
+   "y": 300,
+   "contents": [
+    "Acts.18.27-19.6",
+    "Acts.19.12-19.16"
+   ],
+   "books": [],
+   "location": "University of Michigan Library",
+   "found": {
+    "where": "Egypt",
+    "when": "Published 1927",
+    "who": "",
+    "context": ""
+   },
+   "note": "Contents listed by the main surviving passages; see the INTF Liste for exact verses.",
+   "links": [
+    "https://en.wikipedia.org/wiki/Papyrus_38",
+    "https://ntvmr.uni-muenster.de/liste"
+   ]
+  },
+  {
+   "id": "P88",
+   "name": "Papyrus 88",
+   "catalog": "𝔓88 (P. Mil. Vogl. inv. 1224)",
+   "kind": "Papyrus codex",
+   "lang": "Greek",
+   "date": "4th century",
+   "y": 350,
+   "contents": [
+    "Mark.2.1-2.26"
+   ],
+   "books": [],
+   "location": "Catholic University of the Sacred Heart, Milan",
+   "found": {
+    "where": "Egypt",
+    "when": "Published 1972",
+    "who": "",
+    "context": ""
+   },
+   "note": "Contents listed by the main surviving passages; see the INTF Liste for exact verses.",
+   "links": [
+    "https://en.wikipedia.org/wiki/Papyrus_88",
+    "https://ntvmr.uni-muenster.de/liste"
+   ]
+  },
+  {
+   "id": "vaticanus",
+   "name": "Codex Vaticanus",
+   "catalog": "Vatican Library, Vat. gr. 1209 (GA 03, B)",
+   "kind": "Parchment codex",
+   "lang": "Greek",
+   "date": "c. AD 300–350",
+   "y": 325,
+   "contents": [
+    "Gen.46.28-Ps.105.27",
+    "Ps.137.6-Mal.4.6",
+    "Matt.1.1-Heb.9.14"
+   ],
+   "books": [],
+   "location": "Vatican Apostolic Library, Rome",
+   "found": {
+    "where": "Probably copied in Egypt (Alexandria) or Caesarea",
+    "when": "In the Vatican Library catalogue since 1475",
+    "who": "",
+    "context": "One of the two oldest complete Bibles. Mark ends at 16:8, with a blank column left after it; the Pastoral Epistles, Philemon and Revelation are missing (lost at the end)."
+   },
+   "note": "Order of NT books differs (Catholic letters after Acts).",
+   "links": [
+    "https://en.wikipedia.org/wiki/Codex_Vaticanus"
+   ]
+  },
+  {
+   "id": "sinaiticus",
+   "name": "Codex Sinaiticus",
+   "catalog": "British Library Add MS 43725 and others (GA 01, ℵ)",
+   "kind": "Parchment codex",
+   "lang": "Greek",
+   "date": "c. AD 330–360",
+   "y": 345,
+   "contents": [
+    "Matt.1.1-Rev.22.21"
+   ],
+   "books": [
+    "Gen",
+    "Num",
+    "1Chr",
+    "Ezra",
+    "Neh",
+    "Esth",
+    "Ps",
+    "Prov",
+    "Eccl",
+    "Song",
+    "Job",
+    "Isa",
+    "Jer",
+    "Lam",
+    "Joel",
+    "Obad",
+    "Jonah",
+    "Nah",
+    "Hab",
+    "Zeph",
+    "Hag",
+    "Zech",
+    "Mal"
+   ],
+   "location": "British Library, London (most); also Leipzig University, St Catherine's Monastery (Sinai) and National Library of Russia",
+   "found": {
+    "where": "St Catherine's Monastery, Mount Sinai, Egypt",
+    "when": "1844, 1853 and 1859",
+    "who": "Constantin von Tischendorf (University of Leipzig)",
+    "context": "Tischendorf took 43 leaves in 1844 (by his account rescued from a basket of waste) and in 1859 was shown the rest, which was taken to the Tsar of Russia — the monks regard it as never properly returned. The Soviet government sold it to the British Museum in 1933. More leaves were found at the monastery in 1975. The whole is online at codexsinaiticus.org."
+   },
+   "note": "The oldest complete New Testament. Also includes the Epistle of Barnabas and the Shepherd of Hermas. Mark ends at 16:8; John 7:53–8:11 is absent.",
+   "links": [
+    "https://en.wikipedia.org/wiki/Codex_Sinaiticus",
+    "https://codexsinaiticus.org/"
+   ]
+  },
+  {
+   "id": "alexandrinus",
+   "name": "Codex Alexandrinus",
+   "catalog": "British Library Royal MS 1 D V–VIII (GA 02, A)",
+   "kind": "Parchment codex",
+   "lang": "Greek",
+   "date": "c. AD 400–440",
+   "y": 420,
+   "contents": [
+    "Gen.1.1-Mal.4.6",
+    "Matt.25.6-Rev.22.21"
+   ],
+   "books": [],
+   "location": "British Library, London",
+   "found": {
+    "where": "Probably Alexandria; brought from Constantinople",
+    "when": "1627",
+    "who": "Gift of Patriarch Cyril Lucaris to King Charles I of England",
+    "context": "Contains 1 and 2 Clement after Revelation; arrived too late to be used for the King James Version."
+   },
+   "note": "Contents approximate (some leaves lost).",
+   "links": [
+    "https://en.wikipedia.org/wiki/Codex_Alexandrinus"
+   ]
+  }
+ ]
+}

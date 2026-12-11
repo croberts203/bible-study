@@ -1,0 +1,1019 @@
+{
+ "categories": {
+  "apostolic": "The earliest Christian writings outside the New Testament (the 'Apostolic Fathers')",
+  "gospels": "Other gospels and acts",
+  "canon": "How the New Testament list of books was formed",
+  "outside": "Non-Christian writers on Jesus and the first Christians",
+  "dss": "Dead Sea Scrolls: the sect's own writings"
+ },
+ "dss": {
+  "summary": "About 950 manuscripts (mostly fragments) found 1947–1956 in eleven caves near Khirbet Qumran on the Dead Sea, dating from about 250 BC to AD 68. About a quarter are copies of books of the Hebrew Bible — a thousand years older than the Masoretic manuscripts then known; the rest are other Jewish writings, including the rules and hymns of a separatist community most scholars identify with the Essenes described by Josephus, Philo and Pliny the Elder.",
+  "timeline": [
+   [
+    "1946–47",
+    "Bedouin shepherds find the first seven scrolls in Cave 1"
+   ],
+   [
+    "Nov 1947",
+    "Eleazar Sukenik (Hebrew University) buys three scrolls in Bethlehem"
+   ],
+   [
+    "1949",
+    "Cave 1 excavated by G. Lankester Harding and Roland de Vaux"
+   ],
+   [
+    "1951–56",
+    "Excavation of Khirbet Qumran; Caves 2–11 found (Cave 4, with c. 15,000 fragments, in 1952)"
+   ],
+   [
+    "1954",
+    "Four Cave 1 scrolls advertised in the Wall Street Journal; bought for Israel"
+   ],
+   [
+    "1967",
+    "After the Six-Day War, the Rockefeller Museum scrolls pass to Israeli control; the Temple Scroll is seized"
+   ],
+   [
+    "1991",
+    "Photographs released by the Huntington Library and the Biblical Archaeology Society, ending the editorial monopoly"
+   ],
+   [
+    "2001",
+    "Official edition (Discoveries in the Judaean Desert, Oxford University Press) essentially complete"
+   ],
+   [
+    "2012–",
+    "High-resolution images online in the Leon Levy Dead Sea Scrolls Digital Library"
+   ]
+  ],
+  "debate": "Who wrote them is debated: the Essene hypothesis (Sukenik, de Vaux; the majority view) holds a sect lived at Qumran and copied them there; Norman Golb (University of Chicago) argued they were libraries from Jerusalem hidden during the Roman siege; others see a mix.",
+  "scholars": [
+   "Geza Vermes (University of Oxford), The Complete Dead Sea Scrolls in English",
+   "James C. VanderKam (University of Notre Dame), The Dead Sea Scrolls Today",
+   "Emanuel Tov (Hebrew University), Textual Criticism of the Hebrew Bible",
+   "Norman Golb (University of Chicago), Who Wrote the Dead Sea Scrolls? (Scribner, 1995)",
+   "Jodi Magness (University of North Carolina), The Archaeology of Qumran and the Dead Sea Scrolls (Eerdmans, 2002)"
+  ],
+  "links": [
+   [
+    "Leon Levy Dead Sea Scrolls Digital Library (Israel Antiquities Authority)",
+    "https://www.deadseascrolls.org.il/"
+   ],
+   [
+    "The Digital Dead Sea Scrolls (Israel Museum)",
+    "https://dss.collections.imj.org.il/"
+   ],
+   [
+    "Wikipedia: Dead Sea Scrolls",
+    "https://en.wikipedia.org/wiki/Dead_Sea_Scrolls"
+   ],
+   [
+    "Wikipedia: Qumran",
+    "https://en.wikipedia.org/wiki/Qumran"
+   ]
+  ]
+ },
+ "items": [
+  {
+   "id": "1clement",
+   "cat": "apostolic",
+   "title": "1 Clement",
+   "author": "The church at Rome (traditionally Clement, a leader there)",
+   "date": "c. AD 95–97",
+   "y": 96,
+   "place": "Rome",
+   "about": "A letter urging the Corinthian church to reinstate leaders it had deposed. The earliest Christian writing outside the New Testament that can be dated with some confidence.",
+   "nt": "Quotes the Hebrew Bible (in Greek) extensively; clearly knows 1 Corinthians, which it names ('take up the letter of the blessed Paul'), and probably Hebrews; uses sayings of Jesus not in the exact form of any Gospel.",
+   "why": "Shows Paul's letters circulating as authoritative within a generation of his death, while 'scripture' still means the Old Testament.",
+   "ms": {
+    "catalog": "Codex Alexandrinus (5th century) and Codex Hierosolymitanus (1056)",
+    "date": "5th century",
+    "location": "British Library, London; Greek Orthodox Patriarchate, Jerusalem",
+    "where": "Alexandrinus came from Constantinople; Hierosolymitanus was in the library of the Jerusalem Patriarchate in Constantinople",
+    "when": "1627; 1873",
+    "who": "Patriarch Cyril Lucaris; Philotheos Bryennios",
+    "context": "1 Clement follows Revelation in Codex Alexandrinus, i.e. it was read alongside scripture in some churches."
+   },
+   "scholars": [
+    "Bart D. Ehrman, The Apostolic Fathers (Loeb Classical Library, Harvard University Press, 2003)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/First_Epistle_of_Clement"
+   ]
+  },
+  {
+   "id": "didache",
+   "cat": "apostolic",
+   "title": "The Didache ('Teaching of the Twelve Apostles')",
+   "author": "Anonymous",
+   "date": "c. AD 70–120 (composite)",
+   "y": 100,
+   "place": "Probably Syria or Palestine",
+   "about": "A short church manual: the 'Two Ways' of life and death, instructions for baptism (in running water, or by pouring if necessary), fasting on Wednesdays and Fridays, the Lord's Prayer three times a day, the Eucharist (with no mention of Jesus' death), and how to test wandering prophets.",
+   "nt": "Has a form of the Lord's Prayer close to Matthew 6; many sayings parallel Matthew; it calls the message 'the gospel' but no Gospel book is named.",
+   "why": "A window on Jewish-Christian practice before fixed creeds and clergy.",
+   "ms": {
+    "catalog": "Codex Hierosolymitanus 54 (dated 1056)",
+    "date": "AD 1056",
+    "location": "Library of the Greek Orthodox Patriarchate, Jerusalem",
+    "where": "Library of the Jerusalem Patriarchate's house (Phanar), Constantinople",
+    "when": "1873; published 1883",
+    "who": "Philotheos Bryennios, Metropolitan of Nicomedia",
+    "context": "Known before only by name from ancient book lists; its publication caused a sensation. A Greek fragment (P. Oxy. 1782, 4th century) and Coptic and Ethiopic portions also survive."
+   },
+   "scholars": [
+    "Kurt Niederwimmer, The Didache (Hermeneia, 1998)",
+    "Bart D. Ehrman, The Apostolic Fathers (Loeb, 2003)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Didache"
+   ]
+  },
+  {
+   "id": "ignatius",
+   "cat": "apostolic",
+   "title": "Letters of Ignatius of Antioch",
+   "author": "Ignatius, bishop of Antioch",
+   "date": "c. AD 105–115 (some scholars argue c. 140)",
+   "y": 110,
+   "place": "Written on the way to execution in Rome (from Smyrna and Troas)",
+   "about": "Seven letters to churches in Asia Minor and Rome: the first to insist on a single bishop over each church, to use the word 'Christianity', and to call the church 'catholic' (Smyrnaeans 8). He argues against Christians who said Jesus only seemed to have a body (Docetists).",
+   "nt": "Knows several of Paul's letters and probably Matthew and John; quotes no Gospel by name.",
+   "why": "Shows church hierarchy developing in the early 2nd century — the same development seen in the Pastoral Epistles.",
+   "ms": {
+    "catalog": "Codex Mediceo-Laurentianus 57.7 (11th century) — the 'middle recension'",
+    "date": "11th century",
+    "location": "Laurentian Library, Florence",
+    "where": "",
+    "when": "",
+    "who": "",
+    "context": "Ignatius' letters were later expanded and new ones forged (the 'long recension', 4th century). James Ussher (1644) and J. B. Lightfoot (1885) showed the seven-letter middle recension is the original; a minority still dispute it."
+   },
+   "scholars": [
+    "William R. Schoedel, Ignatius of Antioch (Hermeneia, 1985)",
+    "J. B. Lightfoot, The Apostolic Fathers, Part II (1885)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Ignatius_of_Antioch"
+   ]
+  },
+  {
+   "id": "polycarp",
+   "cat": "apostolic",
+   "title": "Polycarp's Letter to the Philippians",
+   "author": "Polycarp, bishop of Smyrna",
+   "date": "c. AD 110–140",
+   "y": 120,
+   "place": "Smyrna (Izmir, Turkey)",
+   "about": "A letter of moral advice to the church at Philippi, sent with copies of Ignatius' letters.",
+   "nt": "Full of phrases from 1 Peter, 1 Timothy, Paul's letters and Matthew/Luke — the earliest clear use of the Pastoral Epistles (some scholars even suggest Polycarp wrote them).",
+   "why": "Evidence for when the Pastorals were in circulation.",
+   "ms": {
+    "catalog": "Nine Greek manuscripts (11th–16th century), all incomplete; Latin translation for chapters 10–14",
+    "date": "11th century and later",
+    "location": "Various European libraries",
+    "where": "",
+    "when": "",
+    "who": "",
+    "context": ""
+   },
+   "scholars": [
+    "Paul Hartog, Polycarp's Epistle to the Philippians (Oxford University Press, 2013)",
+    "Hans von Campenhausen, 'Polykarp von Smyrna und die Pastoralbriefe' (1951)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Epistle_of_Polycarp_to_the_Philippians"
+   ]
+  },
+  {
+   "id": "barnabas",
+   "cat": "apostolic",
+   "title": "Epistle of Barnabas",
+   "author": "Anonymous (attributed to Barnabas from the late 2nd century)",
+   "date": "c. AD 96–135",
+   "y": 120,
+   "place": "Probably Alexandria",
+   "about": "Argues that the Jewish law was always meant allegorically and that the covenant belongs to Christians alone; it knows the Temple is destroyed (16:4).",
+   "nt": "Quotes 'many are called, few are chosen' with 'as it is written' (4:14), possibly the first citation of a Gospel saying as scripture.",
+   "why": "Was read as scripture in some churches: it is in Codex Sinaiticus after Revelation.",
+   "ms": {
+    "catalog": "Codex Sinaiticus (4th century)",
+    "date": "c. AD 350",
+    "location": "British Library, London",
+    "where": "St Catherine's Monastery, Sinai",
+    "when": "1859",
+    "who": "Constantin von Tischendorf",
+    "context": ""
+   },
+   "scholars": [
+    "James Carleton Paget, The Epistle of Barnabas (Mohr Siebeck, 1994)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Epistle_of_Barnabas"
+   ]
+  },
+  {
+   "id": "hermas",
+   "cat": "apostolic",
+   "title": "The Shepherd of Hermas",
+   "author": "Hermas, a freed slave in Rome",
+   "date": "c. AD 100–150",
+   "y": 140,
+   "place": "Rome",
+   "about": "Visions, commandments and parables about repentance after baptism, given by an angel in the form of a shepherd.",
+   "nt": "Few direct quotations of either Testament.",
+   "why": "Hugely popular; included in Codex Sinaiticus. The Muratorian list says it may be read but not in public worship because it was written 'very recently, in our times'.",
+   "ms": {
+    "catalog": "Codex Sinaiticus (part); Codex Athous (14th century); many papyri from Egypt",
+    "date": "c. AD 350; papyri from the late 2nd century",
+    "location": "British Library; Mount Athos; Michigan and others",
+    "where": "",
+    "when": "",
+    "who": "",
+    "context": "More early papyrus copies survive of Hermas than of most New Testament books."
+   },
+   "scholars": [
+    "Carolyn Osiek, The Shepherd of Hermas (Hermeneia, 1999)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/The_Shepherd_of_Hermas"
+   ]
+  },
+  {
+   "id": "papias",
+   "cat": "apostolic",
+   "title": "Papias, Expositions of the Sayings of the Lord (fragments)",
+   "author": "Papias, bishop of Hierapolis",
+   "date": "c. AD 110–130",
+   "y": 120,
+   "place": "Hierapolis (Phrygia, Turkey)",
+   "about": "Five lost books; quoted later. Papias preferred 'a living voice' to books and collected oral traditions from 'the elders'.",
+   "nt": "The first person to name Gospel authors: Mark wrote down Peter's memories 'accurately but not in order'; Matthew compiled 'the sayings in the Hebrew language'. Our Greek Matthew is not a translation from Hebrew, so historians debate what Papias meant.",
+   "why": "The root of the traditional names of the Gospels.",
+   "ms": {
+    "catalog": "No manuscript survives; fragments quoted by Eusebius, Church History 3.39 (c. 325) and Irenaeus",
+    "date": "—",
+    "location": "—",
+    "where": "",
+    "when": "",
+    "who": "",
+    "context": ""
+   },
+   "scholars": [
+    "Dennis R. MacDonald, Two Shipwrecked Gospels (SBL, 2012)",
+    "Eusebius, Church History 3.39"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Papias_of_Hierapolis"
+   ]
+  },
+  {
+   "id": "thomas",
+   "cat": "gospels",
+   "title": "Gospel of Thomas",
+   "author": "Anonymous (attributed to 'Didymos Judas Thomas')",
+   "date": "Debated: c. AD 60–140",
+   "y": 120,
+   "place": "Probably Syria",
+   "about": "114 sayings of Jesus with no narrative, no crucifixion or resurrection. About half have parallels in Matthew, Mark and Luke; others are mystical ('split a piece of wood, and I am there', saying 77).",
+   "nt": "Scholars debate whether it is independent of the canonical Gospels (some early sayings) or depends on them.",
+   "why": "Shows that collections of sayings, like the hypothetical Q, existed.",
+   "ms": {
+    "catalog": "Nag Hammadi Codex II (Coptic, c. AD 350); Greek fragments P. Oxy. 1, 654, 655 (c. AD 200–250)",
+    "date": "c. AD 200 (Greek fragments)",
+    "location": "Coptic Museum, Cairo; Bodleian Library, British Library and Harvard (Greek fragments)",
+    "where": "Oxyrhynchus (Greek); Jabal al-Tarif near Nag Hammadi (Coptic)",
+    "when": "1897–1903 (Greek); December 1945 (Coptic)",
+    "who": "Grenfell and Hunt; Muhammad Ali al-Samman (Coptic)",
+    "context": "The Greek fragments were known for half a century as 'unknown sayings of Jesus' until the complete Coptic text identified them."
+   },
+   "scholars": [
+    "April D. DeConick, The Original Gospel of Thomas in Translation (T&T Clark, 2006)",
+    "Stephen J. Patterson, The Gospel of Thomas and Jesus (Polebridge, 1993)",
+    "Mark Goodacre, Thomas and the Gospels (Eerdmans, 2012)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Gospel_of_Thomas"
+   ]
+  },
+  {
+   "id": "nag-hammadi",
+   "cat": "gospels",
+   "title": "The Nag Hammadi Library",
+   "author": "Various (Gnostic and other Christian groups)",
+   "date": "Texts 2nd–3rd century; copies c. AD 350",
+   "y": 350,
+   "place": "Upper Egypt",
+   "about": "52 texts in 13 leather-bound codices, including the Gospel of Thomas, Gospel of Philip, Gospel of Truth, Apocryphon of John and a Coptic version of part of Plato's Republic. Most reflect 'Gnostic' Christianity, which taught salvation through secret knowledge.",
+   "nt": "Uses and reinterprets the Gospels and Paul.",
+   "why": "Before 1945 these groups were known mostly from their opponents (Irenaeus, Hippolytus).",
+   "ms": {
+    "catalog": "Nag Hammadi Codices I–XIII",
+    "date": "c. AD 350 (papyri in the bindings date to the 340s)",
+    "location": "Coptic Museum, Cairo",
+    "where": "Jabal al-Tarif, a cliff near Nag Hammadi, Upper Egypt, in a sealed jar",
+    "when": "December 1945",
+    "who": "Muhammad Ali al-Samman and his brothers, digging for fertilizer",
+    "context": "Their mother reportedly burned some pages as kindling. The family was involved in a blood feud at the time, and the codices passed through dealers before reaching the Coptic Museum; one (Codex I, the 'Jung Codex') went to Zurich first. The full set was published in English in 1977 under James M. Robinson (Claremont Graduate University). They may have been buried by monks of a nearby Pachomian monastery after Bishop Athanasius' letter of 367 condemned non-canonical books."
+   },
+   "scholars": [
+    "James M. Robinson (ed.), The Nag Hammadi Library in English (1977)",
+    "Elaine Pagels, The Gnostic Gospels (Random House, 1979)",
+    "Marvin Meyer (ed.), The Nag Hammadi Scriptures (HarperOne, 2007)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Nag_Hammadi_library"
+   ]
+  },
+  {
+   "id": "peter",
+   "cat": "gospels",
+   "title": "Gospel of Peter",
+   "author": "Anonymous, written as Peter",
+   "date": "c. AD 100–150",
+   "y": 130,
+   "place": "Probably Syria",
+   "about": "A fragment covering Jesus' trial, death and resurrection. Herod, not Pilate, orders the crucifixion; Jesus is silent 'as if he felt no pain'; two giant angels bring Jesus out of the tomb followed by a talking cross.",
+   "nt": "Seems to know the canonical Gospels' passion narratives, though John Dominic Crossan argued it preserves an earlier 'Cross Gospel'.",
+   "why": "Bishop Serapion of Antioch (c. 200) banned it after finding Docetic ideas (Eusebius, Church History 6.12) — an early case of a church deciding a book was not apostolic.",
+   "ms": {
+    "catalog": "Akhmim Codex (P. Cair. 10759), 8th–9th century",
+    "date": "8th–9th century",
+    "location": "Coptic Museum, Cairo",
+    "where": "A monk's grave at Akhmim, Upper Egypt",
+    "when": "Winter 1886–87",
+    "who": "French Archaeological Mission (Urbain Bouriant)",
+    "context": "Found in the same small book as the Apocalypse of Peter and part of 1 Enoch in Greek."
+   },
+   "scholars": [
+    "Paul Foster, The Gospel of Peter (Brill, 2010)",
+    "John Dominic Crossan, The Cross That Spoke (Harper & Row, 1988)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Gospel_of_Peter"
+   ]
+  },
+  {
+   "id": "egerton",
+   "cat": "gospels",
+   "title": "Egerton Gospel",
+   "author": "Anonymous",
+   "date": "Copy c. AD 150–200",
+   "y": 175,
+   "place": "Egypt",
+   "about": "Fragments of an unknown gospel with stories resembling John and the Synoptics (healing a leper, a question about paying taxes) and one unparalleled miracle at the Jordan.",
+   "nt": "Mixes Johannine and Synoptic language.",
+   "why": "One of the oldest surviving Christian manuscripts of any kind.",
+   "ms": {
+    "catalog": "Papyrus Egerton 2 + P. Köln 255",
+    "date": "c. AD 150–200",
+    "location": "British Library, London; University of Cologne",
+    "where": "Egypt (dealer's purchase)",
+    "when": "1934",
+    "who": "British Museum (Egerton fund)",
+    "context": ""
+   },
+   "scholars": [
+    "Tobias Nicklas, in Gospel Fragments (Oxford University Press, 2009)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Egerton_Gospel"
+   ]
+  },
+  {
+   "id": "james-infancy",
+   "cat": "gospels",
+   "title": "Infancy Gospel of James (Protevangelium)",
+   "author": "Claims to be James, Jesus' brother",
+   "date": "c. AD 150",
+   "y": 150,
+   "place": "Probably Syria or Egypt",
+   "about": "Mary's own miraculous birth and upbringing in the Temple; Joseph is an old widower with sons from a previous marriage; a midwife confirms Mary's virginity after the birth.",
+   "nt": "Builds on Matthew and Luke's birth stories.",
+   "why": "The source of later beliefs about Mary's lifelong virginity and of her parents' names, Joachim and Anna.",
+   "ms": {
+    "catalog": "Papyrus Bodmer V",
+    "date": "3rd–4th century",
+    "location": "Bodmer Library, Cologny",
+    "where": "Upper Egypt (Bodmer find)",
+    "when": "c. 1952",
+    "who": "Martin Bodmer",
+    "context": ""
+   },
+   "scholars": [
+    "Lily C. Vuong, The Protevangelium of James (Cascade, 2019)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Gospel_of_James"
+   ]
+  },
+  {
+   "id": "mary",
+   "cat": "gospels",
+   "title": "Gospel of Mary",
+   "author": "Anonymous",
+   "date": "2nd century",
+   "y": 160,
+   "place": "Egypt?",
+   "about": "Mary Magdalene shares a vision Jesus gave her privately; Peter and Andrew refuse to believe a woman, and Levi defends her.",
+   "nt": "Echoes Gospel sayings.",
+   "why": "Evidence of 2nd-century debate over women's authority.",
+   "ms": {
+    "catalog": "Berlin Codex (P. Berol. 8502), Coptic, 5th century; Greek fragments P. Rylands 463 and P. Oxy. 3525 (3rd century)",
+    "date": "3rd century (Greek)",
+    "location": "Egyptian Museum Berlin; John Rylands Library; Sackler Library",
+    "where": "Bought in Cairo",
+    "when": "1896",
+    "who": "Carl Reinhardt",
+    "context": "Pages 1–6 and 11–14 are missing."
+   },
+   "scholars": [
+    "Karen L. King, The Gospel of Mary of Magdala (Polebridge, 2003)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Gospel_of_Mary"
+   ]
+  },
+  {
+   "id": "judas",
+   "cat": "gospels",
+   "title": "Gospel of Judas",
+   "author": "Anonymous (Sethian Gnostic)",
+   "date": "c. AD 130–170",
+   "y": 150,
+   "place": "Egypt?",
+   "about": "Judas is the only disciple who understands Jesus; Jesus mocks the other disciples' worship.",
+   "nt": "Irenaeus already condemned a 'Gospel of Judas' around 180 (Against Heresies 1.31.1).",
+   "why": "Confirms Irenaeus knew real texts.",
+   "ms": {
+    "catalog": "Codex Tchacos (Coptic)",
+    "date": "c. AD 280 (radiocarbon)",
+    "location": "Coptic Museum, Cairo",
+    "where": "A cave near al-Minya, Egypt",
+    "when": "Found in the 1970s; published 2006",
+    "who": "Antiquities dealers; restored by the Maecenas Foundation and National Geographic",
+    "context": "The codex decayed for decades in a Long Island bank safe-deposit box and a freezer while dealers tried to sell it."
+   },
+   "scholars": [
+    "April D. DeConick, The Thirteenth Apostle (Continuum, 2007)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Gospel_of_Judas"
+   ]
+  },
+  {
+   "id": "paul-thecla",
+   "cat": "gospels",
+   "title": "Acts of Paul and Thecla",
+   "author": "A presbyter in Asia Minor",
+   "date": "c. AD 160–190",
+   "y": 175,
+   "place": "Asia Minor",
+   "about": "Thecla abandons her fiancé to follow Paul, survives being burned and thrown to beasts, baptizes herself, and teaches.",
+   "nt": "Contains 3 Corinthians, a letter forged in Paul's name.",
+   "why": "A documented ancient forgery: Tertullian reports that the presbyter who wrote it 'out of love for Paul' was convicted and removed from office (On Baptism 17, c. 200).",
+   "ms": {
+    "catalog": "Greek, Coptic, Latin and Syriac copies; Coptic Papyrus Heidelberg (c. 600)",
+    "date": "c. AD 600 and later",
+    "location": "Heidelberg University and others",
+    "where": "",
+    "when": "",
+    "who": "",
+    "context": ""
+   },
+   "scholars": [
+    "Bart D. Ehrman, Forgery and Counterforgery (Oxford University Press, 2012)",
+    "Dennis R. MacDonald, The Legend and the Apostle (Westminster, 1983)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Acts_of_Paul_and_Thecla"
+   ]
+  },
+  {
+   "id": "marcion",
+   "cat": "canon",
+   "title": "Marcion's Bible",
+   "author": "Marcion of Sinope",
+   "date": "c. AD 140–144",
+   "y": 142,
+   "place": "Rome",
+   "about": "The first known Christian canon: one Gospel (a shorter form of Luke) and ten letters of Paul, with no Old Testament. Marcion taught that the God of the Hebrew Bible was a lesser god than the Father of Jesus. Expelled by the Roman church in 144.",
+   "nt": "No Pastoral Epistles and no Hebrews in his collection.",
+   "why": "The church's response helped push it to define its own list of books.",
+   "ms": {
+    "catalog": "Lost; reconstructed from Tertullian's Against Marcion (c. 207) and Epiphanius",
+    "date": "—",
+    "location": "—",
+    "where": "",
+    "when": "",
+    "who": "",
+    "context": ""
+   },
+   "scholars": [
+    "Adolf von Harnack, Marcion: The Gospel of the Alien God (1921)",
+    "Dieter T. Roth, The Text of Marcion's Gospel (Brill, 2015)",
+    "Judith Lieu, Marcion and the Making of a Heretic (Cambridge University Press, 2015)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Marcion_of_Sinope"
+   ]
+  },
+  {
+   "id": "justin",
+   "cat": "canon",
+   "title": "Justin Martyr, First Apology and Dialogue with Trypho",
+   "author": "Justin, a philosopher from Samaria teaching in Rome",
+   "date": "c. AD 150–160",
+   "y": 155,
+   "place": "Rome",
+   "about": "Defends Christianity to the emperor and debates a Jew (Trypho) over whether the Old Testament prophecies point to Jesus — including the first known argument over 'virgin' vs 'young woman' in Isaiah 7:14 (Dialogue 43, 67, 71).",
+   "nt": "Mentions 'memoirs of the apostles, called Gospels' read on Sundays alongside the prophets (First Apology 67), without naming them.",
+   "why": "Earliest description of a Sunday service; earliest Christian–Jewish debate about prophecy.",
+   "ms": {
+    "catalog": "Codex Parisinus graecus 450",
+    "date": "AD 1364",
+    "location": "Bibliothèque nationale de France, Paris",
+    "where": "",
+    "when": "",
+    "who": "",
+    "context": "The only complete manuscript of Justin's genuine works."
+   },
+   "scholars": [
+    "Oskar Skarsaune, The Proof from Prophecy (Brill, 1987)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Justin_Martyr",
+    "https://en.wikipedia.org/wiki/Dialogue_with_Trypho"
+   ]
+  },
+  {
+   "id": "tatian",
+   "cat": "canon",
+   "title": "Tatian's Diatessaron",
+   "author": "Tatian the Assyrian, Justin's student",
+   "date": "c. AD 170",
+   "y": 170,
+   "place": "Rome or Syria",
+   "about": "The four Gospels woven into one continuous story, removing contradictions. It was the standard Gospel text in Syriac churches until the 5th century.",
+   "nt": "Shows that by 170 these four Gospels — and only these — had special standing.",
+   "why": "",
+   "ms": {
+    "catalog": "Dura-Europos Greek fragment (Dura Parchment 24)",
+    "date": "Before AD 256",
+    "location": "Yale University Art Gallery",
+    "where": "Dura-Europos, Syria, in an embankment built against the Persian siege",
+    "when": "1933",
+    "who": "Yale–French Academy excavations",
+    "context": "The city was destroyed in 256, which fixes the latest possible date."
+   },
+   "scholars": [
+    "William L. Petersen, Tatian's Diatessaron (Brill, 1994)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Diatessaron"
+   ]
+  },
+  {
+   "id": "irenaeus",
+   "cat": "canon",
+   "title": "Irenaeus, Against Heresies",
+   "author": "Irenaeus, bishop of Lyon",
+   "date": "c. AD 180",
+   "y": 180,
+   "place": "Lyon, Gaul",
+   "about": "A five-book attack on Gnostic groups; argues there can be only four Gospels, 'as there are four winds' (3.11.8), and names their authors (3.1.1).",
+   "nt": "First writer to name all four Gospels with their traditional authors; uses most New Testament books.",
+   "why": "Fixes the traditional authorship claims that later scholarship examines.",
+   "ms": {
+    "catalog": "Complete only in Latin translation (earliest manuscript Codex Claromontanus, 9th century); Greek fragments; Armenian books 4–5; Greek papyrus fragment P. Oxy. 405 (c. AD 200)",
+    "date": "c. AD 200 (papyrus fragment)",
+    "location": "Various",
+    "where": "Oxyrhynchus (fragment)",
+    "when": "",
+    "who": "Grenfell and Hunt",
+    "context": "A papyrus copy reached Egypt within about 20 years of writing."
+   },
+   "scholars": [
+    "Hans von Campenhausen, The Formation of the Christian Bible (1968; English 1972)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Against_Heresies_(Irenaeus)"
+   ]
+  },
+  {
+   "id": "muratorian",
+   "cat": "canon",
+   "title": "Muratorian Fragment",
+   "author": "Anonymous",
+   "date": "Late 2nd century (some argue 4th century)",
+   "y": 190,
+   "place": "Rome?",
+   "about": "The oldest surviving list of New Testament books: Luke and John (the start, with Matthew and Mark, is lost), Acts, 13 letters of Paul, Jude, two letters of John, the Wisdom of Solomon, Revelation and the Apocalypse of Peter. It rejects letters 'forged in Paul's name' to the Laodiceans and Alexandrians, and Hermas.",
+   "nt": "No Hebrews, James, or 1–2 Peter.",
+   "why": "Shows the edges of the canon were still open.",
+   "ms": {
+    "catalog": "Ambrosian Library Codex J 101 sup.",
+    "date": "8th century (Latin)",
+    "location": "Biblioteca Ambrosiana, Milan",
+    "where": "From the monastery of Bobbio, Italy",
+    "when": "Published 1740",
+    "who": "Ludovico Antonio Muratori",
+    "context": ""
+   },
+   "scholars": [
+    "Geoffrey Mark Hahneman, The Muratorian Fragment and the Development of the Canon (Oxford University Press, 1992)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Muratorian_fragment"
+   ]
+  },
+  {
+   "id": "eusebius",
+   "cat": "canon",
+   "title": "Eusebius, Church History",
+   "author": "Eusebius, bishop of Caesarea",
+   "date": "c. AD 313–325",
+   "y": 320,
+   "place": "Caesarea, Palestine",
+   "about": "The first history of the church. Sorts books into 'recognised' (the four Gospels, Acts, Paul's letters, 1 John, 1 Peter, perhaps Revelation), 'disputed' (James, Jude, 2 Peter, 2–3 John) and 'spurious' (Hermas, Barnabas, Didache...) (3.25).",
+   "nt": "",
+   "why": "Preserves Papias, Dionysius on Revelation, Origen on Hebrews, and Serapion on the Gospel of Peter.",
+   "ms": {
+    "catalog": "Many medieval Greek manuscripts; Latin translation by Rufinus (c. 403); Syriac manuscript of AD 462 (St Petersburg)",
+    "date": "AD 462 (Syriac)",
+    "location": "National Library of Russia and others",
+    "where": "",
+    "when": "",
+    "who": "",
+    "context": ""
+   },
+   "scholars": [
+    "Andrew Louth (ed.), Eusebius: The History of the Church (Penguin)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Church_History_(Eusebius)"
+   ]
+  },
+  {
+   "id": "athanasius",
+   "cat": "canon",
+   "title": "Athanasius, 39th Festal Letter",
+   "author": "Athanasius, bishop of Alexandria",
+   "date": "AD 367",
+   "y": 367,
+   "place": "Alexandria",
+   "about": "The first list of exactly the 27 books of today's New Testament, declared the only ones to be read; other books are 'an invention of heretics'.",
+   "nt": "",
+   "why": "Possibly the reason monks buried the Nag Hammadi codices.",
+   "ms": {
+    "catalog": "Greek fragments and a fuller Coptic version",
+    "date": "Medieval copies",
+    "location": "Various",
+    "where": "",
+    "when": "",
+    "who": "",
+    "context": ""
+   },
+   "scholars": [
+    "David Brakke, 'A New Fragment of Athanasius's Thirty-Ninth Festal Letter', Harvard Theological Review 103 (2010)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Athanasius_of_Alexandria"
+   ]
+  },
+  {
+   "id": "josephus",
+   "cat": "outside",
+   "title": "Josephus, Jewish Antiquities",
+   "author": "Flavius Josephus, Jewish priest and historian",
+   "date": "c. AD 93–94",
+   "y": 93,
+   "place": "Rome",
+   "about": "Mentions John the Baptist's execution by Herod Antipas (18.116–119), 'James, the brother of Jesus who was called Christ' stoned in AD 62 (20.200), and Jesus himself (18.63–64, the Testimonium Flavianum).",
+   "nt": "",
+   "why": "The Testimonium as it stands says 'he was the Christ' and that he rose — wording most historians think a Christian scribe added; many think a shorter original mention of Jesus lies beneath. The James passage is widely accepted as genuine.",
+   "ms": {
+    "catalog": "Greek manuscripts from the 11th century (Codex Ambrosianus F 128 sup.); quoted by Eusebius c. 324",
+    "date": "11th century",
+    "location": "Biblioteca Ambrosiana, Milan, and others",
+    "where": "",
+    "when": "",
+    "who": "",
+    "context": "Origen (c. 248) says Josephus did not believe Jesus was the Messiah — evidence the full Testimonium was not in his copy."
+   },
+   "scholars": [
+    "John P. Meier, A Marginal Jew, vol. 1 (Yale University Press, 1991)",
+    "Louis H. Feldman, Josephus and Modern Scholarship (de Gruyter, 1984)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Josephus_on_Jesus"
+   ]
+  },
+  {
+   "id": "tacitus",
+   "cat": "outside",
+   "title": "Tacitus, Annals 15.44",
+   "author": "Cornelius Tacitus, Roman senator and historian",
+   "date": "c. AD 116",
+   "y": 116,
+   "place": "Rome",
+   "about": "After the Great Fire of Rome (AD 64), Nero blamed and executed 'Christians', named after 'Christus, who was executed by the procurator Pontius Pilate in the reign of Tiberius'.",
+   "nt": "",
+   "why": "An independent, hostile Roman source for Jesus' execution under Pilate and for Christians in Rome by 64.",
+   "ms": {
+    "catalog": "Codex Mediceus II (Laurentianus 68.2)",
+    "date": "11th century",
+    "location": "Laurentian Library, Florence",
+    "where": "Monte Cassino, Italy",
+    "when": "Rediscovered 14th century",
+    "who": "Giovanni Boccaccio is linked to its recovery",
+    "context": "Ultraviolet examination shows 'Chrestianos' corrected to 'Christianos'."
+   },
+   "scholars": [
+    "Robert E. Van Voorst, Jesus Outside the New Testament (Eerdmans, 2000)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Tacitus_on_Jesus"
+   ]
+  },
+  {
+   "id": "pliny",
+   "cat": "outside",
+   "title": "Pliny the Younger, Letter 10.96",
+   "author": "Pliny, Roman governor of Bithynia-Pontus",
+   "date": "c. AD 112",
+   "y": 112,
+   "place": "Bithynia (northern Turkey)",
+   "about": "Asks Emperor Trajan how to deal with Christians; describes them meeting before dawn to sing 'to Christ as to a god' and eating ordinary food together; he tortured two slave women called 'deaconesses'.",
+   "nt": "",
+   "why": "The earliest pagan description of Christian worship.",
+   "ms": {
+    "catalog": "Text from a 6th-century manuscript now lost; printed 1508 by Aldus Manutius",
+    "date": "Printed 1508",
+    "location": "—",
+    "where": "",
+    "when": "",
+    "who": "",
+    "context": ""
+   },
+   "scholars": [
+    "A. N. Sherwin-White, The Letters of Pliny (Oxford University Press, 1966)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Pliny_the_Younger_on_Christians"
+   ]
+  },
+  {
+   "id": "1QS",
+   "cat": "dss",
+   "title": "Community Rule (Manual of Discipline)",
+   "author": "The Qumran community or related Jewish groups",
+   "date": "c. 100–75 BC",
+   "y": -90,
+   "place": "Qumran Cave 1",
+   "about": "Rules for joining a community of 'the sons of light': a two-year probation, shared property, ritual washing, communal meals, and a yearly covenant renewal; teaches two spirits, of truth and of falsehood, in every person.",
+   "nt": "",
+   "why": "Parallels with John's 'light and darkness' and with Acts' shared property. Commands members to 'hate all the sons of darkness' (1:10) — cf. Matthew 5:43.",
+   "ms": {
+    "catalog": "1QS",
+    "date": "c. 100–75 BC",
+    "location": "Shrine of the Book, Israel Museum, Jerusalem",
+    "where": "Qumran Cave 1",
+    "when": "1947",
+    "who": "Ta'amireh Bedouin",
+    "context": ""
+   },
+   "scholars": [
+    "Geza Vermes, The Complete Dead Sea Scrolls in English (Penguin, rev. 2011)",
+    "James C. VanderKam, The Dead Sea Scrolls Today (Eerdmans, 2nd ed. 2010)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Dead_Sea_Scrolls"
+   ]
+  },
+  {
+   "id": "1QM",
+   "cat": "dss",
+   "title": "War Scroll",
+   "author": "The Qumran community or related Jewish groups",
+   "date": "c. 30 BC – AD 1",
+   "y": -15,
+   "place": "Qumran Cave 1",
+   "about": "Battle plan for the final 40-year war between the 'sons of light' and the 'sons of darkness' (the Kittim, i.e. Romans), with angels fighting alongside.",
+   "nt": "",
+   "why": "Apocalyptic expectation like Daniel and Revelation.",
+   "ms": {
+    "catalog": "1QM",
+    "date": "late 1st century BC",
+    "location": "Shrine of the Book, Israel Museum, Jerusalem",
+    "where": "Qumran Cave 1",
+    "when": "1947",
+    "who": "Ta'amireh Bedouin",
+    "context": "Bought by Eleazar Sukenik of the Hebrew University on 29 November 1947, the day the UN voted to partition Palestine."
+   },
+   "scholars": [
+    "Geza Vermes, The Complete Dead Sea Scrolls in English (Penguin, rev. 2011)",
+    "James C. VanderKam, The Dead Sea Scrolls Today (Eerdmans, 2nd ed. 2010)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Dead_Sea_Scrolls"
+   ]
+  },
+  {
+   "id": "CD",
+   "cat": "dss",
+   "title": "Damascus Document",
+   "author": "The Qumran community or related Jewish groups",
+   "date": "Composed c. 100 BC",
+   "y": -100,
+   "place": "Cairo Genizah and Qumran Cave 4",
+   "about": "Rules for members living in 'camps' in towns, and the story of the sect: 390 years after the exile, a 'Teacher of Righteousness' arose; 'the new covenant in the land of Damascus'.",
+   "nt": "",
+   "why": "Uses 'new covenant' language (Jer 31) a century before the New Testament.",
+   "ms": {
+    "catalog": "Cairo Genizah copies (10th & 12th century) and ten Qumran copies (4Q266–273)",
+    "date": "1st century BC (Qumran)",
+    "location": "Cambridge University Library (Taylor-Schechter Collection); Israel Antiquities Authority",
+    "where": "Storeroom (genizah) of the Ben Ezra Synagogue, Old Cairo; Qumran Cave 4",
+    "when": "1896–97 (Genizah); 1952 (Qumran)",
+    "who": "Solomon Schechter (Cambridge); Qumran excavations",
+    "context": "Schechter published it in 1910 as 'Fragments of a Zadokite Work', 37 years before Qumran; nobody knew where it came from until copies turned up in Cave 4."
+   },
+   "scholars": [
+    "Geza Vermes, The Complete Dead Sea Scrolls in English (Penguin, rev. 2011)",
+    "James C. VanderKam, The Dead Sea Scrolls Today (Eerdmans, 2nd ed. 2010)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Dead_Sea_Scrolls"
+   ]
+  },
+  {
+   "id": "4QMMT",
+   "cat": "dss",
+   "title": "Some Works of the Law (Halakhic Letter)",
+   "author": "The Qumran community or related Jewish groups",
+   "date": "c. 150 BC",
+   "y": -150,
+   "place": "Qumran Cave 4",
+   "about": "A letter listing about 20 points of Jewish law (purity, calendar, sacrifices) on which the writers differ from the Jerusalem authorities.",
+   "nt": "",
+   "why": "Uses the phrase 'works of the law' (ma'ase ha-torah), the exact phrase Paul argues against in Galatians and Romans.",
+   "ms": {
+    "catalog": "4Q394–399",
+    "date": "c. 75 BC – AD 50",
+    "location": "Israel Antiquities Authority",
+    "where": "Qumran Cave 4",
+    "when": "1952",
+    "who": "Qumran excavations",
+    "context": "Its publication in 1994 followed a lawsuit by the editor Elisha Qimron after the text was leaked."
+   },
+   "scholars": [
+    "Geza Vermes, The Complete Dead Sea Scrolls in English (Penguin, rev. 2011)",
+    "James C. VanderKam, The Dead Sea Scrolls Today (Eerdmans, 2nd ed. 2010)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Dead_Sea_Scrolls"
+   ]
+  },
+  {
+   "id": "4Q521",
+   "cat": "dss",
+   "title": "Messianic Apocalypse",
+   "author": "The Qumran community or related Jewish groups",
+   "date": "c. 100–80 BC",
+   "y": -90,
+   "place": "Qumran Cave 4",
+   "about": "'Heaven and earth will listen to his Messiah… he will heal the wounded, give life to the dead, and preach good news to the poor.'",
+   "nt": "",
+   "why": "Strikingly close to Jesus' answer to John the Baptist (Matt 11:5; Luke 7:22): Jewish messianic hope already included raising the dead.",
+   "ms": {
+    "catalog": "4Q521",
+    "date": "c. 100–80 BC",
+    "location": "Israel Antiquities Authority",
+    "where": "Qumran Cave 4",
+    "when": "1952",
+    "who": "",
+    "context": ""
+   },
+   "scholars": [
+    "Geza Vermes, The Complete Dead Sea Scrolls in English (Penguin, rev. 2011)",
+    "James C. VanderKam, The Dead Sea Scrolls Today (Eerdmans, 2nd ed. 2010)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Dead_Sea_Scrolls"
+   ]
+  },
+  {
+   "id": "4QEn",
+   "cat": "dss",
+   "title": "Book of Enoch (Aramaic fragments)",
+   "author": "The Qumran community or related Jewish groups",
+   "date": "c. 200–150 BC (oldest copies)",
+   "y": -175,
+   "place": "Qumran Cave 4",
+   "about": "Fragments of 1 Enoch in its original Aramaic: fallen angels (the Watchers), journeys through heaven, and the Animal Apocalypse.",
+   "nt": "",
+   "why": "Jude 14–15 quotes 1 Enoch 1:9 as prophecy.",
+   "ms": {
+    "catalog": "4Q201–212",
+    "date": "c. 200 BC – AD 1",
+    "location": "Israel Antiquities Authority",
+    "where": "Qumran Cave 4",
+    "when": "1952",
+    "who": "",
+    "context": "Before Qumran, 1 Enoch was known complete only in Ethiopic (Ge'ez), where it is in the Ethiopian Orthodox Bible."
+   },
+   "scholars": [
+    "Geza Vermes, The Complete Dead Sea Scrolls in English (Penguin, rev. 2011)",
+    "James C. VanderKam, The Dead Sea Scrolls Today (Eerdmans, 2nd ed. 2010)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Dead_Sea_Scrolls"
+   ]
+  },
+  {
+   "id": "11QT",
+   "cat": "dss",
+   "title": "Temple Scroll",
+   "author": "The Qumran community or related Jewish groups",
+   "date": "c. 1st century BC – early 1st century AD",
+   "y": 0,
+   "place": "Qumran Cave 11",
+   "about": "The longest scroll (8.1 m): God speaks in the first person, rewriting laws of Exodus–Deuteronomy, with plans for an ideal Temple.",
+   "nt": "",
+   "why": "Shows the text of 'scripture' was still being rewritten.",
+   "ms": {
+    "catalog": "11Q19",
+    "date": "c. AD 1",
+    "location": "Shrine of the Book, Israel Museum, Jerusalem",
+    "where": "Qumran Cave 11",
+    "when": "1956; seized 1967",
+    "who": "Bedouin; held by the Bethlehem antiquities dealer Kando until Yigael Yadin had it confiscated in June 1967",
+    "context": "Kando kept it in a shoebox under his floor for over a decade."
+   },
+   "scholars": [
+    "Geza Vermes, The Complete Dead Sea Scrolls in English (Penguin, rev. 2011)",
+    "James C. VanderKam, The Dead Sea Scrolls Today (Eerdmans, 2nd ed. 2010)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Dead_Sea_Scrolls"
+   ]
+  },
+  {
+   "id": "3Q15",
+   "cat": "dss",
+   "title": "Copper Scroll",
+   "author": "The Qumran community or related Jewish groups",
+   "date": "c. AD 50–100",
+   "y": 75,
+   "place": "Qumran Cave 3",
+   "about": "A list engraved on copper of 64 hiding places of gold, silver and sacred objects, possibly Temple treasure hidden before the Roman destruction.",
+   "nt": "",
+   "why": "None of the treasure has been found.",
+   "ms": {
+    "catalog": "3Q15",
+    "date": "1st century AD",
+    "location": "Jordan Museum, Amman",
+    "where": "Qumran Cave 3",
+    "when": "14 March 1952",
+    "who": "Archaeologists (American Schools of Oriental Research and École Biblique)",
+    "context": "Too corroded to unroll; cut into strips in 1955–56 at Manchester College of Science and Technology."
+   },
+   "scholars": [
+    "Geza Vermes, The Complete Dead Sea Scrolls in English (Penguin, rev. 2011)",
+    "James C. VanderKam, The Dead Sea Scrolls Today (Eerdmans, 2nd ed. 2010)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Dead_Sea_Scrolls"
+   ]
+  },
+  {
+   "id": "1QpHab",
+   "cat": "dss",
+   "title": "Habakkuk Commentary (Pesher)",
+   "author": "The Qumran community or related Jewish groups",
+   "date": "c. 50–1 BC",
+   "y": -25,
+   "place": "Qumran Cave 1",
+   "about": "Reads Habakkuk 1–2 line by line as predictions of the sect's own recent history.",
+   "nt": "",
+   "why": "The same method as Matthew's 'this was to fulfil' quotations.",
+   "ms": {
+    "catalog": "1QpHab",
+    "date": "late 1st century BC",
+    "location": "Shrine of the Book, Israel Museum, Jerusalem",
+    "where": "Qumran Cave 1",
+    "when": "1947",
+    "who": "Ta'amireh Bedouin",
+    "context": ""
+   },
+   "scholars": [
+    "Geza Vermes, The Complete Dead Sea Scrolls in English (Penguin, rev. 2011)",
+    "James C. VanderKam, The Dead Sea Scrolls Today (Eerdmans, 2nd ed. 2010)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Dead_Sea_Scrolls"
+   ]
+  }
+ ]
+}

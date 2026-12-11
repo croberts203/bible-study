@@ -50,7 +50,10 @@ let proph = { items: [], statuses: {}, categories: {} };
 let lxxd = { items: [], types: {}, history: [] };
 let nth = { items: [], categories: {} };
 let tguide = { approaches: {}, recommend: [], items: [], outside: [] };
-let curHist = null;   // people/places/events for the book being read
+let curHist = null;
+let auth = { items: [], sources: {}, consensus: {} };
+let mss = { items: [] };
+let early = { items: [], categories: {}, dss: {} };   // people/places/events for the book being read
 
 const textBook = (ver, b) => getJSON(`${D}texts/${ver}/${b}.json`);
 const lxxBook = (id, b) => getJSON(`${D}lxx/${id}/${b}.json`);
@@ -176,13 +179,13 @@ function refLink(ref, label) {
 }
 
 // ---------------------------------------------------------------- router
-const routes = { read: viewRead, search: viewSearch, differences: viewDifferences, compare: viewCompare, contradictions: viewContradictions, topic: viewTopic, study: viewStudy, hard: viewHard, history: viewHistory, prophecy: viewProphecy, septuagint: viewSeptuagint, nthebrew: viewNtHebrew, translations: viewTranslations, colors: viewColors, full: viewFull, plans: viewPlans,
+const routes = { read: viewRead, search: viewSearch, differences: viewDifferences, compare: viewCompare, contradictions: viewContradictions, topic: viewTopic, study: viewStudy, hard: viewHard, history: viewHistory, prophecy: viewProphecy, authorship: viewAuthorship, manuscripts: viewManuscripts, early: viewEarly, septuagint: viewSeptuagint, nthebrew: viewNtHebrew, translations: viewTranslations, colors: viewColors, full: viewFull, plans: viewPlans,
   saved: viewSaved, settings: viewSettings, about: viewAbout };
 function route() {
   const [path, query] = location.hash.replace(/^#\/?/, "").split("?");
   const parts = path.split("/").filter(Boolean).map(decodeURIComponent);
   const name = routes[parts[0]] ? parts[0] : "read";
-  const tabOf = { compare: "study", differences: "study", contradictions: "study", topic: "study", hard: "study", history: "study", prophecy: "study", septuagint: "study", nthebrew: "study", translations: "study", colors: "study", full: "read", about: "settings" };
+  const tabOf = { compare: "study", differences: "study", contradictions: "study", topic: "study", hard: "study", history: "study", prophecy: "study", authorship: "study", manuscripts: "study", early: "study", septuagint: "study", nthebrew: "study", translations: "study", colors: "study", full: "read", about: "settings" };
   for (const a of document.querySelectorAll("nav a")) a.classList.toggle("active", a.dataset.r === (tabOf[name] || name));
   closePanel();
   stopSpeech();
@@ -273,6 +276,8 @@ async function viewRead([b, c, v]) {
   const chapter = h("div", { id: "chapter", class: `cols-${cols.length}`, style: `--ncols:${cols.length}` },
     h("h1", { class: "ch-title" }, `${bk.name} ${c}`),
     historyStrip(bk, c),
+    authorStrip(bk, c),
+    msStrip(bk, c),
     comm?.i ? h("details", { class: "notice chapter-intro" }, h("summary", {}, `About ${bk.name} ${c} — ${ns.name}`), h("p", {}, comm.i)) : null,
     note ? h("p", { class: "notice" }, note) : null,
     missing.length && manifest.built ? h("p", { class: "muted small" }, `Not available for this chapter: ${missing.join(", ")}.`) : null,
@@ -486,6 +491,8 @@ function verseRow(bk, c, v, cols, fns, cv, le) {
   const stripe = top ? (top.color || KIND_COLOR[top.kind]) : null;
   return h("div", { class: `verse${hl ? " hl-" + hl : ""}${hlist.length ? " hard" : ""}${stripe ? " striped" : ""}`, id: `v${v}`, style: stripe ? `--stripe:${stripe}` : null },
     h("button", { class: "vnum", title: "Verse tools", onclick: () => versePanel(bk, c, v) }, v,
+      (() => { const sx = sectionFor(bk.osis, c, v); const src = sx && auth.sources[sx.sec[1]];
+        return src && (sx.item.sections.length > 1 || bk.osis === "Gen") ? h("span", { class: "src-tag", style: `--sc:${src.color}`, title: `${src.label}${sx.sec[2] ? " — " + sx.sec[2] : ""}` }, SRC_SHORT[sx.sec[1]] || sx.sec[1]) : null; })(),
       hasNote ? h("span", { class: "dot note" }, "✎") : null, bm ? h("span", { class: "dot" }, "★") : null),
     ...cols.map((col, ci) => {
       const marks = ci === 0 && fns?.length ? h("span", { class: "fn-marks" }, fns.map((n) =>
@@ -663,6 +670,11 @@ async function versePanel(bk, c, v) {
   openPanel(fmtRef(ref),
     h("p", { class: "verse-quote" }, await verseText(ver, ref)),
     ctxBox,
+    earliestBox(bk.osis, c, v),
+    (() => { const sx = sectionFor(bk.osis, c, v); const its = auth.items.filter((x) => x.books.includes(bk.osis));
+      return its.length ? h("section", { class: "verse-auth" }, h("div", { class: "muted small" }, "Who wrote this?"),
+        sx ? h("p", {}, statusChip(auth.sources[sx.sec[1]]), sx.sec[2] ? ` ${sx.sec[2]}` : "") : null,
+        its.map((x) => h("p", { class: "small" }, h("button", { class: "linkish", onclick: () => authPanel(x) }, x.title), ` — ${auth.consensus[x.consensus] || ""}`))) : null; })(),
     comms(bk.t).length ? h("button", { class: "btn", onclick: () => contextPanel(bk, c, v) }, "✎ Explanations & commentary") : null,
     passageLinks(ref),
     h("div", { class: "hl-row" }, "Highlight: ",
@@ -985,6 +997,9 @@ function viewStudy() {
   fill(main(), h("h1", {}, "Study"),
     h("p", { class: "lead" }, "Tools for digging deeper. Everything here is also linked from the footnotes as you read."),
     h("div", { class: "study-grid" },
+      card("#/authorship", "✍", "Who really wrote it?", `${auth.items.length} studies of authorship: the sources of the Pentateuch, the three Isaiahs, Daniel's date, the disputed and forged letters of Paul, later additions — with the evidence and the historians.`),
+      card("#/manuscripts", "📜", "The oldest copies", `The earliest surviving manuscript of every verse — catalogue number, date, where it is now, and how it was found.`),
+      card("#/early", "🏺", "Early Christian writings & Dead Sea Scrolls", `${early.items.length} writings: the Apostolic Fathers, other gospels, the forming of the canon, Roman and Jewish witnesses, and the Dead Sea Scrolls.`),
       card("#/prophecy", "🔮", "Prophecies in context", `${proph.items.length} prophecies: each Hebrew passage explained (who, what, when, why) with its history, what happened, fulfilled and failed — color-coded.`),
       card("#/nthebrew", "✡✝", "New Testament vs the Hebrew Bible", `Where the New Testament reads the Hebrew Bible differently, and why — teachings, quotations and details.`),
       card("#/septuagint", "Λ", "Where the Septuagint departs from the Hebrew", `${lxxd.items.length} places the Greek translators misread, reinterpreted, or followed a different Hebrew text.`),
@@ -1627,6 +1642,8 @@ async function boot() {
   KEYWORDS = (await getJSON("../keywords.json")) || {};
   const [pr, sx, nh, tg] = await Promise.all(["../prophecies.json", "../septuagint.json", "../nt-hebrew.json", "../translations-guide.json"].map(getJSON));
   if (pr) proph = pr; if (sx) lxxd = sx; if (nh) nth = nh; if (tg) tguide = tg;
+  const [au, ms, ew] = await Promise.all(["../authorship.json", "../manuscripts.json", "../early-writings.json"].map(getJSON));
+  if (au) auth = au; if (ms) mss = ms; if (ew) early = ew;
   if (con) contra = con;
   if (hp) hard = hp;
   setBooks(books || []);
@@ -1970,6 +1987,175 @@ function viewColors() {
     sec("Prophecy verdicts", null, Object.values(proph.statuses).map((s) => [s.color, s.label, s.desc])),
     sec("Septuagint vs Hebrew", null, Object.values(lxxd.types).map((s) => [s.color, s.label, s.desc])),
     sec("History under each verse", null, [[HIST_COLOR.event, "📅 Event", "with its traditional date"], [HIST_COLOR.place, "📍 Place", "with Wikipedia, map and ancient gazetteer links"], [HIST_COLOR.person, "👤 Person", "with dictionary entry"]]),
+    sec("Who wrote it (verse labels)", "The small tag beside a verse number shows the source or author historians assign.", Object.entries(auth.sources).map(([k, s]) => [s.color, `${SRC_SHORT[k] || k} — ${s.label}`, s.desc])),
     sec("Translations", null, Object.values(tguide.approaches).map((s) => [s.color, s.label, s.desc])),
     sec("Hebrew ↔ Septuagint highlighting", null, [["var(--hl-orange)", "Only in the Hebrew", ""], ["var(--hl-green)", "Only in the Septuagint", ""]]));
+}
+
+// ================================================================ authorship
+const SRC_SHORT = { J: "J", E: "E", P: "P", H: "H", D: "D", Dtr: "Dtr", mixed: "J+P", isa1: "1 Isa", isa2: "2 Isa", isa3: "3 Isa", later: "later", editor: "editor",
+  early: "core", paul: "Paul", deutero: "Paul?", pseudo: "pseud.", anon: "anon.", debated: "?", interp: "added" };
+const authByBook = new Map();
+function authSections(b) {
+  if (!authByBook.has(b)) authByBook.set(b, auth.items.flatMap((item) => item.sections.filter((sec) => parseOsis(sec[0])?.b === b).map((sec) => ({ item, sec }))));
+  return authByBook.get(b);
+}
+/** The most specific authorship section covering a verse (insertions win over the letter they sit in). */
+function sectionFor(b, c, v) {
+  const hits = authSections(b).filter((x) => refCovers(x.sec[0], b, c, v));
+  const size = (r) => { const p = parseOsis(r); return ((p.c2 || p.c) - p.c) * 200 + ((p.v2 || p.v) - p.v); };
+  return hits.sort((a, z) => size(a.sec[0]) - size(z.sec[0]))[0] || null;
+}
+function authorStrip(bk, c) {
+  const its = auth.items.filter((x) => x.books.includes(bk.osis));
+  if (!its.length) return null;
+  const secs = authSections(bk.osis).filter((x) => { const p = parseOsis(x.sec[0]); return c >= p.c && c <= (p.c2 || p.c); });
+  const used = [...new Set(secs.map((x) => x.sec[1]))];
+  return h("div", { class: "history-strip" }, h("span", { class: "hs-label" }, "Who wrote it:"),
+    its.map((x) => h("button", { class: "chip", onclick: () => authPanel(x) }, "✍ ", x.title)),
+    used.map((k) => h("span", { class: "src-tag big", style: `--sc:${auth.sources[k]?.color}`, title: auth.sources[k]?.desc }, `${SRC_SHORT[k] || k}: ${auth.sources[k]?.label}`)));
+}
+function viewAuthorship(_p, q) {
+  const t = q.get("t") || "";
+  const items = auth.items.filter((x) => !t || x.testament === t);
+  fill(main(),
+    h("h1", {}, "Who really wrote it?"),
+    h("p", { class: "lead" }, "What historians have concluded about who wrote each part of the Bible, when, and how they know: vocabulary and style statistics, theology, historical anachronisms, manuscript evidence and ancient testimony. Each entry names the scholars and their published work, gives the level of agreement, and states the main dissenting view."),
+    h("p", { class: "notice small" }, auth.policy || ""),
+    h("div", { class: "chips" }, [["", "All"], ["OT", "Hebrew Bible"], ["NT", "New Testament"]].map(([k, l]) => h("a", { class: `chip${t === k ? " on" : ""}`, href: `#/authorship${k ? "?t=" + k : ""}` }, l))),
+    h("div", { class: "cards" }, items.map((x) => {
+      const keys = [...new Set(x.sections.map((s) => s[1]))];
+      return h("div", { class: "card" },
+        h("strong", {}, h("button", { class: "linkish", onclick: () => authPanel(x) }, x.title)),
+        h("div", { class: "small muted" }, x.books.map((b) => book(b)?.name || b).join(", "), " · ", x.dates || ""),
+        h("p", {}, h("span", { class: `cons cons-${x.consensus}` }, auth.consensus[x.consensus])),
+        h("p", { class: "small" }, x.summary.length > 280 ? x.summary.slice(0, 280) + "…" : x.summary),
+        keys.length ? h("div", {}, keys.map((k) => h("span", { class: "src-tag big", style: `--sc:${auth.sources[k]?.color}` }, auth.sources[k]?.label))) : null);
+    })));
+}
+function authPanel(x) {
+  openPanel(x.title,
+    h("p", {}, h("span", { class: `cons cons-${x.consensus}` }, auth.consensus[x.consensus]), " ", h("span", { class: "muted small" }, x.dates || "")),
+    h("p", {}, x.summary),
+    h("h3", {}, "The evidence"),
+    h("dl", { class: "w5" }, x.evidence.map(([k, t]) => [h("dt", {}, k[0].toUpperCase() + k.slice(1)), h("dd", {}, t)])),
+    x.counter ? [h("h3", {}, "Other views"), h("p", { class: "small" }, x.counter)] : null,
+    x.sections.length ? [h("h3", {}, "Section by section"), h("table", { class: "readings" }, x.sections.map(([r, k, lab]) =>
+      h("tr", {}, h("th", {}, refLink(r)), h("td", {}, statusChip(auth.sources[k]), lab ? h("span", { class: "small" }, " ", lab) : null))))] : null,
+    x.notes ? h("p", { class: "muted small" }, x.notes) : null,
+    h("h3", {}, "Historians and their work"),
+    h("ul", { class: "ext-list" }, x.scholars.map((s) => h("li", {}, h("strong", {}, s.name), h("span", { class: "muted small" }, ` (${s.where})`), " — ", extLink(s.url, `${s.work}, ${s.year}`)))),
+    h("p", { class: "muted tiny" }, "Links go to the work or scholar's Wikipedia page where one exists, otherwise to a Google Scholar search for the title."),
+    h("h3", {}, "Background"), h("ul", { class: "ext-list" }, wikiLinks(x.wiki)));
+}
+
+// ================================================================ earliest manuscripts
+const BI = (b) => BOOKS.findIndex((x) => x.osis === b);
+/** Does a manuscript range (which may run across books, e.g. "Matt.1.1-Rev.22.21") include this verse? */
+function msCovers(range, b, c, v) {
+  const [a, z] = range.split("-");
+  const pa = parseOsis(a); if (!pa) return false;
+  let pz = pa;
+  if (z) { const m = /^(?:([1-3]?[A-Za-z]+)\.)?(\d+)(?:\.(\d+))?$/.exec(z); pz = m[1] ? { b: m[1], c: +m[2], v: +m[3] } : m[3] ? { b: pa.b, c: +m[2], v: +m[3] } : { b: pa.b, c: pa.c, v: +m[2] }; }
+  const ord = (bb, cc, vv) => BI(bb) * 1e6 + cc * 1000 + (vv || 0);
+  const x = ord(b, c, v);
+  return x >= ord(pa.b, pa.c, pa.v || 1) && x <= ord(pz.b, pz.c, pz.v || 999);
+}
+function earliestFor(b, c, v) {
+  const exact = mss.items.filter((m) => (m.contents || []).some((r) => msCovers(r, b, c, v))).sort((a, z) => a.y - z.y);
+  const bookLevel = mss.items.filter((m) => (m.books || []).includes(b) && !exact.includes(m)).sort((a, z) => a.y - z.y);
+  return { exact, bookLevel };
+}
+function earliestBox(b, c, v) {
+  const { exact, bookLevel } = earliestFor(b, c, v);
+  if (!exact.length && !bookLevel.length) return null;
+  const first = exact[0];
+  const older = bookLevel.filter((m) => !first || m.y < first.y);
+  return h("section", { class: "verse-auth" },
+    h("div", { class: "muted small" }, "Earliest surviving copy"),
+    first ? h("p", {}, "📜 ", h("button", { class: "linkish", onclick: () => msPanel(first, bookLevel.includes(first) ? b : null) }, `${first.name} (${first.catalog})`), ` — ${first.date}; ${first.location}`) : null,
+    older.map((m) => h("p", { class: "small" }, "Older copies of this book exist but may not preserve this verse: ", h("button", { class: "linkish", onclick: () => msPanel(m, b) }, m.name), ` — ${m.byBook?.[b] || m.date}`)),
+    exact.length > 1 ? h("p", { class: "small muted" }, "Also in: ", exact.slice(1, 5).map((m, i) => [i ? ", " : "", h("button", { class: "linkish", onclick: () => msPanel(m) }, `${m.catalog.split(" (")[0]} (${m.date.replace(/\s*\(.*\)/, "")})`)])) : null);
+}
+function msStrip(bk, c) {
+  if (!mss.items.length) return null;
+  const list = mss.items.filter((m) => (m.contents || []).some((r) => { const p = parseOsis(r.split("-")[0]);
+    return Array.from({ length: 200 }, (_, i) => i + 1).some((v) => msCovers(r, bk.osis, c, v)) || (p && p.b === bk.osis && p.c === c); }) || (m.books || []).includes(bk.osis))
+    .sort((a, z) => a.y - z.y).slice(0, 5);
+  return list.length ? h("div", { class: "history-strip" }, h("span", { class: "hs-label" }, "Oldest copies:"),
+    list.map((m) => h("button", { class: "chip", onclick: () => msPanel(m, (m.books || []).includes(bk.osis) ? bk.osis : null) }, "📜 ", `${m.name.replace(/ \(.*\)$/, "")} · ${m.date.replace(/\s*\(.*\)/, "")}`))) : null;
+}
+function msPanel(m, forBook) {
+  const f = m.found || {};
+  openPanel(m.name,
+    h("table", { class: "readings" },
+      h("tr", {}, h("th", {}, "Catalogue"), h("td", {}, m.catalog)),
+      h("tr", {}, h("th", {}, "Date"), h("td", {}, m.date)),
+      h("tr", {}, h("th", {}, "Material & language"), h("td", {}, `${m.kind} · ${m.lang}`)),
+      h("tr", {}, h("th", {}, "Held at"), h("td", {}, m.location)),
+      forBook && m.byBook?.[forBook] ? h("tr", {}, h("th", {}, `${book(forBook)?.name} copies`), h("td", {}, m.byBook[forBook])) : null,
+      m.contents?.length ? h("tr", {}, h("th", {}, "Contains"), h("td", { class: "small" }, m.contents.map((r, i) => [i ? "; " : "", /-[1-3]?[A-Za-z]/.test(r) ? r.split("-").map((x) => fmtRef(x)).join(" – ") : fmtRef(r)]))) : null),
+    h("h3", {}, "How it was found"),
+    h("dl", { class: "w5" },
+      f.where ? [h("dt", {}, "Where"), h("dd", {}, f.where)] : null,
+      f.when ? [h("dt", {}, "When"), h("dd", {}, f.when)] : null,
+      f.who ? [h("dt", {}, "By whom"), h("dd", {}, f.who)] : null,
+      f.context ? [h("dt", {}, "The story"), h("dd", {}, f.context)] : null),
+    m.note ? h("p", { class: "def" }, m.note) : null,
+    h("ul", { class: "ext-list" }, (m.links || []).map((u) => h("li", {}, extLink(u, u.includes("ntvmr") ? "Official manuscript register (INTF, Münster)" : u.includes("deadseascrolls") ? "Leon Levy Dead Sea Scrolls Digital Library" : u.includes("wikipedia") ? `Wikipedia: ${decodeURIComponent(u.split("/wiki/")[1]).replace(/_/g, " ")}` : u)))));
+}
+function viewManuscripts() {
+  const list = [...mss.items].sort((a, z) => a.y - z.y);
+  fill(main(), h("h1", {}, "The oldest copies"),
+    h("p", { class: "lead" }, mss.intro || ""),
+    h("p", {}, "In the reader, tap any verse number to see the earliest copy of that verse; each chapter also lists its oldest copies."),
+    h("div", { class: "table-wrap" }, h("table", { class: "xsection" },
+      h("thead", {}, h("tr", {}, h("th", {}, "Manuscript"), h("th", {}, "Date"), h("th", {}, "Contains"), h("th", {}, "Held at"), h("th", {}, "Found"))),
+      h("tbody", {}, list.map((m) => h("tr", {},
+        h("td", {}, h("button", { class: "linkish", onclick: () => msPanel(m) }, m.name), h("div", { class: "small muted" }, m.catalog)),
+        h("td", { class: "small" }, m.date),
+        h("td", { class: "small" }, m.contents?.length ? m.contents.slice(0, 4).map((r) => r.replace(/\./g, " ")).join("; ") + (m.contents.length > 4 ? "…" : "") : `Fragments of ${m.books.length} books`),
+        h("td", { class: "small" }, m.location),
+        h("td", { class: "small" }, [m.found?.where, m.found?.when].filter(Boolean).join(", "))))))));
+}
+
+// ================================================================ early Christian writings & Dead Sea Scrolls
+function viewEarly(_p, q) {
+  const cat = q.get("cat") || "";
+  const D = early.dss || {};
+  fill(main(), h("h1", {}, "Early Christian writings & the Dead Sea Scrolls"),
+    h("p", { class: "lead" }, "Writings from the first centuries that are not in the Bible, in date order: what they say, what they show about the New Testament, and their oldest surviving manuscript — where it is and how it was found."),
+    h("div", { class: "chips" }, h("a", { class: `chip${!cat ? " on" : ""}`, href: "#/early" }, "All"),
+      Object.entries(early.categories).map(([k, l]) => h("a", { class: `chip${cat === k ? " on" : ""}`, href: `#/early?cat=${k}` }, l))),
+    (!cat || cat === "dss") && D.summary ? h("section", { class: "card ctx-card" }, h("h2", {}, "The Dead Sea Scrolls"), h("p", {}, D.summary),
+      h("ol", { class: "timeline" }, (D.timeline || []).map(([d, t]) => h("li", {}, h("div", { class: "tl-dates" }, d), h("div", { class: "tl-body" }, t)))),
+      h("p", { class: "small" }, D.debate), h("h4", {}, "Historians"), h("ul", { class: "small" }, (D.scholars || []).map((x) => h("li", {}, x))),
+      h("ul", { class: "ext-list" }, (D.links || []).map(([l, u]) => h("li", {}, extLink(u, l)))),
+      h("p", {}, h("a", { href: "#/manuscripts" }, "Biblical scrolls and the oldest copy of every verse ›"))) : null,
+    Object.entries(early.categories).filter(([k]) => !cat || cat === k).map(([k, l]) => {
+      const list = early.items.filter((x) => x.cat === k).sort((a, z) => a.y - z.y);
+      return [h("h2", {}, l), h("div", { class: "table-wrap" }, h("table", { class: "xsection" },
+        h("thead", {}, h("tr", {}, h("th", {}, "Writing"), h("th", {}, "Date & place"), h("th", {}, "What it is"), h("th", {}, "Oldest manuscript"))),
+        h("tbody", {}, list.map((x) => h("tr", {},
+          h("td", {}, h("button", { class: "linkish", onclick: () => earlyPanel(x) }, x.title), h("div", { class: "small muted" }, x.author)),
+          h("td", { class: "small" }, h("strong", {}, x.date), h("div", {}, x.place)),
+          h("td", { class: "small" }, x.about.length > 220 ? x.about.slice(0, 220) + "…" : x.about),
+          h("td", { class: "small" }, x.ms?.catalog, x.ms?.date ? ` (${x.ms.date})` : ""))))))];
+    }));
+}
+function earlyPanel(x) {
+  const m = x.ms || {};
+  openPanel(x.title,
+    h("p", {}, h("strong", {}, x.date), " · ", x.place, h("div", { class: "muted small" }, x.author)),
+    h("p", {}, x.about),
+    x.nt ? [h("h3", {}, "What it shows about the Bible"), h("p", {}, x.nt)] : null,
+    x.why ? h("p", { class: "def" }, x.why) : null,
+    h("h3", {}, "Oldest manuscript"),
+    h("dl", { class: "w5" },
+      [h("dt", {}, "Catalogue"), h("dd", {}, m.catalog || "—")], m.date ? [h("dt", {}, "Date"), h("dd", {}, m.date)] : null,
+      m.location && m.location !== "—" ? [h("dt", {}, "Held at"), h("dd", {}, m.location)] : null,
+      m.where ? [h("dt", {}, "Found"), h("dd", {}, [m.where, m.when, m.who].filter(Boolean).join(" · "))] : null,
+      m.context ? [h("dt", {}, "The story"), h("dd", {}, m.context)] : null),
+    h("h3", {}, "Scholarship"), h("ul", { class: "small" }, (x.scholars || []).map((s) => h("li", {}, s))),
+    h("ul", { class: "ext-list" }, wikiLinks(x.links)));
 }

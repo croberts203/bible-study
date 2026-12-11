@@ -1,0 +1,2166 @@
+{
+ "policy": "Sources are limited to historians and biblical scholars at research universities, or works from university and academic presses, plus ancient writers quoted for the history of the question. Confessional Bible-college publications are excluded. Where a scholar taught at a seminary or divinity school the institution is shown so you can judge. 'Consensus' describes critical (non-confessional) scholarship; each entry gives the main alternative view and who holds it.",
+ "consensus": {
+  "consensus": "Broad consensus among critical scholars",
+  "majority": "Majority view",
+  "debated": "Debated — scholars divided"
+ },
+ "sources": {
+  "J": {
+   "label": "J — Yahwist source",
+   "color": "#c0392b",
+   "desc": "Uses the name YHWH from the start; vivid storytelling; God walks and talks like a person. Often placed in Judah, c. 10th–7th century BC (dates debated)."
+  },
+  "E": {
+   "label": "E — Elohist source",
+   "color": "#2471a3",
+   "desc": "Calls God 'Elohim' until Exodus 3; dreams, angels, prophets; northern Israel. Many scholars now doubt E was a separate document."
+  },
+  "P": {
+   "label": "P — Priestly source",
+   "color": "#7d3c98",
+   "desc": "Genealogies, dates, numbers, covenant signs, ritual law; God is transcendent. Usually dated to the Babylonian exile or after (6th–5th century BC). The P / non-P division is the most widely accepted part of source criticism."
+  },
+  "H": {
+   "label": "H — Holiness Code",
+   "color": "#a569bd",
+   "desc": "Leviticus 17–26: 'You shall be holy, for I am holy'. A priestly layer related to but distinct from P."
+  },
+  "D": {
+   "label": "D — Deuteronomy",
+   "color": "#1e8449",
+   "desc": "Core of Deuteronomy, commonly identified with the law book found in 622 BC under Josiah."
+  },
+  "Dtr": {
+   "label": "Dtr — Deuteronomistic editors",
+   "color": "#52be80",
+   "desc": "The editors who framed Deuteronomy and wrote Joshua–Kings in its language and theology, 7th–6th century BC."
+  },
+  "mixed": {
+   "label": "Interwoven / disputed verse",
+   "color": "#95a5a6",
+   "desc": "Verse split between sources, or assignment disputed."
+  },
+  "isa1": {
+   "label": "First Isaiah (8th century BC)",
+   "color": "#b9770e",
+   "desc": "Isaiah son of Amoz and his circle, Jerusalem, c. 740–700 BC, with later additions."
+  },
+  "isa2": {
+   "label": "Second Isaiah (exile, c. 550–539 BC)",
+   "color": "#d35400",
+   "desc": "Anonymous prophet in Babylon."
+  },
+  "isa3": {
+   "label": "Third Isaiah (after the return, c. 530–450 BC)",
+   "color": "#e59866",
+   "desc": "Anonymous prophet(s) in Jerusalem."
+  },
+  "later": {
+   "label": "Later addition",
+   "color": "#5d6d7e",
+   "desc": "Added by a later writer or editor to an existing book."
+  },
+  "editor": {
+   "label": "Editor's frame",
+   "color": "#839192",
+   "desc": "Introduction or conclusion written by a compiler."
+  },
+  "early": {
+   "label": "Earlier core",
+   "color": "#ca6f1e",
+   "desc": "The older part of a composite book."
+  },
+  "paul": {
+   "label": "Paul (authentic)",
+   "color": "#1f618d",
+   "desc": "The seven letters virtually all historians accept as Paul's, c. AD 50–58."
+  },
+  "deutero": {
+   "label": "Disputed: possibly a follower of Paul",
+   "color": "#af7ac5",
+   "desc": "Roughly half or more of critical scholars think a disciple wrote it after Paul's death."
+  },
+  "pseudo": {
+   "label": "Pseudonymous (written under another's name)",
+   "color": "#c0392b",
+   "desc": "A large majority of critical scholars judge it written by someone else in the apostle's name ('forgery' in Ehrman's term; 'pseudepigraphy' in older usage)."
+  },
+  "anon": {
+   "label": "Anonymous (name added later)",
+   "color": "#7f8c8d",
+   "desc": "The text names no author; the traditional name comes from 2nd-century church writers."
+  },
+  "debated": {
+   "label": "Authorship genuinely debated",
+   "color": "#b7950b",
+   "desc": "Scholars are split; no clear majority."
+  },
+  "interp": {
+   "label": "Later insertion into the text",
+   "color": "#e74c3c",
+   "desc": "Missing from the earliest manuscripts or out of place; added by copyists."
+  }
+ },
+ "items": [
+  {
+   "id": "pentateuch",
+   "testament": "OT",
+   "title": "Who wrote the Five Books of Moses?",
+   "books": [
+    "Gen",
+    "Exod",
+    "Lev",
+    "Num",
+    "Deut"
+   ],
+   "consensus": "consensus",
+   "summary": "The Pentateuch is anonymous; Jewish and Christian tradition credited Moses. Since the 1700s historians have concluded it was compiled from several earlier sources and edited over centuries, reaching roughly its final form in the Persian period (5th–4th century BC). Scholars agree it is composite; they disagree about how many sources there were and how they were combined. The classic 'Documentary Hypothesis' (J, E, D, P) of Wellhausen is now challenged, especially in Europe, by models of fragments and editorial layers, but the distinction between Priestly (P) and non-Priestly material is accepted almost everywhere.",
+   "dates": "Sources c. 10th–5th century BC (debated); final form c. 450–350 BC",
+   "evidence": [
+    [
+     "doublets",
+     "Same story told twice with different details: two creation accounts (Gen 1:1–2:4a and 2:4b–25), two flood accounts woven together (two of each animal vs seven pairs of clean animals; 40 days vs 150 days), Abraham passing his wife off as his sister twice and Isaac once (Gen 12, 20, 26), Hagar sent away twice (Gen 16, 21), two calls of Moses (Exod 3 and 6), two versions of the Ten Commandments (Exod 20, Deut 5)."
+    ],
+    [
+     "divine names",
+     "Exodus 6:3 says God was not known to the patriarchs by the name YHWH, yet in other Genesis passages the patriarchs use it freely (Gen 4:26; 15:7; 22:14). The name usage sorts passages into consistent groups."
+    ],
+    [
+     "vocabulary & style",
+     "Each strand has its own vocabulary and concerns (P: 'be fruitful and multiply', 'these are the generations', exact dates and measurements; J: anthropomorphic God, wordplay, Judah's ancestors prominent)."
+    ],
+    [
+     "anachronisms",
+     "'The Canaanite was then in the land' (Gen 12:6) looks back from a later time; kings of Edom 'before any king reigned over Israel' (Gen 36:31) presupposes Israel's monarchy; Philistines and domesticated camels appear centuries too early; Moses' own death and burial 'to this day' (Deut 34:5–10)."
+    ],
+    [
+     "history",
+     "Deuteronomy's demand for one central sanctuary matches King Josiah's reform of 622 BC (2 Kings 22–23), when a 'book of the law' was 'found' in the Temple."
+    ],
+    [
+     "early observers",
+     "Abraham ibn Ezra (12th century) hinted at post-Mosaic verses; Thomas Hobbes (Leviathan, 1651) and Baruch Spinoza (Tractatus Theologico-Politicus, 1670) argued Moses could not have written all of it."
+    ]
+   ],
+   "counter": "A minority, mainly in confessional institutions, still defend Mosaic authorship. Within university scholarship the debate is not whether the Pentateuch is composite but how: documentary (Baden, Friedman), supplementary (Van Seters) or fragment/redaction models (Rendtorff, Blum, Schmid).",
+   "scholars": [
+    {
+     "name": "Julius Wellhausen",
+     "where": "University of Göttingen / Marburg",
+     "work": "Prolegomena to the History of Israel",
+     "year": 1878,
+     "url": "https://en.wikipedia.org/wiki/Prolegomena_to_the_History_of_Israel"
+    },
+    {
+     "name": "W. M. L. de Wette",
+     "where": "University of Jena",
+     "work": "Dissertatio critica (Deuteronomy as a 7th-century book)",
+     "year": 1805,
+     "url": "https://en.wikipedia.org/wiki/Wilhelm_Martin_Leberecht_de_Wette"
+    },
+    {
+     "name": "Richard Elliott Friedman",
+     "where": "University of California, San Diego; University of Georgia",
+     "work": "Who Wrote the Bible?",
+     "year": 1987,
+     "url": "https://en.wikipedia.org/wiki/Richard_Elliott_Friedman"
+    },
+    {
+     "name": "Joel S. Baden",
+     "where": "Yale University",
+     "work": "The Composition of the Pentateuch (Yale University Press)",
+     "year": 2012,
+     "url": "https://scholar.google.com/scholar?q=\"The+Composition+of+the+Pentateuch+(Yale+University+Press)\"+Baden"
+    },
+    {
+     "name": "Konrad Schmid",
+     "where": "University of Zurich",
+     "work": "Genesis and the Moses Story (Eisenbrauns)",
+     "year": 2010,
+     "url": "https://scholar.google.com/scholar?q=\"Genesis+and+the+Moses+Story+(Eisenbrauns)\"+Schmid"
+    },
+    {
+     "name": "John Van Seters",
+     "where": "University of North Carolina",
+     "work": "Abraham in History and Tradition (Yale University Press)",
+     "year": 1975,
+     "url": "https://scholar.google.com/scholar?q=\"Abraham+in+History+and+Tradition+(Yale+University+Press)\"+Seters"
+    },
+    {
+     "name": "James L. Kugel",
+     "where": "Harvard University",
+     "work": "How to Read the Bible",
+     "year": 2007,
+     "url": "https://en.wikipedia.org/wiki/James_Kugel"
+    }
+   ],
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Documentary_hypothesis",
+    "https://en.wikipedia.org/wiki/Mosaic_authorship",
+    "https://en.wikipedia.org/wiki/Priestly_source",
+    "https://en.wikipedia.org/wiki/Jahwist"
+   ],
+   "sections": [
+    [
+     "Gen.1.1-2.3",
+     "P",
+     "First creation account"
+    ],
+    [
+     "Gen.2.4",
+     "mixed",
+     "Hinge verse: 2:4a P ('these are the generations'), 2:4b J"
+    ],
+    [
+     "Gen.2.5-3.24",
+     "J",
+     "Second creation account and Eden"
+    ],
+    [
+     "Gen.4.1-4.26",
+     "J",
+     "Cain and Abel"
+    ],
+    [
+     "Gen.5.1-5.32",
+     "P",
+     "Genealogy from Adam to Noah"
+    ],
+    [
+     "Gen.6.1-6.8",
+     "J",
+     "Sons of God; God regrets making man"
+    ],
+    [
+     "Gen.6.9-6.22",
+     "P",
+     "Flood (P): two of every kind; exact ark measurements"
+    ],
+    [
+     "Gen.7.1-7.5",
+     "J",
+     "Flood (J): seven pairs of clean animals; 40 days"
+    ],
+    [
+     "Gen.7.6",
+     "P",
+     ""
+    ],
+    [
+     "Gen.7.7-7.10",
+     "J",
+     ""
+    ],
+    [
+     "Gen.7.11",
+     "P",
+     "Flood date: 600th year, 2nd month, 17th day"
+    ],
+    [
+     "Gen.7.12",
+     "J",
+     "40 days and 40 nights"
+    ],
+    [
+     "Gen.7.13-7.15",
+     "P",
+     ""
+    ],
+    [
+     "Gen.7.16",
+     "mixed",
+     "16a P ('as God commanded'), 16b J ('the LORD shut him in')"
+    ],
+    [
+     "Gen.7.17",
+     "J",
+     ""
+    ],
+    [
+     "Gen.7.18-7.21",
+     "P",
+     ""
+    ],
+    [
+     "Gen.7.22-7.23",
+     "J",
+     ""
+    ],
+    [
+     "Gen.7.24",
+     "P",
+     "150 days"
+    ],
+    [
+     "Gen.8.1",
+     "P",
+     ""
+    ],
+    [
+     "Gen.8.2-8.3",
+     "mixed",
+     "Split between P and J"
+    ],
+    [
+     "Gen.8.4-8.5",
+     "P",
+     ""
+    ],
+    [
+     "Gen.8.6",
+     "J",
+     ""
+    ],
+    [
+     "Gen.8.7",
+     "P",
+     "The raven"
+    ],
+    [
+     "Gen.8.8-8.12",
+     "J",
+     "The dove"
+    ],
+    [
+     "Gen.8.13",
+     "mixed",
+     "13a P (date), 13b J (Noah removes the covering)"
+    ],
+    [
+     "Gen.8.14-8.19",
+     "P",
+     ""
+    ],
+    [
+     "Gen.8.20-8.22",
+     "J",
+     "Noah's sacrifice of clean animals"
+    ],
+    [
+     "Gen.9.1-9.17",
+     "P",
+     "Covenant with Noah; the rainbow"
+    ],
+    [
+     "Gen.9.18-9.27",
+     "J",
+     "Noah's drunkenness"
+    ],
+    [
+     "Gen.11.1-11.9",
+     "J",
+     "Tower of Babel"
+    ],
+    [
+     "Gen.11.10-11.26",
+     "P",
+     "Genealogy from Shem to Abram"
+    ],
+    [
+     "Exod.3.1-4.17",
+     "mixed",
+     "Moses' call at the burning bush (non-Priestly, J/E)"
+    ],
+    [
+     "Exod.6.2-6.13",
+     "P",
+     "Moses' call again (P): 'by my name YHWH I was not known to them'"
+    ],
+    [
+     "Lev.1.1-16.34",
+     "P",
+     "Sacrifices, priests, purity, Day of Atonement"
+    ],
+    [
+     "Lev.17.1-26.46",
+     "H",
+     "Holiness Code"
+    ],
+    [
+     "Lev.27.1-27.34",
+     "P",
+     "Appendix on vows"
+    ],
+    [
+     "Deut.1.1-4.43",
+     "Dtr",
+     "First introduction (Deuteronomistic frame)"
+    ],
+    [
+     "Deut.4.44-28.68",
+     "D",
+     "Core law code of Deuteronomy"
+    ],
+    [
+     "Deut.29.1-33.29",
+     "Dtr",
+     "Later frame and poems"
+    ],
+    [
+     "Deut.34.1-34.12",
+     "later",
+     "Moses' death and burial"
+    ]
+   ],
+   "notes": "Verse-level assignments in Genesis 1–11 follow Friedman, The Bible with Sources Revealed (2003); other source critics differ on individual half-verses, but the two-flood-story division is one of the most widely reproduced in the field."
+  },
+  {
+   "id": "dtr-history",
+   "testament": "OT",
+   "title": "Joshua to 2 Kings: the Deuteronomistic History",
+   "books": [
+    "Josh",
+    "Judg",
+    "1Sam",
+    "2Sam",
+    "1Kgs",
+    "2Kgs"
+   ],
+   "consensus": "majority",
+   "summary": "These books were edited into one continuous history, judging every king by the standards of Deuteronomy (one sanctuary, no idols). Martin Noth (1943) proposed a single exilic author; Frank Moore Cross (1973) argued for a first edition under King Josiah (c. 620 BC) updated after the fall of Jerusalem (c. 560 BC).",
+   "dates": "First edition c. 620 BC (Cross); final c. 560 BC (last event: Jehoiachin released, 2 Kgs 25:27, 562/561 BC)",
+   "evidence": [
+    [
+     "language",
+     "Repeated Deuteronomic phrases ('did evil in the sight of the LORD', 'the place the LORD will choose', 'with all your heart and soul')."
+    ],
+    [
+     "structure",
+     "Speeches at turning points summarise the theology: Josh 23, 1 Sam 12, 1 Kgs 8, 2 Kgs 17."
+    ],
+    [
+     "sources named",
+     "The editors cite older sources: the Book of Jashar (Josh 10:13; 2 Sam 1:18), the Annals of the Kings of Israel/Judah (1 Kgs 14:19, 29)."
+    ],
+    [
+     "history",
+     "The last datable event is 562/561 BC; Josiah's reform is the climax (2 Kgs 22–23), and 1 Kgs 13:2 names him in advance."
+    ]
+   ],
+   "counter": "Some (e.g., Ernst Axel Knauf, Thomas Römer) see a longer, more gradual growth; a few doubt there was ever one unified work.",
+   "scholars": [
+    {
+     "name": "Martin Noth",
+     "where": "University of Bonn",
+     "work": "Überlieferungsgeschichtliche Studien",
+     "year": 1943,
+     "url": "https://en.wikipedia.org/wiki/Martin_Noth"
+    },
+    {
+     "name": "Frank Moore Cross",
+     "where": "Harvard University",
+     "work": "Canaanite Myth and Hebrew Epic (Harvard University Press)",
+     "year": 1973,
+     "url": "https://en.wikipedia.org/wiki/Frank_Moore_Cross"
+    },
+    {
+     "name": "Thomas Römer",
+     "where": "Collège de France; University of Lausanne",
+     "work": "The So-Called Deuteronomistic History (T&T Clark)",
+     "year": 2005,
+     "url": "https://en.wikipedia.org/wiki/Thomas_R%C3%B6mer"
+    },
+    {
+     "name": "Israel Finkelstein & Neil Asher Silberman",
+     "where": "Tel Aviv University",
+     "work": "The Bible Unearthed (Free Press)",
+     "year": 2001,
+     "url": "https://en.wikipedia.org/wiki/The_Bible_Unearthed"
+    }
+   ],
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Deuteronomist"
+   ],
+   "sections": []
+  },
+  {
+   "id": "isaiah",
+   "testament": "OT",
+   "title": "Isaiah: three prophets in one book",
+   "books": [
+    "Isa"
+   ],
+   "consensus": "consensus",
+   "summary": "Only chapters 1–39 (and not all of them) come from Isaiah son of Amoz in the 8th century BC. Chapters 40–55 were written by an anonymous prophet during the Babylonian exile ('Second' or 'Deutero-Isaiah'), and 56–66 by one or more prophets after the return ('Third Isaiah'). The book was later edited as a whole.",
+   "dates": "1–39: c. 740–700 BC with later additions; 40–55: c. 550–539 BC; 56–66: c. 530–450 BC",
+   "evidence": [
+    [
+     "historical setting",
+     "40–55 assume Jerusalem is already destroyed and the people are in Babylon (43:14; 47; 48:20), addressed as present facts, not predictions."
+    ],
+    [
+     "named king",
+     "Cyrus of Persia is named as already active (44:28; 45:1), about 150 years after Isaiah."
+    ],
+    [
+     "prophet's name",
+     "Isaiah is named 16 times in 1–39 and never in 40–66."
+    ],
+    [
+     "style & theology",
+     "40–55 have a distinct lyrical style and explicit monotheism ('besides me there is no God'), new themes (creation, the servant). 56–66 address disputes in the restored community (Temple, Sabbath, foreigners)."
+    ],
+    [
+     "borrowed chapters",
+     "36–39 are taken almost word for word from 2 Kings 18–20. 24–27 (the 'Isaiah Apocalypse') is usually dated much later."
+    ],
+    [
+     "history of the idea",
+     "J. C. Döderlein (1775) and J. G. Eichhorn (1780s) first proposed it; Bernhard Duhm (1892) separated Third Isaiah."
+    ]
+   ],
+   "counter": "The Great Isaiah Scroll (c. 125 BC) shows the book was a single scroll by then, which traditional readers cite; historians answer that this shows only when it was compiled.",
+   "scholars": [
+    {
+     "name": "Bernhard Duhm",
+     "where": "University of Göttingen / Basel",
+     "work": "Das Buch Jesaia",
+     "year": 1892,
+     "url": "https://en.wikipedia.org/wiki/Bernhard_Duhm"
+    },
+    {
+     "name": "H. G. M. Williamson",
+     "where": "University of Oxford",
+     "work": "The Book Called Isaiah (Oxford University Press)",
+     "year": 1994,
+     "url": "https://scholar.google.com/scholar?q=\"The+Book+Called+Isaiah+(Oxford+University+Press)\"+Williamson"
+    },
+    {
+     "name": "Joseph Blenkinsopp",
+     "where": "University of Notre Dame",
+     "work": "Isaiah 40–55 (Anchor Yale Bible)",
+     "year": 2002,
+     "url": "https://scholar.google.com/scholar?q=\"Isaiah+40–55+(Anchor+Yale+Bible)\"+Blenkinsopp"
+    },
+    {
+     "name": "Christopher R. Seitz",
+     "where": "Yale University (formerly)",
+     "work": "Zion's Final Destiny (Fortress)",
+     "year": 1991,
+     "url": "https://scholar.google.com/scholar?q=\"Zion's+Final+Destiny+(Fortress)\"+Seitz"
+    }
+   ],
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Book_of_Isaiah",
+    "https://en.wikipedia.org/wiki/Deutero-Isaiah",
+    "https://en.wikipedia.org/wiki/Trito-Isaiah"
+   ],
+   "sections": [
+    [
+     "Isa.1.1-12.6",
+     "isa1",
+     ""
+    ],
+    [
+     "Isa.13.1-14.23",
+     "later",
+     "Oracle on Babylon — usually dated to the exile"
+    ],
+    [
+     "Isa.14.24-23.18",
+     "isa1",
+     ""
+    ],
+    [
+     "Isa.24.1-27.13",
+     "later",
+     "'Isaiah Apocalypse' — Persian or Hellenistic period"
+    ],
+    [
+     "Isa.28.1-33.24",
+     "isa1",
+     ""
+    ],
+    [
+     "Isa.34.1-35.10",
+     "later",
+     "Close to Second Isaiah in style"
+    ],
+    [
+     "Isa.36.1-39.8",
+     "editor",
+     "Copied from 2 Kings 18–20"
+    ],
+    [
+     "Isa.40.1-55.13",
+     "isa2",
+     ""
+    ],
+    [
+     "Isa.56.1-66.24",
+     "isa3",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "daniel",
+   "testament": "OT",
+   "title": "Daniel: a book of the 2nd century BC",
+   "books": [
+    "Dan"
+   ],
+   "consensus": "consensus",
+   "summary": "Set in the 6th century BC, Daniel was completed during the persecution of Jews by the Seleucid king Antiochus IV (167–164 BC). The stories (chapters 1–6) are older court tales from the Persian or early Greek period; the visions (7–12) were written by the final author in the 160s.",
+   "dates": "Tales: 4th–3rd century BC; visions: 167–164 BC",
+   "evidence": [
+    [
+     "accurate then wrong",
+     "Chapter 11 tracks Greek-period history in detail up to Antiochus IV's persecution, then predicts his death in Israel (11:40–45), which did not happen (he died in Persia in 164 BC). The text was written before that news arrived."
+    ],
+    [
+     "historical errors about the 6th century",
+     "Belshazzar called king and son of Nebuchadnezzar (he was son of Nabonidus and never king); 'Darius the Mede' unknown to history; a siege in Jehoiakim's third year (1:1) unattested."
+    ],
+    [
+     "language",
+     "2:4b–7:28 is in Aramaic, the rest in Hebrew. Greek loanwords for musical instruments (3:5: symphōnia, psaltērion) suit the Hellenistic period."
+    ],
+    [
+     "canon",
+     "The Hebrew Bible places Daniel among the Writings, not the Prophets; Ben Sira's list of famous men (c. 180 BC) does not mention him."
+    ],
+    [
+     "ancient critic",
+     "The pagan philosopher Porphyry (3rd century AD) argued this dating, as reported in Jerome's commentary on Daniel."
+    ]
+   ],
+   "counter": "Confessional scholars defend a 6th-century date; university scholarship is essentially unanimous for the 2nd-century date of the visions.",
+   "scholars": [
+    {
+     "name": "John J. Collins",
+     "where": "Yale University",
+     "work": "Daniel (Hermeneia, Fortress Press)",
+     "year": 1993,
+     "url": "https://en.wikipedia.org/wiki/John_J._Collins"
+    },
+    {
+     "name": "Porphyry of Tyre",
+     "where": "3rd-century philosopher (via Jerome)",
+     "work": "Against the Christians, book 12",
+     "year": 270,
+     "url": "https://en.wikipedia.org/wiki/Porphyry_(philosopher)"
+    },
+    {
+     "name": "Louis F. Hartman & Alexander Di Lella",
+     "where": "Catholic University of America",
+     "work": "The Book of Daniel (Anchor Bible)",
+     "year": 1978,
+     "url": "https://scholar.google.com/scholar?q=\"The+Book+of+Daniel+(Anchor+Bible)\"+Lella"
+    }
+   ],
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Book_of_Daniel",
+    "https://en.wikipedia.org/wiki/Antiochus_IV_Epiphanes"
+   ],
+   "sections": [
+    [
+     "Dan.1.1-6.28",
+     "early",
+     "Court tales (older)"
+    ],
+    [
+     "Dan.7.1-12.13",
+     "later",
+     "Visions written 167–164 BC"
+    ]
+   ]
+  },
+  {
+   "id": "zechariah",
+   "testament": "OT",
+   "title": "Zechariah 9–14: a different prophet",
+   "books": [
+    "Zech"
+   ],
+   "consensus": "consensus",
+   "summary": "Chapters 1–8 are dated oracles of Zechariah (520–518 BC). Chapters 9–14 have no dates, never name Zechariah, and reflect a later period; they are called 'Second Zechariah' (some split 12–14 off as a third).",
+   "dates": "1–8: 520–518 BC; 9–14: late Persian or early Greek period (c. 450–300 BC)",
+   "evidence": [
+    [
+     "form",
+     "Each section of 1–8 is dated to the reign of Darius; 9–14 begin with a new heading ('An oracle', 9:1; 12:1), like Malachi 1:1."
+    ],
+    [
+     "history",
+     "9:13 names Greece ('your sons, O Javan') as the enemy, suggesting the Greek period."
+    ],
+    [
+     "themes",
+     "1–8 centre on the Temple rebuilding and Zerubbabel; 9–14 on shepherds, a coming king and an end-time battle."
+    ],
+    [
+     "first noticed",
+     "Joseph Mede (1653) noticed Matthew 27:9 attributes Zech 11 to Jeremiah and argued the chapters were not Zechariah's."
+    ]
+   ],
+   "counter": "",
+   "scholars": [
+    {
+     "name": "David L. Petersen",
+     "where": "Emory University",
+     "work": "Zechariah 9–14 and Malachi (Old Testament Library)",
+     "year": 1995,
+     "url": "https://scholar.google.com/scholar?q=\"Zechariah+9–14+and+Malachi+(Old+Testament+Library)\"+Petersen"
+    },
+    {
+     "name": "Carol L. Meyers & Eric M. Meyers",
+     "where": "Duke University",
+     "work": "Zechariah 9–14 (Anchor Bible)",
+     "year": 1993,
+     "url": "https://scholar.google.com/scholar?q=\"Zechariah+9–14+(Anchor+Bible)\"+Meyers"
+    }
+   ],
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Book_of_Zechariah"
+   ],
+   "sections": [
+    [
+     "Zech.1.1-8.23",
+     "early",
+     "Zechariah (520–518 BC)"
+    ],
+    [
+     "Zech.9.1-14.21",
+     "later",
+     "Second Zechariah"
+    ]
+   ]
+  },
+  {
+   "id": "job",
+   "testament": "OT",
+   "title": "Job: a folk tale, a poem and later additions",
+   "books": [
+    "Job"
+   ],
+   "consensus": "majority",
+   "summary": "A prose folk tale (chapters 1–2 and 42:7–17) frames a long poetic debate (3–42:6). The speeches of Elihu (32–37) and the hymn to wisdom (28) are widely seen as later additions.",
+   "dates": "Poetry c. 6th–4th century BC; folk tale older",
+   "evidence": [
+    [
+     "form",
+     "Prose frame vs. poetic core, with different names for God (YHWH in the prose, El/Eloah/Shaddai in the poetry)."
+    ],
+    [
+     "contradiction",
+     "In the frame God says Job spoke rightly (42:7), though in the poetry Job accuses God."
+    ],
+    [
+     "Elihu",
+     "Elihu appears from nowhere in ch. 32, is not mentioned before or after (not even in God's verdict on the friends, 42:7–9), and has a distinct Aramaic-tinged style."
+    ],
+    [
+     "chapter 28",
+     "A calm wisdom hymn that interrupts the debate and pre-empts God's speeches."
+    ]
+   ],
+   "counter": "Some literary scholars read the book as a deliberate unity.",
+   "scholars": [
+    {
+     "name": "Carol A. Newsom",
+     "where": "Emory University",
+     "work": "The Book of Job: A Contest of Moral Imaginations (Oxford University Press)",
+     "year": 2003,
+     "url": "https://scholar.google.com/scholar?q=\"The+Book+of+Job:+A+Contest+of+Moral+Imaginations+(Oxford+University+Press)\"+Newsom"
+    },
+    {
+     "name": "Marvin H. Pope",
+     "where": "Yale University",
+     "work": "Job (Anchor Bible)",
+     "year": 1965,
+     "url": "https://scholar.google.com/scholar?q=\"Job+(Anchor+Bible)\"+Pope"
+    }
+   ],
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Book_of_Job",
+    "https://en.wikipedia.org/wiki/Elihu_(Job)"
+   ],
+   "sections": [
+    [
+     "Job.1.1-2.13",
+     "early",
+     "Prose folk tale"
+    ],
+    [
+     "Job.3.1-27.23",
+     "early",
+     "Poetic dialogue"
+    ],
+    [
+     "Job.28.1-28.28",
+     "later",
+     "Hymn to wisdom"
+    ],
+    [
+     "Job.29.1-31.40",
+     "early",
+     ""
+    ],
+    [
+     "Job.32.1-37.24",
+     "later",
+     "Elihu speeches"
+    ],
+    [
+     "Job.38.1-42.6",
+     "early",
+     "God's speeches"
+    ],
+    [
+     "Job.42.7-42.17",
+     "early",
+     "Prose ending"
+    ]
+   ]
+  },
+  {
+   "id": "proverbs",
+   "testament": "OT",
+   "title": "Proverbs: several collections, one borrowed from Egypt",
+   "books": [
+    "Prov"
+   ],
+   "consensus": "consensus",
+   "summary": "Proverbs names several authors itself: Solomon, 'the wise', the men of Hezekiah, Agur, and King Lemuel's mother. One section closely parallels an Egyptian text.",
+   "dates": "Collections from the monarchy to the Persian period; chapters 1–9 usually latest",
+   "evidence": [
+    [
+     "headings",
+     "New headings at 10:1, 22:17, 24:23, 25:1 ('copied by the men of Hezekiah', c. 700 BC), 30:1, 31:1."
+    ],
+    [
+     "Egyptian source",
+     "22:17–24:22 closely follows the Egyptian 'Instruction of Amenemope' (c. 1300–1075 BC): thirty sayings (22:20), not moving boundary stones, riches flying away like an eagle. Adolf Erman identified this in 1924."
+    ]
+   ],
+   "counter": "Whether Amenemope influenced Proverbs or both share a common source is still discussed, but the connection is accepted.",
+   "scholars": [
+    {
+     "name": "Adolf Erman",
+     "where": "University of Berlin",
+     "work": "Eine ägyptische Quelle der 'Sprüche Salomos'",
+     "year": 1924,
+     "url": "https://en.wikipedia.org/wiki/Adolf_Erman"
+    },
+    {
+     "name": "Michael V. Fox",
+     "where": "University of Wisconsin–Madison",
+     "work": "Proverbs (Anchor Yale Bible)",
+     "year": 2000,
+     "url": "https://scholar.google.com/scholar?q=\"Proverbs+(Anchor+Yale+Bible)\"+Fox"
+    }
+   ],
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Book_of_Proverbs",
+    "https://en.wikipedia.org/wiki/Instruction_of_Amenemope"
+   ],
+   "sections": [
+    [
+     "Prov.1.1-9.18",
+     "later",
+     "Introductory poems (latest)"
+    ],
+    [
+     "Prov.10.1-22.16",
+     "early",
+     "'Proverbs of Solomon'"
+    ],
+    [
+     "Prov.22.17-24.22",
+     "early",
+     "Parallels Egyptian Amenemope"
+    ],
+    [
+     "Prov.24.23-24.34",
+     "early",
+     "'Sayings of the wise'"
+    ],
+    [
+     "Prov.25.1-29.27",
+     "early",
+     "Hezekiah's men"
+    ],
+    [
+     "Prov.30.1-30.33",
+     "later",
+     "Agur"
+    ],
+    [
+     "Prov.31.1-31.9",
+     "later",
+     "Lemuel's mother"
+    ],
+    [
+     "Prov.31.10-31.31",
+     "later",
+     "The capable wife"
+    ]
+   ]
+  },
+  {
+   "id": "ecclesiastes",
+   "testament": "OT",
+   "title": "Ecclesiastes: Qohelet and an editor",
+   "books": [
+    "Eccl"
+   ],
+   "consensus": "majority",
+   "summary": "The book claims Solomon's persona, but its Hebrew is late (with Persian loanwords) and an editor speaks about 'Qohelet' in the third person at the start and end.",
+   "dates": "c. 450–250 BC",
+   "evidence": [
+    [
+     "language",
+     "Late Hebrew grammar close to the Mishnah; Persian loanwords (pardes 'park', 2:5; pitgam 'decree', 8:11)."
+    ],
+    [
+     "frame",
+     "1:1–2 and 12:9–14 speak of Qohelet in the third person; the last verses ('fear God and keep his commandments') may soften the book."
+    ]
+   ],
+   "counter": "",
+   "scholars": [
+    {
+     "name": "C. L. Seow",
+     "where": "Princeton Theological Seminary → Vanderbilt University",
+     "work": "Ecclesiastes (Anchor Bible)",
+     "year": 1997,
+     "url": "https://scholar.google.com/scholar?q=\"Ecclesiastes+(Anchor+Bible)\"+Seow"
+    },
+    {
+     "name": "Michael V. Fox",
+     "where": "University of Wisconsin–Madison",
+     "work": "A Time to Tear Down and a Time to Build Up",
+     "year": 1999,
+     "url": "https://scholar.google.com/scholar?q=\"A+Time+to+Tear+Down+and+a+Time+to+Build+Up\"+Fox"
+    }
+   ],
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Ecclesiastes"
+   ],
+   "sections": [
+    [
+     "Eccl.1.1-1.2",
+     "editor",
+     ""
+    ],
+    [
+     "Eccl.12.9-12.14",
+     "editor",
+     "Epilogue by an editor"
+    ]
+   ]
+  },
+  {
+   "id": "jeremiah",
+   "testament": "OT",
+   "title": "Jeremiah: poems, prose sermons and two editions",
+   "books": [
+    "Jer"
+   ],
+   "consensus": "majority",
+   "summary": "Jeremiah's poetic oracles are mixed with prose sermons in Deuteronomistic language and biographical stories (perhaps from his scribe Baruch). The Greek Septuagint and Dead Sea fragments preserve a shorter, earlier edition; the Hebrew is about one-seventh longer.",
+   "dates": "Jeremiah active c. 627–580 BC; editing into the Persian period",
+   "evidence": [
+    [
+     "three kinds of material",
+     "Sigmund Mowinckel (1914) divided the book into poetic oracles (A), biographical prose (B), and Deuteronomistic prose sermons (C)."
+    ],
+    [
+     "two editions",
+     "Septuagint Jeremiah is shorter and arranged differently; Hebrew fragments from Qumran (4QJer b, d) match it."
+    ]
+   ],
+   "counter": "How much of the prose goes back to Jeremiah is debated.",
+   "scholars": [
+    {
+     "name": "Sigmund Mowinckel",
+     "where": "University of Oslo",
+     "work": "Zur Komposition des Buches Jeremia",
+     "year": 1914,
+     "url": "https://en.wikipedia.org/wiki/Sigmund_Mowinckel"
+    },
+    {
+     "name": "Emanuel Tov",
+     "where": "Hebrew University of Jerusalem",
+     "work": "Textual Criticism of the Hebrew Bible",
+     "year": 1992,
+     "url": "https://en.wikipedia.org/wiki/Emanuel_Tov"
+    }
+   ],
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Book_of_Jeremiah"
+   ],
+   "sections": []
+  },
+  {
+   "id": "chronicles",
+   "testament": "OT",
+   "title": "Chronicles: rewriting Samuel and Kings",
+   "books": [
+    "1Chr",
+    "2Chr"
+   ],
+   "consensus": "consensus",
+   "summary": "Written long after the exile, Chronicles retells Israel's history using Samuel and Kings as its main source, leaving out David's sins and adding material on the Temple and Levites.",
+   "dates": "c. 400–250 BC",
+   "evidence": [
+    [
+     "copying",
+     "Large blocks repeat Samuel–Kings word for word, with changes that serve the author's views (e.g. Satan, not God, incites David's census: 1 Chr 21:1 vs 2 Sam 24:1)."
+    ],
+    [
+     "date",
+     "The genealogy of David's line runs about six generations after Zerubbabel (1 Chr 3:19–24); it mentions Persian coins (darics, 1 Chr 29:7)."
+    ]
+   ],
+   "counter": "",
+   "scholars": [
+    {
+     "name": "Sara Japhet",
+     "where": "Hebrew University of Jerusalem",
+     "work": "I & II Chronicles (Old Testament Library)",
+     "year": 1993,
+     "url": "https://en.wikipedia.org/wiki/Sara_Japhet"
+    }
+   ],
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Books_of_Chronicles"
+   ],
+   "sections": []
+  },
+  {
+   "id": "synoptic",
+   "testament": "NT",
+   "title": "Matthew, Mark and Luke: who copied whom",
+   "books": [
+    "Matt",
+    "Mark",
+    "Luke"
+   ],
+   "consensus": "consensus",
+   "summary": "All four Gospels are anonymous; the titles 'according to Matthew' etc. were attached in the 2nd century (first clearly by Irenaeus, c. 180). Most historians conclude Mark was written first (c. AD 66–70), and Matthew and Luke independently copied Mark (about 90% of Mark is in Matthew) plus a lost sayings source called Q. Neither Matthew nor Luke claims to be an eyewitness; Luke 1:1–4 says he used earlier accounts.",
+   "dates": "Mark c. 66–70; Matthew and Luke c. 80–90 (Luke possibly later)",
+   "evidence": [
+    [
+     "word-for-word agreement",
+     "Long stretches agree in Greek wording and order, which requires literary copying, not just shared memory."
+    ],
+    [
+     "Markan priority",
+     "Matthew and Luke rarely agree against Mark in order; they smooth Mark's rough Greek and awkward details (e.g. Mark 6:5 'could do no mighty work' becomes 'did not do many', Matt 13:58)."
+    ],
+    [
+     "Q",
+     "About 230 verses shared by Matthew and Luke but not in Mark (mostly sayings, e.g. the Lord's Prayer, Beatitudes)."
+    ],
+    [
+     "destruction of Jerusalem",
+     "Matthew 22:7 (the king burns their city) and Luke 21:20 ('Jerusalem surrounded by armies') appear to know the events of AD 70."
+    ],
+    [
+     "anonymity",
+     "Papias (c. 120–130, quoted by Eusebius) is the first to link names to Gospels; his Matthew wrote 'sayings in Hebrew', which does not match our Greek Matthew."
+    ]
+   ],
+   "counter": "Mark Goodacre (Duke University) and others argue Luke used Matthew directly, making Q unnecessary (the Farrer hypothesis). A few defend Matthean priority (Griesbach hypothesis).",
+   "scholars": [
+    {
+     "name": "Heinrich Julius Holtzmann",
+     "where": "University of Heidelberg",
+     "work": "Die synoptischen Evangelien",
+     "year": 1863,
+     "url": "https://en.wikipedia.org/wiki/Heinrich_Julius_Holtzmann"
+    },
+    {
+     "name": "B. H. Streeter",
+     "where": "University of Oxford",
+     "work": "The Four Gospels: A Study of Origins",
+     "year": 1924,
+     "url": "https://en.wikipedia.org/wiki/Burnett_Hillman_Streeter"
+    },
+    {
+     "name": "Mark Goodacre",
+     "where": "Duke University",
+     "work": "The Case Against Q (Trinity Press International)",
+     "year": 2002,
+     "url": "https://en.wikipedia.org/wiki/Mark_Goodacre"
+    },
+    {
+     "name": "Bart D. Ehrman",
+     "where": "University of North Carolina at Chapel Hill",
+     "work": "The New Testament: A Historical Introduction to the Early Christian Writings (Oxford University Press)",
+     "year": 1997,
+     "url": "https://en.wikipedia.org/wiki/Bart_D._Ehrman"
+    },
+    {
+     "name": "Helmut Koester",
+     "where": "Harvard University",
+     "work": "Ancient Christian Gospels (Trinity Press)",
+     "year": 1990,
+     "url": "https://en.wikipedia.org/wiki/Helmut_Koester"
+    }
+   ],
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Synoptic_Gospels",
+    "https://en.wikipedia.org/wiki/Two-source_hypothesis",
+    "https://en.wikipedia.org/wiki/Q_source",
+    "https://en.wikipedia.org/wiki/Authorship_of_the_Bible"
+   ],
+   "sections": []
+  },
+  {
+   "id": "mark-ending",
+   "testament": "NT",
+   "title": "The ending of Mark (16:9–20) was added later",
+   "books": [
+    "Mark"
+   ],
+   "consensus": "consensus",
+   "summary": "The two oldest complete Bibles end Mark at 16:8, with the women fleeing the empty tomb in fear. The resurrection appearances in 16:9–20 were added in the 2nd century.",
+   "dates": "Added c. AD 120–150",
+   "evidence": [
+    [
+     "manuscripts",
+     "Missing from Codex Sinaiticus and Codex Vaticanus (4th century); several manuscripts have a different, shorter ending instead, or both."
+    ],
+    [
+     "ancient testimony",
+     "Eusebius and Jerome said the accurate copies end at 16:8."
+    ],
+    [
+     "style",
+     "17 words in 16:9–20 occur nowhere else in Mark; the transition from 16:8 is abrupt (Mary Magdalene is introduced as if new)."
+    ],
+    [
+     "borrowing",
+     "It summarises appearances from Luke, John and Acts."
+    ]
+   ],
+   "counter": "",
+   "scholars": [
+    {
+     "name": "Bruce M. Metzger & Bart D. Ehrman",
+     "where": "Princeton / UNC",
+     "work": "The Text of the New Testament (Oxford University Press, 4th ed.)",
+     "year": 2005,
+     "url": "https://scholar.google.com/scholar?q=\"The+Text+of+the+New+Testament+(Oxford+University+Press,+4th+ed.)\"+Ehrman"
+    },
+    {
+     "name": "Bart D. Ehrman",
+     "where": "University of North Carolina at Chapel Hill",
+     "work": "Misquoting Jesus (HarperSanFrancisco)",
+     "year": 2005,
+     "url": "https://en.wikipedia.org/wiki/Misquoting_Jesus"
+    }
+   ],
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Mark_16"
+   ],
+   "sections": [
+    [
+     "Mark.16.9-16.20",
+     "interp",
+     "Longer ending — added later"
+    ]
+   ]
+  },
+  {
+   "id": "john",
+   "testament": "NT",
+   "title": "John: anonymous, layered, with an appendix and an inserted story",
+   "books": [
+    "John"
+   ],
+   "consensus": "majority",
+   "summary": "The Gospel names its source only as 'the disciple whom Jesus loved' and was written in its final form near the end of the 1st century. Historians see stages of composition: chapter 20 ends the book (20:30–31) and chapter 21 is an added epilogue in which others vouch for the disciple ('we know his testimony is true', 21:24). The woman taken in adultery (7:53–8:11) is a later insertion.",
+   "dates": "c. AD 90–110",
+   "evidence": [
+    [
+     "two endings",
+     "20:30–31 is a formal conclusion; ch. 21 then continues."
+    ],
+    [
+     "seams",
+     "14:31 'Arise, let us go hence' is followed by three more chapters of speech in the same place."
+    ],
+    [
+     "7:53–8:11",
+     "Absent from the oldest manuscripts (Papyri 66 and 75, Sinaiticus, Vaticanus); in some manuscripts it appears after Luke 21:38 or elsewhere in John; its vocabulary is unlike John's."
+    ],
+    [
+     "setting",
+     "Followers being 'put out of the synagogue' (9:22; 16:2) reflects conflicts after AD 70 rather than Jesus' lifetime."
+    ]
+   ],
+   "counter": "Some see the Gospel as more unified; the authorship by John son of Zebedee is held by few critical scholars.",
+   "scholars": [
+    {
+     "name": "Rudolf Bultmann",
+     "where": "University of Marburg",
+     "work": "The Gospel of John (Das Evangelium des Johannes)",
+     "year": 1941,
+     "url": "https://en.wikipedia.org/wiki/Rudolf_Bultmann"
+    },
+    {
+     "name": "J. Louis Martyn",
+     "where": "Union Theological Seminary / Columbia area",
+     "work": "History and Theology in the Fourth Gospel",
+     "year": 1968,
+     "url": "https://scholar.google.com/scholar?q=\"History+and+Theology+in+the+Fourth+Gospel\"+Martyn"
+    },
+    {
+     "name": "Bruce M. Metzger & Bart D. Ehrman",
+     "where": "Princeton / UNC",
+     "work": "The Text of the New Testament (Oxford University Press)",
+     "year": 2005,
+     "url": "https://scholar.google.com/scholar?q=\"The+Text+of+the+New+Testament+(Oxford+University+Press)\"+Ehrman"
+    }
+   ],
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Authorship_of_the_Johannine_works",
+    "https://en.wikipedia.org/wiki/Jesus_and_the_woman_taken_in_adultery"
+   ],
+   "sections": [
+    [
+     "John.7.53-8.11",
+     "interp",
+     "Woman taken in adultery — not in the earliest manuscripts"
+    ],
+    [
+     "John.21.1-21.25",
+     "later",
+     "Epilogue added after the original ending (20:30–31)"
+    ]
+   ]
+  },
+  {
+   "id": "comma",
+   "testament": "NT",
+   "title": "1 John 5:7–8: the 'three that bear witness in heaven'",
+   "books": [
+    "1John"
+   ],
+   "consensus": "consensus",
+   "summary": "The KJV's explicit Trinity statement ('the Father, the Word, and the Holy Ghost: and these three are one') is not in any Greek manuscript before the 14th century; it began as a Latin gloss.",
+   "dates": "Latin gloss from c. AD 400; entered Greek printed text in 1522",
+   "evidence": [
+    [
+     "manuscripts",
+     "Absent from all early Greek manuscripts and early translations; found in late Latin Vulgate copies."
+    ],
+    [
+     "history",
+     "Erasmus left it out of his 1516 and 1519 Greek New Testaments and added it in 1522 after a manuscript containing it was produced; from there it entered the Textus Receptus and the KJV."
+    ]
+   ],
+   "counter": "",
+   "scholars": [
+    {
+     "name": "Bruce M. Metzger & Bart D. Ehrman",
+     "where": "Princeton / UNC",
+     "work": "The Text of the New Testament (Oxford University Press)",
+     "year": 2005,
+     "url": "https://scholar.google.com/scholar?q=\"The+Text+of+the+New+Testament+(Oxford+University+Press)\"+Ehrman"
+    }
+   ],
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Johannine_Comma"
+   ],
+   "sections": [
+    [
+     "1John.5.7-5.8",
+     "interp",
+     "Comma Johanneum (KJV wording)"
+    ]
+   ]
+  },
+  {
+   "id": "acts",
+   "testament": "NT",
+   "title": "Acts: the same author as Luke, not Paul's companion?",
+   "books": [
+    "Acts"
+   ],
+   "consensus": "majority",
+   "summary": "Acts is the second volume of Luke's Gospel (both addressed to Theophilus). The author is unnamed. Several passages switch to 'we' (16:10–17; 20:5–15; 21:1–18; 27:1–28:16), which tradition takes as an eyewitness companion of Paul; many historians doubt it because Acts conflicts with Paul's own letters.",
+   "dates": "c. AD 80–90 (some, e.g. Pervo, c. 110–120)",
+   "evidence": [
+    [
+     "conflicts with Paul",
+     "Paul swears he went to Jerusalem only after three years and met only Peter and James (Gal 1:17–20); Acts 9:26–29 has him go soon and meet 'the apostles'. Acts never says Paul wrote letters, and its Paul preaches like Peter."
+    ],
+    [
+     "theology",
+     "Paul's speeches in Acts (e.g. 17:22–31) use ideas unlike his letters."
+    ],
+    [
+     "'we' passages",
+     "The 'we' may be a source diary or a literary device; sea-voyage narratives in ancient novels often use the first person."
+    ]
+   ],
+   "counter": "Some historians accept the author as a part-time companion of Paul who wrote decades later.",
+   "scholars": [
+    {
+     "name": "Ernst Haenchen",
+     "where": "University of Münster",
+     "work": "The Acts of the Apostles (Westminster)",
+     "year": 1956,
+     "url": "https://scholar.google.com/scholar?q=\"The+Acts+of+the+Apostles+(Westminster)\"+Haenchen"
+    },
+    {
+     "name": "Philipp Vielhauer",
+     "where": "University of Bonn",
+     "work": "On the 'Paulinism' of Acts",
+     "year": 1950,
+     "url": "https://scholar.google.com/scholar?q=\"On+the+'Paulinism'+of+Acts\"+Vielhauer"
+    },
+    {
+     "name": "Richard I. Pervo",
+     "where": "University of Minnesota",
+     "work": "Dating Acts (Polebridge)",
+     "year": 2006,
+     "url": "https://scholar.google.com/scholar?q=\"Dating+Acts+(Polebridge)\"+Pervo"
+    }
+   ],
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Acts_of_the_Apostles",
+    "https://en.wikipedia.org/wiki/Authorship_of_Luke%E2%80%93Acts"
+   ],
+   "sections": []
+  },
+  {
+   "id": "paul-authentic",
+   "testament": "NT",
+   "title": "The seven letters Paul certainly wrote",
+   "books": [
+    "Rom",
+    "1Cor",
+    "2Cor",
+    "Gal",
+    "Phil",
+    "1Thess",
+    "Phlm"
+   ],
+   "consensus": "consensus",
+   "summary": "Romans, 1 and 2 Corinthians, Galatians, Philippians, 1 Thessalonians and Philemon are accepted by virtually all historians as Paul's. They are the earliest Christian writings (c. AD 50–58) and set the baseline of vocabulary, style and theology against which the other letters under his name are measured.",
+   "dates": "c. AD 50–58",
+   "evidence": [
+    [
+     "consistency",
+     "Shared vocabulary, sentence style, arguments (justification by faith, the cross, the imminent return of Christ) and personal details."
+    ],
+    [
+     "early use",
+     "Quoted by 1 Clement (c. 96) and Ignatius (c. 110)."
+    ],
+    [
+     "composite letters",
+     "Some of these are themselves stitched together: most scholars see 2 Corinthians 10–13 as part of a separate 'severe letter' (cf. 2:4) and 6:14–7:1 as an insertion; some divide Philippians into two or three letters."
+    ]
+   ],
+   "counter": "",
+   "scholars": [
+    {
+     "name": "F. C. Baur",
+     "where": "University of Tübingen",
+     "work": "Paulus, der Apostel Jesu Christi",
+     "year": 1845,
+     "url": "https://en.wikipedia.org/wiki/Ferdinand_Christian_Baur"
+    },
+    {
+     "name": "Wayne A. Meeks",
+     "where": "Yale University",
+     "work": "The First Urban Christians (Yale University Press)",
+     "year": 1983,
+     "url": "https://en.wikipedia.org/wiki/Wayne_A._Meeks"
+    },
+    {
+     "name": "Bart D. Ehrman",
+     "where": "University of North Carolina at Chapel Hill",
+     "work": "The New Testament: A Historical Introduction (Oxford University Press)",
+     "year": 1997,
+     "url": "https://scholar.google.com/scholar?q=\"The+New+Testament:+A+Historical+Introduction+(Oxford+University+Press)\"+Ehrman"
+    }
+   ],
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Authorship_of_the_Pauline_epistles",
+    "https://en.wikipedia.org/wiki/Undisputed_epistles_of_Paul"
+   ],
+   "sections": [
+    [
+     "Rom.1.1-15.33",
+     "paul",
+     ""
+    ],
+    [
+     "1Cor.1.1-16.24",
+     "paul",
+     ""
+    ],
+    [
+     "2Cor.1.1-6.13",
+     "paul",
+     ""
+    ],
+    [
+     "2Cor.6.14-7.1",
+     "interp",
+     "Possible insertion (Qumran-like language; interrupts 6:13 → 7:2)"
+    ],
+    [
+     "2Cor.7.2-9.15",
+     "paul",
+     ""
+    ],
+    [
+     "2Cor.10.1-13.14",
+     "paul",
+     "Probably part of a separate earlier letter (the 'severe letter')"
+    ],
+    [
+     "Gal.1.1-6.18",
+     "paul",
+     ""
+    ],
+    [
+     "Phil.1.1-4.23",
+     "paul",
+     ""
+    ],
+    [
+     "1Thess.1.1-5.28",
+     "paul",
+     ""
+    ],
+    [
+     "Phlm.1.1-1.25",
+     "paul",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "1cor-14",
+   "testament": "NT",
+   "title": "'Let women keep silence' (1 Cor 14:34–35): Paul or a later scribe?",
+   "books": [
+    "1Cor"
+   ],
+   "consensus": "debated",
+   "summary": "These two verses forbid women to speak in church, yet three chapters earlier Paul assumes women pray and prophesy aloud (11:5). In a group of manuscripts they appear after 14:40 instead. Many historians judge them a marginal note later copied into the text.",
+   "dates": "If an insertion, late 1st–early 2nd century",
+   "evidence": [
+    [
+     "contradiction",
+     "1 Cor 11:5 regulates how women pray and prophesy in worship."
+    ],
+    [
+     "manuscripts",
+     "Western manuscripts (Claromontanus, Augiensis, Boernerianus) place them after verse 40 — a sign of a floating marginal note."
+    ],
+    [
+     "context",
+     "Verses 33 and 36 flow naturally without them; the wording echoes 1 Timothy 2:11–12."
+    ]
+   ],
+   "counter": "Others argue Paul is quoting or answering a Corinthian slogan, or restricting a specific kind of speech.",
+   "scholars": [
+    {
+     "name": "Bart D. Ehrman",
+     "where": "University of North Carolina at Chapel Hill",
+     "work": "Misquoting Jesus",
+     "year": 2005,
+     "url": "https://scholar.google.com/scholar?q=\"Misquoting+Jesus\"+Ehrman"
+    },
+    {
+     "name": "Hans Conzelmann",
+     "where": "University of Göttingen",
+     "work": "1 Corinthians (Hermeneia)",
+     "year": 1969,
+     "url": "https://en.wikipedia.org/wiki/Hans_Conzelmann"
+    }
+   ],
+   "wiki": [
+    "https://en.wikipedia.org/wiki/1_Corinthians_14"
+   ],
+   "sections": [
+    [
+     "1Cor.14.34-14.35",
+     "interp",
+     "Possibly inserted"
+    ]
+   ]
+  },
+  {
+   "id": "1thess-2",
+   "testament": "NT",
+   "title": "1 Thessalonians 2:13–16: 'the wrath has come upon them at last'",
+   "books": [
+    "1Thess"
+   ],
+   "consensus": "debated",
+   "summary": "This passage blames 'the Jews' for killing Jesus and the prophets and says God's wrath has finally come on them. Birger Pearson argued in 1971 that it was added after the destruction of Jerusalem in AD 70.",
+   "dates": "If an insertion, after AD 70",
+   "evidence": [
+    [
+     "history",
+     "'Wrath has come upon them to the end' reads naturally as the fall of Jerusalem in 70, after Paul's death."
+    ],
+    [
+     "theology",
+     "It clashes with Romans 9–11, where Paul insists God has not rejected Israel."
+    ],
+    [
+     "structure",
+     "It repeats a thanksgiving formula already given and interrupts the flow from 2:12 to 2:17."
+    ]
+   ],
+   "counter": "Others keep it as Paul's own polemic, referring to an earlier disaster (e.g. the riot in Jerusalem c. AD 48).",
+   "scholars": [
+    {
+     "name": "Birger A. Pearson",
+     "where": "University of California, Santa Barbara",
+     "work": "'1 Thessalonians 2:13–16: A Deutero-Pauline Interpolation', Harvard Theological Review 64",
+     "year": 1971,
+     "url": "https://scholar.google.com/scholar?q=\"'1+Thessalonians+2:13–16:+A+Deutero-Pauline+Interpolation',+Harvard+Theological+Review+64\"+Pearson"
+    }
+   ],
+   "wiki": [
+    "https://en.wikipedia.org/wiki/First_Epistle_to_the_Thessalonians"
+   ],
+   "sections": [
+    [
+     "1Thess.2.13-2.16",
+     "interp",
+     "Possibly inserted after AD 70"
+    ]
+   ]
+  },
+  {
+   "id": "2thess",
+   "testament": "NT",
+   "title": "2 Thessalonians",
+   "books": [
+    "2Thess"
+   ],
+   "consensus": "debated",
+   "summary": "About half of critical scholars consider it written in Paul's name after his death. It follows 1 Thessalonians closely in structure while contradicting its teaching on the end.",
+   "dates": "If pseudonymous, c. AD 80–100",
+   "evidence": [
+    [
+     "contradiction",
+     "1 Thess 5:1–3 says the Lord will come suddenly 'like a thief in the night'; 2 Thess 2:1–12 says it cannot come until a series of signs (the rebellion, the 'man of lawlessness') has happened."
+    ],
+    [
+     "copying",
+     "Its outline and many phrases mirror 1 Thessalonians, as if modelled on it, yet its tone is cooler and more formal."
+    ],
+    [
+     "forgery warning",
+     "It warns against a letter 'as if from us' (2:2) and stresses Paul's signature as the mark 'in every letter' (3:17) — which Paul's other letters do not show."
+    ]
+   ],
+   "counter": "Others argue Paul wrote it soon after 1 Thessalonians to correct a misunderstanding.",
+   "scholars": [
+    {
+     "name": "William Wrede",
+     "where": "University of Breslau",
+     "work": "Die Echtheit des zweiten Thessalonicherbriefs",
+     "year": 1903,
+     "url": "https://en.wikipedia.org/wiki/William_Wrede"
+    },
+    {
+     "name": "Bart D. Ehrman",
+     "where": "University of North Carolina at Chapel Hill",
+     "work": "Forged: Writing in the Name of God (HarperOne)",
+     "year": 2011,
+     "url": "https://en.wikipedia.org/wiki/Forged_(book)"
+    }
+   ],
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Second_Epistle_to_the_Thessalonians"
+   ],
+   "sections": [
+    [
+     "2Thess.1.1-3.18",
+     "deutero",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "colossians",
+   "testament": "NT",
+   "title": "Colossians",
+   "books": [
+    "Col"
+   ],
+   "consensus": "majority",
+   "summary": "A majority of critical scholars think a follower of Paul wrote Colossians, probably in the decades after his death.",
+   "dates": "If pseudonymous, c. AD 70–90",
+   "evidence": [
+    [
+     "style",
+     "Long chains of dependent clauses and genitives; a statistical study by Walter Bujard (1973) found its sentence construction and use of conjunctions differ markedly from the undisputed letters."
+    ],
+    [
+     "vocabulary",
+     "Many words absent from Paul's other letters; key Pauline terms (justification, law, 'sin' as a power) are missing."
+    ],
+    [
+     "theology",
+     "Believers are already raised with Christ (2:12; 3:1), whereas Paul places resurrection in the future (Rom 6:5); Christ is head of a cosmic church."
+    ],
+    [
+     "household code",
+     "Rules for wives, children and slaves (3:18–4:1) belong to a later, more settled church."
+    ]
+   ],
+   "counter": "Some suggest Paul used a secretary (e.g. Timothy, named in 1:1), which could explain the style.",
+   "scholars": [
+    {
+     "name": "Walter Bujard",
+     "where": "University of Göttingen",
+     "work": "Stilanalytische Untersuchungen zum Kolosserbrief",
+     "year": 1973,
+     "url": "https://scholar.google.com/scholar?q=\"Stilanalytische+Untersuchungen+zum+Kolosserbrief\"+Bujard"
+    },
+    {
+     "name": "Eduard Lohse",
+     "where": "University of Göttingen",
+     "work": "Colossians and Philemon (Hermeneia)",
+     "year": 1971,
+     "url": "https://scholar.google.com/scholar?q=\"Colossians+and+Philemon+(Hermeneia)\"+Lohse"
+    },
+    {
+     "name": "Bart D. Ehrman",
+     "where": "University of North Carolina at Chapel Hill",
+     "work": "Forgery and Counterforgery (Oxford University Press)",
+     "year": 2012,
+     "url": "https://scholar.google.com/scholar?q=\"Forgery+and+Counterforgery+(Oxford+University+Press)\"+Ehrman"
+    }
+   ],
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Epistle_to_the_Colossians"
+   ],
+   "sections": [
+    [
+     "Col.1.1-4.18",
+     "deutero",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "ephesians",
+   "testament": "NT",
+   "title": "Ephesians",
+   "books": [
+    "Eph"
+   ],
+   "consensus": "majority",
+   "summary": "A large majority of critical scholars think Ephesians was written by an admirer of Paul, drawing heavily on Colossians.",
+   "dates": "c. AD 80–100",
+   "evidence": [
+    [
+     "dependence",
+     "About a third of Colossians' words reappear in Ephesians; Tychicus' commendation (6:21–22) is copied almost word for word from Col 4:7–8."
+    ],
+    [
+     "style",
+     "Extremely long sentences (1:3–14 is one sentence in Greek); high number of words found nowhere else in Paul."
+    ],
+    [
+     "no addressees",
+     "'In Ephesus' (1:1) is missing from the oldest manuscripts (Papyrus 46, Sinaiticus, Vaticanus). The writer has only 'heard of' the readers' faith (1:15), odd for Paul, who spent about three years in Ephesus."
+    ],
+    [
+     "looking back",
+     "The church is built on 'the holy apostles and prophets' (2:20; 3:5) as a past generation; the church is universal; marriage and Christ–church imagery is developed beyond Paul."
+    ]
+   ],
+   "counter": "A minority hold that Paul wrote it late in life as a circular letter.",
+   "scholars": [
+    {
+     "name": "Edgar J. Goodspeed",
+     "where": "University of Chicago",
+     "work": "The Meaning of Ephesians",
+     "year": 1933,
+     "url": "https://en.wikipedia.org/wiki/Edgar_J._Goodspeed"
+    },
+    {
+     "name": "C. Leslie Mitton",
+     "where": "University of London",
+     "work": "The Epistle to the Ephesians: Its Authorship, Origin and Purpose (Oxford, Clarendon)",
+     "year": 1951,
+     "url": "https://scholar.google.com/scholar?q=\"The+Epistle+to+the+Ephesians:+Its+Authorship,+Origin+and+Purpose+(Oxford,+Clarendon)\"+Mitton"
+    },
+    {
+     "name": "Bart D. Ehrman",
+     "where": "University of North Carolina at Chapel Hill",
+     "work": "Forgery and Counterforgery (Oxford University Press)",
+     "year": 2012,
+     "url": "https://scholar.google.com/scholar?q=\"Forgery+and+Counterforgery+(Oxford+University+Press)\"+Ehrman"
+    }
+   ],
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Epistle_to_the_Ephesians"
+   ],
+   "sections": [
+    [
+     "Eph.1.1-6.24",
+     "pseudo",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "pastorals",
+   "testament": "NT",
+   "title": "1 & 2 Timothy and Titus (the Pastoral Epistles)",
+   "books": [
+    "1Tim",
+    "2Tim",
+    "Titus"
+   ],
+   "consensus": "consensus",
+   "summary": "Most critical historians conclude these three letters were written in Paul's name in the early 2nd century, to claim his authority for a church with bishops and fixed doctrine and against rival teachers.",
+   "dates": "c. AD 100–130",
+   "evidence": [
+    [
+     "vocabulary",
+     "P. N. Harrison (1921) counted 902 different words in the three letters; 306 (about a third) never occur in Paul's other letters, and many of these are common in 2nd-century Christian writers."
+    ],
+    [
+     "style",
+     "Missing are Paul's typical particles and connectives; the letters use stock phrases ('faithful is the saying', 'sound teaching')."
+    ],
+    [
+     "church structure",
+     "Bishops, elders and deacons with qualifications, an enrolled order of widows (1 Tim 3; 5) — a settled hierarchy absent from Paul's letters, where leadership is charismatic."
+    ],
+    [
+     "faith as doctrine",
+     "'The faith' means a body of teaching to guard (1 Tim 6:20), not trust in Christ as in Paul."
+    ],
+    [
+     "opponents",
+     "'What is falsely called knowledge (gnōsis)' (1 Tim 6:20) suits 2nd-century controversies; Marcion's 'Antitheses' may be meant."
+    ],
+    [
+     "external evidence",
+     "Not in Marcion's collection of Paul's letters (c. 140) and apparently not in the earliest collection, Papyrus 46 (c. 200; its last pages are lost, but the space left seems too small)."
+    ],
+    [
+     "Paul's life",
+     "The travels presupposed (Paul in Ephesus, Crete, Nicopolis after his Roman imprisonment) do not fit Acts or the other letters."
+    ],
+    [
+     "history of the idea",
+     "Schleiermacher doubted 1 Timothy (1807); J. G. Eichhorn rejected all three (1812); F. C. Baur dated them to the 2nd century (1835)."
+    ]
+   ],
+   "counter": "Anthony Kenny's computer stylometry (1986) found 2 Timothy and even 1 Timothy within Paul's range, with Titus the outlier — a reminder that statistics on short texts are uncertain. Some scholars think 2 Timothy contains genuine fragments.",
+   "scholars": [
+    {
+     "name": "P. N. Harrison",
+     "where": "(Oxford University Press)",
+     "work": "The Problem of the Pastoral Epistles",
+     "year": 1921,
+     "url": "https://scholar.google.com/scholar?q=\"The+Problem+of+the+Pastoral+Epistles\"+Harrison"
+    },
+    {
+     "name": "Martin Dibelius & Hans Conzelmann",
+     "where": "University of Heidelberg / Göttingen",
+     "work": "The Pastoral Epistles (Hermeneia)",
+     "year": 1955,
+     "url": "https://scholar.google.com/scholar?q=\"The+Pastoral+Epistles+(Hermeneia)\"+Conzelmann"
+    },
+    {
+     "name": "Bart D. Ehrman",
+     "where": "University of North Carolina at Chapel Hill",
+     "work": "Forgery and Counterforgery (Oxford University Press)",
+     "year": 2012,
+     "url": "https://scholar.google.com/scholar?q=\"Forgery+and+Counterforgery+(Oxford+University+Press)\"+Ehrman"
+    },
+    {
+     "name": "Anthony Kenny",
+     "where": "University of Oxford",
+     "work": "A Stylometric Study of the New Testament (Clarendon Press)",
+     "year": 1986,
+     "url": "https://en.wikipedia.org/wiki/Anthony_Kenny"
+    },
+    {
+     "name": "Friedrich Schleiermacher",
+     "where": "University of Halle",
+     "work": "Über den sogenannten ersten Brief des Paulos an den Timotheos",
+     "year": 1807,
+     "url": "https://en.wikipedia.org/wiki/Friedrich_Schleiermacher"
+    }
+   ],
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Pastoral_epistles",
+    "https://en.wikipedia.org/wiki/Pseudepigrapha"
+   ],
+   "sections": [
+    [
+     "1Tim.1.1-6.21",
+     "pseudo",
+     ""
+    ],
+    [
+     "2Tim.1.1-4.22",
+     "pseudo",
+     ""
+    ],
+    [
+     "Titus.1.1-3.15",
+     "pseudo",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "hebrews",
+   "testament": "NT",
+   "title": "Hebrews: not by Paul",
+   "books": [
+    "Heb"
+   ],
+   "consensus": "consensus",
+   "summary": "Hebrews names no author. It was attributed to Paul in the East from about AD 200, but already the ancient scholar Origen doubted it, and no modern historian holds Paul wrote it.",
+   "dates": "c. AD 60–95",
+   "evidence": [
+    [
+     "style",
+     "The most polished Greek in the New Testament, with rhetorical periods unlike Paul's."
+    ],
+    [
+     "second generation",
+     "The author heard the message from those who heard the Lord (2:3), which Paul insists he did not need (Gal 1:12)."
+    ],
+    [
+     "ancient testimony",
+     "Origen (c. 240): 'who wrote the epistle, God only knows' (quoted by Eusebius, Church History 6.25). The Western church did not accept it as Paul's until the 4th century."
+    ]
+   ],
+   "counter": "",
+   "scholars": [
+    {
+     "name": "Harold W. Attridge",
+     "where": "Yale University",
+     "work": "The Epistle to the Hebrews (Hermeneia)",
+     "year": 1989,
+     "url": "https://scholar.google.com/scholar?q=\"The+Epistle+to+the+Hebrews+(Hermeneia)\"+Attridge"
+    },
+    {
+     "name": "Eusebius of Caesarea",
+     "where": "4th-century historian",
+     "work": "Church History 6.25 (quoting Origen)",
+     "year": 325,
+     "url": "https://en.wikipedia.org/wiki/Church_History_(Eusebius)"
+    }
+   ],
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Epistle_to_the_Hebrews"
+   ],
+   "sections": [
+    [
+     "Heb.1.1-13.25",
+     "anon",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "1peter",
+   "testament": "NT",
+   "title": "1 Peter",
+   "books": [
+    "1Pet"
+   ],
+   "consensus": "majority",
+   "summary": "Most critical scholars think 1 Peter was written in Peter's name by a later Christian in Rome.",
+   "dates": "c. AD 75–95",
+   "evidence": [
+    [
+     "language",
+     "Accomplished literary Greek and consistent use of the Greek Septuagint, unlikely for a Galilean fisherman described as 'unlettered' (agrammatos, Acts 4:12–13)."
+    ],
+    [
+     "'Babylon'",
+     "Rome is called 'Babylon' (5:13), a code-name Jewish and Christian writers used after Rome destroyed the Temple in AD 70; Peter is traditionally martyred c. 64–67."
+    ],
+    [
+     "Pauline ideas",
+     "Closely resembles Pauline teaching and names Silvanus and Mark, Paul's companions."
+    ]
+   ],
+   "counter": "Some suggest Silvanus wrote it for Peter (5:12), which would explain the Greek.",
+   "scholars": [
+    {
+     "name": "Paul J. Achtemeier",
+     "where": "Union Theological Seminary in Virginia",
+     "work": "1 Peter (Hermeneia)",
+     "year": 1996,
+     "url": "https://scholar.google.com/scholar?q=\"1+Peter+(Hermeneia)\"+Achtemeier"
+    },
+    {
+     "name": "Bart D. Ehrman",
+     "where": "University of North Carolina at Chapel Hill",
+     "work": "Forged (HarperOne)",
+     "year": 2011,
+     "url": "https://scholar.google.com/scholar?q=\"Forged+(HarperOne)\"+Ehrman"
+    }
+   ],
+   "wiki": [
+    "https://en.wikipedia.org/wiki/First_Epistle_of_Peter",
+    "https://en.wikipedia.org/wiki/Authorship_of_the_Petrine_epistles"
+   ],
+   "sections": [
+    [
+     "1Pet.1.1-5.14",
+     "pseudo",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "2peter",
+   "testament": "NT",
+   "title": "2 Peter: the latest book of the New Testament",
+   "books": [
+    "2Pet"
+   ],
+   "consensus": "consensus",
+   "summary": "2 Peter is almost universally judged pseudonymous, written well after Peter's death; it may be the last New Testament book written.",
+   "dates": "c. AD 110–150",
+   "evidence": [
+    [
+     "copying Jude",
+     "Most of Jude is reworked in 2 Peter 2, with Jude's quotations from non-canonical books (1 Enoch, Assumption of Moses) removed."
+    ],
+    [
+     "Paul's letters as scripture",
+     "It refers to a collection of 'all' Paul's letters, ranked with 'the other scriptures' (3:15–16)."
+    ],
+    [
+     "a later generation",
+     "Scoffers ask where Christ's coming is, 'since the fathers fell asleep' (3:4) — the first generation is dead."
+    ],
+    [
+     "style",
+     "Its Greek differs strongly from 1 Peter; ancient readers already noticed (Jerome)."
+    ],
+    [
+     "late acceptance",
+     "Not clearly quoted until Origen (c. 230); Eusebius lists it among the disputed books (Church History 3.25)."
+    ]
+   ],
+   "counter": "",
+   "scholars": [
+    {
+     "name": "Jerome H. Neyrey",
+     "where": "University of Notre Dame",
+     "work": "2 Peter, Jude (Anchor Bible)",
+     "year": 1993,
+     "url": "https://scholar.google.com/scholar?q=\"2+Peter,+Jude+(Anchor+Bible)\"+Neyrey"
+    },
+    {
+     "name": "Bart D. Ehrman",
+     "where": "University of North Carolina at Chapel Hill",
+     "work": "Forgery and Counterforgery (Oxford University Press)",
+     "year": 2012,
+     "url": "https://scholar.google.com/scholar?q=\"Forgery+and+Counterforgery+(Oxford+University+Press)\"+Ehrman"
+    }
+   ],
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Second_Epistle_of_Peter"
+   ],
+   "sections": [
+    [
+     "2Pet.1.1-3.18",
+     "pseudo",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "james-jude",
+   "testament": "NT",
+   "title": "James and Jude",
+   "books": [
+    "Jas",
+    "Jude"
+   ],
+   "consensus": "debated",
+   "summary": "James claims to be by 'James, a servant of God' (traditionally Jesus' brother); Jude by 'Jude, brother of James'. Many historians doubt that Galilean village craftsmen wrote such cultivated Greek, but the evidence is weaker than for the Pastorals, and some defend them.",
+   "dates": "James c. AD 60–100; Jude c. AD 70–100",
+   "evidence": [
+    [
+     "Greek",
+     "Both are written in good literary Greek."
+    ],
+    [
+     "Jude's sources",
+     "Jude quotes 1 Enoch (vv. 14–15) as prophecy and refers to the Assumption of Moses (v. 9)."
+    ],
+    [
+     "James and Paul",
+     "James 2:14–26 seems to answer a version of Paul's 'faith alone' teaching, suggesting a date after Paul."
+    ],
+    [
+     "acceptance",
+     "Both were among the books Eusebius lists as disputed."
+    ]
+   ],
+   "counter": "Some argue these are early letters by Jesus' brothers using secretaries.",
+   "scholars": [
+    {
+     "name": "Dale C. Allison Jr.",
+     "where": "Princeton Theological Seminary",
+     "work": "James (International Critical Commentary)",
+     "year": 2013,
+     "url": "https://scholar.google.com/scholar?q=\"James+(International+Critical+Commentary)\"+Jr."
+    },
+    {
+     "name": "Bart D. Ehrman",
+     "where": "University of North Carolina at Chapel Hill",
+     "work": "Forgery and Counterforgery",
+     "year": 2012,
+     "url": "https://scholar.google.com/scholar?q=\"Forgery+and+Counterforgery\"+Ehrman"
+    }
+   ],
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Epistle_of_James",
+    "https://en.wikipedia.org/wiki/Epistle_of_Jude"
+   ],
+   "sections": [
+    [
+     "Jas.1.1-5.20",
+     "debated",
+     ""
+    ],
+    [
+     "Jude.1.1-1.25",
+     "debated",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "johannine-letters",
+   "testament": "NT",
+   "title": "1, 2 and 3 John",
+   "books": [
+    "1John",
+    "2John",
+    "3John"
+   ],
+   "consensus": "majority",
+   "summary": "Anonymous (2 and 3 John are from 'the elder'). They come from the same community as John's Gospel, probably by a different writer, around AD 100.",
+   "dates": "c. AD 100–110",
+   "evidence": [
+    [
+     "community split",
+     "1 John 2:19 ('they went out from us') reflects a schism over whether Christ came 'in the flesh' (4:2)."
+    ],
+    [
+     "style",
+     "Similar vocabulary to the Gospel but simpler and repetitive."
+    ]
+   ],
+   "counter": "",
+   "scholars": [
+    {
+     "name": "Rudolf Bultmann",
+     "where": "University of Marburg",
+     "work": "The Johannine Epistles (Hermeneia)",
+     "year": 1967,
+     "url": "https://scholar.google.com/scholar?q=\"The+Johannine+Epistles+(Hermeneia)\"+Bultmann"
+    }
+   ],
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Authorship_of_the_Johannine_works"
+   ],
+   "sections": [
+    [
+     "1John.1.1-5.21",
+     "anon",
+     ""
+    ],
+    [
+     "2John.1.1-1.13",
+     "anon",
+     ""
+    ],
+    [
+     "3John.1.1-1.14",
+     "anon",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "revelation",
+   "testament": "NT",
+   "title": "Revelation: a different John",
+   "books": [
+    "Rev"
+   ],
+   "consensus": "consensus",
+   "summary": "The author calls himself John, a prophet exiled on Patmos, but does not claim to be an apostle. Since the 3rd century, readers have argued from the Greek that he did not write the Gospel of John.",
+   "dates": "c. AD 95 (some c. 68–70)",
+   "evidence": [
+    [
+     "ancient analysis",
+     "Dionysius, bishop of Alexandria (c. 250), compared the books and concluded from vocabulary, ideas and Greek grammar that the Gospel and Revelation had different authors; Revelation's Greek is 'barbarous' and ungrammatical (Eusebius, Church History 7.25)."
+    ],
+    [
+     "self-presentation",
+     "The author names himself repeatedly (1:1, 4, 9; 22:8) but looks back at 'the twelve apostles of the Lamb' as foundations (21:14)."
+    ],
+    [
+     "setting",
+     "Persecution and emperor worship fit Domitian's reign (81–96)."
+    ]
+   ],
+   "counter": "",
+   "scholars": [
+    {
+     "name": "Dionysius of Alexandria",
+     "where": "3rd-century bishop and scholar (via Eusebius)",
+     "work": "On the Promises (Eusebius, Church History 7.25)",
+     "year": 250,
+     "url": "https://en.wikipedia.org/wiki/Pope_Dionysius_of_Alexandria"
+    },
+    {
+     "name": "Adela Yarbro Collins",
+     "where": "Yale University",
+     "work": "Crisis and Catharsis: The Power of the Apocalypse (Westminster)",
+     "year": 1984,
+     "url": "https://scholar.google.com/scholar?q=\"Crisis+and+Catharsis:+The+Power+of+the+Apocalypse+(Westminster)\"+Collins"
+    },
+    {
+     "name": "Elaine Pagels",
+     "where": "Princeton University",
+     "work": "Revelations (Viking)",
+     "year": 2012,
+     "url": "https://en.wikipedia.org/wiki/Elaine_Pagels"
+    }
+   ],
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Book_of_Revelation"
+   ],
+   "sections": [
+    [
+     "Rev.1.1-22.21",
+     "anon",
+     ""
+    ]
+   ]
+  }
+ ]
+}
