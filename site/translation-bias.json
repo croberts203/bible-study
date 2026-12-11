@@ -1,0 +1,1258 @@
+{
+ "intro": "Every translation is an interpretation. This page lists documented places where English Bibles depart from what the Hebrew or Greek says, or choose one possible meaning in a way that serves a doctrine — often reading the New Testament or later church teaching back into the text. Each entry gives the original words, a literal rendering, what the major translations print, and why scholars think the choice was made. Ratings are about the rendering, not the translators' honesty: 'departs' means the English says something the original does not; 'slanted' means a possible reading chosen for a doctrinal reason; 'faithful' keeps to the original.",
+ "levels": {
+  "departs": {
+   "label": "Departs from the original",
+   "color": "#c62828"
+  },
+  "slanted": {
+   "label": "Possible, but slanted",
+   "color": "#ef6c00"
+  },
+  "other": {
+   "label": "Interpretive / other",
+   "color": "#78909c"
+  },
+  "faithful": {
+   "label": "Faithful to the original",
+   "color": "#2e7d32"
+  },
+  "convention": {
+   "label": "Convention",
+   "color": "#78909c"
+  }
+ },
+ "themes": {
+  "christ": "Reading Jesus into the Hebrew Bible",
+  "doctrine": "Later doctrine (Trinity, hell, creation, food laws)",
+  "lxx": "Following the Septuagint instead of the Hebrew",
+  "harmonize": "Hiding contradictions",
+  "soften": "Softening hard statements about God",
+  "gender": "Women and gender",
+  "modern": "Modern moral debates",
+  "names": "Names and terms"
+ },
+ "translations": {
+  "KJV": "King James Version (1611/1769)",
+  "NKJV": "New King James Version (1982)",
+  "NIV": "New International Version",
+  "NIV 1984": "NIV, 1984 edition",
+  "NIV 2011": "NIV, 2011 edition",
+  "ESV": "English Standard Version (2001/2016)",
+  "NASB": "New American Standard Bible",
+  "NASB 1995": "NASB, 1995 edition",
+  "CSB": "Christian Standard Bible (2017)",
+  "BSB": "Berean Standard Bible (2022)",
+  "RSV (1946)": "Revised Standard Version NT (1946)",
+  "RSV (1952)": "Revised Standard Version (1952)",
+  "NRSV": "New Revised Standard Version (1989)",
+  "NRSVue": "NRSV Updated Edition (2021)",
+  "JPS 1917": "Jewish Publication Society (1917)",
+  "NJPS": "New JPS Tanakh (1985)",
+  "NET": "New English Translation",
+  "WEB": "World English Bible",
+  "LSV": "Literal Standard Version",
+  "Jerusalem Bible": "Jerusalem Bible (Catholic, 1966)"
+ },
+ "items": [
+  {
+   "id": "isa-7-14",
+   "ref": "Isa.7.14",
+   "theme": "christ",
+   "level": "departs",
+   "title": "Isaiah 7:14 — 'young woman' becomes 'virgin', and present becomes future",
+   "heb": "hinneh ha-ʿalmah harah ve-yoledet ben",
+   "lit": "Look, the young woman is pregnant and is about to bear a son",
+   "r": [
+    [
+     "KJV",
+     "a virgin shall conceive",
+     "departs"
+    ],
+    [
+     "NIV",
+     "the virgin will conceive",
+     "departs"
+    ],
+    [
+     "ESV",
+     "the virgin shall conceive",
+     "departs"
+    ],
+    [
+     "NASB",
+     "a virgin will be with child",
+     "departs"
+    ],
+    [
+     "CSB",
+     "the virgin will conceive",
+     "departs"
+    ],
+    [
+     "BSB",
+     "the virgin will be with child",
+     "departs"
+    ],
+    [
+     "RSV (1952)",
+     "a young woman shall conceive",
+     "faithful"
+    ],
+    [
+     "NRSVue",
+     "the young woman is with child",
+     "faithful"
+    ],
+    [
+     "JPS 1917",
+     "the young woman shall conceive",
+     "faithful"
+    ],
+    [
+     "NJPS (1985)",
+     "the young woman is with child",
+     "faithful"
+    ]
+   ],
+   "why": "ʿAlmah means a young woman of marriageable age; Hebrew's word for virgin is betulah. Harah is an adjective, 'pregnant', describing a present condition. Translations that read 'virgin… shall conceive' follow Matthew 1:23, which quotes the Septuagint's parthenos, so that the Old Testament matches the Christian reading.",
+   "history": "When the Revised Standard Version printed 'young woman' in 1952, it was denounced from pulpits and some ministers publicly burned copies; later evangelical translations (NIV 1978, ESV 2001) restored 'virgin'.",
+   "lxx": "isa-7-14",
+   "scholars": [
+    "Hebrew lexicon: Koehler–Baumgartner, HALOT, s.v. ʿalmah",
+    "John J. Collins (Yale), 'The Sign of Immanuel', in Prophecy and Prophets (2010)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Isaiah_7:14"
+   ]
+  },
+  {
+   "id": "ps-22-16",
+   "ref": "Ps.22.16",
+   "theme": "christ",
+   "level": "slanted",
+   "title": "Psalm 22:16 — 'like a lion' or 'they pierced'?",
+   "heb": "kaʾari yaday ve-raglay",
+   "lit": "like a lion, my hands and my feet",
+   "r": [
+    [
+     "KJV",
+     "they pierced my hands and my feet",
+     "slanted"
+    ],
+    [
+     "NIV",
+     "they pierce my hands and my feet",
+     "slanted"
+    ],
+    [
+     "ESV",
+     "they have pierced my hands and feet",
+     "slanted"
+    ],
+    [
+     "NASB",
+     "They pierced my hands and my feet",
+     "slanted"
+    ],
+    [
+     "NRSV",
+     "My hands and feet have shriveled",
+     "other"
+    ],
+    [
+     "JPS 1917",
+     "Like a lion, they are at my hands and my feet",
+     "faithful"
+    ],
+    [
+     "NJPS",
+     "like lions [they maul] my hands and feet",
+     "faithful"
+    ],
+    [
+     "NET",
+     "like a lion they pin my hands and feet",
+     "faithful"
+    ]
+   ],
+   "why": "The standard Hebrew text reads kaʾari, 'like a lion'. 'Pierced' follows the Septuagint (ōryxan, 'they dug') and assumes a Hebrew verb kaʾaru. A fragment from Naḥal Ḥever may support a verb, so this is a genuine textual question — but translations that print 'pierced' without a note give the reader a crucifixion prophecy the standard Hebrew does not contain.",
+   "lxx": "ps-22-16",
+   "scholars": [
+    "Kristin M. Swenson, 'Psalm 22:17: Circling around the Problem Again', Journal of Biblical Literature 123 (2004)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Psalm_22"
+   ]
+  },
+  {
+   "id": "ps-2-12",
+   "ref": "Ps.2.12",
+   "theme": "christ",
+   "level": "slanted",
+   "title": "Psalm 2:12 — 'Kiss the Son'",
+   "heb": "nashqu-var",
+   "lit": "kiss (?) bar — 'bar' is Aramaic for son, Hebrew for 'pure'",
+   "r": [
+    [
+     "KJV",
+     "Kiss the Son",
+     "slanted"
+    ],
+    [
+     "ESV",
+     "Kiss the Son",
+     "slanted"
+    ],
+    [
+     "NASB",
+     "Do homage to the Son",
+     "slanted"
+    ],
+    [
+     "NIV",
+     "Kiss his son",
+     "slanted"
+    ],
+    [
+     "NRSV",
+     "kiss his feet (with a textual emendation)",
+     "other"
+    ],
+    [
+     "JPS 1917",
+     "Do homage in purity",
+     "faithful"
+    ],
+    [
+     "NJPS",
+     "pay homage in good faith",
+     "faithful"
+    ]
+   ],
+   "why": "The psalm uses the Hebrew word ben for 'son' in verse 7; bar here would be an Aramaic word in a Hebrew poem. Capitalised 'Son' turns an obscure phrase into a statement about the second person of the Trinity. The Septuagint, Aquila, Symmachus and Jerome all translated it without 'son'.",
+   "lxx": "ps-2-12",
+   "scholars": [
+    "Hans-Joachim Kraus (University of Göttingen), Psalms 1–59 (Continental Commentary)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Psalm_2"
+   ]
+  },
+  {
+   "id": "isa-9-6",
+   "ref": "Isa.9.6",
+   "theme": "christ",
+   "level": "slanted",
+   "title": "Isaiah 9:6 — a child 'is born' (future) or 'has been born' (past)?",
+   "heb": "ki-yeled yullad-lanu… va-yiqra shemo pele yoʿetz el gibbor…",
+   "lit": "For a child has been born to us… and he has named him: 'A wonderful counsellor is the mighty God; the eternal Father is a prince of peace'",
+   "r": [
+    [
+     "KJV",
+     "unto us a child is born… his name shall be called Wonderful, Counsellor, The mighty God",
+     "slanted"
+    ],
+    [
+     "NIV",
+     "to us a child is born… he will be called… Mighty God",
+     "slanted"
+    ],
+    [
+     "ESV",
+     "to us a child is born… his name shall be called… Mighty God",
+     "slanted"
+    ],
+    [
+     "NJPS",
+     "For a child has been born to us… He has been named 'The Mighty God is planning grace; The Eternal Father, a peaceable ruler'",
+     "faithful"
+    ],
+    [
+     "JPS 1917",
+     "For a child is born unto us… his name is called Pele-joez-el-gibbor-Abi-ad-sar-shalom",
+     "faithful"
+    ]
+   ],
+   "why": "The Hebrew verbs are past (perfect) and the name is a sentence-name praising God, like Isaiah's own children's names (Shear-jashub, Maher-shalal-hash-baz) and kings' names (Hezekiah, 'YHWH strengthens'). Rendering the verbs as future and the name as a list of titles makes the child himself 'Mighty God' and 'Everlasting Father' — a reading Christian doctrine needs and the grammar does not require.",
+   "lxx": "isa-9-6",
+   "scholars": [
+    "Joseph Blenkinsopp (Notre Dame), Isaiah 1–39 (Anchor Bible, 2000)",
+    "Marvin A. Sweeney (Claremont), Isaiah 1–39 (Eerdmans, 1996)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Isaiah_9:6"
+   ]
+  },
+  {
+   "id": "dan-9-25",
+   "ref": "Dan.9.25",
+   "theme": "christ",
+   "level": "slanted",
+   "title": "Daniel 9:25 — 'the Messiah the Prince'",
+   "heb": "ʿad-mashiach nagid",
+   "lit": "until an anointed one, a prince",
+   "r": [
+    [
+     "KJV",
+     "unto the Messiah the Prince",
+     "departs"
+    ],
+    [
+     "NASB",
+     "until Messiah the Prince",
+     "departs"
+    ],
+    [
+     "NIV",
+     "until the Anointed One, the ruler, comes",
+     "slanted"
+    ],
+    [
+     "ESV",
+     "to the coming of an anointed one, a prince",
+     "faithful"
+    ],
+    [
+     "NRSV",
+     "until the time of an anointed prince",
+     "faithful"
+    ],
+    [
+     "JPS 1917",
+     "unto one anointed, a prince",
+     "faithful"
+    ]
+   ],
+   "why": "There is no definite article: mashiach ('anointed') is used in the Hebrew Bible of kings, priests and even Cyrus (Isa 45:1). Adding 'the' and capitals turns 'an anointed leader' (in context probably Zerubbabel or Joshua the high priest, or Onias III) into a title for Jesus.",
+   "scholars": [
+    "John J. Collins (Yale), Daniel (Hermeneia, 1993)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Prophecy_of_Seventy_Weeks"
+   ]
+  },
+  {
+   "id": "mic-5-2",
+   "ref": "Mic.5.2",
+   "theme": "christ",
+   "level": "slanted",
+   "title": "Micah 5:2 — 'from everlasting' or 'from ancient days'?",
+   "heb": "u-motzaʾotav mi-qedem mi-yeme ʿolam",
+   "lit": "and his origins are from of old, from ancient days",
+   "r": [
+    [
+     "KJV",
+     "whose goings forth have been from of old, from everlasting",
+     "slanted"
+    ],
+    [
+     "NASB",
+     "His goings forth are from long ago, from the days of eternity",
+     "slanted"
+    ],
+    [
+     "NIV",
+     "whose origins are from of old, from ancient times",
+     "faithful"
+    ],
+    [
+     "ESV",
+     "whose coming forth is from of old, from ancient days",
+     "faithful"
+    ],
+    [
+     "NRSV",
+     "whose origin is from of old, from ancient days",
+     "faithful"
+    ],
+    [
+     "JPS 1917",
+     "whose goings forth are from of old, from ancient days",
+     "faithful"
+    ]
+   ],
+   "why": "Yeme ʿolam, 'days of old', is used for Israel's past (Amos 9:11 'as in the days of old'; Mal 3:4). The point is that the ruler comes from David's ancient Bethlehem family. 'From everlasting' / 'days of eternity' imply a pre-existent, eternal being.",
+   "scholars": [
+    "Delbert R. Hillers (Johns Hopkins), Micah (Hermeneia, 1984)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Book_of_Micah"
+   ]
+  },
+  {
+   "id": "dan-3-25",
+   "ref": "Dan.3.25",
+   "theme": "christ",
+   "level": "departs",
+   "title": "Daniel 3:25 — 'the Son of God' in the furnace",
+   "heb": "(Aramaic) dameh le-var-elahin",
+   "lit": "is like a son of the gods",
+   "r": [
+    [
+     "KJV",
+     "like the Son of God",
+     "departs"
+    ],
+    [
+     "NKJV",
+     "like the Son of God",
+     "departs"
+    ],
+    [
+     "NIV",
+     "looks like a son of the gods",
+     "faithful"
+    ],
+    [
+     "ESV",
+     "is like a son of the gods",
+     "faithful"
+    ],
+    [
+     "NRSV",
+     "has the appearance of a god",
+     "faithful"
+    ],
+    [
+     "JPS 1917",
+     "is like a son of the gods",
+     "faithful"
+    ]
+   ],
+   "why": "A pagan king, Nebuchadnezzar, describes a divine being in polytheistic language ('son of the gods' = a divine being, an angel, as he says in 3:28). Capitalising 'the Son of God' presents it as an appearance of Christ.",
+   "scholars": [
+    "John J. Collins (Yale), Daniel (Hermeneia, 1993)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Fiery_furnace"
+   ]
+  },
+  {
+   "id": "gen-1-2",
+   "ref": "Gen.1.2",
+   "theme": "doctrine",
+   "level": "slanted",
+   "title": "Genesis 1:2 — 'Spirit of God' or 'a wind from God'?",
+   "heb": "ve-ruach elohim merachefet ʿal-pene ha-mayim",
+   "lit": "and a wind/spirit of God (or 'a mighty wind') was sweeping over the waters",
+   "r": [
+    [
+     "KJV",
+     "the Spirit of God moved",
+     "slanted"
+    ],
+    [
+     "NIV",
+     "the Spirit of God was hovering",
+     "slanted"
+    ],
+    [
+     "ESV",
+     "the Spirit of God was hovering",
+     "slanted"
+    ],
+    [
+     "NRSVue",
+     "a wind from God swept over",
+     "faithful"
+    ],
+    [
+     "NJPS",
+     "a wind from God sweeping over",
+     "faithful"
+    ],
+    [
+     "JPS 1917",
+     "the spirit of God hovered",
+     "faithful"
+    ]
+   ],
+   "why": "Ruach means wind, breath or spirit; in a scene of primeval waters (compare the wind that drives back the flood, Gen 8:1) 'wind' is natural. The capital S reads the Holy Spirit, a later Christian concept, into Genesis.",
+   "scholars": [
+    "Claus Westermann (Heidelberg), Genesis 1–11 (1974; English 1984)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Genesis_creation_narrative"
+   ]
+  },
+  {
+   "id": "gen-1-1",
+   "ref": "Gen.1.1",
+   "theme": "doctrine",
+   "level": "slanted",
+   "title": "Genesis 1:1 — creation from nothing?",
+   "heb": "bereshit bara elohim et ha-shamayim ve-et ha-aretz",
+   "lit": "When God began to create the heavens and the earth — the earth being formless and void…",
+   "r": [
+    [
+     "KJV",
+     "In the beginning God created",
+     "other"
+    ],
+    [
+     "NIV",
+     "In the beginning God created",
+     "other"
+    ],
+    [
+     "ESV",
+     "In the beginning, God created",
+     "other"
+    ],
+    [
+     "NJPS",
+     "When God began to create heaven and earth",
+     "faithful"
+    ],
+    [
+     "NRSVue",
+     "In the beginning when God created",
+     "faithful"
+    ]
+   ],
+   "why": "Bereshit has no definite article and normally begins a dependent clause ('in the beginning of…'), as Rashi already noted in the 11th century. Read this way, the formless earth and waters already exist when God begins, as in other ancient Near Eastern creation stories; 'creation out of nothing' (creatio ex nihilo) is a later doctrine (2 Maccabees 7:28; 2nd-century Christian theologians). Both renderings are defended by Hebraists, so this is a choice rather than an error — but the traditional one is not neutral.",
+   "scholars": [
+    "Rashi on Genesis 1:1",
+    "Jon D. Levenson (Harvard), Creation and the Persistence of Evil (1988)",
+    "Gerhard May (Mainz), Creatio ex Nihilo (1978; English 1994)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Creatio_ex_nihilo"
+   ]
+  },
+  {
+   "id": "sheol",
+   "ref": "Ps.16.10",
+   "theme": "doctrine",
+   "level": "departs",
+   "title": "Sheol translated 'hell'",
+   "heb": "ki lo-taʿazov nafshi li-sheʾol",
+   "lit": "for you will not abandon my life (nefesh) to Sheol (the grave, the realm of all the dead)",
+   "r": [
+    [
+     "KJV",
+     "thou wilt not leave my soul in hell",
+     "departs"
+    ],
+    [
+     "NIV",
+     "you will not abandon me to the realm of the dead",
+     "faithful"
+    ],
+    [
+     "ESV",
+     "you will not abandon my soul to Sheol",
+     "faithful"
+    ],
+    [
+     "NRSV",
+     "you do not give me up to Sheol",
+     "faithful"
+    ],
+    [
+     "JPS 1917",
+     "thou wilt not abandon my soul to the nether-world",
+     "faithful"
+    ]
+   ],
+   "why": "Sheol is where everyone goes at death, righteous and wicked alike (Jacob expects to go there, Gen 37:35). The KJV renders it 'hell' 31 times (and 'grave' 31 times, 'pit' 3 times), importing the later idea of a place of punishment; 'soul' for nefesh adds a Greek idea of an immortal soul where the Hebrew means 'life, self'.",
+   "scholars": [
+    "Alan E. Bernstein (University of Arizona), The Formation of Hell (Cornell University Press, 1993)",
+    "Bart D. Ehrman, Heaven and Hell: A History of the Afterlife (2020)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Sheol"
+   ]
+  },
+  {
+   "id": "ps-8-5",
+   "ref": "Ps.8.5",
+   "theme": "lxx",
+   "level": "departs",
+   "title": "Psalm 8:5 — 'lower than God' becomes 'lower than the angels'",
+   "heb": "va-techasserehu meʿat me-elohim",
+   "lit": "you made him a little less than God (or 'than divine beings')",
+   "r": [
+    [
+     "KJV",
+     "a little lower than the angels",
+     "departs"
+    ],
+    [
+     "JPS 1917",
+     "but little lower than the angels",
+     "departs"
+    ],
+    [
+     "ESV",
+     "a little lower than the heavenly beings",
+     "other"
+    ],
+    [
+     "NIV",
+     "a little lower than the angels",
+     "departs"
+    ],
+    [
+     "NRSV",
+     "a little lower than God",
+     "faithful"
+    ],
+    [
+     "NASB",
+     "a little lower than God",
+     "faithful"
+    ],
+    [
+     "NJPS",
+     "little less than divine",
+     "faithful"
+    ]
+   ],
+   "why": "Elohim is the ordinary word for God. 'Angels' comes from the Septuagint (angelous), which Hebrews 2:7 quotes to apply the psalm to Jesus being briefly 'made lower than the angels'. Here even the Jewish JPS 1917 followed the traditional rendering.",
+   "lxx": null,
+   "scholars": [
+    "Harold W. Attridge (Yale), Hebrews (Hermeneia, 1989), on Heb 2:5–9"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Psalm_8"
+   ]
+  },
+  {
+   "id": "isa-14-12",
+   "ref": "Isa.14.12",
+   "theme": "names",
+   "level": "departs",
+   "title": "Isaiah 14:12 — 'Lucifer'",
+   "heb": "helel ben-shachar",
+   "lit": "Shining one, son of the dawn (the morning star, Venus)",
+   "r": [
+    [
+     "KJV",
+     "O Lucifer, son of the morning",
+     "departs"
+    ],
+    [
+     "NKJV",
+     "O Lucifer, son of the morning",
+     "departs"
+    ],
+    [
+     "NIV",
+     "morning star, son of the dawn",
+     "faithful"
+    ],
+    [
+     "ESV",
+     "O Day Star, son of Dawn",
+     "faithful"
+    ],
+    [
+     "NRSV",
+     "O Day Star, son of Dawn",
+     "faithful"
+    ]
+   ],
+   "why": "The poem is a taunt against 'the king of Babylon' (14:4), comparing his fall to the morning star fading at sunrise (echoing a Canaanite myth). 'Lucifer' ('light-bringer') is the Latin Vulgate's word for the morning star; later Christian tradition made it a name of Satan, and keeping it as a proper name in English reads that later legend into Isaiah.",
+   "scholars": [
+    "Hugh Rowlands Page (Notre Dame), The Myth of Cosmic Rebellion (Brill, 1996)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Lucifer"
+   ]
+  },
+  {
+   "id": "jer-7-22",
+   "ref": "Jer.7.22",
+   "theme": "harmonize",
+   "level": "departs",
+   "title": "Jeremiah 7:22 — 'I did not command sacrifices' gets an added 'just'",
+   "heb": "ki lo-dibbarti et-avotekhem ve-lo tsivvitim… ʿal-divre ʿolah va-zavach",
+   "lit": "For I did not speak to your fathers or command them, on the day I brought them out of Egypt, about burnt offerings and sacrifices",
+   "r": [
+    [
+     "KJV",
+     "I spake not unto your fathers, nor commanded them… concerning burnt offerings",
+     "faithful"
+    ],
+    [
+     "NIV",
+     "I did not just give them commands about burnt offerings",
+     "departs"
+    ],
+    [
+     "ESV",
+     "I did not speak to your fathers or command them… concerning burnt offerings",
+     "faithful"
+    ],
+    [
+     "NRSV",
+     "I did not speak to them or command them concerning burnt offerings",
+     "faithful"
+    ]
+   ],
+   "why": "Jeremiah flatly denies that God commanded sacrifices at the Exodus — which contradicts Leviticus. The NIV inserts 'just', a word not in the Hebrew, to remove the contradiction.",
+   "scholars": [
+    "William McKane (University of St Andrews), Jeremiah 1–25 (International Critical Commentary, 1986)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Book_of_Jeremiah"
+   ]
+  },
+  {
+   "id": "2sam-21-19",
+   "ref": "2Sam.21.19",
+   "theme": "harmonize",
+   "level": "departs",
+   "title": "2 Samuel 21:19 — who killed Goliath?",
+   "heb": "va-yakh elchanan ben-yaʿare oregim bet ha-lachmi et golyat ha-gitti",
+   "lit": "and Elhanan son of Jaare-oregim the Bethlehemite killed Goliath the Gittite",
+   "r": [
+    [
+     "KJV",
+     "slew the brother of Goliath (the words 'the brother of' printed in italics)",
+     "departs"
+    ],
+    [
+     "NKJV",
+     "killed the brother of Goliath",
+     "departs"
+    ],
+    [
+     "ESV",
+     "struck down Goliath the Gittite",
+     "faithful"
+    ],
+    [
+     "NRSV",
+     "killed Goliath the Gittite",
+     "faithful"
+    ],
+    [
+     "JPS 1917",
+     "slew Goliath the Gittite",
+     "faithful"
+    ]
+   ],
+   "why": "1 Samuel 17 credits David; this verse credits Elhanan. 1 Chronicles 20:5 already harmonised it ('Lahmi the brother of Goliath'). Translations that insert 'the brother of' import Chronicles' fix into Samuel so the reader never sees the conflict. The KJV at least marks the added words in italics; most readers don't know what italics mean.",
+   "scholars": [
+    "P. Kyle McCarter Jr. (Johns Hopkins), II Samuel (Anchor Bible, 1984)",
+    "Baruch Halpern (Penn State), David's Secret Demons (2001)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Goliath"
+   ]
+  },
+  {
+   "id": "isa-45-7",
+   "ref": "Isa.45.7",
+   "theme": "soften",
+   "level": "other",
+   "title": "Isaiah 45:7 — God creates 'evil'",
+   "heb": "ʿoseh shalom u-voreʾ raʿ",
+   "lit": "making peace and creating evil (raʿ: bad, harm, evil)",
+   "r": [
+    [
+     "KJV",
+     "I make peace, and create evil",
+     "faithful"
+    ],
+    [
+     "JPS 1917",
+     "I make peace, and create evil",
+     "faithful"
+    ],
+    [
+     "NIV",
+     "I bring prosperity and create disaster",
+     "other"
+    ],
+    [
+     "ESV",
+     "I make well-being and create calamity",
+     "other"
+    ],
+    [
+     "NRSV",
+     "I make weal and create woe",
+     "other"
+    ]
+   ],
+   "why": "Raʿ covers both disaster and moral evil; here it is the opposite of shalom. 'Disaster' is defensible in context, but the choice also avoids the theological problem of God creating evil, which the prophet states deliberately against Persian dualism.",
+   "scholars": [
+    "Joseph Blenkinsopp (Notre Dame), Isaiah 40–55 (Anchor Bible, 2002)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Problem_of_evil"
+   ]
+  },
+  {
+   "id": "exod-21-22",
+   "ref": "Exod.21.22",
+   "theme": "modern",
+   "level": "slanted",
+   "title": "Exodus 21:22 — miscarriage or premature birth?",
+   "heb": "ve-yatseʾu yeladeha ve-lo yihyeh ason",
+   "lit": "and her children come out, and there is no harm",
+   "r": [
+    [
+     "KJV",
+     "so that her fruit depart from her",
+     "faithful"
+    ],
+    [
+     "NIV",
+     "she gives birth prematurely",
+     "slanted"
+    ],
+    [
+     "NASB 1995",
+     "she gives birth prematurely",
+     "slanted"
+    ],
+    [
+     "ESV",
+     "so that her children come out",
+     "faithful"
+    ],
+    [
+     "NRSV",
+     "a miscarriage results",
+     "other"
+    ],
+    [
+     "NJPS",
+     "a miscarriage results",
+     "other"
+    ]
+   ],
+   "why": "Ancient Near Eastern law codes (Hammurabi §209–210) treat causing a miscarriage with a fine and killing the woman with death; Jewish law and most historians read Exodus the same way. 'Gives birth prematurely' (with the baby surviving) appeared in late-20th-century evangelical translations, during the abortion debate, and makes the 'life for life' penalty apply to the foetus.",
+   "scholars": [
+    "Bernard S. Jackson (University of Manchester), Wisdom-Laws (Oxford University Press, 2006)",
+    "Code of Hammurabi §§209–214"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Exodus_21"
+   ]
+  },
+  {
+   "id": "gen-2-18",
+   "ref": "Gen.2.18",
+   "theme": "gender",
+   "level": "slanted",
+   "title": "Genesis 2:18 — 'help meet'",
+   "heb": "ʿezer ke-negdo",
+   "lit": "a helper corresponding to him / his counterpart",
+   "r": [
+    [
+     "KJV",
+     "an help meet for him",
+     "other"
+    ],
+    [
+     "NIV",
+     "a helper suitable for him",
+     "other"
+    ],
+    [
+     "ESV",
+     "a helper fit for him",
+     "other"
+    ],
+    [
+     "NRSV",
+     "a helper as his partner",
+     "faithful"
+    ],
+    [
+     "NJPS",
+     "a fitting helper for him",
+     "other"
+    ]
+   ],
+   "why": "ʿEzer is used most often of God helping Israel (Ps 121:1–2; Exod 18:4) and implies strength, not subordination. English 'helper' and especially 'helpmeet' (a later corruption of the KJV's 'help meet') suggest an assistant.",
+   "scholars": [
+    "Phyllis Trible (Union Theological Seminary; Wake Forest), God and the Rhetoric of Sexuality (Fortress, 1978)",
+    "Carol Meyers (Duke), Rediscovering Eve (Oxford University Press, 2013)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Adam_and_Eve"
+   ]
+  },
+  {
+   "id": "rom-16-7",
+   "ref": "Rom.16.7",
+   "theme": "gender",
+   "level": "departs",
+   "title": "Romans 16:7 — Junia, the woman apostle, made a man",
+   "heb": "(Greek) Iounian… episēmoi en tois apostolois",
+   "lit": "Junia… outstanding among the apostles",
+   "r": [
+    [
+     "KJV",
+     "Junia… of note among the apostles",
+     "faithful"
+    ],
+    [
+     "RSV (1946)",
+     "Junias… men of note among the apostles",
+     "departs"
+    ],
+    [
+     "NASB 1995",
+     "Junias… outstanding among the apostles",
+     "departs"
+    ],
+    [
+     "NIV 1984",
+     "Junias… outstanding among the apostles",
+     "departs"
+    ],
+    [
+     "NIV 2011",
+     "Junia… outstanding among the apostles",
+     "faithful"
+    ],
+    [
+     "ESV",
+     "Junia… well known to the apostles",
+     "slanted"
+    ],
+    [
+     "NRSV",
+     "Junia… prominent among the apostles",
+     "faithful"
+    ]
+   ],
+   "why": "Junia is a common Latin woman's name; the male 'Junias' is not found in any ancient source. Every Greek and Latin church writer for a thousand years read her as a woman (John Chrysostom praised her as a woman apostle). 20th-century translations changed her into a man, and the ESV made 'among the apostles' into 'well known to the apostles'.",
+   "scholars": [
+    "Eldon Jay Epp (Case Western Reserve University), Junia: The First Woman Apostle (Fortress, 2005)",
+    "Bernadette J. Brooten, 'Junia… Outstanding among the Apostles' (1977), Brandeis University"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Junia"
+   ]
+  },
+  {
+   "id": "rom-16-1",
+   "ref": "Rom.16.1",
+   "theme": "gender",
+   "level": "slanted",
+   "title": "Romans 16:1 — Phoebe, 'servant' or deacon?",
+   "heb": "(Greek) Phoibēn… ousan diakonon tēs ekklēsias tēs en Kenchreais",
+   "lit": "Phoebe… being a deacon of the church at Cenchreae",
+   "r": [
+    [
+     "KJV",
+     "Phebe… which is a servant of the church",
+     "slanted"
+    ],
+    [
+     "ESV",
+     "Phoebe, a servant of the church (footnote: deaconess)",
+     "slanted"
+    ],
+    [
+     "NIV 2011",
+     "Phoebe, a deacon of the church",
+     "faithful"
+    ],
+    [
+     "NRSV",
+     "Phoebe, a deacon of the church",
+     "faithful"
+    ]
+   ],
+   "why": "The same word diakonos is translated 'minister' or 'deacon' when it refers to men (Paul of himself, 1 Cor 3:5; Phil 1:1; 1 Tim 3:8) but 'servant' for Phoebe, hiding that she held a church office. Paul also calls her prostatis, 'patron/leader' (16:2).",
+   "scholars": [
+    "Wayne A. Meeks (Yale), The First Urban Christians (1983)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Phoebe_(biblical_figure)"
+   ]
+  },
+  {
+   "id": "1tim-3-11",
+   "ref": "1Tim.3.11",
+   "theme": "gender",
+   "level": "slanted",
+   "title": "1 Timothy 3:11 — 'their wives' or 'women' deacons?",
+   "heb": "(Greek) gynaikas hōsautōs semnas",
+   "lit": "Women likewise must be dignified",
+   "r": [
+    [
+     "KJV",
+     "Even so must their wives be grave",
+     "departs"
+    ],
+    [
+     "NIV 1984",
+     "their wives are to be women worthy of respect",
+     "departs"
+    ],
+    [
+     "NIV 2011",
+     "the women are to be worthy of respect",
+     "faithful"
+    ],
+    [
+     "ESV",
+     "Their wives likewise must be dignified",
+     "departs"
+    ],
+    [
+     "NRSV",
+     "Women likewise must be serious",
+     "faithful"
+    ]
+   ],
+   "why": "There is no 'their' in the Greek. The verse sits in the middle of qualifications for deacons and parallels 'deacons likewise' (3:8), so many historians read it as women deacons, a role attested by Pliny (c. 112) and later church orders.",
+   "scholars": [
+    "Martin Dibelius & Hans Conzelmann, The Pastoral Epistles (Hermeneia, 1972)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Deaconess"
+   ]
+  },
+  {
+   "id": "1cor-6-9",
+   "ref": "1Cor.6.9",
+   "theme": "modern",
+   "level": "slanted",
+   "title": "1 Corinthians 6:9 — when 'homosexuals' entered the Bible",
+   "heb": "(Greek) oute malakoi oute arsenokoitai",
+   "lit": "nor 'soft ones' nor arsenokoitai (a rare compound, 'male-bedders'; exact meaning disputed)",
+   "r": [
+    [
+     "KJV",
+     "nor effeminate, nor abusers of themselves with mankind",
+     "other"
+    ],
+    [
+     "RSV (1946)",
+     "nor homosexuals (the two words combined)",
+     "departs"
+    ],
+    [
+     "NIV 2011",
+     "nor men who have sex with men",
+     "slanted"
+    ],
+    [
+     "ESV",
+     "nor men who practice homosexuality",
+     "slanted"
+    ],
+    [
+     "NRSVue",
+     "male prostitutes, men who engage in illicit sex",
+     "other"
+    ]
+   ],
+   "why": "'Homosexual' is a 19th-century term for an orientation, which no ancient language had. Arsenokoitēs appears first in Paul and its sense is uncertain (perhaps male exploitation, prostitution, or pederasty); malakos means 'soft', used of men seen as unmanly or self-indulgent. The 1946 RSV was the first English Bible to use the word 'homosexuals'.",
+   "scholars": [
+    "Dale B. Martin (Yale), 'Arsenokoitês and Malakos: Meanings and Consequences', in Sex and the Single Savior (Westminster John Knox, 2006)",
+    "Robin Scroggs (Union Theological Seminary), The New Testament and Homosexuality (Fortress, 1983)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Arsenokoitai"
+   ]
+  },
+  {
+   "id": "mark-7-19",
+   "ref": "Mark.7.19",
+   "theme": "doctrine",
+   "level": "slanted",
+   "title": "Mark 7:19 — 'Thus he declared all foods clean'",
+   "heb": "(Greek) katharizōn panta ta brōmata",
+   "lit": "cleansing all the foods",
+   "r": [
+    [
+     "KJV",
+     "purging all meats",
+     "faithful"
+    ],
+    [
+     "NIV",
+     "(In saying this, Jesus declared all foods clean.)",
+     "slanted"
+    ],
+    [
+     "ESV",
+     "(Thus he declared all foods clean.)",
+     "slanted"
+    ],
+    [
+     "NRSV",
+     "(Thus he declared all foods clean.)",
+     "slanted"
+    ]
+   ],
+   "why": "The Greek participle can describe the digestive process ('the latrine purges all food') or be an editorial comment. Modern translations add 'Jesus declared' in parentheses, settling a disputed point (whether Jesus abolished the food laws of Leviticus 11) for the reader. Matthew's parallel (15:17–20) lacks the phrase and concludes the issue is only hand-washing.",
+   "scholars": [
+    "Adela Yarbro Collins (Yale), Mark (Hermeneia, 2007)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Kashrut"
+   ]
+  },
+  {
+   "id": "prov-8-22",
+   "ref": "Prov.8.22",
+   "theme": "doctrine",
+   "level": "slanted",
+   "title": "Proverbs 8:22 — Wisdom 'possessed' or 'created'?",
+   "heb": "YHWH qanani reshit darko",
+   "lit": "YHWH created (or acquired) me at the beginning of his way",
+   "r": [
+    [
+     "KJV",
+     "The LORD possessed me",
+     "slanted"
+    ],
+    [
+     "ESV",
+     "The LORD possessed me",
+     "slanted"
+    ],
+    [
+     "NIV",
+     "The LORD brought me forth",
+     "other"
+    ],
+    [
+     "NRSV",
+     "The LORD created me",
+     "faithful"
+    ],
+    [
+     "NJPS",
+     "The LORD created me",
+     "faithful"
+    ]
+   ],
+   "why": "The Septuagint has ektisen, 'created'. In the 4th century Arius used this verse (with Wisdom identified as Christ) to argue the Son was created; orthodox writers then preferred 'possessed'. Most Hebraists read 'created' or 'brought forth' given the birth language in 8:24–25.",
+   "scholars": [
+    "Michael V. Fox (University of Wisconsin), Proverbs 1–9 (Anchor Bible, 2000)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Arianism"
+   ]
+  },
+  {
+   "id": "job-19-26",
+   "ref": "Job.19.26",
+   "theme": "doctrine",
+   "level": "departs",
+   "title": "Job 19:25–26 — 'worms destroy this body'",
+   "heb": "ve-achar ʿori niqqefu-zot u-mi-besari echezeh eloah",
+   "lit": "and after my skin has been stripped off thus, then from (or without) my flesh I shall see God (obscure)",
+   "r": [
+    [
+     "KJV",
+     "And though after my skin worms destroy this body, yet in my flesh shall I see God ('worms' and 'body' in italics)",
+     "departs"
+    ],
+    [
+     "NRSV",
+     "and after my skin has been thus destroyed, then in my flesh I shall see God",
+     "other"
+    ],
+    [
+     "NJPS",
+     "But I would behold God while still in my flesh",
+     "other"
+    ]
+   ],
+   "why": "'Worms' and 'body' are not in the Hebrew. Together with the famous 'I know that my Redeemer liveth' (Handel's Messiah), the KJV builds a statement of bodily resurrection; in context Job wants a vindicator (goʾel) to defend him before he dies (16:18–21), and elsewhere he denies any hope after death (14:7–12).",
+   "scholars": [
+    "Carol A. Newsom (Emory), The Book of Job (Oxford University Press, 2003)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Book_of_Job"
+   ]
+  },
+  {
+   "id": "acts-12-4",
+   "ref": "Acts.12.4",
+   "theme": "names",
+   "level": "departs",
+   "title": "Acts 12:4 — 'Easter'",
+   "heb": "(Greek) meta to pascha",
+   "lit": "after the Passover",
+   "r": [
+    [
+     "KJV",
+     "after Easter",
+     "departs"
+    ],
+    [
+     "NIV",
+     "after the Passover",
+     "faithful"
+    ],
+    [
+     "ESV",
+     "after the Passover",
+     "faithful"
+    ]
+   ],
+   "why": "Pascha is Passover everywhere else in the KJV New Testament (28 times). Here alone the KJV kept a reading from earlier English Bibles, making a Jewish festival a Christian one.",
+   "scholars": [
+    "David Daniell (University College London), The Bible in English (Yale University Press, 2003)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Easter"
+   ]
+  },
+  {
+   "id": "yhwh",
+   "ref": "Exod.3.15",
+   "theme": "names",
+   "level": "convention",
+   "title": "God's name YHWH printed as 'the LORD'",
+   "heb": "YHWH elohe avotekhem",
+   "lit": "YHWH, the God of your fathers",
+   "r": [
+    [
+     "KJV",
+     "The LORD God of your fathers",
+     "other"
+    ],
+    [
+     "NIV",
+     "The LORD, the God of your fathers",
+     "other"
+    ],
+    [
+     "ESV",
+     "The LORD, the God of your fathers",
+     "other"
+    ],
+    [
+     "WEB",
+     "Yahweh, the God of your fathers",
+     "faithful"
+    ],
+    [
+     "LSV",
+     "YHWH, God of your fathers",
+     "faithful"
+    ],
+    [
+     "Jerusalem Bible",
+     "Yahweh, the God of your fathers",
+     "faithful"
+    ]
+   ],
+   "why": "God's personal name occurs about 6,800 times. Following the Jewish custom of not pronouncing it (reading Adonai, 'Lord'), most English Bibles replace it with 'LORD' in small capitals. The effect is that readers can't see where the text uses a name and where a title — e.g. Psalm 110:1, 'The LORD (YHWH) said to my Lord (adoni)', which the New Testament argues from.",
+   "scholars": [
+    "Frank Moore Cross (Harvard), Canaanite Myth and Hebrew Epic (1973)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Tetragrammaton"
+   ]
+  }
+ ]
+}
