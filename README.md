@@ -27,6 +27,12 @@ The tabs are Read, Study (the research tools), Search, Plans, Saved and More. On
 - **Hard passages:** 53 entries in seven groups: sexual violence, mass killing, violence against children and child sacrifice, slavery, harsh laws, treatment of women, and texts later used to justify harm. Each says what happens without graphic detail, whether the text commands, approves, condemns or only reports it, and how readers interpret it. Verses are marked in red in the reader, with a chapter warning; a toggle turns this off. Cross references into them are flagged too. Entries live in `site/hard-passages.json`.
 - **Cross-reference problems:** each cross reference is checked and flagged if it's a weak link (few votes), touches a known difference or contradiction, lands where the Septuagint differs or is missing, or points to a verse that doesn't exist in the chosen translation. "Compare wording" highlights how the two passages differ.
 - **Search:** words, phrases in "quotes", references (`John 3:16`), or Strong's numbers (`H7225`, `G26`).
+- **Prophecies in context (new):** 56 prophecies, each with the original Hebrew passage explained — who said it, to whom, what was happening, when, why, and what it meant then — with the whole passage to read (JPS, BSB, KJV, WEB…) and links to the history behind it. Then what actually happened, how believers read it, and how critical and Jewish scholars read it. Colour-coded verdicts: matches history, written after the event, partly happened, disputed, not fulfilled as written, called off, reinterpreted by the New Testament, still expected. Entries live in `site/prophecies.json`.
+- **New Testament vs the Hebrew Bible (new):** teachings (God, the Law, the Messiah, Satan, the afterlife), quotations and details where the New Testament departs from the Hebrew Bible, with the reasons. `site/nt-hebrew.json`.
+- **Septuagint vs Hebrew (new):** 23 places where the Greek translators misread the Hebrew, reinterpreted it, followed a different Hebrew text (Dead Sea Scrolls), or preserved a reading the Hebrew later lost — each labelled and colour-coded, with the New Testament verses that rely on the Greek. `site/septuagint.json`.
+- **People, places and events under every verse (new):** coloured chips link to Wikipedia, OpenBible.info maps and the Pleiades gazetteer.
+- **Which translation? (new):** every translation rated from word-for-word to paraphrase, with recommendations. `site/translations-guide.json`.
+- **Colour key (new):** the stripe beside each verse and the footnote letters use one colour per kind of note (contradiction, NT vs Hebrew, prophecy, Septuagint, text difference…).
 - **Reading plans:** six built-in plans with progress tracking.
 - **Saved:** notes, bookmarks, highlights, verdicts, and backup/restore.
 - **Sync:** optional sign-in with Supabase so your data follows you across devices.
@@ -75,6 +81,7 @@ The fixtures are tiny placeholder texts used to check that the parsers and the a
 | Hebrew Bible | Westminster Leningrad Codex (eBible.org), Aleppo Codex (midvash) | Public domain |
 | Explanations and commentaries | Tyndale Open Study Notes (CC BY-SA 4.0) and public-domain commentaries, via bible.helloao.org | As listed in the app |
 | KJV, ASV, WEB, Geneva 1599 | midvash/bible-data | Public domain |
-| Textual differences and contradictions | Written for this app (`site/differences.json`, `site/contradictions.json`, `site/hard-passages.json`) | Yours |
+| People, places, events per verse | Theographic Bible Metadata (Robert Rouse); OpenBible.info Bible Geocoding Data | CC BY-SA 4.0; CC BY 4.0 |
+| Textual differences and contradictions | Written for this app (`site/differences.json`, `site/contradictions.json`, `site/hard-passages.json`, `site/prophecies.json`, `site/septuagint.json`, `site/nt-hebrew.json`) | Yours |
 
 Licensed modern translations (NIV, ESV, NASB) can't be bundled. They would need a publisher license or an API key.

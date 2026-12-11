@@ -29,8 +29,8 @@ jobs:
       - uses: actions/cache@v4
         with:
           path: .cache
-          key: sources-v1-${{ hashFiles('scripts/build_data.py') }}
-          restore-keys: sources-v1-
+          key: sources-v2-${{ hashFiles('scripts/build_data.py') }}
+          restore-keys: sources-v2-
 
       - name: Build data
         env:

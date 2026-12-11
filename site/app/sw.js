@@ -1,10 +1,11 @@
 // Offline support: the app shell is cached on install; Bible data is cached
 // as you read it, so chapters you've opened work without a connection.
-const VERSION = "v7";
+const VERSION = "v8";
 const SHELL = `shell-${VERSION}`;
 const DATA = `data-${VERSION}`;
 const SHELL_FILES = ["./", "index.html", "app.js", "refs.js", "store.js", "morph.js", "compare.js", "hebrew.js", "speech.js", "config.js", "style.css",
-  "icon.svg", "manifest.webmanifest", "../books.json", "../differences.json", "../contradictions.json", "../hard-passages.json", "../history.json", "../keywords.json"];
+  "icon.svg", "manifest.webmanifest", "../books.json", "../differences.json", "../contradictions.json", "../hard-passages.json", "../history.json", "../keywords.json",
+  "../prophecies.json", "../septuagint.json", "../nt-hebrew.json", "../translations-guide.json"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(SHELL).then((c) => c.addAll(SHELL_FILES)).then(() => self.skipWaiting()));

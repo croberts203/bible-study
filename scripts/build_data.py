@@ -41,6 +41,7 @@ TRANSLATIONS = [
     ("web", "World English Bible", "en", "Public domain", "mv", "web"),
     ("jps", "JPS Tanakh (1917) — Jewish translation of the Hebrew Bible", "en", "Public domain", "vpl", "engjps"),
     ("met", "Masoretic English Tanakh (BSB conformed to the Leningrad Codex)", "en", "Public domain", "vpl", "engmet"),
+    ("ylt", "Young's Literal Translation (1898)", "en", "Public domain", "vpl", "engylt"),
     ("webster", "Webster Bible (1833)", "en", "Public domain", "vpl", "engwebster"),
     ("msb", "Majority Standard Bible", "en", "Public domain", "vpl", "engmsb"),
     ("oeb", "Open English Bible (US)", "en", "Public domain", "vpl", "engoebus"),
@@ -110,6 +111,8 @@ ATTRIBUTION = {
     "xref": "Cross references: OpenBible.info (CC BY), derived from the Treasury of Scripture Knowledge.",
     "lxx": "Septuagint Greek and English: Sir Lancelot C. L. Brenton (public domain), via eBible.org.",
     "commentary": "Commentaries and Tyndale Open Study Notes (CC BY-SA 4.0, Tyndale House Publishers) via the HelloAO Free Use Bible API (bible.helloao.org).",
+    "history": "People, places and events per verse: Theographic Bible Metadata by Robert Rouse (CC BY-SA 4.0); "
+               "place identifications: OpenBible.info Bible Geocoding Data (CC BY 4.0). Event dates follow a traditional biblical chronology.",
     "translations": "Translations via midvash/bible-data and eBible.org; licenses listed per translation. "
                     "LSV © 2020 Covenant Press (CC BY-SA 4.0).",
 }
@@ -723,6 +726,79 @@ def build_commentaries(F, out, manifest, workers=8):
             log(f"WARNING commentary {cid} failed: {e}")
 
 # ---------------------------------------------------------------- main
+
+# ---------------------------------------------------------------- people, places and events per verse
+THEO = "https://raw.githubusercontent.com/robertrouse/theographic-bible-metadata/master/json/{name}.json"
+OB_GEO = "https://raw.githubusercontent.com/openbibleinfo/Bible-Geocoding-Data/main/data/ancient.jsonl"
+
+def _clip(s, n):
+    s = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", " ".join(s) if isinstance(s, list) else (s or "")).strip()
+    return s if len(s) <= n else s[: n - 1].rsplit(" ", 1)[0] + "…"
+
+def build_history(F, out, manifest):
+    """Who, where and what happened in each verse (Theographic + OpenBible.info geocoding)."""
+    try:
+        load = lambda n: json.loads(F.get(THEO.format(name=n), key=f"theo_{n}.json").decode("utf-8-sig"))
+        verses, people, places, events = load("verses"), load("people"), load("places"), load("events")
+    except Exception as e:  # noqa: BLE001
+        manifest["errors"].append(f"history (Theographic): {e}")
+        log("history skipped:", e)
+        return
+    geo = {}
+    try:
+        for line in F.get(OB_GEO, key="openbible_ancient.jsonl").decode("utf-8").splitlines():
+            if not line.strip():
+                continue
+            a = json.loads(line)
+            ld = a.get("linked_data") or {}
+            wd = next((v.get("id") for v in ld.values() if re.fullmatch(r"Q\d+", str(v.get("id", "")))), None)
+            pl = next((v.get("url") for v in ld.values() if "pleiades.stoa.org" in str(v.get("url", ""))), None)
+            ident = ", ".join(json.loads(a.get("extra") or "{}").get("identifications", [])[:2]) if a.get("extra") else ""
+            geo[a["id"]] = {"wd": wd, "pl": pl, "id": ident}
+    except Exception as e:  # noqa: BLE001
+        manifest["errors"].append(f"history (OpenBible geocoding): {e}")
+    rec = {}
+    P = {}
+    for x in people:
+        f = x["fields"]; rec[x["id"]] = ("p", f["personID"])
+        P[f["personID"]] = [f.get("displayTitle") or f.get("name"), f.get("minYear"), f.get("maxYear"),
+                             _clip(f.get("dictText") or f.get("dictionaryText") or "", 420), f.get("gender", "")[:1]]
+    L = {}
+    for x in places:
+        f = x["fields"]; rec[x["id"]] = ("l", f["placeID"])
+        uri = f.get("openBibleUri") or ""
+        g = geo.get(uri.rstrip("/").split("/")[-1], {}) if uri else {}
+        lat, lon = f.get("latitude") or f.get("openBibleLat"), f.get("longitude") or f.get("openBibleLong")
+        L[f["placeID"]] = [f.get("displayTitle") or f.get("kjvName"), f.get("featureType", ""),
+                           float(lat) if lat else None, float(lon) if lon else None, uri, g.get("wd"), g.get("pl"),
+                           g.get("id", ""), _clip(f.get("dictText") or "", 320)]
+    E = {}
+    for x in events:
+        f = x["fields"]; rec[x["id"]] = ("e", f["eventID"])
+        E[f["eventID"]] = [f.get("title"), f.get("startDate"), f.get("duration"), _clip(f.get("notes") or "", 400)]
+    per_book = defaultdict(dict)
+    for x in verses:
+        f = x["fields"]
+        m = re.match(r"^([1-3]?[A-Za-z]+)\.(\d+)\.(\d+)$", f.get("osisRef", ""))
+        if not m or m[1] not in BOOK_INDEX:
+            continue
+        ent = {}
+        for key, field in (("p", "people"), ("l", "places"), ("e", "event")):
+            ids = [rec[r][1] for r in f.get(field, []) or [] if r in rec and rec[r][0] == key]
+            if ids:
+                ent[key] = ids
+        if f.get("yearNum") is not None:
+            ent["y"] = f["yearNum"]
+        if ent:
+            per_book[m[1]].setdefault(m[2], {})[m[3]] = ent
+    for b, data in per_book.items():
+        write_json(os.path.join(out, "hist", f"{b}.json"), data)
+    write_json(os.path.join(out, "hist", "people.json"), P)
+    write_json(os.path.join(out, "hist", "places.json"), L)
+    write_json(os.path.join(out, "hist", "events.json"), E)
+    manifest["history"] = {"books": len(per_book), "people": len(P), "places": len(L), "events": len(E)}
+    log(f"history: {len(P)} people, {len(L)} places, {len(E)} events across {len(per_book)} books")
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", default=os.path.join(ROOT, "site", "data"))
@@ -738,6 +814,7 @@ def main():
     build_lxx(F, args.out, manifest)
     build_step(F, args.out, manifest)
     build_xrefs(F, args.out, manifest)
+    build_history(F, args.out, manifest)
     if not args.skip_commentary:
         build_commentaries(F, args.out, manifest)
     write_json(os.path.join(args.out, "manifest.json"), manifest)

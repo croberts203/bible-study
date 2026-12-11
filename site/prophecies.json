@@ -1,0 +1,2316 @@
+{
+ "statuses": {
+  "fulfilled": {
+   "label": "Matches the historical record",
+   "color": "#2e7d32",
+   "desc": "What the prophecy says happened, and outside evidence agrees."
+  },
+  "after": {
+   "label": "Probably written after the event",
+   "color": "#00838f",
+   "desc": "It came true, but most scholars date the passage to the time of the event or later (vaticinium ex eventu). Traditional readers hold it was written beforehand."
+  },
+  "partial": {
+   "label": "Partly happened; details differ",
+   "color": "#b7791f",
+   "desc": "The main event happened, but specific details in the prophecy did not."
+  },
+  "disputed": {
+   "label": "Disputed: fulfilled on some readings, not others",
+   "color": "#8d6e63",
+   "desc": "Whether it came true depends on how the words are read (literal, symbolic, near or far future)."
+  },
+  "failed": {
+   "label": "Not fulfilled as written",
+   "color": "#c62828",
+   "desc": "Read in its own context, what it predicts did not happen. Believers usually answer that it was symbolic, conditional, or is still future; those answers are given with each entry."
+  },
+  "conditional": {
+   "label": "Called off in the Bible itself",
+   "color": "#5e6b7a",
+   "desc": "The Bible itself reports the threat was withdrawn because people repented."
+  },
+  "reapplied": {
+   "label": "New Testament reads it in a new way",
+   "color": "#6a1b9a",
+   "desc": "The New Testament says it was fulfilled in Jesus, but in its original setting the passage is about something else. Jewish and critical readers keep the original setting; Christian readers see a deeper or double meaning."
+  },
+  "future": {
+   "label": "Not yet; still expected",
+   "color": "#3949ab",
+   "desc": "Has not happened. Jewish and Christian readers expect it in the messianic age or at the end of time."
+  }
+ },
+ "categories": {
+  "nations": "Prophecies against nations and cities",
+  "kings": "Prophecies about kings of Israel and Judah",
+  "david": "The promise to David's dynasty and the Temple",
+  "daniel": "Daniel's visions",
+  "messiah": "Old Testament texts the New Testament applies to Jesus",
+  "nt": "Predictions made in the New Testament"
+ },
+ "items": [
+  {
+   "id": "tyre",
+   "cat": "nations",
+   "status": "failed",
+   "title": "Tyre destroyed by Nebuchadnezzar and never rebuilt",
+   "prophecy": [
+    "Ezek.26.7-14",
+    "Ezek.26.21"
+   ],
+   "fulfil": [
+    "Ezek.29.17-20"
+   ],
+   "says": "Nebuchadnezzar will break down Tyre's walls, plunder its wealth, and make it a bare rock for spreading nets; it will never be rebuilt.",
+   "happened": "Nebuchadnezzar besieged Tyre for about 13 years (c. 586–573 BC). The island city was not taken; it came to terms and kept its king. Ezekiel himself, about 16 years later (29:17–20), says Nebuchadnezzar got 'no wages' from Tyre, and promises him Egypt instead. Alexander the Great did take the island city in 332 BC, but Tyre was rebuilt and is still a city today (Sur, Lebanon).",
+   "believers": "Ezekiel 26:3 speaks of 'many nations' coming against Tyre in waves; verses 7–11 are Nebuchadnezzar (who did destroy the mainland city) and verse 12 switches to 'they', fulfilled by Alexander, who scraped the mainland ruins into the sea for his causeway. 'Never rebuilt' refers to the old mainland city.",
+   "critics": "Ezekiel 29:17–20 openly revises the prophecy, which suggests the prophet and his first readers knew it had not come true. The text names Nebuchadnezzar as the one who plunders Tyre's riches (26:12), which did not happen.",
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Siege_of_Tyre_(586%E2%80%93573_BC)",
+    "https://en.wikipedia.org/wiki/Siege_of_Tyre_(332_BC)",
+    "https://en.wikipedia.org/wiki/Tyre,_Lebanon"
+   ],
+   "context": {
+    "passage": "Ezek.26.1-28.19",
+    "who": "Ezekiel, a priest-prophet deported to Babylon in 597 BC, speaking to fellow exiles about Tyre.",
+    "when": "587/586 BC ('in the eleventh year', 26:1), just as Jerusalem fell.",
+    "setting": "Tyre, the rich Phoenician island port, had rejoiced at Jerusalem's fall as a business opportunity (26:2). Nebuchadnezzar was moving west.",
+    "why": "To declare that the God of fallen Judah still rules the nations and will punish Tyre's gloating and pride.",
+    "original": "A judgment oracle against a specific city, naming Nebuchadnezzar as the agent, followed by laments (27–28).",
+    "history": [
+     {
+      "label": "Tyre, Lebanon",
+      "url": "https://en.wikipedia.org/wiki/Tyre,_Lebanon"
+     },
+     {
+      "label": "Siege of Tyre (586–573 BC)",
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Tyre_(586%E2%80%93573_BC)"
+     },
+     {
+      "label": "Phoenicia",
+      "url": "https://en.wikipedia.org/wiki/Phoenicia"
+     },
+     {
+      "label": "Book of Ezekiel",
+      "url": "https://en.wikipedia.org/wiki/Book_of_Ezekiel"
+     }
+    ]
+   }
+  },
+  {
+   "id": "egypt-40",
+   "cat": "nations",
+   "status": "failed",
+   "title": "Egypt left empty for forty years",
+   "prophecy": [
+    "Ezek.29.9-16",
+    "Ezek.30.10-12"
+   ],
+   "fulfil": [],
+   "says": "Egypt will be utterly desolate 'from Migdol to Syene', with no human or animal passing through it for forty years; the Egyptians will be scattered among the nations and then brought back.",
+   "happened": "No record of any forty-year desolation or exile of Egypt. Nebuchadnezzar did campaign against Egypt in 568/567 BC (a damaged Babylonian tablet mentions it), but Pharaoh Amasis II reigned until 526 BC over a prosperous Egypt. Egypt fell to Persia in 525 BC but was not emptied.",
+   "believers": "Some see poetic exaggeration for a period of humiliation; some place the forty years in Babylonian or Persian domination; some hold it is still future.",
+   "critics": "Herodotus and Egyptian records describe Amasis' long, prosperous reign at exactly this time.",
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Amasis_II",
+    "https://en.wikipedia.org/wiki/Nebuchadnezzar_II"
+   ],
+   "context": {
+    "passage": "Ezek.29.1-32.32",
+    "who": "Ezekiel, in Babylon, against Pharaoh and Egypt.",
+    "when": "Jan 587 BC (29:1); 29:17–21 is dated 571 BC.",
+    "setting": "Egypt had encouraged Judah's revolt against Babylon and failed to help ('a staff of reed', 29:6).",
+    "why": "To show that Egypt, Judah's false hope, would itself be humbled by Babylon.",
+    "original": "Oracles against Pharaoh Hophra (Apries) and Egypt; the 40 years mirror Israel's wilderness years.",
+    "history": [
+     {
+      "label": "Apries (Hophra)",
+      "url": "https://en.wikipedia.org/wiki/Apries"
+     },
+     {
+      "label": "Amasis II",
+      "url": "https://en.wikipedia.org/wiki/Amasis_II"
+     },
+     {
+      "label": "Twenty-sixth Dynasty of Egypt",
+      "url": "https://en.wikipedia.org/wiki/Twenty-sixth_Dynasty_of_Egypt"
+     }
+    ]
+   }
+  },
+  {
+   "id": "damascus",
+   "cat": "nations",
+   "status": "partial",
+   "title": "Damascus becomes a ruinous heap",
+   "prophecy": [
+    "Isa.17.1-3"
+   ],
+   "fulfil": [
+    "2Kgs.16.9"
+   ],
+   "says": "Damascus will cease to be a city and become a heap of ruins.",
+   "happened": "Tiglath-Pileser III of Assyria captured Damascus in 732 BC, killed King Rezin and deported its people (2 Kings 16:9 and Assyrian records agree). But Damascus was never abandoned; it is one of the oldest continuously inhabited cities in the world.",
+   "believers": "Fulfilled in 732 BC when the kingdom of Damascus ended; or awaits a future, final destruction.",
+   "critics": "The Assyrian conquest fits, but the city itself did not cease to exist.",
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Tiglath-Pileser_III",
+    "https://en.wikipedia.org/wiki/Damascus"
+   ],
+   "context": {
+    "passage": "Isa.17.1-14",
+    "who": "Isaiah of Jerusalem, about Aram (Damascus) and its ally Israel (Ephraim).",
+    "when": "c. 735–732 BC, during the Syro-Ephraimite war.",
+    "setting": "Damascus and Israel were attacking Judah; Assyria was about to crush them.",
+    "why": "To tell Judah not to fear: its attackers are about to be destroyed.",
+    "original": "An oracle against the coalition; verse 3 names Ephraim's fall too.",
+    "history": [
+     {
+      "label": "Aram-Damascus",
+      "url": "https://en.wikipedia.org/wiki/Aram-Damascus"
+     },
+     {
+      "label": "Syro-Ephraimite War",
+      "url": "https://en.wikipedia.org/wiki/Syro-Ephraimite_War"
+     },
+     {
+      "label": "Tiglath-Pileser III",
+      "url": "https://en.wikipedia.org/wiki/Tiglath-Pileser_III"
+     }
+    ]
+   }
+  },
+  {
+   "id": "babylon",
+   "cat": "nations",
+   "status": "partial",
+   "title": "Babylon overthrown by the Medes and never lived in again",
+   "prophecy": [
+    "Isa.13.17-22",
+    "Jer.51.11",
+    "Jer.51.37",
+    "Jer.51.62"
+   ],
+   "fulfil": [
+    "Dan.5.30-31"
+   ],
+   "says": "The Medes will destroy Babylon like Sodom and Gomorrah; it will never be inhabited again, not even by nomads' tents.",
+   "happened": "Babylon fell in 539 BC to Cyrus the Persian (with Median allies) almost without a fight; the Nabonidus Chronicle and the Cyrus Cylinder say the city was spared. It stayed a major city under the Persians, and Alexander the Great died there in 323 BC. It declined after the Seleucids built Seleucia nearby, and was largely deserted by the early centuries AD.",
+   "believers": "Fulfilled in the long run: Babylon did become an uninhabited ruin. Many also read Revelation 17–18 as a later, symbolic Babylon.",
+   "critics": "The sudden, violent destruction by the Medes described in the prophecy did not happen; the city faded away over some six centuries.",
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Fall_of_Babylon",
+    "https://en.wikipedia.org/wiki/Cyrus_Cylinder",
+    "https://en.wikipedia.org/wiki/Babylon"
+   ],
+   "context": {
+    "passage": "Isa.13.1-22",
+    "who": "The heading names Isaiah son of Amoz; many scholars assign Isa 13–14 and Jer 50–51 to the exile period.",
+    "when": "Isa 13 heading implies 8th century BC; scholarly date c. 550s BC. Jer 51:59–64 is dated 594/593 BC.",
+    "setting": "Babylon had destroyed Jerusalem and held the Jews in exile; the Medes were rising.",
+    "why": "To promise the exiles that their oppressor would fall.",
+    "original": "Holy-war poetry: cosmic signs, the Medes as God's army, a city turned to desert like Sodom.",
+    "history": [
+     {
+      "label": "Neo-Babylonian Empire",
+      "url": "https://en.wikipedia.org/wiki/Neo-Babylonian_Empire"
+     },
+     {
+      "label": "Medes",
+      "url": "https://en.wikipedia.org/wiki/Medes"
+     },
+     {
+      "label": "Fall of Babylon",
+      "url": "https://en.wikipedia.org/wiki/Fall_of_Babylon"
+     }
+    ]
+   }
+  },
+  {
+   "id": "nineveh",
+   "cat": "nations",
+   "status": "fulfilled",
+   "title": "Nineveh will fall (Nahum)",
+   "prophecy": [
+    "Nah.2.8-13",
+    "Nah.3.1-7",
+    "Zeph.2.13-15"
+   ],
+   "fulfil": [],
+   "says": "Nineveh, Assyria's capital, will be plundered and left desolate.",
+   "happened": "Nineveh was sacked in 612 BC by Babylonians, Medes and Scythians (Babylonian Chronicle). It was never again a capital and lay largely in ruins.",
+   "believers": "A clear fulfilled prophecy.",
+   "critics": "Nahum is usually dated shortly before 612 BC, when Assyria was already weakening, so the prediction was bold but not unthinkable.",
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Battle_of_Nineveh_(612_BC)"
+   ],
+   "context": {
+    "passage": "Nah.1.1-3.19",
+    "who": "Nahum of Elkosh, to Judah, about Assyria's capital.",
+    "when": "Between the fall of Thebes (663 BC, cited 3:8) and Nineveh's fall (612 BC).",
+    "setting": "Assyria had dominated and brutalised the region for over a century.",
+    "why": "To announce relief for Judah and God's justice on a cruel empire.",
+    "original": "A victory poem celebrating the coming sack of Nineveh.",
+    "history": [
+     {
+      "label": "Book of Nahum",
+      "url": "https://en.wikipedia.org/wiki/Book_of_Nahum"
+     },
+     {
+      "label": "Nineveh",
+      "url": "https://en.wikipedia.org/wiki/Nineveh"
+     },
+     {
+      "label": "Neo-Assyrian Empire",
+      "url": "https://en.wikipedia.org/wiki/Neo-Assyrian_Empire"
+     }
+    ]
+   }
+  },
+  {
+   "id": "egypt-isa19",
+   "cat": "nations",
+   "status": "partial",
+   "title": "The Nile dries up; Egypt speaks 'the language of Canaan'",
+   "prophecy": [
+    "Isa.19.5-10",
+    "Isa.19.18-25"
+   ],
+   "fulfil": [],
+   "says": "The Nile will dry up. Five Egyptian cities will speak the language of Canaan and swear by the LORD; there will be an altar to the LORD in Egypt and a highway from Egypt to Assyria.",
+   "happened": "The Nile has never dried up. There were Jewish temples in Egypt: at Elephantine (5th century BC) and at Leontopolis, whose founder Onias IV cited this very passage (according to Josephus).",
+   "believers": "The altar and Jewish communities in Egypt fulfilled part of it; the rest is poetic or future (a messianic age when Egypt and Assyria worship together).",
+   "critics": "The physical predictions about the Nile did not happen.",
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Elephantine_papyri",
+    "https://en.wikipedia.org/wiki/Onias_IV"
+   ],
+   "context": {
+    "passage": "Isa.19.1-25",
+    "who": "Isaiah of Jerusalem (vv. 16–25 are often dated later), about Egypt.",
+    "when": "8th century BC; the prose additions possibly Persian or Hellenistic era.",
+    "setting": "Judah kept looking to Egypt for help against Assyria.",
+    "why": "First to show Egypt's weakness (1–15), then a vision of Egypt and Assyria worshipping Israel's God together (16–25).",
+    "original": "Judgment followed by an astonishing universal blessing: 'Egypt my people, Assyria the work of my hands' (19:25).",
+    "history": [
+     {
+      "label": "Elephantine papyri",
+      "url": "https://en.wikipedia.org/wiki/Elephantine_papyri"
+     },
+     {
+      "label": "History of the Jews in Egypt",
+      "url": "https://en.wikipedia.org/wiki/History_of_the_Jews_in_Egypt"
+     }
+    ]
+   }
+  },
+  {
+   "id": "edom",
+   "cat": "nations",
+   "status": "fulfilled",
+   "title": "Edom will become desolate",
+   "prophecy": [
+    "Obad.1.1-18",
+    "Jer.49.17-18",
+    "Mal.1.3-4"
+   ],
+   "fulfil": [],
+   "says": "Edom will be brought down and left desolate; no survivor will remain of Esau's house.",
+   "happened": "Edom lost its land to Arab tribes and then the Nabataeans from the 6th–4th centuries BC. Edomites who moved into southern Judea (Idumea) were conquered and made to adopt Judaism by John Hyrcanus (c. 125 BC); after the 1st century AD they vanish as a people. Herod the Great was of Idumean descent.",
+   "believers": "Fulfilled: Edom disappeared as a nation.",
+   "critics": "Largely matches history, though 'no survivor' is hyperbole; Edomites were absorbed rather than wiped out.",
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Edom",
+    "https://en.wikipedia.org/wiki/Idumea"
+   ],
+   "context": {
+    "passage": "Obad.1.1-21",
+    "who": "Obadiah (unknown otherwise), about Edom, Judah's neighbour descended from Esau.",
+    "when": "After 587/586 BC.",
+    "setting": "Edom had joined in looting Jerusalem and handing over fugitives when Babylon took it (Obad 11–14; Ps 137:7).",
+    "why": "To condemn Edom's betrayal of its 'brother' and promise Judah's restoration.",
+    "original": "A short oracle of judgment on Edom and restoration for Israel.",
+    "history": [
+     {
+      "label": "Edom",
+      "url": "https://en.wikipedia.org/wiki/Edom"
+     },
+     {
+      "label": "Book of Obadiah",
+      "url": "https://en.wikipedia.org/wiki/Book_of_Obadiah"
+     },
+     {
+      "label": "Nabataeans",
+      "url": "https://en.wikipedia.org/wiki/Nabataeans"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sennacherib",
+   "cat": "kings",
+   "status": "fulfilled",
+   "title": "Assyria will not take Jerusalem; Sennacherib will die by the sword",
+   "prophecy": [
+    "2Kgs.19.6-7",
+    "2Kgs.19.32-34",
+    "Isa.37.33-35"
+   ],
+   "fulfil": [
+    "2Kgs.19.35-37"
+   ],
+   "says": "The king of Assyria will not enter Jerusalem or shoot an arrow there; he will go home and fall by the sword in his own land.",
+   "happened": "Sennacherib's own annals (701 BC) boast that he shut Hezekiah up 'like a bird in a cage' and took heavy tribute, but do not claim to have taken Jerusalem, while the reliefs from his palace show the conquest of Lachish instead. He was murdered by his sons in 681 BC, as Babylonian records confirm.",
+   "believers": "A clear fulfilled prophecy.",
+   "critics": "The outcome matches. Note that 2 Kings 18:14–16 also records Hezekiah paying tribute, which the prophecy doesn't mention, and the murder came twenty years later.",
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Sennacherib%27s_campaign_in_the_Levant",
+    "https://en.wikipedia.org/wiki/Sennacherib"
+   ],
+   "context": {
+    "passage": "2Kgs.18.13-19.37",
+    "who": "Isaiah, answering King Hezekiah of Judah.",
+    "when": "701 BC.",
+    "setting": "Sennacherib of Assyria had taken Judah's fortified cities, including Lachish, and his officer demanded Jerusalem's surrender.",
+    "why": "To assure Hezekiah that God would defend Jerusalem.",
+    "original": "A royal oracle in a crisis; the narrative is paralleled in Isaiah 36–37.",
+    "history": [
+     {
+      "label": "Sennacherib's campaign in the Levant",
+      "url": "https://en.wikipedia.org/wiki/Sennacherib%27s_campaign_in_the_Levant"
+     },
+     {
+      "label": "Siege of Lachish",
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Lachish"
+     },
+     {
+      "label": "Taylor Prism",
+      "url": "https://en.wikipedia.org/wiki/Taylor_prism"
+     },
+     {
+      "label": "Hezekiah",
+      "url": "https://en.wikipedia.org/wiki/Hezekiah"
+     }
+    ]
+   }
+  },
+  {
+   "id": "josiah-peace",
+   "cat": "kings",
+   "status": "failed",
+   "title": "Josiah will be buried in peace",
+   "prophecy": [
+    "2Kgs.22.18-20",
+    "2Chr.34.26-28"
+   ],
+   "fulfil": [
+    "2Kgs.23.29-30",
+    "2Chr.35.23-24"
+   ],
+   "says": "The prophetess Huldah tells King Josiah he will be gathered to his grave in peace and will not see the disaster coming on Jerusalem.",
+   "happened": "Josiah was killed by Pharaoh Necho II at Megiddo in 609 BC, in battle (Chronicles) or when he went to meet Necho (Kings).",
+   "believers": "'In peace' means before the Babylonian disaster, which he did not live to see; he was buried in his own tomb in Jerusalem.",
+   "critics": "A king killed by an enemy at Megiddo did not die 'in peace' in the ordinary sense; the prophecy was likely written before his unexpected death.",
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Josiah",
+    "https://en.wikipedia.org/wiki/Battle_of_Megiddo_(609_BC)"
+   ],
+   "context": {
+    "passage": "2Kgs.22.1-20",
+    "who": "Huldah the prophetess, consulted by King Josiah's officials.",
+    "when": "622 BC, the 18th year of Josiah.",
+    "setting": "A 'book of the law' (probably a form of Deuteronomy) had been found in the Temple; its curses alarmed the king.",
+    "why": "To confirm the coming judgment on Judah but spare Josiah for his humility.",
+    "original": "An oracle to the king about his own fate.",
+    "history": [
+     {
+      "label": "Josiah",
+      "url": "https://en.wikipedia.org/wiki/Josiah"
+     },
+     {
+      "label": "Huldah",
+      "url": "https://en.wikipedia.org/wiki/Huldah"
+     },
+     {
+      "label": "Battle of Megiddo (609 BC)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Megiddo_(609_BC)"
+     },
+     {
+      "label": "Necho II",
+      "url": "https://en.wikipedia.org/wiki/Necho_II"
+     }
+    ]
+   }
+  },
+  {
+   "id": "zedekiah",
+   "cat": "kings",
+   "status": "partial",
+   "title": "Zedekiah will die in peace — and won't see Babylon",
+   "prophecy": [
+    "Jer.34.4-5",
+    "Ezek.12.13"
+   ],
+   "fulfil": [
+    "2Kgs.25.6-7",
+    "Jer.52.10-11"
+   ],
+   "says": "Jeremiah: Zedekiah will not die by the sword but in peace, mourned with burning spices. Ezekiel: he will be taken to Babylon but will not see it, though he will die there.",
+   "happened": "After Jerusalem fell (587/586 BC), Zedekiah's sons were killed before his eyes, he was blinded and taken to Babylon, where he died in prison.",
+   "believers": "Ezekiel's riddle came true exactly: he went to Babylon blind. Jeremiah's 'peace' means he died naturally, not by the sword, and Jeremiah 34:2–5 was conditional on surrender.",
+   "critics": "Ezekiel's detail is so exact that many think it was added after the event. Dying blind in a Babylonian prison is hard to call 'in peace'.",
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Zedekiah",
+    "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(587_BC)"
+   ],
+   "context": {
+    "passage": "Jer.34.1-7",
+    "who": "Jeremiah to King Zedekiah; Ezekiel to the exiles in Babylon.",
+    "when": "588 BC, during the Babylonian siege.",
+    "setting": "Babylon besieged Jerusalem; only Lachish and Azekah still held out (34:7, matching the Lachish ostraca).",
+    "why": "To urge surrender: the city would fall, but the king could save his life.",
+    "original": "Oracles about the last king of Judah.",
+    "history": [
+     {
+      "label": "Zedekiah",
+      "url": "https://en.wikipedia.org/wiki/Zedekiah"
+     },
+     {
+      "label": "Siege of Jerusalem (587 BC)",
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(587_BC)"
+     },
+     {
+      "label": "Lachish letters",
+      "url": "https://en.wikipedia.org/wiki/Lachish_letters"
+     }
+    ]
+   }
+  },
+  {
+   "id": "jehoiakim",
+   "cat": "kings",
+   "status": "partial",
+   "title": "Jehoiakim: no heir on the throne, an unburied corpse",
+   "prophecy": [
+    "Jer.22.18-19",
+    "Jer.36.30"
+   ],
+   "fulfil": [
+    "2Kgs.24.6",
+    "2Kgs.24.8"
+   ],
+   "says": "None of Jehoiakim's descendants will sit on David's throne; he will have the burial of a donkey, dragged and thrown outside Jerusalem's gates.",
+   "happened": "His son Jehoiachin succeeded him and reigned three months before surrendering to Babylon (597 BC). 2 Kings says Jehoiakim 'slept with his fathers', without describing his burial; no outside source records it.",
+   "believers": "A three-month reign under siege is not really 'sitting' on the throne. 'Slept with his fathers' just means he died, so his body may still have been dishonoured.",
+   "critics": "His son did take the throne, against the plain words of 36:30.",
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Jehoiakim",
+    "https://en.wikipedia.org/wiki/Jeconiah"
+   ],
+   "context": {
+    "passage": "Jer.36.1-32",
+    "who": "Jeremiah, through his scribe Baruch, to King Jehoiakim.",
+    "when": "604 BC (fifth year of Jehoiakim).",
+    "setting": "Jehoiakim burned Jeremiah's scroll column by column as it was read to him.",
+    "why": "To pronounce judgment on the king who rejected God's word.",
+    "original": "An oracle against the king personally.",
+    "history": [
+     {
+      "label": "Jehoiakim",
+      "url": "https://en.wikipedia.org/wiki/Jehoiakim"
+     },
+     {
+      "label": "Baruch ben Neriah",
+      "url": "https://en.wikipedia.org/wiki/Baruch_ben_Neriah"
+     },
+     {
+      "label": "Battle of Carchemish",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Carchemish"
+     }
+    ]
+   }
+  },
+  {
+   "id": "jeconiah",
+   "cat": "kings",
+   "status": "disputed",
+   "title": "Jeconiah 'childless': none of his line will rule",
+   "prophecy": [
+    "Jer.22.24-30"
+   ],
+   "fulfil": [
+    "1Chr.3.17-19",
+    "Hag.2.23",
+    "Matt.1.12"
+   ],
+   "says": "Write this man down as childless; none of his descendants will sit on David's throne or rule in Judah again.",
+   "happened": "Babylonian ration tablets name 'Ya'ukin, king of Judah' and his five sons in Babylon. His grandson Zerubbabel became Persian governor of Judah (not king). Matthew's genealogy of Jesus runs through Jeconiah.",
+   "believers": "'Childless' is explained in the verse itself: childless as far as the throne goes. No descendant ruled as king. Christians note Jesus' legal descent through Joseph avoids the curse or that the curse was reversed; rabbinic tradition (Pesikta) says Jeconiah repented and the curse was lifted.",
+   "critics": "Haggai 2:23 seems to undo the curse ('I will make you [Zerubbabel] like a signet ring', reversing Jer 22:24). Matthew's genealogy puts Jesus in the cursed line.",
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Jeconiah",
+    "https://en.wikipedia.org/wiki/Jehoiachin%27s_Rations_Tablets"
+   ],
+   "context": {
+    "passage": "Jer.22.24-30",
+    "who": "Jeremiah, about the young king Jeconiah (Jehoiachin, Coniah).",
+    "when": "597 BC, as he was deported to Babylon.",
+    "setting": "Many in Judah hoped the exiled king would soon return (Jer 28:4).",
+    "why": "To crush that hope: Jeconiah will not return, and his line will not rule.",
+    "original": "An oracle against a king.",
+    "history": [
+     {
+      "label": "Jeconiah",
+      "url": "https://en.wikipedia.org/wiki/Jeconiah"
+     },
+     {
+      "label": "Jehoiachin's Rations Tablets",
+      "url": "https://en.wikipedia.org/wiki/Jehoiachin%27s_Rations_Tablets"
+     },
+     {
+      "label": "Zerubbabel",
+      "url": "https://en.wikipedia.org/wiki/Zerubbabel"
+     }
+    ]
+   }
+  },
+  {
+   "id": "jeroboam",
+   "cat": "kings",
+   "status": "partial",
+   "title": "Jeroboam II will die by the sword",
+   "prophecy": [
+    "Amos.7.9",
+    "Amos.7.11"
+   ],
+   "fulfil": [
+    "2Kgs.14.29",
+    "2Kgs.15.8-10"
+   ],
+   "says": "Amos 7:9: God will rise against 'the house of Jeroboam' with the sword. Amos 7:11, as the priest Amaziah reports it: 'Jeroboam shall die by the sword'.",
+   "happened": "Jeroboam II died naturally ('slept with his fathers'). His son Zechariah was assassinated after six months, ending the dynasty.",
+   "believers": "Amos actually said 'the house of Jeroboam' (7:9), which came true; 7:11 is the hostile priest's distorted report.",
+   "critics": "Amos doesn't correct Amaziah's version in his reply (7:14–17).",
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Jeroboam_II",
+    "https://en.wikipedia.org/wiki/Book_of_Amos"
+   ],
+   "context": {
+    "passage": "Amos.7.1-17",
+    "who": "Amos, a herdsman from Tekoa in Judah, preaching at Bethel in the northern kingdom.",
+    "when": "c. 760–750 BC.",
+    "setting": "Israel was prosperous under Jeroboam II but unjust to the poor.",
+    "why": "To announce judgment on Israel's royal sanctuary and dynasty; the priest Amaziah expels him.",
+    "original": "Visions of judgment and the confrontation with Amaziah.",
+    "history": [
+     {
+      "label": "Jeroboam II",
+      "url": "https://en.wikipedia.org/wiki/Jeroboam_II"
+     },
+     {
+      "label": "Amos (prophet)",
+      "url": "https://en.wikipedia.org/wiki/Amos_(prophet)"
+     },
+     {
+      "label": "Bethel",
+      "url": "https://en.wikipedia.org/wiki/Bethel"
+     }
+    ]
+   }
+  },
+  {
+   "id": "jonah",
+   "cat": "nations",
+   "status": "conditional",
+   "title": "Nineveh destroyed in forty days",
+   "prophecy": [
+    "Jonah.3.4"
+   ],
+   "fulfil": [
+    "Jonah.3.10",
+    "Jer.18.7-10"
+   ],
+   "says": "Yet forty days, and Nineveh will be overthrown.",
+   "happened": "The book itself says Nineveh repented and God relented. Nineveh actually fell in 612 BC. There is no outside record of a mass repentance.",
+   "believers": "Jeremiah 18:7–10 states the principle: warnings of disaster are conditional on repentance.",
+   "critics": "Many scholars read Jonah as a story (written after the exile) about God's mercy to foreigners rather than a historical report.",
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Book_of_Jonah"
+   ],
+   "context": {
+    "passage": "Jonah.3.1-10",
+    "who": "The prophet Jonah (named in 2 Kgs 14:25), sent to Nineveh.",
+    "when": "Set in the 8th century BC; most scholars date the book to the Persian period (5th–4th century BC).",
+    "setting": "Nineveh was the capital of Israel's great enemy, Assyria.",
+    "why": "To show God's mercy even to Israel's enemies when they repent, against Jonah's resentment.",
+    "original": "A story with a one-line prophecy that is withdrawn.",
+    "history": [
+     {
+      "label": "Book of Jonah",
+      "url": "https://en.wikipedia.org/wiki/Book_of_Jonah"
+     },
+     {
+      "label": "Nineveh",
+      "url": "https://en.wikipedia.org/wiki/Nineveh"
+     }
+    ]
+   }
+  },
+  {
+   "id": "micah-zion",
+   "cat": "nations",
+   "status": "conditional",
+   "title": "Zion ploughed like a field (under Hezekiah)",
+   "prophecy": [
+    "Mic.3.12"
+   ],
+   "fulfil": [
+    "Jer.26.18-19"
+   ],
+   "says": "Because of the leaders' corruption, Zion will be ploughed like a field and Jerusalem become heaps of rubble.",
+   "happened": "A century later, the elders in Jeremiah 26:18–19 quote Micah and say it did not happen in Hezekiah's day because Hezekiah repented. Jerusalem was destroyed later, in 587/586 BC.",
+   "believers": "A conditional warning, withdrawn on repentance and later carried out.",
+   "critics": "The Bible itself records an unfulfilled prophecy and explains why.",
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Book_of_Micah"
+   ],
+   "context": {
+    "passage": "Mic.3.1-12",
+    "who": "Micah of Moresheth, to Jerusalem's rulers, priests and prophets.",
+    "when": "c. 725–700 BC, under Hezekiah.",
+    "setting": "Leaders took bribes and built Jerusalem 'with blood' while claiming God was with them.",
+    "why": "To warn that corruption would bring the city's destruction.",
+    "original": "A judgment oracle; Jer 26:18–19 records its effect a century later.",
+    "history": [
+     {
+      "label": "Micah (prophet)",
+      "url": "https://en.wikipedia.org/wiki/Micah_(prophet)"
+     },
+     {
+      "label": "Hezekiah",
+      "url": "https://en.wikipedia.org/wiki/Hezekiah"
+     }
+    ]
+   }
+  },
+  {
+   "id": "seventy-years",
+   "cat": "nations",
+   "status": "fulfilled",
+   "title": "Seventy years under Babylon",
+   "prophecy": [
+    "Jer.25.11-12",
+    "Jer.29.10"
+   ],
+   "fulfil": [
+    "2Chr.36.20-23",
+    "Ezra.1.1",
+    "Dan.9.2",
+    "Zech.1.12"
+   ],
+   "says": "The nations will serve the king of Babylon seventy years; then Babylon will be punished and the exiles return.",
+   "happened": "Babylon dominated Judah from about 605 BC until Cyrus took Babylon in 539 BC (66 years). The Temple was destroyed in 587/586 BC and the new one dedicated in 516/515 BC (about 70 years).",
+   "believers": "Fulfilled, counting from 605 BC to the return (c. 537), or from Temple to Temple.",
+   "critics": "Close enough to be a round number for a lifetime (Ps 90:10); Zechariah 1:12 and Daniel 9 show later writers re-counting it.",
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Babylonian_captivity"
+   ],
+   "context": {
+    "passage": "Jer.25.1-14",
+    "who": "Jeremiah, to the people of Judah.",
+    "when": "605 BC, the fourth year of Jehoiakim and first of Nebuchadnezzar.",
+    "setting": "Babylon had just defeated Egypt at Carchemish and become master of the region.",
+    "why": "To declare that Babylon's rule was God's judgment and would last a lifetime, then end.",
+    "original": "A summary sermon of Jeremiah's 23 years of preaching.",
+    "history": [
+     {
+      "label": "Babylonian captivity",
+      "url": "https://en.wikipedia.org/wiki/Babylonian_captivity"
+     },
+     {
+      "label": "Battle of Carchemish",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Carchemish"
+     }
+    ]
+   }
+  },
+  {
+   "id": "cyrus",
+   "cat": "nations",
+   "status": "after",
+   "title": "Cyrus named in advance",
+   "prophecy": [
+    "Isa.44.28",
+    "Isa.45.1-4"
+   ],
+   "fulfil": [
+    "Ezra.1.1-4"
+   ],
+   "says": "God calls Cyrus by name as his 'anointed', who will let Jerusalem and the Temple be rebuilt.",
+   "happened": "Cyrus the Great took Babylon in 539 BC and let deported peoples return and restore their temples (Cyrus Cylinder; Ezra 1).",
+   "believers": "Isaiah of Jerusalem (8th century BC) named Cyrus about 150 years beforehand — a striking prediction.",
+   "critics": "Most scholars assign Isaiah 40–55 to an anonymous prophet ('Second Isaiah') writing in Babylon around 550–539 BC, when Cyrus was already rising. The style, setting (exile already happened) and theology differ from Isaiah 1–39.",
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Deutero-Isaiah",
+    "https://en.wikipedia.org/wiki/Cyrus_the_Great",
+    "https://en.wikipedia.org/wiki/Cyrus_Cylinder"
+   ],
+   "context": {
+    "passage": "Isa.44.24-45.13",
+    "who": "An anonymous prophet of the exile ('Second Isaiah'), to the exiles in Babylon.",
+    "when": "c. 550–539 BC (critical); 8th century BC (traditional).",
+    "setting": "Cyrus of Persia was conquering the Near East; Babylon's fall looked likely.",
+    "why": "To persuade discouraged exiles that the foreign king Cyrus was God's chosen instrument to free them.",
+    "original": "A divine speech calling Cyrus 'my shepherd' and 'his anointed'.",
+    "history": [
+     {
+      "label": "Cyrus the Great",
+      "url": "https://en.wikipedia.org/wiki/Cyrus_the_Great"
+     },
+     {
+      "label": "Cyrus Cylinder",
+      "url": "https://en.wikipedia.org/wiki/Cyrus_Cylinder"
+     },
+     {
+      "label": "Deutero-Isaiah",
+      "url": "https://en.wikipedia.org/wiki/Deutero-Isaiah"
+     }
+    ]
+   }
+  },
+  {
+   "id": "josiah-named",
+   "cat": "kings",
+   "status": "after",
+   "title": "Josiah named 300 years in advance",
+   "prophecy": [
+    "1Kgs.13.1-3"
+   ],
+   "fulfil": [
+    "2Kgs.23.15-18"
+   ],
+   "says": "A prophet at Bethel announces that a king of David's line, named Josiah, will burn the priests' bones on this altar.",
+   "happened": "Josiah (r. 640–609 BC) desecrated the Bethel altar as described.",
+   "believers": "A genuine prediction made around 930 BC.",
+   "critics": "Kings was compiled in or after Josiah's reign (the 'Deuteronomistic History'), so the story was told knowing the outcome.",
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Deuteronomistic_history",
+    "https://en.wikipedia.org/wiki/Josiah"
+   ],
+   "context": {
+    "passage": "1Kgs.12.25-13.10",
+    "who": "An unnamed 'man of God from Judah', confronting Jeroboam I at Bethel.",
+    "when": "Set c. 930 BC; the book of Kings was compiled c. 620–560 BC.",
+    "setting": "Jeroboam I set up golden calves at Bethel and Dan to rival Jerusalem's Temple.",
+    "why": "To condemn the northern shrine as illegitimate, a central theme of the books of Kings.",
+    "original": "A prophetic legend tied to Josiah's later reform.",
+    "history": [
+     {
+      "label": "Jeroboam",
+      "url": "https://en.wikipedia.org/wiki/Jeroboam"
+     },
+     {
+      "label": "Bethel",
+      "url": "https://en.wikipedia.org/wiki/Bethel"
+     },
+     {
+      "label": "Deuteronomistic history",
+      "url": "https://en.wikipedia.org/wiki/Deuteronomistic_history"
+     }
+    ]
+   }
+  },
+  {
+   "id": "isa-7-sign",
+   "cat": "messiah",
+   "status": "reapplied",
+   "diff": "isa-7-14",
+   "title": "The sign to Ahaz: a child called Immanuel",
+   "prophecy": [
+    "Isa.7.10-16",
+    "Isa.8.3-4"
+   ],
+   "fulfil": [
+    "Matt.1.22-23",
+    "2Kgs.16.9",
+    "2Kgs.15.29-30"
+   ],
+   "says": "As a sign to King Ahaz (c. 734 BC), a young woman will bear a son called Immanuel; before he knows right from wrong, the two kings Ahaz fears (Israel and Damascus) will be gone.",
+   "happened": "Within a few years Assyria destroyed Damascus (732 BC) and King Pekah of Israel was killed (732 BC). Isaiah 8:3–4 reports a child born to the prophet as a matching sign. Matthew applies the verse to the virgin birth of Jesus, quoting the Greek 'parthenos'.",
+   "believers": "A double fulfilment: a near sign for Ahaz, and a fuller meaning in Jesus, the true 'God with us' (Isa 9:6–7 continues the theme).",
+   "critics": "In context the sign had to come within Ahaz's lifetime to mean anything to him; the Hebrew 'almah' means a young woman, not specifically a virgin. Jewish readers have always read it this way.",
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Isaiah_7:14",
+    "https://en.wikipedia.org/wiki/Syro-Ephraimite_War"
+   ],
+   "context": {
+    "passage": "Isa.7.1-8.10",
+    "when": "c. 735–732 BC",
+    "setting": "The Syro-Ephraimite war. Kings Rezin of Damascus and Pekah of Israel besiege Jerusalem to force King Ahaz into an anti-Assyrian alliance. Isaiah meets Ahaz at the water channel and tells him not to fear: the sign of the child means the threat will be over within a few years.",
+    "original": "The sign is for Ahaz, in his lifetime: 'before the child knows to refuse evil and choose good, the land whose two kings you dread will be deserted' (7:16). The 'young woman' (ha-almah, with the definite article) is someone present or known; 8:3–4 reports a matching child born to Isaiah. Nothing in the chapter speaks of a birth seven centuries later.",
+    "history": [
+     {
+      "label": "Syro-Ephraimite War",
+      "url": "https://en.wikipedia.org/wiki/Syro-Ephraimite_War"
+     },
+     {
+      "label": "Ahaz",
+      "url": "https://en.wikipedia.org/wiki/Ahaz"
+     },
+     {
+      "label": "Tiglath-Pileser III takes Damascus (732 BC)",
+      "url": "https://en.wikipedia.org/wiki/Tiglath-Pileser_III"
+     }
+    ],
+    "who": "Isaiah son of Amoz, prophet in Jerusalem, speaking to King Ahaz of Judah and his court.",
+    "why": "To persuade Ahaz to trust God instead of paying Assyria for protection (which he did anyway, 2 Kgs 16:7–8)."
+   }
+  },
+  {
+   "id": "hos-11-1",
+   "cat": "messiah",
+   "status": "reapplied",
+   "diff": "hos-11-1",
+   "title": "'Out of Egypt I called my son'",
+   "prophecy": [
+    "Hos.11.1-2"
+   ],
+   "fulfil": [
+    "Matt.2.14-15"
+   ],
+   "says": "When Israel was a child, I loved him, and out of Egypt I called my son. The more they were called, the more they went away and sacrificed to the Baals.",
+   "happened": "Hosea is looking back at the Exodus: the 'son' is the nation Israel (as in Exod 4:22). Matthew applies it to the infant Jesus returning from Egypt.",
+   "believers": "Typology: Jesus re-lives Israel's story (Egypt, wilderness, testing) and is the faithful Son where Israel failed.",
+   "critics": "It is not a prediction at all, and verse 2 (the son worshipping Baals) cannot fit Jesus.",
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Flight_into_Egypt",
+    "https://en.wikipedia.org/wiki/Typology_(theology)"
+   ],
+   "context": {
+    "passage": "Hos.11.1-11",
+    "when": "c. 750–722 BC",
+    "setting": "Hosea preaches to the northern kingdom of Israel in its last decades before Assyria destroys it (722 BC).",
+    "original": "A look back, not forward: God remembers loving Israel as a child and calling the nation out of Egypt in the Exodus (Exod 4:22, 'Israel is my firstborn son'). The same 'son' then worships the Baals (11:2). The passage is a lament over Israel's ingratitude and a promise of mercy.",
+    "history": [
+     {
+      "label": "Kingdom of Israel (Samaria)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Israel_(Samaria)"
+     },
+     {
+      "label": "Assyrian captivity of Israel",
+      "url": "https://en.wikipedia.org/wiki/Assyrian_captivity_of_Israel"
+     }
+    ],
+    "who": "Hosea, prophet of the northern kingdom, speaking for God to the people of Israel (Ephraim).",
+    "why": "To show God's lasting love despite Israel's idolatry, and to warn of exile to Assyria (11:5)."
+   }
+  },
+  {
+   "id": "jer-31-15",
+   "cat": "messiah",
+   "status": "reapplied",
+   "title": "Rachel weeping for her children",
+   "prophecy": [
+    "Jer.31.15-17"
+   ],
+   "fulfil": [
+    "Matt.2.16-18"
+   ],
+   "says": "A voice is heard in Ramah: Rachel weeping for her children, because they are no more. The next verses say: stop weeping, they will come back from the enemy's land.",
+   "happened": "Jeremiah pictures Rachel, mother of the northern tribes, mourning the exiles (Ramah was a gathering point for deportees, Jer 40:1), with a promise they will return. Matthew applies it to Herod's killing of Bethlehem's infants. Rachel's tomb was placed near Bethlehem by tradition (Gen 35:19).",
+   "believers": "The grief of Israel's exile is echoed and gathered up in the grief at Jesus' birth, and the promise of hope follows in both.",
+   "critics": "The original is about exile and return, not a prediction; Herod's massacre itself has no outside record.",
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Massacre_of_the_Innocents"
+   ],
+   "context": {
+    "passage": "Jer.31.15-22",
+    "when": "c. 587–586 BC",
+    "setting": "Jerusalem has fallen to Babylon. Captives were gathered at Ramah before deportation (Jer 40:1). Jeremiah 30–33, the 'Book of Consolation', promises a return.",
+    "original": "Rachel, ancestral mother of Ephraim and Benjamin, weeps for her 'children' taken into exile. God answers at once: 'Refrain your voice from weeping… they shall come again from the land of the enemy' (31:16–17). It is about exile and return, not the killing of infants.",
+    "history": [
+     {
+      "label": "Babylonian captivity",
+      "url": "https://en.wikipedia.org/wiki/Babylonian_captivity"
+     },
+     {
+      "label": "Siege of Jerusalem (587 BC)",
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(587_BC)"
+     }
+    ],
+    "who": "Jeremiah, prophet in Jerusalem during its fall, to the deported people of Israel and Judah.",
+    "why": "To comfort the exiles: their grief is heard and they will return."
+   }
+  },
+  {
+   "id": "nazarene",
+   "cat": "messiah",
+   "status": "reapplied",
+   "title": "'He shall be called a Nazarene'",
+   "prophecy": [
+    "Isa.11.1",
+    "Judg.13.5"
+   ],
+   "fulfil": [
+    "Matt.2.23"
+   ],
+   "says": "Matthew says this was spoken 'by the prophets', but no Old Testament verse says it, and Nazareth is never mentioned in the Old Testament.",
+   "happened": "Proposed sources: Isaiah 11:1's 'branch' (Hebrew 'netzer'), a wordplay on Nazareth; or the Nazirite vow (Samson, Judg 13:5), though Jesus was not a Nazirite; or a general theme that the Messiah would be despised (Nazareth was obscure, John 1:46).",
+   "believers": "'The prophets' (plural) signals a theme or wordplay, not a single quotation.",
+   "critics": "An example of Matthew finding prophecy after the fact, by wordplay.",
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Nazarene_(title)"
+   ],
+   "context": {
+    "passage": "Isa.11.1-10",
+    "when": "8th century BC (Isa 11); Judges period setting (Judg 13)",
+    "setting": "No Old Testament text matches Matthew's quotation. Isaiah 11 pictures a new king from the 'stump of Jesse' after Assyria cuts Judah down.",
+    "original": "Isaiah's 'netzer' (shoot, branch) is a royal image for a new Davidic king; it has no connection to the town of Nazareth, which the Old Testament never mentions.",
+    "history": [
+     {
+      "label": "Nazareth",
+      "url": "https://en.wikipedia.org/wiki/Nazareth"
+     }
+    ],
+    "who": "Isaiah (Isa 11), to Judah; Judges 13 is the angel's announcement of Samson's birth.",
+    "why": "Isaiah 11 promises a just king after Assyria's devastation."
+   }
+  },
+  {
+   "id": "zech-9-9",
+   "cat": "messiah",
+   "status": "reapplied",
+   "title": "The king on a donkey — one animal or two?",
+   "prophecy": [
+    "Zech.9.9-10"
+   ],
+   "fulfil": [
+    "Matt.21.1-7",
+    "Mark.11.1-7",
+    "John.12.14-15"
+   ],
+   "says": "Your king comes to you, humble, riding on a donkey, on a colt, the foal of a donkey. He will cut off chariots and speak peace to the nations; his rule will reach to the ends of the earth.",
+   "happened": "Mark, Luke and John have Jesus ride one colt. Matthew alone has two animals (a donkey and a colt) and says Jesus sat 'on them', apparently reading the Hebrew poetic parallelism ('on a donkey, on a colt') as two animals.",
+   "believers": "Matthew simply mentions the mother donkey that came along; 'on them' means on the cloaks. The worldwide peace of verse 10 belongs to the second coming.",
+   "critics": "Matthew misread the poetic parallelism. Jewish readers note that verse 10's universal peace has not come.",
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Triumphal_entry_into_Jerusalem"
+   ],
+   "context": {
+    "passage": "Zech.9.1-17",
+    "when": "Late 6th–4th century BC (Zech 9–14, 'Second Zechariah')",
+    "setting": "After the return from exile. The chapter opens with judgment on Syria, Tyre and Philistia, then a victorious king enters Jerusalem.",
+    "original": "A king who brings peace by ending war: he cuts off chariot and war-horse from Ephraim and Jerusalem and rules 'from sea to sea' (9:10), and God arms Judah against 'your sons, O Greece' (9:13). Hebrew parallelism ('on a donkey, on a colt') describes one animal.",
+    "history": [
+     {
+      "label": "Book of Zechariah",
+      "url": "https://en.wikipedia.org/wiki/Book_of_Zechariah"
+     },
+     {
+      "label": "Persian period (Yehud)",
+      "url": "https://en.wikipedia.org/wiki/Yehud_Medinata"
+     }
+    ],
+    "who": "An anonymous prophet whose oracles were added to the book of Zechariah, addressing Jerusalem ('daughter of Zion').",
+    "why": "To announce God's coming victory over Judah's neighbours and the restoration of a peaceful Davidic king."
+   }
+  },
+  {
+   "id": "isa-53",
+   "cat": "messiah",
+   "status": "reapplied",
+   "title": "The suffering servant",
+   "prophecy": [
+    "Isa.52.13-15",
+    "Isa.53.1-12"
+   ],
+   "fulfil": [
+    "Acts.8.30-35",
+    "1Pet.2.22-25",
+    "Matt.8.17"
+   ],
+   "says": "A servant of God is despised, wounded for others' sins, led like a lamb to slaughter, killed and buried, yet 'will see his offspring and prolong his days'.",
+   "happened": "The New Testament reads it as Jesus' death and resurrection. Earlier in the same section the servant is named as Israel (Isa 41:8; 44:1; 49:3).",
+   "believers": "No other figure fits so closely; the servant in 49:5–6 is distinct from Israel because he restores Israel. Some early Jewish texts (later Targum) also read it messianically.",
+   "critics": "Medieval Jewish commentators (Rashi, Ibn Ezra) read the servant as the people of Israel suffering in exile, seen through the eyes of the nations (52:15). 'See offspring, prolong days' (53:10) fits a long human life better than Jesus.",
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Isaiah_53",
+    "https://en.wikipedia.org/wiki/Servant_songs"
+   ],
+   "context": {
+    "passage": "Isa.52.13-53.12",
+    "when": "c. 550–539 BC (Second Isaiah, during the Babylonian exile)",
+    "setting": "Isaiah 40–55 comforts the exiles in Babylon and announces Cyrus will free them. The 'servant' is repeatedly named: 'Israel my servant, Jacob whom I have chosen' (41:8; 44:1–2; 44:21; 45:4; 49:3).",
+    "original": "In Jewish reading the speakers in 53:1–9 are the astonished nations (52:15), who realise the despised exiled people suffered for others' sins and will be vindicated: the servant will 'see offspring and prolong his days' (53:10). The poem is written in the past tense.",
+    "history": [
+     {
+      "label": "Babylonian captivity",
+      "url": "https://en.wikipedia.org/wiki/Babylonian_captivity"
+     },
+     {
+      "label": "Deutero-Isaiah",
+      "url": "https://en.wikipedia.org/wiki/Deutero-Isaiah"
+     },
+     {
+      "label": "Rashi",
+      "url": "https://en.wikipedia.org/wiki/Rashi"
+     }
+    ],
+    "who": "An anonymous prophet of the exile ('Second Isaiah'), to the Jewish exiles in Babylon.",
+    "why": "To explain the meaning of Israel's suffering in exile and promise its vindication before the nations."
+   }
+  },
+  {
+   "id": "ps-16-10",
+   "cat": "messiah",
+   "status": "reapplied",
+   "title": "'You will not let your holy one see corruption'",
+   "prophecy": [
+    "Ps.16.8-11"
+   ],
+   "fulfil": [
+    "Acts.2.25-31",
+    "Acts.13.35-37"
+   ],
+   "says": "Hebrew: you will not abandon me to Sheol or let your faithful one see the pit. Greek Septuagint: see 'corruption' (decay).",
+   "happened": "Peter and Paul argue that David died and decayed, so the psalm must be about the resurrection of Jesus. The argument depends on the Septuagint word 'diaphthora' (decay); the Hebrew 'shachat' usually means 'pit, grave'.",
+   "believers": "David spoke as a prophet beyond his own experience (Acts 2:30).",
+   "critics": "In Hebrew the psalmist thanks God for keeping him alive, not for raising him after death.",
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Psalm_16"
+   ],
+   "context": {
+    "passage": "Ps.16.1-11",
+    "when": "Monarchy period (traditionally David)",
+    "setting": "A psalm of trust: the speaker takes refuge in God rather than other gods.",
+    "original": "The psalmist is confident God will keep him from dying ('you will not abandon my soul to Sheol, nor let your faithful one see the pit'). It celebrates being kept alive, not rising after death and burial.",
+    "history": [
+     {
+      "label": "Sheol",
+      "url": "https://en.wikipedia.org/wiki/Sheol"
+     }
+    ],
+    "who": "A psalmist (heading: 'of David') praying in the Temple.",
+    "why": "To express trust that God will protect his faithful worshipper from death."
+   }
+  },
+  {
+   "id": "ps-22",
+   "cat": "messiah",
+   "status": "reapplied",
+   "diff": "ps-22-16",
+   "title": "Psalm 22: 'My God, why have you forsaken me?'",
+   "prophecy": [
+    "Ps.22.1",
+    "Ps.22.7-8",
+    "Ps.22.16-18"
+   ],
+   "fulfil": [
+    "Mark.15.34",
+    "Matt.27.35",
+    "Matt.27.43",
+    "John.19.23-24"
+   ],
+   "says": "A sufferer cries out; enemies mock him, 'like a lion' (Hebrew) or 'they pierced' (Septuagint) his hands and feet, and divide his clothes by lot.",
+   "happened": "The Gospels quote or echo this psalm repeatedly in the crucifixion account, and Jesus cries its first line.",
+   "believers": "A prophetic psalm describing crucifixion centuries before it was invented.",
+   "critics": "It is a lament of a righteous sufferer who is rescued (22:21–31); the Gospel writers built the passion story partly from it, so the match is expected. The 'pierced' reading is textually disputed.",
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Psalm_22"
+   ],
+   "context": {
+    "passage": "Ps.22.1-31",
+    "when": "Monarchy or exile (uncertain)",
+    "setting": "An individual lament used in worship: complaint (1–21), then thanksgiving for rescue (22–31).",
+    "original": "A righteous sufferer surrounded by enemies cries out and is rescued: 'he has not hidden his face from him, but when he cried to him, he heard' (22:24). It describes deliverance from death, not death and resurrection. Its images (bulls, dogs, lions) are poetic.",
+    "history": [
+     {
+      "label": "Psalm 22",
+      "url": "https://en.wikipedia.org/wiki/Psalm_22"
+     }
+    ],
+    "who": "A psalmist (heading: 'of David'), used as a prayer by anyone in deep distress.",
+    "why": "To cry out to God in suffering and then praise him for rescue in the congregation."
+   }
+  },
+  {
+   "id": "mic-5-2",
+   "cat": "messiah",
+   "status": "reapplied",
+   "diff": "mic-5-2",
+   "title": "A ruler from Bethlehem",
+   "prophecy": [
+    "Mic.5.2-6"
+   ],
+   "fulfil": [
+    "Matt.2.1-6",
+    "Luke.2.4-7",
+    "John.7.41-42"
+   ],
+   "says": "From Bethlehem Ephrathah, small among Judah's clans, will come a ruler whose origins are from of old. Verses 5–6 say he will deliver Israel from the Assyrians.",
+   "happened": "Matthew and Luke place Jesus' birth in Bethlehem (by different routes: Matthew has the family living there; Luke has them travel there for a census). John 7:42 has people objecting that the Messiah should come from Bethlehem, without the narrator correcting them.",
+   "believers": "Fulfilled literally at Jesus' birth.",
+   "critics": "Micah means a new king from David's clan (David was from Bethlehem) who would defeat Assyria. Many historians think Jesus was born in Nazareth and the Bethlehem stories developed to match this prophecy; Luke's census has dating problems.",
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Nativity_of_Jesus",
+    "https://en.wikipedia.org/wiki/Census_of_Quirinius"
+   ],
+   "context": {
+    "passage": "Mic.5.1-6",
+    "when": "Late 8th century BC",
+    "setting": "Assyria threatens Judah; Jerusalem is under siege ('they strike the judge of Israel on the cheek', 5:1).",
+    "original": "A new ruler from David's home clan (Bethlehem Ephrathah) will rise and shepherd Israel, and 'he shall deliver us from the Assyrian when he comes into our land' (5:5–6). It is about a Davidic king defeating Assyria.",
+    "history": [
+     {
+      "label": "Sennacherib's campaign in the Levant",
+      "url": "https://en.wikipedia.org/wiki/Sennacherib%27s_campaign_in_the_Levant"
+     },
+     {
+      "label": "Bethlehem",
+      "url": "https://en.wikipedia.org/wiki/Bethlehem"
+     }
+    ],
+    "who": "Micah of Moresheth, a country prophet in Judah, to Jerusalem under Assyrian threat.",
+    "why": "To promise that God will raise a new David to defeat Assyria and protect his people."
+   }
+  },
+  {
+   "id": "ps-2-7",
+   "cat": "messiah",
+   "status": "reapplied",
+   "title": "'You are my son; today I have begotten you'",
+   "prophecy": [
+    "Ps.2.1-12"
+   ],
+   "fulfil": [
+    "Acts.13.33",
+    "Heb.1.5",
+    "Heb.5.5",
+    "Mark.1.11"
+   ],
+   "says": "The LORD tells his anointed king: 'You are my son, today I have begotten you'; the nations who rebel will be broken.",
+   "happened": "The New Testament applies it to Jesus' baptism, resurrection and divine sonship.",
+   "believers": "Fully true only of Jesus, the eternal Son.",
+   "critics": "A coronation psalm: on the day a Davidic king was crowned he became God's 'son' by adoption (compare 2 Sam 7:14).",
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Psalm_2"
+   ],
+   "context": {
+    "passage": "Ps.2.1-12",
+    "when": "Judah's monarchy (c. 1000–586 BC)",
+    "setting": "A royal psalm, likely sung at a king's enthronement in Jerusalem, when vassal nations might rebel.",
+    "original": "'Today' is the coronation day; 'son' is the standard ancient Near Eastern language for a king adopted by his god. The psalm is about Judah's reigning king.",
+    "history": [
+     {
+      "label": "Royal psalms",
+      "url": "https://en.wikipedia.org/wiki/Royal_psalms"
+     },
+     {
+      "label": "Kingdom of Judah",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Judah"
+     }
+    ],
+    "who": "A Temple singer speaking for the newly crowned king of Judah ('the LORD said to me').",
+    "why": "To warn subject nations not to rebel, because God backs his king."
+   }
+  },
+  {
+   "id": "2sam-7-14",
+   "cat": "messiah",
+   "status": "reapplied",
+   "title": "'I will be his father, and he shall be my son'",
+   "prophecy": [
+    "2Sam.7.12-16"
+   ],
+   "fulfil": [
+    "Heb.1.5"
+   ],
+   "says": "God promises David that his offspring will build a house for God's name: 'I will be his father, and he shall be my son. If he commits iniquity, I will chasten him with the rod of men.'",
+   "happened": "Hebrews 1:5 quotes the first half as spoken of Jesus and omits the second half.",
+   "believers": "Solomon partially, Jesus fully.",
+   "critics": "The son is Solomon, who builds the Temple (1 Kgs 5:5; 8:19–20; 1 Chr 22:9–10 name him); 'if he commits iniquity' can't apply to a sinless Messiah.",
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Solomon%27s_Temple"
+   ],
+   "context": {
+    "passage": "2Sam.7.1-17",
+    "when": "Set c. 970 BC",
+    "setting": "David wants to build a temple; the prophet Nathan says David's son will build it instead.",
+    "original": "The promised son is the one who will 'build a house for my name' (7:13), which 1 Kings 8:20 says Solomon did. The father–son language is royal adoption, with punishment if he sins.",
+    "history": [
+     {
+      "label": "Solomon",
+      "url": "https://en.wikipedia.org/wiki/Solomon"
+     },
+     {
+      "label": "Solomon's Temple",
+      "url": "https://en.wikipedia.org/wiki/Solomon%27s_Temple"
+     }
+    ],
+    "who": "The prophet Nathan, speaking for God to King David.",
+    "why": "To answer David's wish to build a temple: God will build David a 'house' (a dynasty) instead, and David's son will build the Temple."
+   }
+  },
+  {
+   "id": "gen-3-15",
+   "cat": "messiah",
+   "status": "reapplied",
+   "title": "The woman's seed will crush the serpent's head",
+   "prophecy": [
+    "Gen.3.14-15"
+   ],
+   "fulfil": [
+    "Rom.16.20",
+    "Gal.4.4",
+    "Rev.12.9"
+   ],
+   "says": "Enmity between the serpent and the woman, and between their offspring; he will strike your head, and you will strike his heel.",
+   "happened": "Christian tradition (from Irenaeus, 2nd century) calls it the 'first gospel', Christ defeating Satan. The New Testament never quotes it directly as a prophecy.",
+   "believers": "The 'seed' is Christ; the serpent is Satan (Rev 12:9).",
+   "critics": "An origin story for why people and snakes are enemies. Genesis never identifies the serpent with Satan; that link appears in later Jewish writings (Wisdom 2:24).",
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Protevangelium"
+   ],
+   "context": {
+    "passage": "Gen.3.1-24",
+    "when": "Primeval story; written in Israel's monarchy or exile",
+    "setting": "The curses after the first disobedience: on the snake, the woman, the man.",
+    "original": "The serpent is 'more crafty than any beast of the field' (3:1), an animal; its curse is to crawl on its belly and be at war with humans. The Hebrew 'zera' (seed) is collective: all descendants.",
+    "history": [
+     {
+      "label": "Serpent (Bible)",
+      "url": "https://en.wikipedia.org/wiki/Serpents_in_the_Bible"
+     },
+     {
+      "label": "Satan in Judaism",
+      "url": "https://en.wikipedia.org/wiki/Satan"
+     }
+    ],
+    "who": "The narrator of Genesis, reporting God's words to the serpent in Eden.",
+    "why": "To explain the human condition: why snakes crawl and are feared, why childbirth is painful, why farming is hard."
+   }
+  },
+  {
+   "id": "deut-18-15",
+   "cat": "messiah",
+   "status": "reapplied",
+   "title": "'A prophet like me'",
+   "prophecy": [
+    "Deut.18.15-22"
+   ],
+   "fulfil": [
+    "Acts.3.22-23",
+    "Acts.7.37",
+    "John.6.14"
+   ],
+   "says": "Moses: the LORD will raise up a prophet like me from among your brothers; listen to him.",
+   "happened": "Peter and Stephen apply it to Jesus.",
+   "believers": "Jesus is the final prophet like Moses (John 1:45).",
+   "critics": "The context sets up the ongoing office of prophet in Israel as the alternative to diviners (18:9–14), with a test for false prophets (18:20–22). Deut 34:10 says no prophet like Moses had arisen 'since', showing it was read as a succession.",
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Prophets_of_Judaism"
+   ],
+   "context": {
+    "passage": "Deut.18.9-22",
+    "when": "Deuteronomy is usually dated to the 7th century BC (Josiah's reform)",
+    "setting": "Laws for Israel's leaders: kings, priests, prophets.",
+    "original": "Israel must not consult fortune-tellers like the Canaanites; instead God will keep raising up prophets from among them. The singular 'prophet' stands for the line of prophets.",
+    "history": [
+     {
+      "label": "Deuteronomy",
+      "url": "https://en.wikipedia.org/wiki/Book_of_Deuteronomy"
+     }
+    ],
+    "who": "Moses (as presented in Deuteronomy), addressing Israel before entering Canaan.",
+    "why": "To forbid Canaanite divination and establish how God will speak to Israel after Moses: through prophets."
+   }
+  },
+  {
+   "id": "isa-9-6",
+   "cat": "messiah",
+   "status": "reapplied",
+   "title": "'Unto us a child is born… Mighty God'",
+   "prophecy": [
+    "Isa.9.1-7"
+   ],
+   "fulfil": [
+    "Matt.4.15-16",
+    "Luke.1.32-33"
+   ],
+   "says": "A child born to us, the government on his shoulder; his name is Wonderful Counsellor, Mighty God, Everlasting Father, Prince of Peace; on David's throne forever.",
+   "happened": "Matthew quotes 9:1–2 for Jesus in Galilee; Christians read the names as titles of a divine Messiah.",
+   "believers": "Only a divine king could be called 'Mighty God'.",
+   "critics": "Hebrew throne-names often contain God's name as a sentence (Hezekiah = 'Yah strengthens'); the name can be read 'A mighty God is planning wonders, the eternal Father is a prince of peace'. Jewish tradition identifies the child as Hezekiah. The Septuagint renders it 'Messenger of great counsel', with no 'Mighty God'.",
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Isaiah_9:6",
+    "https://en.wikipedia.org/wiki/Hezekiah"
+   ],
+   "context": {
+    "passage": "Isa.8.21-9.7",
+    "when": "c. 732–715 BC",
+    "setting": "Assyria has just annexed Galilee and the north (732 BC, 2 Kgs 15:29). Isaiah announces light for those lands and a new Davidic king.",
+    "original": "The 'child born to us' is a royal heir in Isaiah's day who will rule in justice after the Assyrian yoke is broken (9:4); his long throne-name praises God. Jewish commentators identify him as Hezekiah.",
+    "history": [
+     {
+      "label": "Hezekiah",
+      "url": "https://en.wikipedia.org/wiki/Hezekiah"
+     },
+     {
+      "label": "Tiglath-Pileser III's annexation of Galilee",
+      "url": "https://en.wikipedia.org/wiki/Tiglath-Pileser_III"
+     }
+    ],
+    "who": "Isaiah of Jerusalem, to Judah and the conquered northern regions.",
+    "why": "To promise light and a righteous Davidic king to lands Assyria had just devastated."
+   }
+  },
+  {
+   "id": "ps-110",
+   "cat": "messiah",
+   "status": "reapplied",
+   "title": "'The LORD said to my lord'",
+   "prophecy": [
+    "Ps.110.1-7"
+   ],
+   "fulfil": [
+    "Mark.12.35-37",
+    "Acts.2.34-35",
+    "Heb.5.6"
+   ],
+   "says": "'The LORD (YHWH) said to my lord (adoni): sit at my right hand until I make your enemies your footstool.' 'You are a priest forever after the order of Melchizedek.'",
+   "happened": "Jesus asks how David's son can be David's 'lord'; it is the most-quoted Old Testament verse in the New Testament.",
+   "believers": "David speaks of the Messiah, his divine Lord.",
+   "critics": "A court poet addresses the king ('my lord', adoni — the usual word for a human master) with an oracle from YHWH; Jerusalem's kings claimed Melchizedek's priest-king role (Gen 14:18). 'Of David' can mean 'for David'.",
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Psalm_110"
+   ],
+   "context": {
+    "passage": "Ps.110.1-7",
+    "when": "Judah's monarchy",
+    "setting": "A royal psalm: a prophet or singer delivers God's oracle to the king before battle.",
+    "original": "'My lord' (adoni, never used of God in the Hebrew Bible; God is adonai) is the reigning king. He is promised victory and the ancient Jerusalem priest-king title of Melchizedek.",
+    "history": [
+     {
+      "label": "Melchizedek",
+      "url": "https://en.wikipedia.org/wiki/Melchizedek"
+     },
+     {
+      "label": "Royal psalms",
+      "url": "https://en.wikipedia.org/wiki/Royal_psalms"
+     }
+    ],
+    "who": "A court prophet or Temple singer addressing the king of Judah ('my lord').",
+    "why": "To assure the king of God's backing in battle and confirm his priestly-royal status."
+   }
+  },
+  {
+   "id": "zech-11-12",
+   "cat": "messiah",
+   "status": "reapplied",
+   "diff": "matt-27-9",
+   "title": "Thirty pieces of silver thrown to the potter",
+   "prophecy": [
+    "Zech.11.4-17"
+   ],
+   "fulfil": [
+    "Matt.27.3-10"
+   ],
+   "says": "The prophet, as a shepherd, is paid thirty pieces of silver as his wages and throws them to the 'potter' in the house of the LORD.",
+   "happened": "Matthew attributes it to Jeremiah and applies it to Judas' silver buying the potter's field.",
+   "believers": "Matthew blends Zechariah with Jeremiah's field purchase (Jer 32) and potter (Jer 18–19), naming the greater prophet.",
+   "critics": "A sign-act about rejected leadership; the prophet himself, not a betrayer, receives and throws the money; and the book is Zechariah's.",
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Thirty_pieces_of_silver"
+   ],
+   "context": {
+    "passage": "Zech.11.4-17",
+    "when": "Persian or early Greek period",
+    "setting": "An allegory of bad shepherds (rulers) who sell the flock.",
+    "original": "Acting God's part as shepherd, the prophet asks for his wages and is insultingly paid thirty shekels — the price of a slave (Exod 21:32). He throws it into the Temple treasury/to the potter and breaks the staff 'Union' between Judah and Israel.",
+    "history": [
+     {
+      "label": "Book of Zechariah",
+      "url": "https://en.wikipedia.org/wiki/Book_of_Zechariah"
+     }
+    ],
+    "who": "A prophet in the book of Zechariah acting out a symbolic role as shepherd of the people.",
+    "why": "To condemn corrupt leaders who treat the people as merchandise, and God's breaking of the covenant with them."
+   }
+  },
+  {
+   "id": "ps-41-9",
+   "cat": "messiah",
+   "status": "reapplied",
+   "title": "'He who ate my bread has lifted his heel'",
+   "prophecy": [
+    "Ps.41.4-12"
+   ],
+   "fulfil": [
+    "John.13.18"
+   ],
+   "says": "'Even my close friend in whom I trusted, who ate my bread, has lifted his heel against me.'",
+   "happened": "John quotes it for Judas but leaves out 'in whom I trusted'.",
+   "believers": "David's betrayal (by Ahithophel) foreshadows Jesus'.",
+   "critics": "The psalmist is a sick man who confesses 'heal my soul, for I have sinned against you' (41:4) — hard to fit Jesus; John trims the line about trust because Jesus knew who would betray him (John 6:64).",
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Psalm_41"
+   ],
+   "context": {
+    "passage": "Ps.41.1-13",
+    "when": "Monarchy (traditionally David)",
+    "setting": "A prayer from a sickbed; visitors wish him dead.",
+    "original": "A sick man who admits he has sinned asks God for healing and complains that even a trusted friend turned on him.",
+    "history": [
+     {
+      "label": "Ahithophel",
+      "url": "https://en.wikipedia.org/wiki/Ahithophel"
+     }
+    ],
+    "who": "A psalmist (heading: 'of David'), ill and betrayed.",
+    "why": "To ask God for healing and vindication against false friends."
+   }
+  },
+  {
+   "id": "hos-6-2",
+   "cat": "messiah",
+   "status": "reapplied",
+   "title": "'On the third day he will raise us up'",
+   "prophecy": [
+    "Hos.6.1-6"
+   ],
+   "fulfil": [
+    "Luke.24.46",
+    "1Cor.15.4"
+   ],
+   "says": "'After two days he will revive us; on the third day he will raise us up, that we may live before him.'",
+   "happened": "Paul says Christ rose 'on the third day according to the scriptures'; Hosea 6:2 is the usual candidate, as no Old Testament text names a third-day Messiah.",
+   "believers": "Israel's hoped-for revival is fulfilled in Israel's Messiah.",
+   "critics": "The speakers are the people ('us'), and God answers that their repentance is shallow 'like the morning cloud' (6:4).",
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Book_of_Hosea"
+   ],
+   "context": {
+    "passage": "Hos.5.13-6.6",
+    "when": "c. 733 BC",
+    "setting": "Israel and Judah, wounded by Assyria, look for help.",
+    "original": "A penitential song of the people hoping God will quickly heal the nation ('two days… third day' = soon). God rejects it: 'I desire mercy, not sacrifice' (6:6).",
+    "history": [
+     {
+      "label": "Syro-Ephraimite War",
+      "url": "https://en.wikipedia.org/wiki/Syro-Ephraimite_War"
+     }
+    ],
+    "who": "Hosea quotes the people's own song of repentance, then gives God's reply.",
+    "why": "To expose shallow repentance: God wants steadfast love and knowledge of him, not quick rituals."
+   }
+  },
+  {
+   "id": "isa-61-1",
+   "cat": "messiah",
+   "status": "reapplied",
+   "diff": "isa-61-1",
+   "title": "'The Spirit of the Lord is upon me' — Jesus stops mid-verse",
+   "prophecy": [
+    "Isa.61.1-4"
+   ],
+   "fulfil": [
+    "Luke.4.16-21"
+   ],
+   "says": "The anointed speaker brings good news to the poor, liberty to captives, 'the year of the LORD's favour, and the day of vengeance of our God', and the rebuilding of ruined cities.",
+   "happened": "In Nazareth Jesus reads it, stops before 'the day of vengeance', and says 'Today this scripture is fulfilled'. Luke's text follows the Septuagint ('recovery of sight to the blind').",
+   "believers": "Jesus fulfils the favour now; vengeance at his return.",
+   "critics": "The prophet speaks of his own commission to the returned exiles, promising they will rebuild 'the ancient ruins' (61:4).",
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Rejection_of_Jesus"
+   ],
+   "context": {
+    "passage": "Isa.61.1-11",
+    "when": "c. 530–500 BC ('Third Isaiah')",
+    "setting": "Returned exiles in poor, ruined Jerusalem.",
+    "original": "The prophet announces his own anointing to comfort the community: release for debt-slaves and prisoners (a jubilee image), vengeance on enemies, and the rebuilding of Jerusalem's ruins.",
+    "history": [
+     {
+      "label": "Trito-Isaiah",
+      "url": "https://en.wikipedia.org/wiki/Trito-Isaiah"
+     },
+     {
+      "label": "Return to Zion",
+      "url": "https://en.wikipedia.org/wiki/Return_to_Zion"
+     }
+    ],
+    "who": "A prophet of the early return ('Third Isaiah') speaking of his own anointing, to the poor community in Jerusalem.",
+    "why": "To encourage the discouraged returnees that God will restore their city and their fortunes."
+   }
+  },
+  {
+   "id": "elijah",
+   "cat": "messiah",
+   "status": "reapplied",
+   "title": "Elijah will come first",
+   "prophecy": [
+    "Mal.4.5-6",
+    "Mal.3.1"
+   ],
+   "fulfil": [
+    "Matt.11.13-14",
+    "Matt.17.10-13",
+    "Luke.1.17",
+    "John.1.21"
+   ],
+   "says": "God will send Elijah the prophet before the great and terrible day of the LORD.",
+   "happened": "Jesus says John the Baptist 'is Elijah, if you will receive it'. In John's Gospel, John the Baptist is asked 'Are you Elijah?' and says 'I am not'. Jews still set a place for Elijah at the Passover meal.",
+   "believers": "John came 'in the spirit and power of Elijah' (Luke 1:17); not Elijah in person.",
+   "critics": "Malachi expects the actual Elijah (taken up alive, 2 Kgs 2:11) to return just before the final judgment.",
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Elijah",
+    "https://en.wikipedia.org/wiki/John_the_Baptist"
+   ],
+   "context": {
+    "passage": "Mal.3.1-4.6",
+    "when": "c. 450 BC",
+    "setting": "Persian-period Judah: careless priests, unfaithful marriages, withheld tithes.",
+    "original": "God will send Elijah himself (who never died, 2 Kgs 2:11) before the final 'great and terrible day of the LORD', to reconcile parents and children. Judaism still awaits Elijah.",
+    "history": [
+     {
+      "label": "Book of Malachi",
+      "url": "https://en.wikipedia.org/wiki/Book_of_Malachi"
+     },
+     {
+      "label": "Elijah",
+      "url": "https://en.wikipedia.org/wiki/Elijah"
+     }
+    ],
+    "who": "Malachi ('my messenger'), the last of the Twelve Minor Prophets, to priests and people of Judah.",
+    "why": "To call Judah back to faithful worship and warn of a coming day of judgment, preceded by Elijah."
+   }
+  },
+  {
+   "id": "gen-49-10",
+   "cat": "messiah",
+   "status": "disputed",
+   "title": "'The sceptre shall not depart from Judah, until Shiloh come'",
+   "prophecy": [
+    "Gen.49.8-12"
+   ],
+   "fulfil": [
+    "Heb.7.14",
+    "Rev.5.5"
+   ],
+   "says": "The sceptre will not leave Judah until 'Shiloh' comes (Hebrew obscure: perhaps 'until he comes to whom it belongs' or 'until tribute comes to him').",
+   "happened": "Judah's tribe produced the Davidic kings (c. 1000–586 BC). After 586 BC no king of Judah ruled; Herod (an Idumean) ruled when Jesus was born.",
+   "believers": "Judah kept a form of self-rule until the coming of Jesus, the Lion of Judah (Rev 5:5); the Targums also read it as messianic.",
+   "critics": "The sceptre left Judah in 586 BC, centuries before Jesus. The verse probably reflects the rise of David's monarchy.",
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Blessing_of_Jacob"
+   ],
+   "context": {
+    "passage": "Gen.49.1-28",
+    "who": "Jacob on his deathbed, blessing his twelve sons (the tribes).",
+    "when": "Set in the patriarchal age; the poem is often dated to the early monarchy (10th century BC).",
+    "setting": "Each tribe's future and character are described.",
+    "why": "To explain the standing of the tribes, and Judah's leadership (the line of David).",
+    "original": "Tribal poetry in the form of a blessing.",
+    "history": [
+     {
+      "label": "Blessing of Jacob",
+      "url": "https://en.wikipedia.org/wiki/Blessing_of_Jacob"
+     },
+     {
+      "label": "Tribe of Judah",
+      "url": "https://en.wikipedia.org/wiki/Tribe_of_Judah"
+     }
+    ]
+   }
+  },
+  {
+   "id": "davidic-throne",
+   "cat": "david",
+   "status": "failed",
+   "title": "David will never lack a man on his throne",
+   "prophecy": [
+    "2Sam.7.12-16",
+    "Jer.33.17-18",
+    "Ps.89.3-4",
+    "Ps.89.35-37",
+    "1Kgs.9.5"
+   ],
+   "fulfil": [
+    "Ps.89.38-51",
+    "Luke.1.32-33"
+   ],
+   "says": "David's house and kingdom will be established forever. Jeremiah adds: David will never lack a man on the throne of Israel, and the Levitical priests will never lack a man to offer sacrifices.",
+   "happened": "The last Davidic king, Zedekiah, was deposed in 586 BC; no descendant of David has ruled since. Temple sacrifice ended when the Romans destroyed the Temple in AD 70. Psalm 89, after reciting the promise, itself complains that God has 'renounced the covenant' and cast the crown to the ground (89:38–51).",
+   "believers": "Christians: fulfilled in Jesus, son of David, who reigns forever (Luke 1:32–33; Heb 7–10 for the priesthood). Jewish tradition: the promise awaits the Messiah, a descendant of David. Some point to 1 Kings 9:4–7: the promise depended on obedience.",
+   "critics": "Read as written, an unbroken line of kings and priests was promised and did not happen; the reinterpretations arose because of that.",
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Davidic_line",
+    "https://en.wikipedia.org/wiki/Psalm_89"
+   ],
+   "context": {
+    "passage": "2Sam.7.1-17",
+    "who": "The prophet Nathan to King David (2 Sam 7); Jeremiah (Jer 33); a psalmist (Ps 89).",
+    "when": "Set c. 970 BC; Jer 33 c. 587 BC; Ps 89 after the monarchy's fall.",
+    "setting": "David had made Jerusalem his capital; centuries later the dynasty collapsed.",
+    "why": "To legitimise David's dynasty, and later to hold on to hope when it ended.",
+    "original": "The founding charter of the Davidic monarchy.",
+    "history": [
+     {
+      "label": "Davidic line",
+      "url": "https://en.wikipedia.org/wiki/Davidic_line"
+     },
+     {
+      "label": "Kingdom of Judah",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Judah"
+     },
+     {
+      "label": "Psalm 89",
+      "url": "https://en.wikipedia.org/wiki/Psalm_89"
+     }
+    ]
+   }
+  },
+  {
+   "id": "zerubbabel",
+   "cat": "david",
+   "status": "failed",
+   "title": "Zerubbabel as God's chosen ruler; the nations overthrown",
+   "prophecy": [
+    "Hag.2.6-9",
+    "Hag.2.20-23",
+    "Zech.4.6-10",
+    "Zech.6.11-13"
+   ],
+   "fulfil": [],
+   "says": "God will shake the heavens and earth, overthrow the thrones of kingdoms, and make Zerubbabel (David's descendant, governor of Judah) like a signet ring; the glory of the new Temple will exceed the old.",
+   "happened": "Zerubbabel helped rebuild the Temple (completed 516/515 BC), then disappears from the record. Persia was not overthrown; Judah remained a small province. Zechariah 6:11 crowns Joshua the high priest, which many scholars think was originally Zerubbabel's name.",
+   "believers": "The words point beyond Zerubbabel to his descendant the Messiah (he appears in Jesus' genealogies). Hebrews 12:26–28 applies the 'shaking' to the end of the age.",
+   "critics": "Haggai and Zechariah expected Zerubbabel himself to restore the monarchy in their own day (c. 520 BC).",
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Zerubbabel",
+    "https://en.wikipedia.org/wiki/Book_of_Haggai"
+   ],
+   "context": {
+    "passage": "Hag.2.1-23",
+    "who": "Haggai and Zechariah, prophets in Jerusalem, to governor Zerubbabel and high priest Joshua.",
+    "when": "520 BC, the second year of Darius I.",
+    "setting": "Returned exiles had laid the Temple's foundation but stopped; the Persian empire was in upheaval after Darius seized the throne.",
+    "why": "To urge them to finish the Temple, promising that God would overturn the nations and exalt Zerubbabel.",
+    "original": "Dated prophetic speeches.",
+    "history": [
+     {
+      "label": "Zerubbabel",
+      "url": "https://en.wikipedia.org/wiki/Zerubbabel"
+     },
+     {
+      "label": "Darius the Great",
+      "url": "https://en.wikipedia.org/wiki/Darius_the_Great"
+     },
+     {
+      "label": "Second Temple",
+      "url": "https://en.wikipedia.org/wiki/Second_Temple"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ezek-temple",
+   "cat": "david",
+   "status": "future",
+   "title": "Ezekiel's Temple and the new division of the land",
+   "prophecy": [
+    "Ezek.40.1-5",
+    "Ezek.47.1-12",
+    "Ezek.48.1-35"
+   ],
+   "fulfil": [
+    "Rev.21.22",
+    "Rev.22.1-2"
+   ],
+   "says": "A new Temple with exact measurements, a river flowing from it that makes the Dead Sea fresh, and the land divided in equal strips among the twelve tribes.",
+   "happened": "The Second Temple (516 BC, rebuilt by Herod) did not follow Ezekiel's plan; the twelve tribes were never restored to the land in this way.",
+   "believers": "Jewish tradition: the Third Temple of the messianic age. Christian readings: symbolic of the church or God's presence (Rev 21–22 reuses the river image), or literal in a future millennium.",
+   "critics": "A program for the restoration after the exile that was never carried out.",
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Third_Temple"
+   ],
+   "context": {
+    "passage": "Ezek.40.1-48.35",
+    "who": "Ezekiel, in a vision, guided by a man with a measuring rod.",
+    "when": "573 BC (the 25th year of exile, 40:1).",
+    "setting": "Jerusalem and the Temple lay in ruins.",
+    "why": "To give the exiles a blueprint of a purified future: God's glory returns (43:1–5), and land and worship are reorganised.",
+    "original": "A visionary plan for restoration.",
+    "history": [
+     {
+      "label": "Ezekiel's Temple",
+      "url": "https://en.wikipedia.org/wiki/Ezekiel%27s_Temple"
+     },
+     {
+      "label": "Third Temple",
+      "url": "https://en.wikipedia.org/wiki/Third_Temple"
+     }
+    ]
+   }
+  },
+  {
+   "id": "swords-plowshares",
+   "cat": "messiah",
+   "status": "future",
+   "title": "Swords into ploughshares: world peace in the messianic age",
+   "prophecy": [
+    "Isa.2.2-4",
+    "Mic.4.1-4",
+    "Isa.11.1-12",
+    "Ezek.37.21-28"
+   ],
+   "fulfil": [
+    "Rev.21.1-4"
+   ],
+   "says": "In the last days, nations will stream to Jerusalem, learn God's ways, and stop making war; a son of David will rule, the exiles of Israel will be gathered, and a Temple will stand among them.",
+   "happened": "Has not happened. This is the main reason Judaism does not accept Jesus as Messiah: the Messiah is expected to bring these things in his lifetime (Maimonides, Mishneh Torah, Laws of Kings 11).",
+   "believers": "Christians: begun spiritually in Jesus, completed at his return.",
+   "critics": "Jewish readers: the test of the Messiah is that these things happen.",
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Swords_to_ploughshares",
+    "https://en.wikipedia.org/wiki/Jewish_messianism"
+   ],
+   "context": {
+    "passage": "Isa.2.1-5",
+    "who": "Isaiah of Jerusalem (and Micah, who has the same oracle).",
+    "when": "8th century BC (some date the oracle after the exile).",
+    "setting": "Judah was small and threatened by empires.",
+    "why": "To give a vision of the 'latter days' when Zion becomes the world's centre of justice and war ends.",
+    "original": "An oracle of universal peace.",
+    "history": [
+     {
+      "label": "Swords to ploughshares",
+      "url": "https://en.wikipedia.org/wiki/Swords_to_ploughshares"
+     },
+     {
+      "label": "Jewish eschatology",
+      "url": "https://en.wikipedia.org/wiki/Jewish_eschatology"
+     }
+    ]
+   }
+  },
+  {
+   "id": "dan-11",
+   "cat": "daniel",
+   "status": "after",
+   "title": "Daniel 11: history from Persia to Antiochus IV",
+   "prophecy": [
+    "Dan.11.2-39"
+   ],
+   "fulfil": [],
+   "says": "A detailed forecast: four Persian kings, a mighty Greek king whose empire splits four ways, wars between the 'king of the north' (Seleucids) and 'king of the south' (Ptolemies), marriages and betrayals, and a contemptible king who profanes the Temple and sets up 'the abomination that makes desolate'.",
+   "happened": "Matches history closely up to Antiochus IV Epiphanes, who looted the Temple and set up a pagan altar in 167 BC (1 Maccabees 1).",
+   "believers": "Written by Daniel in the 6th century BC; a remarkable prophecy of four centuries of history.",
+   "critics": "The accuracy is exactly what points to a date of about 167–164 BC: the details are precise up to the persecution and then go wrong (see next entry). Daniel is placed among the Writings, not the Prophets, in the Hebrew Bible.",
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Daniel_11",
+    "https://en.wikipedia.org/wiki/Antiochus_IV_Epiphanes",
+    "https://en.wikipedia.org/wiki/Book_of_Daniel"
+   ],
+   "context": {
+    "passage": "Dan.10.1-12.13",
+    "who": "An angel to Daniel in the story; the author writes for faithful Jews under persecution.",
+    "when": "Set in 536 BC under Cyrus; most scholars date the writing to 167–164 BC.",
+    "setting": "Antiochus IV had banned Jewish practice and defiled the Temple.",
+    "why": "To assure the persecuted that history follows God's plan and Antiochus will soon fall.",
+    "original": "An apocalyptic review of history written as prediction.",
+    "history": [
+     {
+      "label": "Book of Daniel",
+      "url": "https://en.wikipedia.org/wiki/Book_of_Daniel"
+     },
+     {
+      "label": "Antiochus IV Epiphanes",
+      "url": "https://en.wikipedia.org/wiki/Antiochus_IV_Epiphanes"
+     },
+     {
+      "label": "Seleucid Empire",
+      "url": "https://en.wikipedia.org/wiki/Seleucid_Empire"
+     },
+     {
+      "label": "Ptolemaic Kingdom",
+      "url": "https://en.wikipedia.org/wiki/Ptolemaic_Kingdom"
+     }
+    ]
+   }
+  },
+  {
+   "id": "dan-11-40",
+   "cat": "daniel",
+   "status": "failed",
+   "title": "The end of the 'king of the north' and the resurrection",
+   "prophecy": [
+    "Dan.11.40-45",
+    "Dan.12.1-2",
+    "Dan.12.11-12"
+   ],
+   "fulfil": [],
+   "says": "The king will invade Egypt again and die 'between the seas and the glorious holy mountain' (in Israel), with no one to help him; then comes the great distress, the resurrection of the dead, and the end within 1,290 or 1,335 days of the Temple's desecration.",
+   "happened": "Antiochus IV did not invade Egypt again; he died on campaign in Persia in 164 BC (Polybius; 1 Maccabees 6). The Temple was rededicated in December 164 BC (the origin of Hanukkah). No resurrection followed.",
+   "believers": "From 11:36 or 11:40 the vision shifts to a future Antichrist of the end times, of whom Antiochus was a forerunner.",
+   "critics": "The point where the 'prophecy' stops matching history dates the book: written in 165–164 BC, before Antiochus died.",
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Antiochus_IV_Epiphanes",
+    "https://en.wikipedia.org/wiki/Maccabean_Revolt"
+   ],
+   "context": {
+    "passage": "Dan.11.36-12.13",
+    "who": "As above.",
+    "when": "As above: written before Antiochus' death in late 164 BC.",
+    "setting": "The persecution was at its height.",
+    "why": "To promise that the persecutor would die and the faithful dead would rise.",
+    "original": "The genuinely predictive end of the vision.",
+    "history": [
+     {
+      "label": "Antiochus IV Epiphanes",
+      "url": "https://en.wikipedia.org/wiki/Antiochus_IV_Epiphanes"
+     },
+     {
+      "label": "Hanukkah",
+      "url": "https://en.wikipedia.org/wiki/Hanukkah"
+     },
+     {
+      "label": "Maccabean Revolt",
+      "url": "https://en.wikipedia.org/wiki/Maccabean_Revolt"
+     }
+    ]
+   }
+  },
+  {
+   "id": "seventy-weeks",
+   "cat": "daniel",
+   "status": "reapplied",
+   "title": "Seventy weeks and 'an anointed one cut off'",
+   "prophecy": [
+    "Dan.9.24-27"
+   ],
+   "fulfil": [
+    "Matt.24.15",
+    "Mark.13.14"
+   ],
+   "says": "Seventy 'weeks' (of years: 490 years) are decreed; after 62 weeks 'an anointed one shall be cut off'; a prince will end sacrifice and set up an abomination for half a week.",
+   "happened": "Christian reading: counting from a Persian decree (457 or 444 BC) to Jesus' death about AD 30. Critical reading: the 'anointed one cut off' is the high priest Onias III, murdered in 171 BC, and the abomination is Antiochus IV's altar (167 BC). Jewish reading: the destruction of the Second Temple in AD 70.",
+   "believers": "A precise prophecy of the Messiah's death; Jesus himself applies the 'abomination' to the coming destruction (Matt 24:15).",
+   "critics": "The numbers don't fit any starting point exactly without adjustment; the book's setting points to the Maccabean crisis.",
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Prophecy_of_Seventy_Weeks"
+   ],
+   "context": {
+    "passage": "Dan.9.1-27",
+    "when": "Set in 539 BC; most scholars date the writing to c. 165 BC",
+    "setting": "Daniel ponders Jeremiah's seventy years and is told it means seventy 'weeks' of years.",
+    "original": "In the critical reading the whole vision leads up to the Maccabean crisis: the anointed one 'cut off' is the high priest Onias III (murdered 171 BC), and the 'abomination' is Antiochus IV's altar in the Temple (167 BC), which ended the daily sacrifice for three and a half years.",
+    "history": [
+     {
+      "label": "Onias III",
+      "url": "https://en.wikipedia.org/wiki/Onias_III"
+     },
+     {
+      "label": "Antiochus IV Epiphanes",
+      "url": "https://en.wikipedia.org/wiki/Antiochus_IV_Epiphanes"
+     },
+     {
+      "label": "Maccabean Revolt",
+      "url": "https://en.wikipedia.org/wiki/Maccabean_Revolt"
+     }
+    ],
+    "who": "The angel Gabriel speaking to Daniel in the story; the author writes for Jews persecuted under Antiochus IV.",
+    "why": "To reassure the persecuted that the end of their suffering is fixed by God and near."
+   }
+  },
+  {
+   "id": "temple-stones",
+   "cat": "nt",
+   "status": "fulfilled",
+   "title": "Not one stone left on another",
+   "prophecy": [
+    "Mark.13.1-2",
+    "Matt.24.1-2",
+    "Luke.19.41-44",
+    "Luke.21.20-24"
+   ],
+   "fulfil": [],
+   "says": "Jesus predicts the Temple will be torn down and Jerusalem surrounded by armies.",
+   "happened": "The Romans destroyed the Temple and much of Jerusalem in AD 70 (Josephus, Jewish War). The Western Wall is part of the platform's retaining wall, not the Temple building.",
+   "believers": "Predicted about forty years beforehand.",
+   "critics": "Most scholars date Mark to around AD 70 and Luke after it; Luke 21:20's 'surrounded by armies' is often taken as written with knowledge of the siege. Others note that predicting the Temple's fall was not unique (Jesus son of Ananias, in Josephus, did the same).",
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(70_CE)",
+    "https://en.wikipedia.org/wiki/Olivet_Discourse"
+   ],
+   "context": {
+    "passage": "Mark.13.1-37",
+    "who": "Jesus, to his disciples on the Mount of Olives, as told by Mark.",
+    "when": "Set c. AD 30; Mark written c. AD 66–70.",
+    "setting": "The Herodian Temple was one of the wonders of the Roman world; Judea was moving toward revolt.",
+    "why": "To prepare followers for the Temple's destruction and urge them to stay watchful.",
+    "original": "The 'Olivet Discourse', an apocalyptic sermon.",
+    "history": [
+     {
+      "label": "Olivet Discourse",
+      "url": "https://en.wikipedia.org/wiki/Olivet_Discourse"
+     },
+     {
+      "label": "Herod's Temple",
+      "url": "https://en.wikipedia.org/wiki/Herod%27s_Temple"
+     },
+     {
+      "label": "First Jewish–Roman War",
+      "url": "https://en.wikipedia.org/wiki/First_Jewish%E2%80%93Roman_War"
+     }
+    ]
+   }
+  },
+  {
+   "id": "this-generation",
+   "cat": "nt",
+   "status": "disputed",
+   "title": "'This generation shall not pass' before the Son of Man comes",
+   "prophecy": [
+    "Mark.13.24-30",
+    "Matt.24.29-34",
+    "Luke.21.25-32"
+   ],
+   "fulfil": [],
+   "says": "After the distress, the sun will be darkened, stars will fall, and they will see the Son of Man coming in clouds to gather his elect. 'This generation shall not pass till all these things be done.'",
+   "happened": "The Temple fell within a generation (AD 70). The cosmic signs and the visible coming of the Son of Man did not happen.",
+   "believers": "Preterist view: the cosmic language is Old Testament imagery for the fall of a nation (as in Isa 13:10 for Babylon), fulfilled in AD 70. Others: 'generation' means 'race' (the Jewish people) or 'the generation that sees the signs'.",
+   "critics": "Jesus and the first Christians expected the end within their lifetime (Albert Schweitzer's famous thesis); later Gospels soften it.",
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Olivet_Discourse",
+    "https://en.wikipedia.org/wiki/Preterism",
+    "https://en.wikipedia.org/wiki/The_Quest_of_the_Historical_Jesus"
+   ],
+   "context": {
+    "passage": "Mark.13.1-37",
+    "who": "Jesus to his disciples (Mark 13; Matthew 24; Luke 21).",
+    "when": "Set c. AD 30; Gospels written c. AD 70–90.",
+    "setting": "As above.",
+    "why": "As above, borrowing Daniel's 'Son of Man coming on the clouds' (Dan 7:13).",
+    "original": "Apocalyptic prophecy.",
+    "history": [
+     {
+      "label": "Olivet Discourse",
+      "url": "https://en.wikipedia.org/wiki/Olivet_Discourse"
+     },
+     {
+      "label": "Son of man",
+      "url": "https://en.wikipedia.org/wiki/Son_of_man"
+     },
+     {
+      "label": "Preterism",
+      "url": "https://en.wikipedia.org/wiki/Preterism"
+     }
+    ]
+   }
+  },
+  {
+   "id": "standing-here",
+   "cat": "nt",
+   "status": "disputed",
+   "title": "'Some standing here shall not taste death'",
+   "prophecy": [
+    "Mark.9.1",
+    "Matt.16.27-28",
+    "Luke.9.27"
+   ],
+   "fulfil": [
+    "Mark.9.2-8"
+   ],
+   "says": "Some of those standing here will not die before they see the kingdom of God come with power (Matthew: 'the Son of Man coming in his kingdom', with angels, to repay each person).",
+   "happened": "All of Jesus' hearers died without seeing the judgment of Matthew 16:27.",
+   "believers": "Fulfilled six days later in the Transfiguration (which all three Gospels place next), or at Pentecost or the Resurrection.",
+   "critics": "Matthew's version ties it to the final judgment, which did not come.",
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Transfiguration_of_Jesus",
+    "https://en.wikipedia.org/wiki/Second_Coming"
+   ],
+   "context": {
+    "passage": "Mark.8.34-9.8",
+    "who": "Jesus, to the crowd and disciples.",
+    "when": "Set c. AD 29–30.",
+    "setting": "Just after Peter's confession that Jesus is the Messiah.",
+    "why": "To encourage followers to bear their cross because the kingdom will soon come.",
+    "original": "A saying followed directly by the Transfiguration.",
+    "history": [
+     {
+      "label": "Transfiguration of Jesus",
+      "url": "https://en.wikipedia.org/wiki/Transfiguration_of_Jesus"
+     },
+     {
+      "label": "Kingdom of God",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_God_(Christianity)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "cities-israel",
+   "cat": "nt",
+   "status": "disputed",
+   "title": "'You will not have gone through the towns of Israel'",
+   "prophecy": [
+    "Matt.10.23"
+   ],
+   "fulfil": [],
+   "says": "Jesus tells the Twelve: you will not finish going through the towns of Israel before the Son of Man comes.",
+   "happened": "The disciples returned (Luke 9:10) and no coming of the Son of Man followed.",
+   "believers": "Refers to the Resurrection, to AD 70, or to the continuing mission to Israel until the end.",
+   "critics": "Schweitzer built his theory of Jesus' imminent expectation on this verse.",
+   "wiki": [
+    "https://en.wikipedia.org/wiki/The_Quest_of_the_Historical_Jesus"
+   ],
+   "context": {
+    "passage": "Matt.10.1-42",
+    "who": "Jesus, sending out the Twelve.",
+    "when": "Set c. AD 29.",
+    "setting": "The mission was limited to 'the lost sheep of Israel' (10:5–6).",
+    "why": "To warn of persecution and promise the Son of Man would come quickly.",
+    "original": "Mission instructions.",
+    "history": [
+     {
+      "label": "Twelve Apostles",
+      "url": "https://en.wikipedia.org/wiki/Twelve_Apostles"
+     }
+    ]
+   }
+  },
+  {
+   "id": "caiaphas",
+   "cat": "nt",
+   "status": "disputed",
+   "title": "'You will see the Son of Man coming on the clouds'",
+   "prophecy": [
+    "Mark.14.61-62",
+    "Matt.26.63-64"
+   ],
+   "fulfil": [],
+   "says": "Jesus tells the high priest Caiaphas and the council: you will see the Son of Man sitting at the right hand of power and coming with the clouds of heaven.",
+   "happened": "Caiaphas was removed from office in AD 36 and died without seeing such an event.",
+   "believers": "Daniel 7:13 imagery of vindication: the council will 'see' Jesus vindicated by the resurrection and the Church's growth.",
+   "critics": "Spoken to specific people about something they would personally see.",
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Caiaphas",
+    "https://en.wikipedia.org/wiki/Son_of_man_(Christianity)"
+   ],
+   "context": {
+    "passage": "Mark.14.53-65",
+    "who": "Jesus, on trial before the high priest and council.",
+    "when": "c. AD 30.",
+    "setting": "Asked under oath whether he is the Messiah.",
+    "why": "To claim vindication by God, quoting Psalm 110:1 and Daniel 7:13.",
+    "original": "Trial testimony.",
+    "history": [
+     {
+      "label": "Caiaphas",
+      "url": "https://en.wikipedia.org/wiki/Caiaphas"
+     },
+     {
+      "label": "Sanhedrin trial of Jesus",
+      "url": "https://en.wikipedia.org/wiki/Sanhedrin_trial_of_Jesus"
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-days",
+   "cat": "nt",
+   "status": "disputed",
+   "title": "Three days and three nights in the earth",
+   "prophecy": [
+    "Matt.12.40"
+   ],
+   "fulfil": [
+    "Mark.15.42",
+    "Mark.16.1-2"
+   ],
+   "says": "As Jonah was three days and three nights in the fish, the Son of Man will be three days and three nights in the heart of the earth.",
+   "happened": "The Gospels have Jesus buried Friday evening and risen by Sunday dawn: parts of three days, but two nights.",
+   "believers": "Jewish reckoning counted part of a day as a whole 'day and night' (Jerusalem Talmud, Shabbat 9:3; see Esther 4:16 with 5:1). Some place the crucifixion on Wednesday or Thursday.",
+   "critics": "Mark and Luke say 'on the third day'; Matthew's Jonah-based wording doesn't fit his own timeline literally.",
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Sign_of_Jonah"
+   ],
+   "context": {
+    "passage": "Matt.12.38-42",
+    "who": "Jesus, replying to scribes and Pharisees who asked for a sign.",
+    "when": "c. AD 29–30.",
+    "setting": "Opponents demanded proof of his authority.",
+    "why": "To refuse a sign except 'the sign of Jonah', pointing to his death and resurrection.",
+    "original": "A saying unique to Matthew in this form (Luke 11:30 has no 'three days').",
+    "history": [
+     {
+      "label": "Sign of Jonah",
+      "url": "https://en.wikipedia.org/wiki/Sign_of_Jonah"
+     }
+    ]
+   }
+  },
+  {
+   "id": "twelve-thrones",
+   "cat": "nt",
+   "status": "partial",
+   "title": "Twelve thrones for the Twelve — including Judas?",
+   "prophecy": [
+    "Matt.19.28",
+    "Luke.22.30"
+   ],
+   "fulfil": [
+    "Acts.1.15-26"
+   ],
+   "says": "Jesus tells the Twelve (Judas among them) that they will sit on twelve thrones judging the twelve tribes.",
+   "happened": "Judas betrayed Jesus and died; Matthias replaced him (Acts 1). Luke's version omits the number 'twelve' for the thrones.",
+   "believers": "Addressed to the apostolic office, which Matthias filled; Judas forfeited it.",
+   "critics": "Luke's omission suggests the problem was noticed early.",
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Twelve_Apostles"
+   ],
+   "context": {
+    "passage": "Matt.19.27-30",
+    "who": "Jesus, answering Peter.",
+    "when": "c. AD 30.",
+    "setting": "Peter asked what the disciples would get for leaving everything.",
+    "why": "To promise the Twelve a share in ruling the restored Israel.",
+    "original": "A promise saying.",
+    "history": [
+     {
+      "label": "Twelve Apostles",
+      "url": "https://en.wikipedia.org/wiki/Twelve_Apostles"
+     },
+     {
+      "label": "Matthias",
+      "url": "https://en.wikipedia.org/wiki/Saint_Matthias"
+     }
+    ]
+   }
+  },
+  {
+   "id": "we-alive",
+   "cat": "nt",
+   "status": "disputed",
+   "title": "Paul: 'we who are alive and remain'",
+   "prophecy": [
+    "1Thess.4.15-17",
+    "1Cor.7.29-31",
+    "1Cor.15.51-52"
+   ],
+   "fulfil": [
+    "2Thess.2.1-3",
+    "2Pet.3.3-9"
+   ],
+   "says": "Paul includes himself and his readers among those who will still be alive when the Lord descends from heaven; 'the time is short'; 'we shall not all sleep'.",
+   "happened": "Paul died in the 60s AD. 2 Thessalonians and 2 Peter already deal with believers puzzled that the end had not come ('one day is as a thousand years').",
+   "believers": "'We' means 'Christians who are alive at that time', not a claim about the date; Paul elsewhere expects to die (Phil 1:20–23, 2 Tim 4:6).",
+   "critics": "The earliest Christian writing expected the end within a lifetime; later texts adjusted.",
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Second_Coming",
+    "https://en.wikipedia.org/wiki/First_Epistle_to_the_Thessalonians"
+   ],
+   "context": {
+    "passage": "1Thess.4.13-5.11",
+    "who": "Paul, to the young church in Thessalonica.",
+    "when": "c. AD 50–51 — the earliest New Testament writing.",
+    "setting": "Members had died, and survivors worried the dead would miss the Lord's return.",
+    "why": "To comfort them: the dead will rise first, then 'we who are alive' will join them.",
+    "original": "A pastoral letter.",
+    "history": [
+     {
+      "label": "First Epistle to the Thessalonians",
+      "url": "https://en.wikipedia.org/wiki/First_Epistle_to_the_Thessalonians"
+     },
+     {
+      "label": "Second Coming",
+      "url": "https://en.wikipedia.org/wiki/Second_Coming"
+     }
+    ]
+   }
+  },
+  {
+   "id": "revelation-soon",
+   "cat": "nt",
+   "status": "disputed",
+   "title": "Revelation: 'things which must shortly come to pass'",
+   "prophecy": [
+    "Rev.1.1-3",
+    "Rev.22.6-7",
+    "Rev.22.10",
+    "Rev.22.12",
+    "Rev.22.20"
+   ],
+   "fulfil": [],
+   "says": "The book is about things that must 'soon' take place; 'the time is near'; 'I come quickly'.",
+   "happened": "About 1,900 years have passed.",
+   "believers": "Preterists: much of it concerns Rome and AD 70 or the persecutions under Nero and Domitian. Futurists: 'quickly' means suddenly, and God's time differs (2 Pet 3:8).",
+   "critics": "Written to seven real churches in Asia (c. AD 95) about their own near future.",
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Book_of_Revelation",
+    "https://en.wikipedia.org/wiki/Preterism"
+   ],
+   "context": {
+    "passage": "Rev.1.1-20",
+    "who": "John, exiled on Patmos, to seven churches in the Roman province of Asia.",
+    "when": "Usually dated c. AD 95 (Domitian); some date it c. AD 68 (after Nero).",
+    "setting": "Christians faced pressure to join emperor worship.",
+    "why": "To encourage them to endure: Rome ('Babylon') will fall and Christ will come soon.",
+    "original": "Apocalyptic visions in a letter.",
+    "history": [
+     {
+      "label": "Book of Revelation",
+      "url": "https://en.wikipedia.org/wiki/Book_of_Revelation"
+     },
+     {
+      "label": "Domitian",
+      "url": "https://en.wikipedia.org/wiki/Domitian"
+     },
+     {
+      "label": "Seven churches of Asia",
+      "url": "https://en.wikipedia.org/wiki/Seven_churches_of_Asia"
+     }
+    ]
+   }
+  },
+  {
+   "id": "agabus",
+   "cat": "nt",
+   "status": "partial",
+   "title": "Agabus: the Jews will bind Paul and hand him to the Gentiles",
+   "prophecy": [
+    "Acts.21.10-11"
+   ],
+   "fulfil": [
+    "Acts.21.30-33",
+    "Acts.28.17"
+   ],
+   "says": "The prophet Agabus binds himself with Paul's belt: so the Jews at Jerusalem will bind this man and deliver him into the hands of the Gentiles.",
+   "happened": "In Jerusalem a crowd seized Paul and tried to kill him; the Roman tribune rescued him and it was the Romans who bound him with chains. Paul later summarises it the way Agabus said it (28:17).",
+   "believers": "True in substance: Jewish opposition led to his arrest by Romans.",
+   "critics": "A small example of a New Testament prophet's details not matching the narrative that follows.",
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Agabus"
+   ],
+   "context": {
+    "passage": "Acts.21.1-36",
+    "who": "Agabus, a Christian prophet from Judea, to Paul at Caesarea; told by the author of Acts.",
+    "when": "c. AD 57.",
+    "setting": "Paul was taking a collection to Jerusalem despite warnings.",
+    "why": "To warn Paul of arrest.",
+    "original": "A symbolic prophetic act, like the Hebrew prophets'.",
+    "history": [
+     {
+      "label": "Agabus",
+      "url": "https://en.wikipedia.org/wiki/Agabus"
+     },
+     {
+      "label": "Paul the Apostle",
+      "url": "https://en.wikipedia.org/wiki/Paul_the_Apostle"
+     }
+    ]
+   }
+  }
+ ]
+}
