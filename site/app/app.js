@@ -2748,7 +2748,7 @@ async function askAI(question, log, input, sendBtn) {
     draw();
     askHistory.push({ role: "user", content: `${context}\n\nQUESTION: ${question}` }, { role: "assistant", content: out });
   } catch (e) {
-    fill(bot, h("p", { class: "error" }, proxy ? "BibleFacts is not available right now." : `The AI request failed: ${e.message}`), h("p", { class: "small" }, proxy ? "BibleFacts couldn't answer just now. Here is what the library has:" : "Check the key in AI settings. Library matches:"), sourcesList(docs));
+    fill(bot, h("p", { class: "error" }, proxy ? (/^429:/.test(e.message) ? e.message.slice(5).trim() : "BibleFacts is not available right now.") : `The AI request failed: ${e.message}`), h("p", { class: "small" }, proxy ? "BibleFacts couldn't answer just now. Here is what the library has:" : "Check the key in AI settings. Library matches:"), sourcesList(docs));
   } finally { input.disabled = sendBtn.disabled = false; input.focus(); }
 }
 function viewAsk(_p, q) {
