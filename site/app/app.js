@@ -690,7 +690,7 @@ async function versePanel(bk, c, v) {
   openPanel(fmtRef(ref),
     h("p", { class: "verse-quote" }, await verseText(ver, ref)),
     ctxBox,
-    h("p", {}, h("a", { class: "btn", href: `#/ask?ref=${ref}`, onclick: closePanel }, "💬 Ask about this verse"), " ", h("a", { class: "btn", href: `#/compare2/${bk.osis}/${c}/${v}`, onclick: closePanel }, "⚖ Compare with the original")),
+    h("p", {}, h("a", { class: "btn", href: `#/ask?ref=${ref}`, onclick: closePanel }, "💬 Ask BibleFacts about this verse"), " ", h("a", { class: "btn", href: `#/compare2/${bk.osis}/${c}/${v}`, onclick: closePanel }, "⚖ Compare with the original")),
     earliestBox(bk.osis, c, v),
     (() => { const sx = sectionFor(bk.osis, c, v); const its = auth.items.filter((x) => x.books.includes(bk.osis));
       return its.length ? h("section", { class: "verse-auth" }, h("div", { class: "muted small" }, "Who wrote this?"),
@@ -1070,7 +1070,7 @@ function startHere() {
       step(1, "Read", "Open any chapter. A colored bar beside a verse means there is a note: tap the small letter to read it."),
       step(2, "Tap a verse number", "See the oldest copy of that verse, who wrote it, and buttons to compare it with the Hebrew or Greek or to ask about it."),
       step(3, "Compare", "The Compare tab puts the original language beside every English translation and highlights where they differ."),
-      step(4, "Ask", "Type any question in plain English; answers link to the evidence in the app.")),
+      step(4, "Ask BibleFacts", "Type any question in plain English; answers link to the evidence in the app.")),
     h("p", { class: "small muted" }, "Every topic shows both the traditional reading and what historians conclude, with the sources so you can check."));
 }
 
@@ -1918,7 +1918,7 @@ function prophecyPanel(x) {
       h("button", { class: "btn primary", onclick: () => {
         store.set("verdicts", "p:" + x.id, sel.value || notes.value.trim() ? { verdict: sel.value, note: notes.value.trim() } : null); closePanel();
       } }, "Save verdict")),
-    h("p", {}, h("a", { class: "btn", href: `#/ask?ref=${x.prophecy[0]}`, onclick: closePanel }, "💬 Ask a question about this")));
+    h("p", {}, h("a", { class: "btn", href: `#/ask?ref=${x.prophecy[0]}`, onclick: closePanel }, "💬 Ask BibleFacts about this")));
 }
 
 // ================================================================ Septuagint vs Hebrew
@@ -2458,7 +2458,7 @@ function vsOrig(text, gloss, t) {
 // ================================================================ the Ask assistant
 const AI_URL = "https://api.anthropic.com/v1/messages";
 const AI_MODELS = [["claude-sonnet-5-5", "Claude Sonnet 5.5 (recommended)"], ["claude-haiku-5-5", "Claude Haiku 5.5 (fastest, cheapest)"], ["claude-opus-5-5", "Claude Opus 5.5 (most thorough)"]];
-const AI_SYSTEM = `You are the study assistant inside "Bible Sources", a Bible study app for readers who want the historical and textual facts.
+const AI_SYSTEM = `You are BibleFacts, the AI study assistant inside "Bible Sources", a Bible study app for readers who want the historical and textual facts.
 Rules:
 - Answer first from the LIBRARY ENTRIES and VERSE TEXTS provided with the question, and cite them inline as [1], [2] using their numbers. Do not invent entries.
 - When you go beyond them, rely only on mainstream academic scholarship: university historians, critical editions, peer-reviewed work, ancient primary sources. Name the scholar or source when you can. Never invent a citation, quotation, page or date; if unsure, say so.
@@ -2596,7 +2596,7 @@ async function askAI(question, log, input, sendBtn) {
     draw();
     askHistory.push({ role: "user", content: `${context}\n\nQUESTION: ${question}` }, { role: "assistant", content: out });
   } catch (e) {
-    fill(bot, h("p", { class: "error" }, `The AI request failed: ${e.message}`), h("p", { class: "small" }, "Check the key in AI settings. Library matches:"), sourcesList(docs));
+    fill(bot, h("p", { class: "error" }, proxy ? "BibleFacts is not available right now." : `The AI request failed: ${e.message}`), h("p", { class: "small" }, proxy ? "BibleFacts couldn't answer just now. Here is what the library has:" : "Check the key in AI settings. Library matches:"), sourcesList(docs));
   } finally { input.disabled = sendBtn.disabled = false; input.focus(); }
 }
 function viewAsk(_p, q) {
@@ -2611,8 +2611,8 @@ function viewAsk(_p, q) {
   const saveKey = () => { const k = keyIn.value.trim(); sessionStorage.setItem("bs-ai-key", k); try { if (remember.checked && k) localStorage.setItem("bs-ai-key", k); else localStorage.removeItem("bs-ai-key"); } catch {} status.textContent = k ? "Saved." : "Removed."; };
   const status = h("span", { class: "muted small" });
   const examples = ["Does Isaiah 7:14 predict Jesus?", "Which prophecies failed?", "Who wrote 2 Peter and how do historians know?", "Where does the New Testament quote the Septuagint instead of the Hebrew?", "Is Josephus' passage about Jesus authentic?", "How do English translations handle Psalm 22:16?"];
-  fill(main(), h("h1", {}, "Ask"),
-    h("p", { class: "lead" }, "Ask a question about any verse, book or topic. The assistant first searches this app's research — prophecies, authorship, Septuagint, ancient sources, manuscripts, translation checks — and the Hebrew, Greek and English text, then answers with numbered links to the entries it used."),
+  fill(main(), h("h1", {}, "BibleFacts ", h("span", { class: "muted small" }, "AI study assistant")),
+    h("p", { class: "lead" }, "Ask BibleFacts about any verse, book or topic. It first searches this app's research — prophecies, authorship, Septuagint, ancient sources, manuscripts, translation checks — and the Hebrew, Greek and English text, then answers with numbered links to the entries it used."),
     CONFIG.aiProxyUrl ? null : h("details", { class: "card", open: !aiKey() },
       h("summary", {}, aiKey() ? "AI settings (key saved)" : "AI settings — add a key for written answers"),
       h("p", { class: "small" }, "Without a key, Ask works as a smart search of the library. For written answers it uses Claude with your own API key: the key stays in this browser and requests go straight to Anthropic, billed to the key's account."),
@@ -2623,7 +2623,7 @@ function viewAsk(_p, q) {
     h("div", { class: "chips" }, examples.map((e) => h("button", { class: "chip", onclick: () => { input.value = e; send(); } }, e))),
     log,
     h("div", { class: "chat-input" }, input, sendBtn),
-    h("p", { class: "muted tiny" }, "AI answers can be wrong. Check them against the linked entries, the original-language text and the scholarship cited."));
+    h("p", { class: "muted tiny" }, "BibleFacts answers are AI-generated and can be wrong. Check them against the linked entries, the original-language text and the scholarship cited."));
   const ref = q?.get("ref");
   if (ref) { input.value = `Explain ${fmtRef(ref)}: its context, history, original wording, and any translation or textual issues.`; send(); }
 }

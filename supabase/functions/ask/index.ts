@@ -4,7 +4,7 @@
 // Then put the function URL in site/app/config.js as aiProxyUrl.
 const ALLOWED_ORIGINS = ["https://biblestruth.com", "https://www.biblestruth.com", "https://croberts203.github.io"];
 const MAX_TOKENS = 1800;
-const MODELS = new Set(["claude-sonnet-5-5", "claude-haiku-5-5"]);
+const MODEL = "claude-haiku-5-5";   // the fast, low-cost model keeps the bill small for a public site
 const hits = new Map<string, { n: number; t: number }>();   // simple per-IP limit: 30 questions per hour
 
 Deno.serve(async (req) => {
@@ -19,9 +19,11 @@ Deno.serve(async (req) => {
   hits.set(ip, h && now - h.t < 3600_000 ? { n: h.n + 1, t: h.t } : { n: 1, t: now });
   const body = await req.json();
   body.max_tokens = Math.min(body.max_tokens ?? MAX_TOKENS, MAX_TOKENS);
-  if (!MODELS.has(body.model)) body.model = "claude-sonnet-5-5";
+  body.model = MODEL;
+  const key = Deno.env.get("ANTHROPIC_API_KEY");
+  if (!key) return new Response("The site's AI key has not been set up yet.", { status: 503, headers: cors });
   const r = await fetch("https://api.anthropic.com/v1/messages", { method: "POST",
-    headers: { "content-type": "application/json", "anthropic-version": "2023-06-01", "x-api-key": Deno.env.get("ANTHROPIC_API_KEY")! },
+    headers: { "content-type": "application/json", "anthropic-version": "2023-06-01", "x-api-key": key },
     body: JSON.stringify(body) });
   return new Response(r.body, { status: r.status, headers: { ...cors, "content-type": r.headers.get("content-type") ?? "text/event-stream" } });
 });
