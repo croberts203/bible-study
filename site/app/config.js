@@ -7,4 +7,7 @@ export const CONFIG = {
   supabaseUrl: "",
   supabaseAnonKey: "",
   appName: "Bible Sources",
+  // Optional: URL of your own AI proxy (e.g. the Supabase edge function in supabase/functions/ask).
+  // When set, everyone can use Ask without their own key, billed to your Anthropic account.
+  aiProxyUrl: "",
 };

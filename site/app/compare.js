@@ -17,7 +17,7 @@ const MAP = {
   thee: "you", thou: "you", ye: "you", thy: "your", thine: "your", hath: "has", doth: "does", saith: "says",
   art: "are", wast: "were", shalt: "shall", wilt: "will", hast: "have", dost: "do", didst: "did", unto: "to",
   gat: "got", brake: "broke", sware: "swore",
-  jehovah: "lord", yahweh: "lord", lo: "behold", created: "made", create: "make", plain: "field",
+  jehovah: "lord", yahweh: "lord", lo: "there", behold: "there", look: "there", himself: "he", herself: "she", themselves: "they", created: "made", create: "make", plain: "field",
   // common KJV <-> Brenton word-choice pairs that are not textual differences
   bare: "bore", firstlings: "firstborn", firstling: "firstborn", wroth: "angry", wrath: "anger",
   slew: "killed", slay: "kill", smote: "struck", smite: "strike", spoken: "said", spake: "said", spoke: "said",

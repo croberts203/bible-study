@@ -1,0 +1,418 @@
+{
+ "intro": "Places where a New Testament writer uses a passage of the Hebrew Bible (or its Greek translation) in a way its original context does not support. For each, the original setting is explained, then what the writer does with it, then the scholarly debate over whether it is a misunderstanding or a deliberate method. First-century Jewish interpreters — at Qumran, Philo in Alexandria, and later rabbis — routinely read scripture as speaking about their own time (pesher), by allegory, by word-links between distant texts, and by changing a word to bring out a meaning. The New Testament writers share these methods; modern historians therefore usually describe their readings as creative re-interpretation rather than ignorance, while noting where a reading contradicts the original sense or rests on a mistranslation or factual error.",
+ "methods": {
+  "allegory": "Allegory",
+  "reversal": "Meaning reversed",
+  "proof-text": "Proof-text argument from one word",
+  "reapplication": "Applied to a different subject",
+  "lxx": "Depends on the Greek translation",
+  "catena": "String of texts out of context",
+  "legend": "Uses extra-biblical legend",
+  "misattribution": "Wrong attribution",
+  "typology": "Typology (pattern)",
+  "error": "Factual error",
+  "alteration": "Wording altered"
+ },
+ "items": [
+  {
+   "id": "ox",
+   "nt": "1Cor.9.9-10",
+   "ot": "Deut.25.4",
+   "title": "'Does God care for oxen?'",
+   "method": "allegory",
+   "ntSays": "Paul quotes 'You shall not muzzle an ox while it treads out the grain' and asks, 'Is it for oxen that God is concerned? Does he not speak entirely for our sake?' — applying it to paying apostles.",
+   "original": "A humane farm law in a list of laws about fair treatment (Deut 24–25). The Hebrew Bible elsewhere says God cares for animals (Ps 36:6; 104:14; 145:9; Jonah 4:11; Prov 12:10).",
+   "explanation": "Paul uses an a fortiori ('how much more') argument common in rabbinic teaching (qal va-chomer), but goes further and denies the literal meaning — reading the law allegorically, as Philo of Alexandria did.",
+   "misread": "Most scholars see deliberate allegorical method rather than ignorance; but the claim that God is not concerned with oxen contradicts the law's plain sense and other Hebrew texts.",
+   "scholars": [
+    "Hans Conzelmann (Göttingen), 1 Corinthians (Hermeneia, 1975)",
+    "Richard B. Hays (Duke), Echoes of Scripture in the Letters of Paul (Yale University Press, 1989)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/First_Epistle_to_the_Corinthians"
+   ]
+  },
+  {
+   "id": "ps-68",
+   "nt": "Eph.4.8",
+   "ot": "Ps.68.18",
+   "title": "'He received gifts' becomes 'he gave gifts'",
+   "method": "reversal",
+   "ntSays": "'When he ascended on high he led captivity captive, and gave gifts to men' — applied to Christ giving spiritual gifts to the church.",
+   "original": "The psalm celebrates God as a victorious warrior ascending his mountain and receiving tribute from the conquered: 'you received gifts among men, even the rebellious'.",
+   "explanation": "The writer reverses the verb. An Aramaic Targum of the psalm also reads 'gave gifts' (applied to Moses giving the Torah), so the change may come from an existing Jewish interpretive tradition rather than the writer's own invention.",
+   "misread": "A deliberate reinterpretation following a known Jewish reading; the Hebrew and Septuagint both say 'received'.",
+   "scholars": [
+    "Andrew T. Lincoln, Ephesians (Word Biblical Commentary, 1990)",
+    "Ernest Best (University of Glasgow), Ephesians (International Critical Commentary, 1998)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Epistle_to_the_Ephesians"
+   ]
+  },
+  {
+   "id": "ps-82",
+   "nt": "John.10.34-36",
+   "ot": "Ps.82.6",
+   "title": "'Ye are gods'",
+   "method": "proof-text",
+   "ntSays": "Accused of blasphemy for calling himself God's Son, Jesus answers: 'Is it not written in your law, I said, Ye are gods? If he called them gods, unto whom the word of God came… say ye of him… Thou blasphemest?'",
+   "original": "Psalm 82 pictures God judging 'the gods' (elohim) of the divine council for failing to defend the poor; he sentences them: 'you are gods… nevertheless you shall die like men' (82:6–7). The setting is the ancient idea of a council of gods ruling the nations (compare Deut 32:8 in the Dead Sea Scrolls).",
+   "explanation": "The Gospel reads elohim as human judges or Israel at Sinai ('unto whom the word of God came'), a reading found in later rabbinic interpretation. It also calls a Psalm 'your law'.",
+   "misread": "Scholars debate whether John's argument depends on a rabbinic reading or simply uses the word 'gods' rhetorically; either way the psalm's original subject is divine beings condemned by God.",
+   "scholars": [
+    "Jerome H. Neyrey, '\"I Said: You Are Gods\": Psalm 82:6 and John 10', Journal of Biblical Literature 108 (1989)",
+    "Mark S. Smith (NYU/Princeton Theological Seminary), The Origins of Biblical Monotheism (Oxford University Press, 2001)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Psalm_82"
+   ]
+  },
+  {
+   "id": "exod-3-6",
+   "nt": "Mark.12.26-27",
+   "ot": "Exod.3.6",
+   "title": "'I am the God of Abraham' — an argument for resurrection",
+   "method": "proof-text",
+   "ntSays": "Against the Sadducees, Jesus argues the dead rise because God said 'I am the God of Abraham, Isaac and Jacob': 'he is not the God of the dead, but of the living.'",
+   "original": "At the burning bush God identifies himself as the God Moses' ancestors worshipped. The Hebrew has no verb 'am' (anokhi elohe avikha, 'I [am] the God of your father'); nothing in the context concerns life after death.",
+   "explanation": "The argument rests on a tense ('I am', not 'I was') that is supplied in Greek and English, and on reading the verse as implying the patriarchs are still alive — a style of argument from a single word typical of rabbinic debate.",
+   "misread": "A deliberate midrashic argument rather than the text's plain meaning.",
+   "scholars": [
+    "Adela Yarbro Collins (Yale), Mark (Hermeneia, 2007)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Resurrection_of_the_dead"
+   ]
+  },
+  {
+   "id": "deut-30",
+   "nt": "Rom.10.6-8",
+   "ot": "Deut.30.11-14",
+   "title": "'The word is near you' — from 'you can keep the law' to 'faith, not law'",
+   "method": "reversal",
+   "ntSays": "Paul contrasts 'the righteousness based on the law' with 'the righteousness based on faith', which says: 'Who will ascend into heaven? (that is, to bring Christ down)… The word is near you… that is, the word of faith which we preach.'",
+   "original": "Moses says the commandment is not too hard or far away — not in heaven or beyond the sea — 'but the word is very near you, in your mouth and in your heart, so that you can do it' (30:14). The point is that the Torah can be obeyed.",
+   "explanation": "Paul omits 'so that you can do it' and inserts Christ into the questions, turning a text about the keepability of the law into a text about faith in Christ as opposed to the law.",
+   "misread": "A creative re-reading; Paul's own argument elsewhere (Gal 3:10–12) assumes the law cannot be kept, which is the opposite of Deuteronomy's point.",
+   "scholars": [
+    "Joseph A. Fitzmyer (Catholic University of America), Romans (Anchor Bible, 1993)",
+    "E. P. Sanders (Duke), Paul, the Law, and the Jewish People (Fortress, 1983)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Epistle_to_the_Romans"
+   ]
+  },
+  {
+   "id": "hosea-gentiles",
+   "nt": "Rom.9.25-26",
+   "ot": "Hos.2.23",
+   "title": "'Not my people' — northern Israel becomes the Gentiles",
+   "method": "reapplication",
+   "ntSays": "'I will call them my people, which were not my people' — Paul applies Hosea to the calling of Gentiles.",
+   "original": "Hosea names his children 'Not my people' and 'Not pitied' as signs of judgment on the northern kingdom of Israel, then promises that Israel will again be called 'my people' (1:9–10; 2:23).",
+   "explanation": "Paul applies a promise about restoring Israel to non-Israelites. 1 Peter 2:10 does the same.",
+   "misread": "Deliberate reapplication; many scholars think Paul saw a pattern (God calling the rejected) rather than claiming Hosea meant Gentiles.",
+   "scholars": [
+    "J. Ross Wagner, Heralds of the Good News (Brill, 2002)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Book_of_Hosea"
+   ]
+  },
+  {
+   "id": "isa-59-20",
+   "nt": "Rom.11.26-27",
+   "ot": "Isa.59.20-21",
+   "title": "'To Zion' becomes 'out of Zion'",
+   "method": "lxx",
+   "ntSays": "'There shall come out of Sion the Deliverer, and shall turn away ungodliness from Jacob.'",
+   "original": "Hebrew: 'A redeemer will come to Zion, and to those in Jacob who turn from transgression' — God comes to Jerusalem to save the repentant. Septuagint: 'for the sake of Zion… and he will turn away ungodliness from Jacob'.",
+   "explanation": "Paul's wording follows neither exactly: 'out of Zion' (perhaps influenced by Ps 14:7) makes the deliverer come from Jerusalem (Christ), and the Greek makes the deliverer remove sin rather than come to those who repent.",
+   "misread": "Paul uses the Greek with a further change; the Hebrew condition of repentance is lost.",
+   "scholars": [
+    "Christopher D. Stanley, Paul and the Language of Scripture (Cambridge University Press, 1992)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Epistle_to_the_Romans"
+   ]
+  },
+  {
+   "id": "none-righteous",
+   "nt": "Rom.3.10-18",
+   "ot": "Ps.14.1-3",
+   "title": "'There is none righteous, no, not one' — a chain of quotations",
+   "method": "catena",
+   "ntSays": "Paul strings together lines from Psalms 14, 5, 140, 10, 36 and Isaiah 59 to prove that all humans, Jews and Gentiles, are under sin.",
+   "original": "Psalm 14 says 'the fool' and evildoers 'who eat up my people' have all gone astray, while 'God is with the generation of the righteous' (14:5) — the psalm assumes righteous people exist. The other psalms also contrast the wicked with the righteous speaker.",
+   "explanation": "Removed from context, the lines become a statement of universal sinfulness that the psalms themselves don't make. Some Septuagint manuscripts of Psalm 13 (=14) later absorbed Paul's whole chain, a sign of Christian copying back into the Old Testament.",
+   "misread": "A deliberate catena (string of texts), a known Jewish technique; the doctrine of universal sinfulness is Paul's, not the psalmists'.",
+   "scholars": [
+    "Joseph A. Fitzmyer, Romans (Anchor Bible, 1993)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Epistle_to_the_Romans"
+   ]
+  },
+  {
+   "id": "deut-21-23",
+   "nt": "Gal.3.13",
+   "ot": "Deut.21.22-23",
+   "title": "'Cursed is everyone who hangs on a tree'",
+   "method": "reapplication",
+   "ntSays": "'Christ redeemed us from the curse of the law, having become a curse for us — for it is written, Cursed is everyone who hangs on a tree.'",
+   "original": "A law about the corpse of an executed criminal displayed on a pole: it must be buried the same day, because 'a hanged man is cursed by God' and would defile the land. It concerns post-mortem display, not crucifixion.",
+   "explanation": "The Dead Sea Scrolls (Temple Scroll, Nahum Pesher) already applied this verse to hanging people alive, i.e. crucifixion, so Paul draws on an existing Jewish reading. He omits 'by God'.",
+   "misread": "A known contemporary interpretation, not an error.",
+   "scholars": [
+    "J. Louis Martyn (Union Theological Seminary), Galatians (Anchor Bible, 1997)",
+    "Joseph A. Fitzmyer, 'Crucifixion in Ancient Palestine, Qumran Literature, and the New Testament', Catholic Biblical Quarterly 40 (1978)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Temple_Scroll"
+   ]
+  },
+  {
+   "id": "hagar",
+   "nt": "Gal.4.21-31",
+   "ot": "Gen.21.1-21",
+   "title": "Hagar and Sarah as two covenants",
+   "method": "allegory",
+   "ntSays": "Paul says the story of Abraham's two sons is 'an allegory': Hagar the slave is Mount Sinai and the present Jerusalem; Sarah the free woman is the heavenly Jerusalem; 'cast out the bondwoman and her son'.",
+   "original": "In Genesis, Sarah is the ancestor of Israel and Isaac receives the covenant; Hagar is the mother of Ishmael (the Arabs). Sinai and the law are given to Sarah's descendants.",
+   "explanation": "Paul openly calls it allegory and inverts the genealogy: the people descended from Sarah who keep the Sinai covenant become the 'children of Hagar'.",
+   "misread": "Self-declared allegory, not a misunderstanding — but it reverses the story's meaning.",
+   "scholars": [
+    "Hans Dieter Betz (University of Chicago), Galatians (Hermeneia, 1979)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Epistle_to_the_Galatians"
+   ]
+  },
+  {
+   "id": "rock",
+   "nt": "1Cor.10.4",
+   "ot": "Num.20.7-11",
+   "title": "'That Rock was Christ' — the rock that followed them",
+   "method": "legend",
+   "ntSays": "'They drank of that spiritual Rock that followed them: and that Rock was Christ.'",
+   "original": "Exodus 17 and Numbers 20 tell of water from a rock at two places; the Hebrew Bible never says the rock moved.",
+   "explanation": "Paul draws on a Jewish legend (later recorded in Pseudo-Philo and rabbinic texts) of a well or rock that travelled with Israel through the wilderness, then identifies it with Christ — as Philo identified it with divine Wisdom.",
+   "misread": "Use of extra-biblical tradition, presented as scripture's meaning.",
+   "scholars": [
+    "Peter Enns, 'The \"Moveable Well\" in 1 Cor 10:4', Bulletin for Biblical Research 6 (1996)",
+    "Hans Conzelmann, 1 Corinthians (Hermeneia, 1975)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/First_Epistle_to_the_Corinthians"
+   ]
+  },
+  {
+   "id": "isa-53-healing",
+   "nt": "Matt.8.16-17",
+   "ot": "Isa.53.4",
+   "title": "'Himself took our infirmities' — applied to healing the sick",
+   "method": "reapplication",
+   "ntSays": "After Jesus heals the sick, Matthew says it fulfilled Isaiah: 'Himself took our infirmities, and bare our sicknesses.'",
+   "original": "In Isaiah 53 the servant suffers for others' transgressions in a poem about vicarious suffering (and, in Jewish reading, Israel's exile). Matthew translates the Hebrew directly (not the Septuagint, which spiritualizes it as 'sins').",
+   "explanation": "Matthew applies 'bearing sickness' to physical cures in Jesus' ministry, not to suffering on others' behalf; 1 Peter 2:24 applies the same chapter to the cross.",
+   "misread": "A different application within the New Testament itself; neither reflects the original exilic context.",
+   "scholars": [
+    "W. D. Davies (Duke) & Dale C. Allison, Matthew (International Critical Commentary, 1991)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Isaiah_53"
+   ]
+  },
+  {
+   "id": "ps-78",
+   "nt": "Matt.13.34-35",
+   "ot": "Ps.78.2",
+   "title": "'Spoken by the prophet' — a psalm of Asaph",
+   "method": "misattribution",
+   "ntSays": "Jesus speaks in parables 'that it might be fulfilled which was spoken by the prophet, I will open my mouth in parables; I will utter things kept secret from the foundation of the world.'",
+   "original": "Psalm 78, attributed to Asaph, opens with 'I will open my mouth in a parable (mashal); I will utter dark sayings of old' and then retells Israel's history from the Exodus. The 'riddles' are lessons from the past, not secrets about the future.",
+   "explanation": "Matthew calls the psalmist 'the prophet'; some early manuscripts read 'Isaiah the prophet', which scribes then removed. He changes 'from of old' to 'from the foundation of the world'.",
+   "misread": "A loose attribution and a shift in meaning; the psalmist promises to explain history, not reveal hidden things.",
+   "scholars": [
+    "W. D. Davies & Dale C. Allison, Matthew (ICC, 1991)",
+    "Bruce M. Metzger, A Textual Commentary on the Greek New Testament (United Bible Societies, 1994)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Psalm_78"
+   ]
+  },
+  {
+   "id": "joel-2",
+   "nt": "Acts.2.16-21",
+   "ot": "Joel.2.28-32",
+   "title": "Pentecost: 'This is that which was spoken by the prophet Joel'",
+   "method": "reapplication",
+   "ntSays": "Peter says the disciples' speaking in tongues fulfils Joel: God pours out his spirit; 'wonders in heaven above and signs in the earth… the sun shall be turned into darkness, and the moon into blood, before the great day of the Lord'.",
+   "original": "Joel promises, after a locust plague, that God will restore Judah, pour out his spirit on all Israel, and then judge the nations gathered in the valley of Jehoshaphat (Joel 3), with cosmic signs before the Day of the LORD.",
+   "explanation": "Peter adds 'in the last days' and 'and they shall prophesy', and treats the cosmic signs as fulfilled or imminent; no blood-red moon or darkened sun is reported in Acts.",
+   "misread": "A fulfilment claim for part of the prophecy; the judgment on the nations did not follow.",
+   "scholars": [
+    "Joseph A. Fitzmyer, The Acts of the Apostles (Anchor Bible, 1998)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Book_of_Joel"
+   ]
+  },
+  {
+   "id": "isa-55-3",
+   "nt": "Acts.13.34",
+   "ot": "Isa.55.3",
+   "title": "'The sure mercies of David' as proof of the resurrection",
+   "method": "lxx",
+   "ntSays": "Paul says God raised Jesus 'no more to return to corruption', as he said: 'I will give you the sure mercies (Greek: holy things, hosia) of David.'",
+   "original": "Isaiah invites the exiles to an everlasting covenant: 'I will make with you an everlasting covenant, my steadfast love (chesed) for David' — a promise to the people, transferring David's covenant to the nation.",
+   "explanation": "The argument works only through the Septuagint's hosia, which Paul links with hosios ('holy one') in Psalm 16:10 to argue for resurrection — a word-link (gezerah shavah) technique.",
+   "misread": "A rabbinic-style word association made possible by the Greek; the Hebrew has nothing about resurrection.",
+   "scholars": [
+    "Joseph A. Fitzmyer, Acts (Anchor Bible, 1998)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Acts_of_the_Apostles"
+   ]
+  },
+  {
+   "id": "ps-19",
+   "nt": "Rom.10.18",
+   "ot": "Ps.19.4",
+   "title": "'Their sound went into all the earth' — the heavens become the apostles",
+   "method": "reapplication",
+   "ntSays": "To show the gospel has been preached everywhere, Paul quotes: 'Their sound went into all the earth, and their words unto the ends of the world.'",
+   "original": "Psalm 19 describes the silent testimony of the sky and the sun: 'the heavens declare the glory of God… there is no speech… yet their voice goes out through all the earth'.",
+   "explanation": "Paul applies a statement about nature to Christian missionaries.",
+   "misread": "A deliberate rhetorical reapplication; the psalm is about creation.",
+   "scholars": [
+    "Richard B. Hays, Echoes of Scripture in the Letters of Paul (Yale University Press, 1989)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Psalm_19"
+   ]
+  },
+  {
+   "id": "ps-69-law",
+   "nt": "John.15.25",
+   "ot": "Ps.69.4",
+   "title": "'It is written in their law, They hated me without a cause'",
+   "method": "misattribution",
+   "ntSays": "Jesus says those who hate him fulfil 'the word written in their law'.",
+   "original": "The line comes from Psalms 35:19 and 69:4, laments of a persecuted worshipper (Psalm 69 also asks God to punish his enemies and confesses his own sins, 69:5).",
+   "explanation": "The Psalms are not part of 'the law' (Torah) in Jewish usage, though 'law' could loosely mean all scripture. Calling it 'their law' distances Jesus from the Jews in a way typical of John's Gospel (written c. AD 90–110).",
+   "misread": "Loose usage; the phrase 'their law' reflects the later conflict between John's community and the synagogue.",
+   "scholars": [
+    "Raymond E. Brown, The Gospel According to John (Anchor Bible, 1966–70)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Gospel_of_John"
+   ]
+  },
+  {
+   "id": "bones",
+   "nt": "John.19.36",
+   "ot": "Exod.12.46",
+   "title": "'A bone of him shall not be broken'",
+   "method": "typology",
+   "ntSays": "When the soldiers do not break Jesus' legs, John says scripture was fulfilled: 'A bone of him shall not be broken.'",
+   "original": "Exodus 12:46 and Numbers 9:12 are rules for the Passover lamb ('you shall not break a bone of it'); Psalm 34:20 says God protects the righteous so that 'not one of his bones is broken' — a living person kept safe.",
+   "explanation": "John merges a ritual rule for an animal and a psalm about protection from harm, presenting Jesus as the Passover lamb (John also moves the crucifixion to the day the lambs were slaughtered, 19:14).",
+   "misread": "Deliberate typology; neither text predicts a crucifixion.",
+   "scholars": [
+    "Raymond E. Brown, The Death of the Messiah (Doubleday, 1994)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Passover_sacrifice"
+   ]
+  },
+  {
+   "id": "heb-1-catena",
+   "nt": "Heb.1.5-13",
+   "ot": "Ps.45.6-7",
+   "title": "Hebrews 1: royal and divine psalms applied to the Son",
+   "method": "catena",
+   "ntSays": "Hebrews proves the Son is above angels with seven quotations: Ps 2:7, 2 Sam 7:14, Deut 32:43 (Greek), Ps 104:4, Ps 45:6–7, Ps 102:25–27, Ps 110:1.",
+   "original": "Psalm 45 is a wedding song for a king of Israel ('your throne, O God' — addressing the king as divine in court style, or 'your divine throne'); Psalm 102:25–27 addresses YHWH as creator; Psalm 104:4 says God makes the winds his messengers; 2 Samuel 7:14 is about Solomon.",
+   "explanation": "The writer applies texts about Israel's king and about God himself to Jesus, relying on the Septuagint (Deut 32:43 and Ps 104:4 in their Greek form; Ps 102 where the Greek, unlike the Hebrew, can be read as God addressing another 'Lord').",
+   "misread": "Christological re-reading of royal and divine psalms; the argument depends on Greek wording.",
+   "scholars": [
+    "Harold W. Attridge (Yale), Hebrews (Hermeneia, 1989)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Epistle_to_the_Hebrews"
+   ]
+  },
+  {
+   "id": "abiathar",
+   "nt": "Mark.2.25-26",
+   "ot": "1Sam.21.1-6",
+   "title": "'In the days of Abiathar the high priest'",
+   "method": "error",
+   "ntSays": "Jesus says David ate the holy bread 'in the days of Abiathar the high priest'.",
+   "original": "1 Samuel 21 names the priest as Ahimelech, Abiathar's father; Abiathar became priest later.",
+   "explanation": "Matthew and Luke, copying Mark, both drop the name — a sign they saw the problem. Some manuscripts of Mark also omit it.",
+   "misread": "Most historians treat it as an error in Mark (whether Mark's or a tradition's); defenders argue 'in the days of' loosely means 'in the time of the famous Abiathar'.",
+   "scholars": [
+    "Adela Yarbro Collins, Mark (Hermeneia, 2007)",
+    "Bart D. Ehrman, Misquoting Jesus (2005) — the passage that changed his view"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Abiathar"
+   ]
+  },
+  {
+   "id": "stephen",
+   "nt": "Acts.7.14-16",
+   "ot": "Gen.23.16-20",
+   "title": "Stephen's speech: 75 souls, and a tomb bought at Shechem",
+   "method": "error",
+   "ntSays": "Stephen says 75 souls went down to Egypt, and that Jacob and the patriarchs were buried 'in Shechem, in the tomb Abraham had bought… from the sons of Hamor'.",
+   "original": "Hebrew: 70 souls (Gen 46:27; Exod 1:5; the Septuagint has 75). Abraham bought the cave of Machpelah at Hebron from Ephron the Hittite (Gen 23); Jacob bought land at Shechem from the sons of Hamor (Gen 33:19); Joseph was buried at Shechem (Josh 24:32), Jacob at Hebron (Gen 50:13).",
+   "explanation": "Stephen (or Luke) follows the Septuagint for the number and conflates two purchases and two burial places.",
+   "misread": "Usually seen as conflation from memory or a Samaritan-influenced tradition (Shechem was the Samaritan holy place).",
+   "scholars": [
+    "Joseph A. Fitzmyer, Acts (Anchor Bible, 1998)",
+    "Richard I. Pervo, Acts (Hermeneia, 2009)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Stephen_(Christian_protomartyr)"
+   ]
+  },
+  {
+   "id": "hab-2-3",
+   "nt": "Heb.10.37-38",
+   "ot": "Hab.2.3-4",
+   "title": "'He that shall come will come' — a vision becomes a person",
+   "method": "lxx",
+   "ntSays": "'For yet a little while, and he that shall come will come, and will not tarry. Now the just shall live by faith.'",
+   "original": "Hebrew: the vision (chazon) will surely come at its appointed time; if 'it' seems slow, wait for it; the righteous live by their faithfulness. The 'it' is the prophetic vision of Babylon's fall.",
+   "explanation": "The Septuagint already turns 'it' into 'he' (a coming person); Hebrews adds the article ('the coming one'), making it a messianic title, and reverses the order of the clauses.",
+   "misread": "Builds on the Greek's change; the Hebrew speaks of a vision, not a person.",
+   "scholars": [
+    "Harold W. Attridge, Hebrews (Hermeneia, 1989)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Book_of_Habakkuk"
+   ]
+  },
+  {
+   "id": "matt-2-6",
+   "nt": "Matt.2.6",
+   "ot": "Mic.5.2",
+   "title": "'Not the least' — Bethlehem's smallness reversed",
+   "method": "alteration",
+   "ntSays": "'And thou Bethlehem… art not the least among the princes of Judah.'",
+   "original": "Micah: 'But you, Bethlehem Ephrathah, who are little among the clans of Judah' — the point is that the great ruler comes from an insignificant place.",
+   "explanation": "Matthew inserts 'by no means' (oudamōs), reversing 'little' to 'not the least', and adds a line from 2 Samuel 5:2 ('who will shepherd my people Israel').",
+   "misread": "A deliberate adaptation that honours Bethlehem because of Jesus' birth.",
+   "scholars": [
+    "W. D. Davies & Dale C. Allison, Matthew (ICC, 1988)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Gospel_of_Matthew"
+   ]
+  }
+ ]
+}

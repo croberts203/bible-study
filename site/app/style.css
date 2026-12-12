@@ -333,3 +333,14 @@ input.num { width: 4.2rem; }
 .src-kind { font-size: .75em; color: var(--muted); }
 a.ext.wiki { opacity: .85; }
 .wiki-warn { font: 600 .72em var(--sans); color: #b26a00; } :root[data-theme="dark"] .wiki-warn { color: #ffb74d; }
+mark.vs-add { background: color-mix(in srgb, #ef6c00 22%, transparent); color: inherit; border-bottom: 2px solid #ef6c00; border-radius: 2px; }
+.vs-meta { font: .7rem var(--sans); color: var(--muted); white-space: nowrap; } .vs-miss { color: #6a1b9a; white-space: normal; }
+.chat-log { display: flex; flex-direction: column; gap: .7rem; margin: 1rem 0; }
+.msg { border-radius: 12px; padding: .6rem .9rem; max-width: 52rem; }
+.msg.me { align-self: flex-end; background: var(--accent); color: #fff; }
+.msg.bot { align-self: flex-start; background: var(--card); border: 1px solid var(--line); width: 100%; }
+.chat-input { display: flex; gap: .5rem; position: sticky; bottom: 0; background: var(--bg); padding: .5rem 0; }
+.chat-input textarea { flex: 1; font: inherit; padding: .5rem; border-radius: 8px; border: 1px solid var(--line); background: var(--card); color: inherit; }
+button.cite { font: 700 .7rem var(--sans); border: 1px solid var(--accent-2); color: var(--accent-2); background: transparent; border-radius: 999px; padding: 0 .35rem; margin: 0 .1rem; cursor: pointer; vertical-align: super; }
+.ai-sources { margin-top: .5rem; border-top: 1px solid var(--line); padding-top: .4rem; }
+.ai-hit { border-top: 1px solid var(--line); padding-top: .4rem; margin-top: .4rem; }

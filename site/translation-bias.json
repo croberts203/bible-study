@@ -30,7 +30,9 @@
   "soften": "Softening hard statements about God",
   "gender": "Women and gender",
   "modern": "Modern moral debates",
-  "names": "Names and terms"
+  "names": "Names and terms",
+  "textual": "Verses added to the text later",
+  "archaic": "Old English that now misleads"
  },
  "translations": {
   "KJV": "King James Version (1611/1769)",
@@ -52,7 +54,9 @@
   "NET": "New English Translation",
   "WEB": "World English Bible",
   "LSV": "Literal Standard Version",
-  "Jerusalem Bible": "Jerusalem Bible (Catholic, 1966)"
+  "Jerusalem Bible": "Jerusalem Bible (Catholic, 1966)",
+  "ASV": "American Standard Version (1901)",
+  "RSV": "Revised Standard Version (1952)"
  },
  "items": [
   {
@@ -1252,6 +1256,723 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/Tetragrammaton"
+   ]
+  },
+  {
+   "id": "exod-20-13",
+   "ref": "Exod.20.13",
+   "theme": "archaic",
+   "level": "departs",
+   "title": "Exodus 20:13 — 'kill' or 'murder'?",
+   "heb": "lo tirtsach",
+   "lit": "You shall not murder",
+   "r": [
+    [
+     "KJV",
+     "Thou shalt not kill",
+     "departs"
+    ],
+    [
+     "NIV",
+     "You shall not murder",
+     "faithful"
+    ],
+    [
+     "ESV",
+     "You shall not murder",
+     "faithful"
+    ],
+    [
+     "NRSV",
+     "You shall not murder",
+     "faithful"
+    ],
+    [
+     "JPS 1917",
+     "Thou shalt not murder",
+     "faithful"
+    ]
+   ],
+   "why": "Ratsach is used for unlawful killing (murder, and manslaughter in Numbers 35), never for war or judicial execution, which the same law commands. 'Kill' makes the commandment seem to forbid all killing — a reading pacifists and opponents of capital punishment have built on.",
+   "scholars": [
+    "William H. C. Propp (UC San Diego), Exodus 19–40 (Anchor Bible, 2006)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Thou_shalt_not_kill"
+   ]
+  },
+  {
+   "id": "num-23-22",
+   "ref": "Num.23.22",
+   "theme": "lxx",
+   "level": "departs",
+   "title": "Numbers 23:22 — the 'unicorn'",
+   "heb": "ke-toʿafot reʾem lo",
+   "lit": "he has the horns (strength) of a wild ox",
+   "r": [
+    [
+     "KJV",
+     "he hath as it were the strength of an unicorn",
+     "departs"
+    ],
+    [
+     "NIV",
+     "they have the strength of a wild ox",
+     "faithful"
+    ],
+    [
+     "ESV",
+     "they have as it were the horns of the wild ox",
+     "faithful"
+    ],
+    [
+     "NRSV",
+     "he is like the horns of a wild ox",
+     "faithful"
+    ]
+   ],
+   "why": "Reʾem is the wild ox (aurochs; Akkadian rīmu). The Septuagint translated monokerōs ('one-horned'), the Latin Vulgate unicornis, and the KJV 'unicorn' (9 times). Deuteronomy 33:17 speaks of the reʾem's 'horns', plural.",
+   "scholars": [
+    "Baruch A. Levine (New York University), Numbers 21–36 (Anchor Bible, 2000)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Re%27em"
+   ]
+  },
+  {
+   "id": "1tim-6-10",
+   "ref": "1Tim.6.10",
+   "theme": "archaic",
+   "level": "departs",
+   "title": "1 Timothy 6:10 — 'the root of all evil'",
+   "heb": "(Greek) rhiza gar pantōn tōn kakōn estin hē philargyria",
+   "lit": "for the love of money is a root of all kinds of evils",
+   "r": [
+    [
+     "KJV",
+     "the love of money is the root of all evil",
+     "departs"
+    ],
+    [
+     "NIV",
+     "the love of money is a root of all kinds of evil",
+     "faithful"
+    ],
+    [
+     "ESV",
+     "the love of money is a root of all kinds of evils",
+     "faithful"
+    ],
+    [
+     "NRSV",
+     "the love of money is a root of all kinds of evil",
+     "faithful"
+    ]
+   ],
+   "why": "Rhiza has no article ('a root'), and panta ta kaka means 'all kinds of evils'. The KJV turns a proverb into an absolute claim that all evil comes from love of money.",
+   "scholars": [
+    "Luke Timothy Johnson, The First and Second Letters to Timothy (Anchor Bible, 2001)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/First_Epistle_to_Timothy"
+   ]
+  },
+  {
+   "id": "heb-4-8",
+   "ref": "Heb.4.8",
+   "theme": "archaic",
+   "level": "departs",
+   "title": "Hebrews 4:8 — 'Jesus' for Joshua",
+   "heb": "(Greek) ei gar autous Iēsous katepausen",
+   "lit": "for if Joshua had given them rest",
+   "r": [
+    [
+     "KJV",
+     "For if Jesus had given them rest",
+     "departs"
+    ],
+    [
+     "NIV",
+     "For if Joshua had given them rest",
+     "faithful"
+    ],
+    [
+     "ESV",
+     "For if Joshua had given them rest",
+     "faithful"
+    ]
+   ],
+   "why": "Iēsous is the Greek form of both Joshua and Jesus. The verse refers to Joshua leading Israel into Canaan. The KJV also has 'Jesus' for Joshua in Acts 7:45.",
+   "scholars": [
+    "Harold W. Attridge (Yale), Hebrews (Hermeneia, 1989)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Joshua"
+   ]
+  },
+  {
+   "id": "rev-22-19",
+   "ref": "Rev.22.19",
+   "theme": "textual",
+   "level": "departs",
+   "title": "Revelation 22:19 — 'book of life': a Latin reading back-translated into Greek",
+   "heb": "(Greek manuscripts) apo tou xylou tēs zōēs",
+   "lit": "from the tree of life",
+   "r": [
+    [
+     "KJV",
+     "out of the book of life",
+     "departs"
+    ],
+    [
+     "NKJV",
+     "from the Book of Life",
+     "departs"
+    ],
+    [
+     "NIV",
+     "any share in the tree of life",
+     "faithful"
+    ],
+    [
+     "ESV",
+     "his share in the tree of life",
+     "faithful"
+    ]
+   ],
+   "why": "Erasmus' only Greek manuscript of Revelation (minuscule 2814) lacked the last six verses, so for his 1516 Greek New Testament he translated them from the Latin Vulgate back into Greek. Some Latin copies read libro ('book') for ligno ('tree'). The resulting Greek, found in almost no Greek manuscript, passed into the Textus Receptus and the KJV.",
+   "scholars": [
+    "Bruce M. Metzger & Bart D. Ehrman, The Text of the New Testament (Oxford University Press, 2005)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Textus_Receptus"
+   ]
+  },
+  {
+   "id": "acts-8-37",
+   "ref": "Acts.8.37",
+   "theme": "textual",
+   "level": "departs",
+   "title": "Acts 8:37 — a confession of faith added later",
+   "heb": "(Greek) — verse absent from the earliest manuscripts",
+   "lit": "(no verse 37)",
+   "r": [
+    [
+     "KJV",
+     "And Philip said, If thou believest with all thine heart, thou mayest… I believe that Jesus Christ is the Son of God.",
+     "departs"
+    ],
+    [
+     "NIV",
+     "(verse omitted; footnote)",
+     "faithful"
+    ],
+    [
+     "ESV",
+     "(verse omitted; footnote)",
+     "faithful"
+    ],
+    [
+     "NRSV",
+     "(verse omitted; footnote)",
+     "faithful"
+    ]
+   ],
+   "why": "Missing from Papyrus 45 and 74, Sinaiticus, Vaticanus and Alexandrinus. It reflects a baptismal confession used in later churches; Erasmus took it from a Latin manuscript margin.",
+   "scholars": [
+    "Bruce M. Metzger, in Metzger & Ehrman, The Text of the New Testament (OUP, 2005)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Acts_8"
+   ]
+  },
+  {
+   "id": "matt-6-13",
+   "ref": "Matt.6.13",
+   "theme": "textual",
+   "level": "departs",
+   "title": "Matthew 6:13 — 'For thine is the kingdom…' added to the Lord's Prayer",
+   "heb": "(Greek) — doxology absent from the earliest manuscripts",
+   "lit": "…but deliver us from evil (the prayer ends here)",
+   "r": [
+    [
+     "KJV",
+     "For thine is the kingdom, and the power, and the glory, for ever. Amen.",
+     "departs"
+    ],
+    [
+     "NIV",
+     "(omitted; footnote)",
+     "faithful"
+    ],
+    [
+     "ESV",
+     "(omitted; footnote)",
+     "faithful"
+    ]
+   ],
+   "why": "Not in Sinaiticus, Vaticanus or the early Latin and Coptic copies; Luke's version has no doxology at all. It was added from liturgical use (compare Didache 8:2, which has a shorter form).",
+   "scholars": [
+    "W. D. Davies (Duke) & Dale C. Allison, Matthew (International Critical Commentary, 1988)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Lord%27s_Prayer"
+   ]
+  },
+  {
+   "id": "john-3-16",
+   "ref": "John.3.16",
+   "theme": "doctrine",
+   "level": "slanted",
+   "title": "John 3:16 — 'only begotten'",
+   "heb": "(Greek) ton huion ton monogenē",
+   "lit": "his only / unique Son",
+   "r": [
+    [
+     "KJV",
+     "his only begotten Son",
+     "slanted"
+    ],
+    [
+     "NIV",
+     "his one and only Son",
+     "faithful"
+    ],
+    [
+     "ESV",
+     "his only Son",
+     "faithful"
+    ],
+    [
+     "NRSV",
+     "his only Son",
+     "faithful"
+    ]
+   ],
+   "why": "Monogenēs means 'only, unique, one of a kind' (it is used of Isaac in Hebrews 11:17, though Abraham had other sons). 'Only begotten' comes from Jerome's Latin unigenitus, chosen in the 4th century to match the Nicene teaching that the Son is 'begotten, not made'.",
+   "scholars": [
+    "Dale Moody, 'God's Only Son', Journal of Biblical Literature 72 (1953)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Monogen%C4%93s"
+   ]
+  },
+  {
+   "id": "ps-23-6",
+   "ref": "Ps.23.6",
+   "theme": "doctrine",
+   "level": "slanted",
+   "title": "Psalm 23:6 — 'for ever' or 'for my whole life'?",
+   "heb": "ve-shavti be-vet YHWH le-orekh yamim",
+   "lit": "and I shall return to (or dwell in) the house of YHWH for length of days",
+   "r": [
+    [
+     "KJV",
+     "I will dwell in the house of the LORD for ever",
+     "slanted"
+    ],
+    [
+     "NIV",
+     "I will dwell in the house of the LORD forever",
+     "slanted"
+    ],
+    [
+     "ESV",
+     "I shall dwell in the house of the LORD forever",
+     "slanted"
+    ],
+    [
+     "NRSV",
+     "I shall dwell in the house of the LORD my whole life long",
+     "faithful"
+    ],
+    [
+     "NJPS",
+     "I shall dwell in the house of the LORD for many long years",
+     "faithful"
+    ]
+   ],
+   "why": "Orekh yamim, 'length of days', means a long life (Deut 30:20; Ps 91:16). 'For ever' turns a hope of lifelong worship at the Temple into a statement about eternal life in heaven.",
+   "scholars": [
+    "Hans-Joachim Kraus (Göttingen), Psalms 1–59"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Psalm_23"
+   ]
+  },
+  {
+   "id": "job-13-15",
+   "ref": "Job.13.15",
+   "theme": "soften",
+   "level": "slanted",
+   "title": "Job 13:15 — 'Though he slay me, yet will I trust in him'",
+   "heb": "hen yiqteleni lo (ketiv: 'not' / qere: 'to him') ayachel",
+   "lit": "Look, he will kill me; I have no hope (written text) — or: I will wait for him (marginal reading)",
+   "r": [
+    [
+     "KJV",
+     "Though he slay me, yet will I trust in him",
+     "slanted"
+    ],
+    [
+     "NIV",
+     "Though he slay me, yet will I hope in him",
+     "slanted"
+    ],
+    [
+     "ESV",
+     "Though he slay me, I will hope in him",
+     "slanted"
+    ],
+    [
+     "NRSV",
+     "See, he will kill me; I have no hope",
+     "faithful"
+    ],
+    [
+     "NJPS",
+     "He may well slay me; I may have no hope",
+     "faithful"
+    ]
+   ],
+   "why": "The written Hebrew has lo, 'not' (I have no hope); the scribes' marginal correction reads the same-sounding lo, 'to him'. Yachal means 'wait', not 'trust'. In context Job is defiant (13:15b 'but I will argue my ways to his face'), not submissive — the famous line reverses his meaning.",
+   "scholars": [
+    "Marvin H. Pope (Yale), Job (Anchor Bible, 1965)",
+    "Carol A. Newsom (Emory), The Book of Job (Oxford University Press, 2003)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Book_of_Job"
+   ]
+  },
+  {
+   "id": "exod-22-18",
+   "ref": "Exod.22.18",
+   "theme": "modern",
+   "level": "other",
+   "title": "Exodus 22:18 — 'Thou shalt not suffer a witch to live'",
+   "heb": "mekhashefah lo techayyeh",
+   "lit": "You shall not let a sorceress live",
+   "r": [
+    [
+     "KJV",
+     "Thou shalt not suffer a witch to live",
+     "other"
+    ],
+    [
+     "NIV",
+     "Do not allow a sorceress to live",
+     "faithful"
+    ],
+    [
+     "ESV",
+     "You shall not permit a sorceress to live",
+     "faithful"
+    ],
+    [
+     "NRSV",
+     "You shall not permit a female sorcerer to live",
+     "faithful"
+    ]
+   ],
+   "why": "Mekhashefah is a practitioner of magic spells, an ancient Near Eastern figure. 'Witch' carried the early-modern European idea of a pact with the devil, and the verse was cited in the witch trials of the 16th–17th centuries.",
+   "scholars": [
+    "Brian P. Levack (University of Texas), The Witch-Hunt in Early Modern Europe (Routledge, 4th ed. 2016)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Witch_trials_in_the_early_modern_period"
+   ]
+  },
+  {
+   "id": "gal-2-16",
+   "ref": "Gal.2.16",
+   "theme": "doctrine",
+   "level": "slanted",
+   "title": "Galatians 2:16 — 'faith in Christ' or 'the faith(fulness) of Christ'?",
+   "heb": "(Greek) dia pisteōs Iēsou Christou",
+   "lit": "through the faith/faithfulness of Jesus Christ",
+   "r": [
+    [
+     "KJV",
+     "by the faith of Jesus Christ",
+     "faithful"
+    ],
+    [
+     "NIV",
+     "by faith in Jesus Christ (footnote: or the faithfulness of)",
+     "slanted"
+    ],
+    [
+     "ESV",
+     "through faith in Jesus Christ",
+     "slanted"
+    ],
+    [
+     "NRSVue",
+     "through the faith of Jesus Christ",
+     "faithful"
+    ]
+   ],
+   "why": "The Greek genitive can mean 'faith in Christ' (objective) or 'Christ's own faithfulness' (subjective). Reformation theology chose 'faith in Christ'; many modern Pauline scholars argue for 'faithfulness of Christ'. Both are possible, but translations that print one without a note settle a major debate for the reader. The same phrase occurs in Rom 3:22, 26; Gal 3:22; Phil 3:9.",
+   "scholars": [
+    "Richard B. Hays (Duke), The Faith of Jesus Christ (Eerdmans, 2nd ed. 2002)",
+    "James D. G. Dunn (Durham), 'Once More, Pistis Christou' (1991)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Faith_of_Christ"
+   ]
+  },
+  {
+   "id": "rom-3-4",
+   "ref": "Rom.3.4",
+   "theme": "archaic",
+   "level": "other",
+   "title": "'God forbid' — God added to Paul's Greek",
+   "heb": "(Greek) mē genoito",
+   "lit": "May it not be! / By no means!",
+   "r": [
+    [
+     "KJV",
+     "God forbid",
+     "other"
+    ],
+    [
+     "NIV",
+     "Not at all!",
+     "faithful"
+    ],
+    [
+     "ESV",
+     "By no means!",
+     "faithful"
+    ]
+   ],
+   "why": "Paul's idiom contains no word for God; the KJV uses 'God forbid' 14 times for it. A small addition, but it puts God's name where Paul did not.",
+   "scholars": [
+    "Joseph A. Fitzmyer (Catholic University of America), Romans (Anchor Bible, 1993)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Epistle_to_the_Romans"
+   ]
+  },
+  {
+   "id": "gen-1-28",
+   "ref": "Gen.1.28",
+   "theme": "archaic",
+   "level": "other",
+   "title": "Genesis 1:28 — 'replenish the earth'",
+   "heb": "u-milʾu et-ha-aretz",
+   "lit": "and fill the earth",
+   "r": [
+    [
+     "KJV",
+     "replenish the earth",
+     "other"
+    ],
+    [
+     "NIV",
+     "fill the earth",
+     "faithful"
+    ],
+    [
+     "ESV",
+     "fill the earth",
+     "faithful"
+    ]
+   ],
+   "why": "In 1611 'replenish' meant 'fill'. Today it suggests 're-fill', which 'Gap theory' writers used to claim an earlier world existed before Adam. The Hebrew simply means fill.",
+   "scholars": [
+    "Claus Westermann (Heidelberg), Genesis 1–11"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Gap_creationism"
+   ]
+  },
+  {
+   "id": "1sam-13-1",
+   "ref": "1Sam.13.1",
+   "theme": "harmonize",
+   "level": "slanted",
+   "title": "1 Samuel 13:1 — a damaged verse filled in",
+   "heb": "ben-shanah shaʾul be-molkho u-shete shanim malakh",
+   "lit": "Saul was a year old when he became king, and he reigned two years (numbers missing from the text)",
+   "r": [
+    [
+     "KJV",
+     "Saul reigned one year; and when he had reigned two years over Israel",
+     "slanted"
+    ],
+    [
+     "NIV",
+     "Saul was thirty years old when he became king, and he reigned over Israel forty-two years (with notes)",
+     "slanted"
+    ],
+    [
+     "NRSV",
+     "Saul was… years old when he began to reign; and he reigned… and two years over Israel",
+     "faithful"
+    ]
+   ],
+   "why": "The standard formula ('X was N years old when he began to reign, and reigned M years') has lost its numbers in the Hebrew. Some translations supply numbers from guesswork (30 from a few Greek manuscripts; 40 from Acts 13:21) or reword the formula; the honest rendering shows the gap.",
+   "scholars": [
+    "P. Kyle McCarter Jr. (Johns Hopkins), I Samuel (Anchor Bible, 1980)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Saul"
+   ]
+  },
+  {
+   "id": "2chr-22-2",
+   "ref": "2Chr.22.2",
+   "theme": "harmonize",
+   "level": "departs",
+   "title": "2 Chronicles 22:2 — Ahaziah was 42, or 22?",
+   "heb": "ben-arbaʿim u-shtayim shanah achazyahu",
+   "lit": "Ahaziah was forty-two years old",
+   "r": [
+    [
+     "KJV",
+     "Forty and two years old was Ahaziah",
+     "faithful"
+    ],
+    [
+     "JPS 1917",
+     "Forty and two years old was Ahaziah",
+     "faithful"
+    ],
+    [
+     "NIV",
+     "Ahaziah was twenty-two years old (footnote: Hebrew forty-two)",
+     "departs"
+    ]
+   ],
+   "why": "The Hebrew says 42; 2 Kings 8:26 says 22, and 42 would make Ahaziah older than his father (who died at 40, 2 Chr 21:20). Some translations print 22 from a few Greek and Syriac manuscripts, so the reader never sees the contradiction in the main text.",
+   "scholars": [
+    "Sara Japhet (Hebrew University), I & II Chronicles (Old Testament Library, 1993)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Ahaziah_of_Judah"
+   ]
+  },
+  {
+   "id": "1kgs-4-26",
+   "ref": "1Kgs.4.26",
+   "theme": "harmonize",
+   "level": "departs",
+   "title": "1 Kings 4:26 — 40,000 or 4,000 stalls?",
+   "heb": "arbaʿim elef urvot susim",
+   "lit": "forty thousand stalls of horses",
+   "r": [
+    [
+     "KJV",
+     "forty thousand stalls of horses",
+     "faithful"
+    ],
+    [
+     "NIV",
+     "four thousand stalls for chariot horses (footnote: Hebrew forty thousand)",
+     "departs"
+    ]
+   ],
+   "why": "2 Chronicles 9:25 says 4,000. Changing Kings to match Chronicles in the main text hides a numerical discrepancy that the Hebrew contains.",
+   "scholars": [
+    "Mordechai Cogan (Hebrew University), I Kings (Anchor Bible, 2001)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Solomon"
+   ]
+  },
+  {
+   "id": "2chr-36-9",
+   "ref": "2Chr.36.9",
+   "theme": "harmonize",
+   "level": "departs",
+   "title": "2 Chronicles 36:9 — Jehoiachin was 8, or 18?",
+   "heb": "ben-shmoneh shanim yehoyakhin",
+   "lit": "Jehoiachin was eight years old",
+   "r": [
+    [
+     "KJV",
+     "Jehoiachin was eight years old",
+     "faithful"
+    ],
+    [
+     "NIV",
+     "Jehoiachin was eighteen years old (footnote: most Hebrew manuscripts eight)",
+     "departs"
+    ]
+   ],
+   "why": "2 Kings 24:8 says 18. Some translations change Chronicles from a minority of manuscripts so the two books agree.",
+   "scholars": [
+    "Sara Japhet, I & II Chronicles (1993)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Jeconiah"
+   ]
+  },
+  {
+   "id": "2tim-3-16",
+   "ref": "2Tim.3.16",
+   "theme": "doctrine",
+   "level": "other",
+   "title": "2 Timothy 3:16 — 'All scripture is inspired' or 'Every inspired scripture is useful'?",
+   "heb": "(Greek) pasa graphē theopneustos kai ōphelimos",
+   "lit": "every scripture God-breathed and useful (no verb)",
+   "r": [
+    [
+     "KJV",
+     "All scripture is given by inspiration of God, and is profitable",
+     "other"
+    ],
+    [
+     "ASV",
+     "Every scripture inspired of God is also profitable",
+     "other"
+    ],
+    [
+     "NIV",
+     "All Scripture is God-breathed and is useful",
+     "other"
+    ]
+   ],
+   "why": "The Greek has no verb, so it can mean 'All scripture is inspired and useful' or 'Every inspired scripture is also useful'. The doctrine of biblical inspiration often rests on the first reading. In context 'scripture' means the Jewish scriptures Timothy knew from childhood (3:15), not the New Testament.",
+   "scholars": [
+    "Martin Dibelius & Hans Conzelmann, The Pastoral Epistles (Hermeneia, 1972)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Biblical_inspiration"
+   ]
+  },
+  {
+   "id": "rom-9-5",
+   "ref": "Rom.9.5",
+   "theme": "doctrine",
+   "level": "other",
+   "title": "Romans 9:5 — does Paul call Christ 'God'? It depends on a comma",
+   "heb": "(Greek, no punctuation) ho Christos to kata sarka ho ōn epi pantōn theos eulogētos eis tous aiōnas",
+   "lit": "the Messiah according to the flesh, the one who is over all, God, blessed forever — or — …the Messiah. God who is over all be blessed forever",
+   "r": [
+    [
+     "KJV",
+     "Christ came, who is over all, God blessed for ever",
+     "other"
+    ],
+    [
+     "RSV",
+     "Christ. God who is over all be blessed for ever",
+     "other"
+    ],
+    [
+     "NRSV",
+     "the Messiah, who is over all, God blessed forever",
+     "other"
+    ]
+   ],
+   "why": "Ancient manuscripts had no punctuation. Placing a full stop after 'flesh' makes the rest a blessing of God; a comma makes Paul call Christ God — which would be the only clear place he does. Translators decide by theology as much as grammar.",
+   "scholars": [
+    "Bruce M. Metzger, 'The Punctuation of Rom. 9:5', in Christ and Spirit in the New Testament (Cambridge University Press, 1973)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Epistle_to_the_Romans"
    ]
   }
  ]
