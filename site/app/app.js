@@ -2579,7 +2579,7 @@ async function askAI(question, log, input, sendBtn) {
   try {
     const headers = { "content-type": "application/json", "anthropic-version": "2023-06-01" };
     if (!proxy) { headers["x-api-key"] = key; headers["authorization"] = `Bearer ${key}`; headers["anthropic-dangerous-direct-browser-access"] = "true"; }
-    const res = await fetch(proxy || AI_URL, { method: "POST", headers, body: JSON.stringify({ model: settings.aiModel || "claude-sonnet-5-5", max_tokens: 1800, stream: true, system: AI_SYSTEM, messages }) });
+    const res = await fetch(proxy || AI_URL, { method: "POST", headers, body: JSON.stringify({ model: settings.aiModel || "claude-sonnet-5-5", max_tokens: 4000, stream: true, system: AI_SYSTEM, messages }) });
     if (!res.ok) { const e = await res.text(); throw new Error(`${res.status}: ${e.slice(0, 300)}`); }
     const reader = res.body.getReader(); const dec = new TextDecoder(); let buf = "", last = 0;
     while (true) {

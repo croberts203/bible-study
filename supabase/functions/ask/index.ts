@@ -3,7 +3,7 @@
 // Secret:  supabase secrets set ANTHROPIC_API_KEY=sk-ant-...   (billed to your Anthropic account)
 // Then put the function URL in site/app/config.js as aiProxyUrl.
 const ALLOWED_ORIGINS = ["https://biblestruth.com", "https://www.biblestruth.com", "https://croberts203.github.io"];
-const MAX_TOKENS = 1800;
+const MAX_TOKENS = 4000;
 const MODEL = "claude-haiku-5-5";   // the fast, low-cost model keeps the bill small for a public site
 const hits = new Map<string, { n: number; t: number }>();   // simple per-IP limit: 30 questions per hour
 
