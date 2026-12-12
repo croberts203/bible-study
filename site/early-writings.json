@@ -4,7 +4,8 @@
   "gospels": "Other gospels and acts",
   "canon": "How the New Testament list of books was formed",
   "outside": "Non-Christian writers on Jesus and the first Christians",
-  "dss": "Dead Sea Scrolls: the sect's own writings"
+  "dss": "Dead Sea Scrolls: the sect's own writings",
+  "forgeries": "Modern forgeries and disputed finds"
  },
  "dss": {
   "summary": "About 950 manuscripts (mostly fragments) found 1947–1956 in eleven caves near Khirbet Qumran on the Dead Sea, dating from about 250 BC to AD 68. About a quarter are copies of books of the Hebrew Bible — a thousand years older than the Masoretic manuscripts then known; the rest are other Jewish writings, including the rules and hymns of a separatist community most scholars identify with the Essenes described by Josephus, Philo and Pliny the Elder.",
@@ -127,7 +128,8 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/Didache"
-   ]
+   ],
+   "textNote": "Composite: the 'Two Ways' section existed separately; the work was edited in stages."
   },
   {
    "id": "ignatius",
@@ -155,7 +157,8 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/Ignatius_of_Antioch"
-   ]
+   ],
+   "textNote": "Three versions exist: a short Syriac, the original 'middle' Greek seven letters, and a 4th-century expanded 'long recension' with six forged additional letters."
   },
   {
    "id": "polycarp",
@@ -265,7 +268,8 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/Papias_of_Hierapolis"
-   ]
+   ],
+   "textNote": "Survives only as quotations chosen by Eusebius, who disliked Papias ('a man of very little intelligence') and may have selected passages to suit his own views on Revelation."
   },
   {
    "id": "thomas",
@@ -294,7 +298,8 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/Gospel_of_Thomas"
-   ]
+   ],
+   "textNote": "Dating ranges from c. 60 to 140; the Coptic and Greek versions differ in wording and order, showing the text changed in transmission."
   },
   {
    "id": "nag-hammadi",
@@ -351,7 +356,8 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/Gospel_of_Peter"
-   ]
+   ],
+   "textNote": "Identification of the Akhmim text with the Gospel of Peter that Serapion banned is assumed from its first-person 'I, Simon Peter'; some early papyrus fragments once linked to it are disputed."
   },
   {
    "id": "egerton",
@@ -516,7 +522,8 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/Marcion_of_Sinope"
-   ]
+   ],
+   "textNote": "Known only through his opponents, especially Tertullian, so reconstructions of his text are uncertain."
   },
   {
    "id": "justin",
@@ -598,7 +605,8 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/Against_Heresies_(Irenaeus)"
-   ]
+   ],
+   "textNote": "Mostly survives in a Latin translation; the Greek original is lost except in quotations."
   },
   {
    "id": "muratorian",
@@ -625,7 +633,8 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/Muratorian_fragment"
-   ]
+   ],
+   "textNote": "Its date is disputed: most scholars accept the late 2nd century; Albert Sundberg and Geoffrey Hahneman argued for the 4th century. The Latin is very corrupt."
   },
   {
    "id": "eusebius",
@@ -652,7 +661,8 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/Church_History_(Eusebius)"
-   ]
+   ],
+   "textNote": "Eusebius is our only source for many earlier texts; he changed a detail in Josephus' account of Agrippa (an owl became an angel) and is the first to quote the Testimonium Flavianum, so some historians suspect him of shaping sources."
   },
   {
    "id": "athanasius",
@@ -707,7 +717,8 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/Josephus_on_Jesus"
-   ]
+   ],
+   "textNote": "The Testimonium Flavianum (Antiquities 18.63–64) is the best-known case of Christian alteration: as it stands it says Jesus 'was the Christ' and rose on the third day. Origen (c. 248) states twice that Josephus did not believe Jesus was the Messiah, and no writer quotes the passage before Eusebius (c. 324). A 10th-century Arabic paraphrase by Agapius, published by Shlomo Pines (Hebrew University, 1971), has a more cautious version. Most historians think Josephus wrote a shorter, neutral mention that a Christian copyist expanded; some think the whole passage is added. The Old Slavonic Jewish War contains further additions about Jesus."
   },
   {
    "id": "tacitus",
@@ -734,7 +745,8 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/Tacitus_on_Jesus"
-   ]
+   ],
+   "textNote": "One 11th-century manuscript; 'Chrestianos' corrected to 'Christianos'. Accepted as genuine by nearly all historians; Richard Carrier (2014) argued for an interpolation."
   },
   {
    "id": "pliny",
@@ -761,7 +773,8 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/Pliny_the_Younger_on_Christians"
-   ]
+   ],
+   "textNote": "Generally accepted as genuine (once doubted in the 19th century); the letter survives through a lost 6th-century manuscript known from early printed editions."
   },
   {
    "id": "1QS",
@@ -1014,6 +1027,121 @@
    "links": [
     "https://en.wikipedia.org/wiki/Dead_Sea_Scrolls"
    ]
+  },
+  {
+   "id": "james-ossuary",
+   "cat": "forgeries",
+   "title": "'James son of Joseph, brother of Jesus' ossuary",
+   "author": "",
+   "date": "Ossuary 1st century AD; inscription disputed",
+   "y": 2002,
+   "place": "",
+   "about": "A limestone bone box inscribed in Aramaic 'Ya'akov bar Yosef akhui di Yeshua', announced in 2002 as possible archaeological evidence for Jesus.",
+   "nt": "",
+   "why": "The Israel Antiquities Authority declared the words 'brother of Jesus' a modern forgery in 2003. The owner, collector Oded Golan, was acquitted of forgery in 2012, but the judge stressed this did not prove the inscription authentic. Most specialists regard at least the last part as suspect; no provenance is known.",
+   "ms": {
+    "catalog": "Private collection (Oded Golan)",
+    "date": "Box: 1st century AD",
+    "location": "Returned to its owner",
+    "where": "Antiquities market",
+    "when": "Announced October 2002",
+    "who": "André Lemaire (École pratique des hautes études) published it",
+    "context": "Displayed at the Royal Ontario Museum in 2002 before the forgery investigation."
+   },
+   "scholars": [
+    "Israel Antiquities Authority committee report (2003)",
+    "Christopher Rollston (George Washington University) on epigraphic problems"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/James_Ossuary"
+   ],
+   "textNote": "The Israel Antiquities Authority declared the words 'brother of Jesus' a modern forgery in 2003. The owner, collector Oded Golan, was acquitted of forgery in 2012, but the judge stressed this did not prove the inscription authentic. Most specialists regard at least the last part as suspect; no provenance is known."
+  },
+  {
+   "id": "jesus-wife",
+   "cat": "forgeries",
+   "title": "'Gospel of Jesus's Wife' papyrus",
+   "author": "",
+   "date": "Claimed 4th century; modern forgery",
+   "y": 2012,
+   "place": "",
+   "about": "A business-card-sized Coptic fragment with the words 'Jesus said to them, \"My wife…\"', announced in 2012 by Karen L. King of Harvard Divinity School.",
+   "nt": "",
+   "why": "Shown to be a modern forgery: its text copied a typographical error from an online edition of the Gospel of Thomas, and in 2016 journalist Ariel Sabar traced its owner, Walter Fritz, who had no reliable provenance. King accepted that it was probably a forgery.",
+   "ms": {
+    "catalog": "—",
+    "date": "Ink and papyrus tests were inconclusive",
+    "location": "Owner",
+    "where": "Unknown",
+    "when": "Announced September 2012",
+    "who": "Walter Fritz (owner)",
+    "context": "An example of how forgeries enter scholarship through the antiquities market."
+   },
+   "scholars": [
+    "Ariel Sabar, Veritas: A Harvard Professor, a Con Man and the Gospel of Jesus's Wife (Doubleday, 2020)",
+    "Christian Askeland (Indiana Wesleyan University) and Mark Goodacre (Duke) on the copied errors"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Gospel_of_Jesus%27s_Wife"
+   ],
+   "textNote": "Shown to be a modern forgery: its text copied a typographical error from an online edition of the Gospel of Thomas, and in 2016 journalist Ariel Sabar traced its owner, Walter Fritz, who had no reliable provenance. King accepted that it was probably a forgery."
+  },
+  {
+   "id": "secret-mark",
+   "cat": "forgeries",
+   "title": "Secret Gospel of Mark (Mar Saba letter)",
+   "author": "",
+   "date": "Claimed 2nd-century letter of Clement of Alexandria; 18th-century copy; authenticity disputed",
+   "y": 1958,
+   "place": "",
+   "about": "Morton Smith (Columbia University) reported finding, in 1958 at the Mar Saba monastery near Jerusalem, a copy of a letter of Clement of Alexandria quoting a 'secret' longer version of Mark in which Jesus raises a young man and teaches him at night.",
+   "nt": "",
+   "why": "The manuscript was later moved and has disappeared; only photographs survive. Stephen Carlson (The Gospel Hoax, Baylor University Press, 2005) and Peter Jeffery (Princeton) argued Smith forged it; others (Scott Brown, Allan Pantuck) defend it. Scholarship remains divided.",
+   "ms": {
+    "catalog": "Handwritten in the back of a 1646 edition of Ignatius' letters",
+    "date": "Handwriting of the 18th century",
+    "location": "Lost (last seen in the Greek Orthodox Patriarchate library, Jerusalem, 1970s)",
+    "where": "Mar Saba monastery",
+    "when": "1958",
+    "who": "Morton Smith",
+    "context": "Photographed by Smith in 1958 and by others in 1976; the pages were then reportedly removed and lost."
+   },
+   "scholars": [
+    "Morton Smith, Clement of Alexandria and a Secret Gospel of Mark (Harvard University Press, 1973)",
+    "Stephen C. Carlson, The Gospel Hoax (2005)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Secret_Gospel_of_Mark"
+   ],
+   "textNote": "The manuscript was later moved and has disappeared; only photographs survive. Stephen Carlson (The Gospel Hoax, Baylor University Press, 2005) and Peter Jeffery (Princeton) argued Smith forged it; others (Scott Brown, Allan Pantuck) defend it. Scholarship remains divided."
+  },
+  {
+   "id": "motb-dss",
+   "cat": "forgeries",
+   "title": "Dead Sea Scroll fragments at the Museum of the Bible",
+   "author": "",
+   "date": "Bought 2009–2014; shown forged 2018–2020",
+   "y": 2018,
+   "place": "",
+   "about": "Sixteen fragments bought as Dead Sea Scrolls by the Green family for the Museum of the Bible in Washington, DC.",
+   "nt": "",
+   "why": "In 2020 an independent team of investigators (Art Fraud Insights) found that all sixteen were modern forgeries on ancient leather; several other 'post-2002' fragments sold on the market are also suspect. The museum removed them from display.",
+   "ms": {
+    "catalog": "Museum of the Bible fragments",
+    "date": "Modern ink on ancient leather",
+    "location": "Museum of the Bible, Washington, DC (withdrawn)",
+    "where": "Antiquities market",
+    "when": "Exposed 2018–2020",
+    "who": "Colette Loll and team (Art Fraud Insights)",
+    "context": "Shows why texts without a documented find-site must be treated with caution."
+   },
+   "scholars": [
+    "Kipp Davis et al., 'Nine Dubious \"Dead Sea Scrolls\" Fragments from the Twenty-First Century', Dead Sea Discoveries 24 (2017)"
+   ],
+   "links": [
+    "https://en.wikipedia.org/wiki/Museum_of_the_Bible"
+   ],
+   "textNote": "In 2020 an independent team of investigators (Art Fraud Insights) found that all sixteen were modern forgeries on ancient leather; several other 'post-2002' fragments sold on the market are also suspect. The museum removed them from display."
   }
  ]
 }

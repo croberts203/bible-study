@@ -325,3 +325,11 @@ tr.status-row td:first-child { box-shadow: inset 4px 0 0 var(--sc); padding-left
 .rdot { width: .6rem; height: .6rem; border-radius: 50%; flex: none; display: inline-block; }
 input.num { width: 4.2rem; }
 .chain-steps { padding-left: 1.1rem; } .chain-steps > li { margin-bottom: .8rem; }
+.book-intro { border-left: 5px solid #2b6a8a; margin: .5rem 0; }
+.text-warn { border: 1px solid #e0b4b4; background: color-mix(in srgb, #c62828 6%, var(--card)); border-radius: 8px; padding: .5rem .7rem; margin: .6rem 0; }
+.text-warn.ok { border-color: var(--line); background: var(--card); }
+.text-warn p { margin: .2rem 0 .4rem; }
+.warn-tag { display: inline-block; margin-top: .2rem; font: 600 .68rem var(--sans); color: #c62828; border: 1px solid currentColor; border-radius: 999px; padding: 0 .4rem; }
+.src-kind { font-size: .75em; color: var(--muted); }
+a.ext.wiki { opacity: .85; }
+.wiki-warn { font: 600 .72em var(--sans); color: #b26a00; } :root[data-theme="dark"] .wiki-warn { color: #ffb74d; }

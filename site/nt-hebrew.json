@@ -62,7 +62,7 @@
       "hebrew": { "refs": ["Lev.19.17-18", "Exod.23.4-5", "Prov.25.21"], "says": "Love your neighbour; return your enemy's straying ox; if your enemy is hungry, give him bread." },
       "nt": { "refs": ["Matt.5.43-44"], "says": "'You have heard that it was said, Love your neighbour and hate your enemy. But I say: love your enemies.'" },
       "why": "No Hebrew Bible verse commands hating one's enemy. Jesus may be quoting a popular saying or a sectarian rule: the Dead Sea Scrolls' Community Rule (1QS 1:10) tells members to 'hate all the sons of darkness'. Jewish readers note that the Hebrew Bible already commands kindness to enemies.",
-      "wiki": ["https://en.wikipedia.org/wiki/Antitheses_of_the_Law", "https://en.wikipedia.org/wiki/Community_Rule"] },
+      "wiki": ["https://en.wikipedia.org/wiki/Expounding_of_the_Law", "https://en.wikipedia.org/wiki/Community_Rule"] },
     { "id": "unknown-quotes", "cat": "quote", "title": "Scriptures quoted that aren't in the Hebrew Bible",
       "hebrew": { "refs": ["Isa.58.11", "Zech.14.8", "Ezek.47.1"], "says": "Nearest texts for John 7:38: water and streams flowing, but no verse matches." },
       "nt": { "refs": ["John.7.38", "Jude.1.14-15", "2Tim.3.8", "Jas.4.5", "Luke.11.49", "1Cor.2.9"], "says": "'As the scripture says, out of his belly shall flow rivers of living water'; Jude quotes Enoch; Paul names Jannes and Jambres; James: 'the scripture says, the spirit that dwells in us yearns jealously'." },

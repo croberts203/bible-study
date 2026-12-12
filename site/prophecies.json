@@ -2311,6 +2311,381 @@
      }
     ]
    }
+  },
+  {
+   "id": "moab-elisha",
+   "cat": "kings",
+   "status": "failed",
+   "title": "Elisha: the LORD will hand Moab over to you",
+   "prophecy": [
+    "2Kgs.3.16-19"
+   ],
+   "fulfil": [
+    "2Kgs.3.24-27"
+   ],
+   "says": "Elisha promises the kings of Israel, Judah and Edom water in the desert and total victory: God 'will deliver the Moabites into your hand', and they will destroy every fortified city.",
+   "happened": "The narrative itself ends with Israel's withdrawal: King Mesha sacrifices his eldest son on the wall, 'there was great wrath against Israel', and the armies go home (3:27). Moab stayed independent. Mesha's own inscription, the Mesha Stele (c. 840 BC), boasts that he threw off Israel's rule and that 'Israel has perished for ever'.",
+   "believers": "Israel did win battles and devastate the land (3:24–25), which fulfils most of the promise; the retreat was due to a 'wrath' the text leaves unexplained.",
+   "critics": "The promised outcome — Moab handed over — did not happen, and the text seems to admit that the Moabite god's power (via human sacrifice) turned the battle.",
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Mesha_Stele",
+    "https://en.wikipedia.org/wiki/Elisha"
+   ],
+   "context": {
+    "passage": "2Kgs.3.1-27",
+    "who": "The prophet Elisha, consulted by Jehoram of Israel, Jehoshaphat of Judah and the king of Edom.",
+    "when": "c. 850–840 BC.",
+    "setting": "After Ahab's death, Mesha king of Moab stopped paying Israel a huge tribute of lambs and wool. The allied kings marched around the Dead Sea through Edom and ran out of water.",
+    "why": "To promise rescue in the desert and victory over a rebel vassal.",
+    "original": "A war oracle, followed by a frank account of defeat.",
+    "history": [
+     {
+      "label": "Mesha Stele (Louvre)",
+      "url": "https://en.wikipedia.org/wiki/Mesha_Stele"
+     },
+     {
+      "label": "Moab",
+      "url": "https://en.wikipedia.org/wiki/Moab"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ahab-dogs",
+   "cat": "kings",
+   "status": "partial",
+   "title": "Dogs will lick Ahab's blood where they licked Naboth's",
+   "prophecy": [
+    "1Kgs.21.17-24",
+    "1Kgs.21.27-29"
+   ],
+   "fulfil": [
+    "1Kgs.22.34-38",
+    "2Kgs.9.24-26"
+   ],
+   "says": "Elijah to Ahab: 'In the place where dogs licked the blood of Naboth (Jezreel) shall dogs lick your blood.' After Ahab repents, God postpones the disaster to his son's days.",
+   "happened": "Ahab died in battle at Ramoth-gilead and dogs licked his blood at the pool of Samaria (22:38), not Jezreel. His son Joram was killed by Jehu and thrown on Naboth's plot in Jezreel (2 Kgs 9:25–26).",
+   "believers": "Fulfilled in two stages, exactly as 21:29 says: partly on Ahab, fully on his son at Jezreel.",
+   "critics": "The editor seems to have combined different traditions about Ahab's end; some historians doubt Ahab died in battle at all, since Assyrian records show him fighting alongside Aram at Qarqar in 853 BC.",
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Ahab",
+    "https://en.wikipedia.org/wiki/Naboth"
+   ],
+   "context": {
+    "passage": "1Kgs.21.1-29",
+    "who": "Elijah, to King Ahab of Israel.",
+    "when": "Set c. 860–853 BC.",
+    "setting": "Queen Jezebel had Naboth executed on false charges so Ahab could take his vineyard next to the palace in Jezreel.",
+    "why": "To condemn the abuse of royal power and the dynasty's Baal worship.",
+    "original": "A curse on Ahab and his house.",
+    "history": [
+     {
+      "label": "Battle of Qarqar",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Qarqar"
+     },
+     {
+      "label": "Kurkh Monoliths",
+      "url": "https://en.wikipedia.org/wiki/Kurkh_Monoliths"
+     }
+    ]
+   }
+  },
+  {
+   "id": "hananiah",
+   "cat": "kings",
+   "status": "failed",
+   "title": "Hananiah: the exiles will return within two years",
+   "prophecy": [
+    "Jer.28.1-4",
+    "Jer.28.10-11"
+   ],
+   "fulfil": [
+    "Jer.28.15-17",
+    "Deut.18.21-22"
+   ],
+   "says": "The prophet Hananiah announces in the Temple that within two years God will break Babylon's yoke and bring back King Jeconiah, the exiles and the Temple vessels.",
+   "happened": "The Bible itself reports this as a false prophecy: the exiles did not return, Jerusalem fell nine years later, and Jeremiah's counter-prophecy that Hananiah would die that year came true (28:17).",
+   "believers": "An example of the test in Deuteronomy 18:21–22: a prophecy that fails shows the prophet was not sent by God.",
+   "critics": "Historians note that both Hananiah and Jeremiah claimed the same God; the Bible preserves the winner's version. The episode shows that rival prophecies were common.",
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Book_of_Jeremiah"
+   ],
+   "context": {
+    "passage": "Jer.27.1-28.17",
+    "who": "Hananiah son of Azzur, a prophet from Gibeon, against Jeremiah, before priests and people.",
+    "when": "594/593 BC (fourth year of Zedekiah).",
+    "setting": "Envoys from Edom, Moab, Ammon, Tyre and Sidon met in Jerusalem to plan a revolt against Babylon. Jeremiah wore an ox-yoke to urge submission; Hananiah broke it.",
+    "why": "To support the revolt by promising quick deliverance.",
+    "original": "A prophecy of national salvation, judged false by the outcome.",
+    "history": [
+     {
+      "label": "Zedekiah",
+      "url": "https://en.wikipedia.org/wiki/Zedekiah"
+     },
+     {
+      "label": "Jeconiah",
+      "url": "https://en.wikipedia.org/wiki/Jeconiah"
+     }
+    ]
+   }
+  },
+  {
+   "id": "isa-20",
+   "cat": "nations",
+   "status": "fulfilled",
+   "title": "Isaiah walks naked: Egypt and Cush led away captive by Assyria",
+   "prophecy": [
+    "Isa.20.1-6"
+   ],
+   "fulfil": [],
+   "says": "Isaiah walks barefoot and naked for three years as a sign that the king of Assyria will lead away Egyptian and Cushite (Nubian) captives the same way.",
+   "happened": "Assyria under Esarhaddon invaded Egypt and took Memphis in 671 BC, deporting the royal family; Ashurbanipal sacked Thebes in 663 BC. This came about 40 years after the sign.",
+   "believers": "Fulfilled.",
+   "critics": "Fulfilled in substance, though a generation later than the setting suggests; the point for Isaiah's audience was not to trust Egypt against Assyria.",
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Esarhaddon",
+    "https://en.wikipedia.org/wiki/Ashurbanipal",
+    "https://en.wikipedia.org/wiki/Twenty-fifth_Dynasty_of_Egypt"
+   ],
+   "context": {
+    "passage": "Isa.20.1-6",
+    "who": "Isaiah, acting out a sign for Judah.",
+    "when": "711 BC, when Sargon II's commander took Ashdod (20:1; confirmed by Sargon's annals).",
+    "setting": "The Philistine city of Ashdod revolted against Assyria, counting on help from Egypt, then ruled by the Nubian (Cushite) 25th Dynasty.",
+    "why": "To warn Judah not to join revolts relying on Egypt.",
+    "original": "A sign-act predicting Egypt's humiliation.",
+    "history": [
+     {
+      "label": "Sargon II",
+      "url": "https://en.wikipedia.org/wiki/Sargon_II"
+     },
+     {
+      "label": "Ashdod",
+      "url": "https://en.wikipedia.org/wiki/Ashdod"
+     }
+    ]
+   }
+  },
+  {
+   "id": "hophra",
+   "cat": "kings",
+   "status": "fulfilled",
+   "title": "Pharaoh Hophra handed to his enemies",
+   "prophecy": [
+    "Jer.44.29-30"
+   ],
+   "fulfil": [],
+   "says": "As a sign to the Judeans who fled to Egypt, God will give Pharaoh Hophra into the hands of those who seek his life, as he gave Zedekiah to Nebuchadnezzar.",
+   "happened": "Hophra (Apries) was overthrown by his general Amasis in 570 BC after a failed campaign against Cyrene, and killed c. 567 BC when he tried to regain the throne (Herodotus 2.161–169; a stele from Elephantine).",
+   "believers": "Fulfilled precisely.",
+   "critics": "Fulfilled; some scholars think the verse was added after the event, as the book was edited during the exile.",
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Apries"
+   ],
+   "context": {
+    "passage": "Jer.44.1-30",
+    "who": "Jeremiah, taken to Egypt against his will, speaking to Judean refugees.",
+    "when": "c. 580 BC.",
+    "setting": "After the governor Gedaliah's murder, Judeans fled to Egypt (Tahpanhes, Migdol, Memphis) and returned to worshipping the 'Queen of Heaven'.",
+    "why": "To warn the refugees that Egypt would not protect them.",
+    "original": "A sign of judgment on Egypt's king.",
+    "history": [
+     {
+      "label": "Gedaliah",
+      "url": "https://en.wikipedia.org/wiki/Gedaliah"
+     },
+     {
+      "label": "Tahpanhes",
+      "url": "https://en.wikipedia.org/wiki/Tahpanhes"
+     }
+    ]
+   }
+  },
+  {
+   "id": "jer-43-egypt",
+   "cat": "nations",
+   "status": "partial",
+   "title": "Nebuchadnezzar will set his throne in Egypt and burn its temples",
+   "prophecy": [
+    "Jer.43.8-13",
+    "Jer.46.13-26",
+    "Ezek.30.10-19"
+   ],
+   "fulfil": [],
+   "says": "Jeremiah buries stones at the entrance of Pharaoh's palace in Tahpanhes: Nebuchadnezzar will set his throne on them, strike Egypt, and burn the temples of Egypt's gods.",
+   "happened": "A fragmentary Babylonian tablet (BM 33041) records a campaign against Amasis in Nebuchadnezzar's 37th year (568/567 BC). No conquest or burning of temples is recorded, and Amasis ruled Egypt for another 40 years.",
+   "believers": "The campaign of 568/567 fulfils it; Babylonian records are incomplete.",
+   "critics": "A raid at most; Egypt was not conquered until the Persians in 525 BC.",
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Nebuchadnezzar_II",
+    "https://en.wikipedia.org/wiki/Amasis_II"
+   ],
+   "context": {
+    "passage": "Jer.43.1-13",
+    "who": "Jeremiah, in Egypt, before Judean refugees.",
+    "when": "c. 582–580 BC.",
+    "setting": "Refugees led by Johanan had fled to Tahpanhes in the eastern Nile delta, fearing Babylonian reprisals.",
+    "why": "To show that fleeing to Egypt would not escape Babylon.",
+    "original": "A symbolic act predicting a Babylonian conquest of Egypt.",
+    "history": [
+     {
+      "label": "Tahpanhes",
+      "url": "https://en.wikipedia.org/wiki/Tahpanhes"
+     },
+     {
+      "label": "Twenty-sixth Dynasty of Egypt",
+      "url": "https://en.wikipedia.org/wiki/Twenty-sixth_Dynasty_of_Egypt"
+     }
+    ]
+   }
+  },
+  {
+   "id": "tyre-70",
+   "cat": "nations",
+   "status": "disputed",
+   "title": "Tyre forgotten for seventy years, then restored",
+   "prophecy": [
+    "Isa.23.1-18"
+   ],
+   "fulfil": [],
+   "says": "Tyre will be forgotten for seventy years, 'the days of one king'; then it will return to its trade, but its profits will be holy to the LORD.",
+   "happened": "Tyre was besieged by Assyria (Shalmaneser V and Sennacherib, c. 725–701 BC) and by Nebuchadnezzar (586–573 BC), but kept trading throughout. No clear seventy-year eclipse is known.",
+   "believers": "Often counted from Nebuchadnezzar's siege to the Persian period, when Tyre revived.",
+   "critics": "Seventy years is a conventional lifetime (Ps 90:10), and the passage reads as an exile-period addition modelled on Jeremiah's seventy years.",
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Tyre,_Lebanon",
+    "https://en.wikipedia.org/wiki/Phoenicia"
+   ],
+   "context": {
+    "passage": "Isa.23.1-18",
+    "who": "Attributed to Isaiah; many scholars date verses 15–18 later.",
+    "when": "8th century BC setting; expansion in the 6th century BC.",
+    "setting": "Tyre and Sidon controlled Mediterranean sea trade (Tarshish ships, Egyptian grain).",
+    "why": "To declare that God humbles proud commercial empires.",
+    "original": "A lament over Tyre's fall with a later epilogue.",
+    "history": [
+     {
+      "label": "Sennacherib",
+      "url": "https://en.wikipedia.org/wiki/Sennacherib"
+     },
+     {
+      "label": "Siege of Tyre (586–573 BC)",
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Tyre_(586%E2%80%93573_BC)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "jerusalem-forever",
+   "cat": "david",
+   "status": "failed",
+   "title": "Jerusalem will never again be uprooted or overthrown",
+   "prophecy": [
+    "Jer.31.38-40",
+    "Amos.9.14-15",
+    "Joel.3.17",
+    "Joel.3.20",
+    "Isa.52.1"
+   ],
+   "fulfil": [],
+   "says": "The rebuilt city 'shall not be plucked up, nor thrown down any more for ever' (Jer 31:40); 'they shall no more be pulled up out of their land' (Amos 9:15); 'strangers shall pass through her no more' (Joel 3:17); 'the uncircumcised and unclean shall no more come into you' (Isa 52:1).",
+   "happened": "Jerusalem was conquered by Ptolemy I (c. 302 BC), sacked by Antiochus IV (167 BC), taken by Pompey (63 BC), and destroyed by Rome in AD 70; after the Bar Kokhba revolt (135) Jews were banned from the city, renamed Aelia Capitolina. Later rulers included Byzantines, Arabs, Crusaders, Mamluks and Ottomans.",
+   "believers": "These promises belong to the messianic age or the new Jerusalem (Rev 21); some see partial fulfilment in the modern State of Israel.",
+   "critics": "Written as hopes for the return from Babylon, they did not come true in the restored city.",
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(70_CE)",
+    "https://en.wikipedia.org/wiki/Bar_Kokhba_revolt",
+    "https://en.wikipedia.org/wiki/Aelia_Capitolina"
+   ],
+   "context": {
+    "passage": "Jer.31.31-40",
+    "who": "Jeremiah's 'Book of Consolation' (Jer 30–33) and later prophetic additions in Amos, Joel and Second Isaiah.",
+    "when": "6th–5th century BC (Amos 9:11–15 is widely seen as an addition after 587 BC).",
+    "setting": "Jerusalem lay in ruins after the Babylonian destruction; exiles hoped for a permanent restoration.",
+    "why": "To give the exiles hope that the disaster would never be repeated.",
+    "original": "Unconditional promises of a secure, holy Jerusalem.",
+    "history": [
+     {
+      "label": "Return to Zion",
+      "url": "https://en.wikipedia.org/wiki/Return_to_Zion"
+     },
+     {
+      "label": "Siege of Jerusalem (63 BC)",
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(63_BC)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "john-21",
+   "cat": "nt",
+   "status": "disputed",
+   "title": "'That disciple should not die'",
+   "prophecy": [
+    "John.21.20-23"
+   ],
+   "fulfil": [],
+   "says": "Jesus says of the beloved disciple, 'If I will that he tarry till I come, what is that to thee?' The Gospel adds that a rumour spread that this disciple would not die, and corrects it: Jesus did not say he would not die.",
+   "happened": "The correction suggests the disciple had died, or was very old, when chapter 21 was added, and that the community had expected Jesus to return within his lifetime.",
+   "believers": "Jesus never promised it; the rumour was a misunderstanding.",
+   "critics": "Evidence that the end was expected within the first generation and that the epilogue was written to deal with the disappointment.",
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Authorship_of_the_Johannine_works",
+    "https://en.wikipedia.org/wiki/Disciple_whom_Jesus_loved"
+   ],
+   "context": {
+    "passage": "John.21.1-25",
+    "who": "The epilogue's writers ('we know his testimony is true', 21:24), speaking of the beloved disciple.",
+    "when": "c. AD 100.",
+    "setting": "The community that produced John's Gospel had lost its founding figure.",
+    "why": "To explain the beloved disciple's death and restore Peter's standing.",
+    "original": "A correction of an expectation, not a prediction.",
+    "history": [
+     {
+      "label": "Gospel of John",
+      "url": "https://en.wikipedia.org/wiki/Gospel_of_John"
+     }
+    ]
+   }
+  },
+  {
+   "id": "nt-near",
+   "cat": "nt",
+   "status": "disputed",
+   "title": "'The coming of the Lord draws near' — the letters",
+   "prophecy": [
+    "Jas.5.7-9",
+    "1Pet.4.7",
+    "1John.2.18",
+    "Heb.10.37",
+    "Phil.4.5",
+    "Rom.13.11-12"
+   ],
+   "fulfil": [
+    "2Pet.3.3-10"
+   ],
+   "says": "'The coming of the Lord draws near… the judge stands at the door' (James); 'the end of all things is at hand' (1 Peter); 'it is the last hour' (1 John); 'in a very little while, he who is coming will come' (Hebrews); 'salvation is nearer now than when we first believed; the night is far gone' (Romans).",
+   "happened": "Writers of the first and early second centuries repeatedly expected the end soon. 2 Peter, written later, answers scoffers who ask 'where is the promise of his coming?' by saying a day is like a thousand years to the Lord.",
+   "believers": "'Near' means the end could come at any time and should shape how believers live; God's patience delays it (2 Pet 3:9).",
+   "critics": "A consistent early expectation that the end would come within the readers' lifetimes, later reinterpreted.",
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Second_Coming",
+    "https://en.wikipedia.org/wiki/Parousia"
+   ],
+   "context": {
+    "passage": "Jas.5.1-11",
+    "who": "Several New Testament letter-writers to scattered churches.",
+    "when": "c. AD 55–130.",
+    "setting": "Small Christian communities facing pressure and waiting for Jesus' return.",
+    "why": "To encourage patience and moral seriousness.",
+    "original": "Statements of imminent expectation.",
+    "history": [
+     {
+      "label": "The Quest of the Historical Jesus",
+      "url": "https://en.wikipedia.org/wiki/The_Quest_of_the_Historical_Jesus"
+     }
+    ]
+   }
   }
  ]
 }

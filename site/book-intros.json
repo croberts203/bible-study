@@ -1,0 +1,990 @@
+{
+ "Gen": {
+  "wiki": "https://en.wikipedia.org/wiki/Book_of_Genesis",
+  "date": "Sources c. 10th–6th c. BC; final form c. 5th c. BC",
+  "traditional": "Moses",
+  "critical": "Compiled from Priestly and non-Priestly sources and edited in the Persian period (see Who wrote it).",
+  "setting": "Chapters 1–11 tell primeval stories (creation, flood, Babel) that share motifs with Mesopotamian myths such as Atrahasis and Gilgamesh; 12–50 are ancestral stories of Abraham, Isaac, Jacob and Joseph set in the 2nd millennium BC but showing details of the 1st millennium (camels, Philistines, 'Ur of the Chaldeans').",
+  "purpose": "To explain Israel's origins, its claim to the land, and its relationship to its neighbours.",
+  "history": [
+   {
+    "label": "Epic of Gilgamesh",
+    "url": "https://en.wikipedia.org/wiki/Epic_of_Gilgamesh"
+   },
+   {
+    "label": "Atra-Hasis",
+    "url": "https://en.wikipedia.org/wiki/Atra-Hasis"
+   },
+   {
+    "label": "Historicity of the Bible",
+    "url": "https://en.wikipedia.org/wiki/Historicity_of_the_Bible"
+   }
+  ]
+ },
+ "Exod": {
+  "wiki": "https://en.wikipedia.org/wiki/Book_of_Exodus",
+  "date": "Sources c. 9th–6th c. BC; final form c. 5th c. BC",
+  "traditional": "Moses",
+  "critical": "Composite (Priestly and non-Priestly).",
+  "setting": "Israel's slavery in Egypt, the Exodus, and the covenant and Tabernacle at Sinai. Egyptian records do not mention Israelites in Egypt or an exodus; most archaeologists see Israel emerging from within Canaan c. 1200 BC, with an exodus memory perhaps from a smaller group.",
+  "purpose": "The founding story of Israel's freedom, law and worship; read at Passover.",
+  "history": [
+   {
+    "label": "The Exodus",
+    "url": "https://en.wikipedia.org/wiki/The_Exodus"
+   },
+   {
+    "label": "Merneptah Stele",
+    "url": "https://en.wikipedia.org/wiki/Merneptah_Stele"
+   },
+   {
+    "label": "Hyksos",
+    "url": "https://en.wikipedia.org/wiki/Hyksos"
+   }
+  ]
+ },
+ "Lev": {
+  "wiki": "https://en.wikipedia.org/wiki/Book_of_Leviticus",
+  "date": "6th–5th c. BC",
+  "traditional": "Moses",
+  "critical": "Priestly writing (P), with the Holiness Code (chs 17–26).",
+  "setting": "Laws for sacrifices, priests, purity, food, sexual conduct, festivals and the Day of Atonement, presented as given at Sinai.",
+  "purpose": "To define a holy people around a Temple and priesthood — a concern of the exile and the Second Temple period.",
+  "history": [
+   {
+    "label": "Priestly source",
+    "url": "https://en.wikipedia.org/wiki/Priestly_source"
+   },
+   {
+    "label": "Holiness code",
+    "url": "https://en.wikipedia.org/wiki/Holiness_code"
+   }
+  ]
+ },
+ "Num": {
+  "wiki": "https://en.wikipedia.org/wiki/Book_of_Numbers",
+  "date": "6th–5th c. BC",
+  "traditional": "Moses",
+  "critical": "Composite; much is Priestly.",
+  "setting": "Censuses and 40 years in the wilderness from Sinai to the plains of Moab; rebellions (Korah), Balaam's oracles. The census totals (over 600,000 men) are impossible for the Sinai desert and are usually read as symbolic or later.",
+  "purpose": "To explain why the Exodus generation died before entering Canaan.",
+  "history": [
+   {
+    "label": "Balaam",
+    "url": "https://en.wikipedia.org/wiki/Balaam"
+   },
+   {
+    "label": "Deir Alla Inscription",
+    "url": "https://en.wikipedia.org/wiki/Deir_Alla_Inscription"
+   }
+  ]
+ },
+ "Deut": {
+  "wiki": "https://en.wikipedia.org/wiki/Book_of_Deuteronomy",
+  "date": "Core 7th c. BC (Josiah's reign); framed during the exile",
+  "traditional": "Moses",
+  "critical": "Core law code linked to Josiah's reform of 622 BC; frame and speeches added later.",
+  "setting": "Moses' farewell speeches restate the law, demand worship at one chosen place, and warn of exile; its covenant form resembles Assyrian vassal treaties of Esarhaddon (672 BC).",
+  "purpose": "To call Israel to exclusive loyalty to YHWH; source of the Shema.",
+  "history": [
+   {
+    "label": "Josiah",
+    "url": "https://en.wikipedia.org/wiki/Josiah"
+   },
+   {
+    "label": "Esarhaddon (whose vassal treaties Deuteronomy resembles)",
+    "url": "https://en.wikipedia.org/wiki/Esarhaddon"
+   }
+  ]
+ },
+ "Josh": {
+  "wiki": "https://en.wikipedia.org/wiki/Book_of_Joshua",
+  "date": "7th–6th c. BC (Deuteronomistic History)",
+  "traditional": "Joshua",
+  "critical": "Part of the Deuteronomistic History.",
+  "setting": "The conquest of Canaan. Archaeology does not support a rapid conquest: Jericho and Ai were unwalled or uninhabited at the likely time.",
+  "purpose": "To present the land as God's gift, won by obedience.",
+  "history": [
+   {
+    "label": "Battle of Jericho",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Jericho"
+   },
+   {
+    "label": "Ai (Canaan)",
+    "url": "https://en.wikipedia.org/wiki/Ai_(Canaan)"
+   }
+  ]
+ },
+ "Judg": {
+  "wiki": "https://en.wikipedia.org/wiki/Book_of_Judges",
+  "date": "7th–6th c. BC, using older stories",
+  "traditional": "Samuel (Talmud)",
+  "critical": "Deuteronomistic History with older hero tales and the Song of Deborah (ch. 5, one of the oldest Hebrew poems).",
+  "setting": "Cycles of apostasy, oppression and deliverance by tribal heroes (Deborah, Gideon, Samson) before the monarchy.",
+  "purpose": "To show the chaos when 'there was no king in Israel'.",
+  "history": [
+   {
+    "label": "Song of Deborah",
+    "url": "https://en.wikipedia.org/wiki/Song_of_Deborah"
+   }
+  ]
+ },
+ "Ruth": {
+  "wiki": "https://en.wikipedia.org/wiki/Book_of_Ruth",
+  "date": "Persian period (5th–4th c. BC) is most common; some date it earlier",
+  "traditional": "Samuel",
+  "critical": "Anonymous short story.",
+  "setting": "A Moabite widow's loyalty leads to her becoming David's great-grandmother.",
+  "purpose": "Possibly a counterpoint to Ezra and Nehemiah's ban on foreign wives.",
+  "history": [
+   {
+    "label": "Book of Ezra",
+    "url": "https://en.wikipedia.org/wiki/Book_of_Ezra"
+   }
+  ]
+ },
+ "1Sam": {
+  "wiki": "https://en.wikipedia.org/wiki/Books_of_Samuel",
+  "date": "7th–6th c. BC with older sources",
+  "traditional": "Samuel, Nathan, Gad",
+  "critical": "Deuteronomistic History incorporating older narratives (Ark Narrative, History of David's Rise).",
+  "setting": "Samuel, Saul and David's rise (c. 1050–1000 BC). The Tel Dan Stele (9th c. BC) names the 'House of David'.",
+  "purpose": "To explain the origin of the monarchy and legitimize David's dynasty.",
+  "history": [
+   {
+    "label": "Tel Dan stele",
+    "url": "https://en.wikipedia.org/wiki/Tel_Dan_stele"
+   },
+   {
+    "label": "Khirbet Qeiyafa",
+    "url": "https://en.wikipedia.org/wiki/Khirbet_Qeiyafa"
+   }
+  ]
+ },
+ "2Sam": {
+  "wiki": "https://en.wikipedia.org/wiki/Books_of_Samuel",
+  "date": "7th–6th c. BC with older sources",
+  "traditional": "Nathan and Gad",
+  "critical": "Includes the 'Succession Narrative' (chs 9–20), admired for its realism.",
+  "setting": "David's reign, his affair with Bathsheba, Absalom's revolt.",
+  "purpose": "To show David's greatness and flaws, and God's promise of a dynasty (ch. 7).",
+  "history": [
+   {
+    "label": "Bathsheba",
+    "url": "https://en.wikipedia.org/wiki/Bathsheba"
+   }
+  ]
+ },
+ "1Kgs": {
+  "wiki": "https://en.wikipedia.org/wiki/Books_of_Kings",
+  "date": "c. 620 BC, updated c. 560 BC",
+  "traditional": "Jeremiah (Talmud)",
+  "critical": "Deuteronomistic History.",
+  "setting": "Solomon, the split into Israel and Judah (c. 930 BC), the prophets Elijah and Elisha. Kings Omri and Ahab appear in Assyrian and Moabite inscriptions.",
+  "purpose": "To explain the exile as the result of the kings' unfaithfulness.",
+  "history": [
+   {
+    "label": "Mesha Stele",
+    "url": "https://en.wikipedia.org/wiki/Mesha_Stele"
+   },
+   {
+    "label": "Kurkh Monoliths",
+    "url": "https://en.wikipedia.org/wiki/Kurkh_Monoliths"
+   }
+  ]
+ },
+ "2Kgs": {
+  "wiki": "https://en.wikipedia.org/wiki/Books_of_Kings",
+  "date": "c. 620 BC, updated c. 560 BC",
+  "traditional": "Jeremiah (Talmud)",
+  "critical": "Deuteronomistic History.",
+  "setting": "From Elisha to the fall of Samaria (722 BC) and Jerusalem (587/586 BC). Many events are confirmed by Assyrian and Babylonian records (Jehu, Sennacherib, Jehoiachin).",
+  "purpose": "As above; ends with the exiled king released in Babylon (562 BC).",
+  "history": [
+   {
+    "label": "Black Obelisk of Shalmaneser III",
+    "url": "https://en.wikipedia.org/wiki/Black_Obelisk_of_Shalmaneser_III"
+   },
+   {
+    "label": "Siloam inscription",
+    "url": "https://en.wikipedia.org/wiki/Siloam_inscription"
+   }
+  ]
+ },
+ "1Chr": {
+  "wiki": "https://en.wikipedia.org/wiki/Books_of_Chronicles",
+  "date": "c. 400–250 BC",
+  "traditional": "Ezra (Talmud)",
+  "critical": "An anonymous Persian or early Hellenistic writer.",
+  "setting": "Genealogies from Adam, then David's reign, rewritten from Samuel with a focus on the Temple and Levites.",
+  "purpose": "To give the post-exilic community its identity around Temple and David's line.",
+  "history": [
+   {
+    "label": "Books of Chronicles",
+    "url": "https://en.wikipedia.org/wiki/Books_of_Chronicles"
+   }
+  ]
+ },
+ "2Chr": {
+  "wiki": "https://en.wikipedia.org/wiki/Books_of_Chronicles",
+  "date": "c. 400–250 BC",
+  "traditional": "Ezra",
+  "critical": "As 1 Chronicles.",
+  "setting": "Solomon to the exile, ending with Cyrus' decree (the last verses of the Jewish Bible).",
+  "purpose": "As 1 Chronicles.",
+  "history": [
+   {
+    "label": "Cyrus Cylinder",
+    "url": "https://en.wikipedia.org/wiki/Cyrus_Cylinder"
+   }
+  ]
+ },
+ "Ezra": {
+  "wiki": "https://en.wikipedia.org/wiki/Book_of_Ezra",
+  "date": "c. 400–300 BC",
+  "traditional": "Ezra",
+  "critical": "Edited from memoirs and Aramaic documents; the order of Ezra and Nehemiah is historically disputed.",
+  "setting": "The return from Babylon, rebuilding of the Temple (516 BC) and Ezra's reforms, including dissolving marriages with foreign women.",
+  "purpose": "To show the restored community rebuilt according to the Torah.",
+  "history": [
+   {
+    "label": "Return to Zion",
+    "url": "https://en.wikipedia.org/wiki/Return_to_Zion"
+   },
+   {
+    "label": "Elephantine papyri",
+    "url": "https://en.wikipedia.org/wiki/Elephantine_papyri"
+   }
+  ]
+ },
+ "Neh": {
+  "wiki": "https://en.wikipedia.org/wiki/Book_of_Nehemiah",
+  "date": "c. 400–300 BC",
+  "traditional": "Nehemiah",
+  "critical": "Based partly on Nehemiah's first-person memoir.",
+  "setting": "Nehemiah, a Persian court official, rebuilds Jerusalem's walls (c. 445 BC) against local opponents (Sanballat, mentioned in the Elephantine papyri).",
+  "purpose": "As Ezra.",
+  "history": [
+   {
+    "label": "Nehemiah",
+    "url": "https://en.wikipedia.org/wiki/Nehemiah"
+   }
+  ]
+ },
+ "Esth": {
+  "wiki": "https://en.wikipedia.org/wiki/Book_of_Esther",
+  "date": "c. 400–200 BC",
+  "traditional": "Mordecai (tradition)",
+  "critical": "A Persian-period novella; no Persian record of Queen Esther or the events.",
+  "setting": "A Jewish queen saves her people from a genocidal plot at the Persian court; origin of Purim. God is never mentioned in the Hebrew (the Greek adds prayers).",
+  "purpose": "To explain Purim and Jewish survival in the diaspora.",
+  "history": [
+   {
+    "label": "Purim",
+    "url": "https://en.wikipedia.org/wiki/Purim"
+   },
+   {
+    "label": "Additions to Esther",
+    "url": "https://en.wikipedia.org/wiki/Additions_to_Esther"
+   }
+  ]
+ },
+ "Job": {
+  "wiki": "https://en.wikipedia.org/wiki/Book_of_Job",
+  "date": "6th–4th c. BC",
+  "traditional": "Moses (Talmud)",
+  "critical": "Composite (see Who wrote it).",
+  "setting": "A righteous man loses everything and argues with his friends and God about undeserved suffering.",
+  "purpose": "To question the idea that suffering is always punishment.",
+  "history": [
+   {
+    "label": "Babylonian Theodicy",
+    "url": "https://en.wikipedia.org/wiki/Babylonian_Theodicy"
+   }
+  ]
+ },
+ "Ps": {
+  "wiki": "https://en.wikipedia.org/wiki/Psalms",
+  "date": "c. 10th–2nd c. BC; collected after the exile",
+  "traditional": "David (73 psalms headed 'of David')",
+  "critical": "Many authors and periods; 'of David' can mean 'for/in the style of David'. Psalm 137 is set in the exile.",
+  "setting": "150 songs and prayers of Temple worship, in five books.",
+  "purpose": "Israel's hymnbook and prayer book.",
+  "history": [
+   {
+    "label": "Psalms scroll",
+    "url": "https://en.wikipedia.org/wiki/Psalms_scroll"
+   }
+  ]
+ },
+ "Prov": {
+  "wiki": "https://en.wikipedia.org/wiki/Book_of_Proverbs",
+  "date": "Collections from the monarchy to the Persian period",
+  "traditional": "Solomon",
+  "critical": "Several named collections, one paralleling Egypt's Amenemope.",
+  "setting": "Practical wisdom sayings and poems on Lady Wisdom.",
+  "purpose": "Instruction for young men in wise living.",
+  "history": [
+   {
+    "label": "Instruction of Amenemope",
+    "url": "https://en.wikipedia.org/wiki/Instruction_of_Amenemope"
+   }
+  ]
+ },
+ "Eccl": {
+  "wiki": "https://en.wikipedia.org/wiki/Ecclesiastes",
+  "date": "c. 450–250 BC",
+  "traditional": "Solomon",
+  "critical": "An unknown sage ('Qohelet') with an editor's frame.",
+  "setting": "Everything is 'vapour' (hevel); death comes to all; enjoy life as God's gift.",
+  "purpose": "A sceptical voice within wisdom literature.",
+  "history": [
+   {
+    "label": "Ecclesiastes",
+    "url": "https://en.wikipedia.org/wiki/Ecclesiastes"
+   }
+  ]
+ },
+ "Song": {
+  "wiki": "https://en.wikipedia.org/wiki/Song_of_Songs",
+  "date": "Persian or Hellenistic period (some older material)",
+  "traditional": "Solomon",
+  "critical": "Anonymous love poetry.",
+  "setting": "Erotic poems between two lovers; God is not mentioned.",
+  "purpose": "Read allegorically by Jews (God and Israel) and Christians (Christ and the church).",
+  "history": [
+   {
+    "label": "Song of Songs",
+    "url": "https://en.wikipedia.org/wiki/Song_of_Songs"
+   }
+  ]
+ },
+ "Isa": {
+  "wiki": "https://en.wikipedia.org/wiki/Book_of_Isaiah",
+  "date": "8th–5th c. BC",
+  "traditional": "Isaiah son of Amoz",
+  "critical": "Three main parts (see Who wrote it).",
+  "setting": "From the Assyrian crisis (8th c.) through exile to the restored community.",
+  "purpose": "Judgment and hope; most-quoted prophet in the New Testament.",
+  "history": [
+   {
+    "label": "Great Isaiah Scroll",
+    "url": "https://en.wikipedia.org/wiki/Isaiah_Scroll"
+   }
+  ]
+ },
+ "Jer": {
+  "wiki": "https://en.wikipedia.org/wiki/Book_of_Jeremiah",
+  "date": "Jeremiah active c. 627–580 BC; edited later",
+  "traditional": "Jeremiah (via Baruch)",
+  "critical": "Poetry, prose sermons and narratives; two editions (Hebrew and Greek).",
+  "setting": "Warnings before Babylon's destruction of Jerusalem and the aftermath.",
+  "purpose": "To explain the disaster and promise a new covenant.",
+  "history": [
+   {
+    "label": "Lachish letters",
+    "url": "https://en.wikipedia.org/wiki/Lachish_letters"
+   },
+   {
+    "label": "Baruch ben Neriah",
+    "url": "https://en.wikipedia.org/wiki/Baruch_ben_Neriah"
+   }
+  ]
+ },
+ "Lam": {
+  "wiki": "https://en.wikipedia.org/wiki/Book_of_Lamentations",
+  "date": "Soon after 587/586 BC",
+  "traditional": "Jeremiah (tradition)",
+  "critical": "Anonymous; not Jeremiah in style.",
+  "setting": "Five acrostic laments over Jerusalem's destruction.",
+  "purpose": "Mourning; read on Tisha B'Av.",
+  "history": [
+   {
+    "label": "Tisha B'Av",
+    "url": "https://en.wikipedia.org/wiki/Tisha_B%27Av"
+   }
+  ]
+ },
+ "Ezek": {
+  "wiki": "https://en.wikipedia.org/wiki/Book_of_Ezekiel",
+  "date": "593–571 BC, edited soon after",
+  "traditional": "Ezekiel",
+  "critical": "Largely from Ezekiel, a priest deported in 597 BC; dated oracles.",
+  "setting": "Visions in Babylon: God's glory leaves the Temple, judgment, dry bones revived, a new Temple.",
+  "purpose": "To explain the exile and promise restoration.",
+  "history": [
+   {
+    "label": "Babylonian captivity",
+    "url": "https://en.wikipedia.org/wiki/Babylonian_captivity"
+   }
+  ]
+ },
+ "Dan": {
+  "wiki": "https://en.wikipedia.org/wiki/Book_of_Daniel",
+  "date": "167–164 BC (visions); tales earlier",
+  "traditional": "Daniel (6th c. BC)",
+  "critical": "Written during the persecution by Antiochus IV (see Who wrote it).",
+  "setting": "Court tales of Jews in Babylon and apocalyptic visions.",
+  "purpose": "To encourage faithfulness under persecution.",
+  "history": [
+   {
+    "label": "Antiochus IV Epiphanes",
+    "url": "https://en.wikipedia.org/wiki/Antiochus_IV_Epiphanes"
+   }
+  ]
+ },
+ "Hos": {
+  "wiki": "https://en.wikipedia.org/wiki/Book_of_Hosea",
+  "date": "c. 750–722 BC with Judean additions",
+  "traditional": "Hosea",
+  "critical": "Hosea's oracles edited in Judah after Samaria fell.",
+  "setting": "Hosea's marriage to an unfaithful wife mirrors Israel's worship of Baal.",
+  "purpose": "To call northern Israel back before its fall.",
+  "history": [
+   {
+    "label": "Assyrian captivity of Israel",
+    "url": "https://en.wikipedia.org/wiki/Assyrian_captivity_of_Israel"
+   }
+  ]
+ },
+ "Joel": {
+  "wiki": "https://en.wikipedia.org/wiki/Book_of_Joel",
+  "date": "Usually 5th–4th c. BC (dating disputed)",
+  "traditional": "Joel",
+  "critical": "Unknown prophet; no king named; Temple standing.",
+  "setting": "A locust plague becomes a picture of the Day of the LORD; God will pour out his spirit (2:28).",
+  "purpose": "Quoted by Peter at Pentecost (Acts 2).",
+  "history": [
+   {
+    "label": "Book of Joel",
+    "url": "https://en.wikipedia.org/wiki/Book_of_Joel"
+   }
+  ]
+ },
+ "Amos": {
+  "wiki": "https://en.wikipedia.org/wiki/Book_of_Amos",
+  "date": "c. 760–750 BC with additions (e.g. 9:11–15)",
+  "traditional": "Amos",
+  "critical": "Oldest prophetic book; the hopeful ending is often seen as a later addition.",
+  "setting": "A Judean herdsman condemns the injustice of prosperous northern Israel under Jeroboam II.",
+  "purpose": "Social justice: 'let justice roll down like waters' (5:24).",
+  "history": [
+   {
+    "label": "Jeroboam II",
+    "url": "https://en.wikipedia.org/wiki/Jeroboam_II"
+   }
+  ]
+ },
+ "Obad": {
+  "wiki": "https://en.wikipedia.org/wiki/Book_of_Obadiah",
+  "date": "After 587/586 BC",
+  "traditional": "Obadiah",
+  "critical": "Unknown.",
+  "setting": "Judgment on Edom for joining Babylon against Jerusalem.",
+  "purpose": "Shortest book of the Hebrew Bible.",
+  "history": [
+   {
+    "label": "Edom",
+    "url": "https://en.wikipedia.org/wiki/Edom"
+   }
+  ]
+ },
+ "Jonah": {
+  "wiki": "https://en.wikipedia.org/wiki/Book_of_Jonah",
+  "date": "Persian period (5th–4th c. BC)",
+  "traditional": "Jonah son of Amittai (8th c. BC)",
+  "critical": "A short story using the name of an 8th-century prophet (2 Kgs 14:25).",
+  "setting": "A reluctant prophet, a great fish, and the repentance of Nineveh.",
+  "purpose": "God's mercy extends to Israel's enemies.",
+  "history": [
+   {
+    "label": "Nineveh",
+    "url": "https://en.wikipedia.org/wiki/Nineveh"
+   }
+  ]
+ },
+ "Mic": {
+  "wiki": "https://en.wikipedia.org/wiki/Book_of_Micah",
+  "date": "Late 8th c. BC; chs 4–7 partly later",
+  "traditional": "Micah",
+  "critical": "Core from Micah; later additions.",
+  "setting": "A rural prophet condemns Jerusalem's elite; 'do justice, love kindness, walk humbly' (6:8).",
+  "purpose": "Judgment and restoration.",
+  "history": [
+   {
+    "label": "Micah (prophet)",
+    "url": "https://en.wikipedia.org/wiki/Micah_(prophet)"
+   }
+  ]
+ },
+ "Nah": {
+  "wiki": "https://en.wikipedia.org/wiki/Book_of_Nahum",
+  "date": "663–612 BC",
+  "traditional": "Nahum",
+  "critical": "Unknown otherwise.",
+  "setting": "A poem celebrating the coming fall of Nineveh.",
+  "purpose": "Relief at the end of Assyrian tyranny.",
+  "history": [
+   {
+    "label": "Battle of Nineveh (612 BC)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Nineveh_(612_BC)"
+   }
+  ]
+ },
+ "Hab": {
+  "wiki": "https://en.wikipedia.org/wiki/Book_of_Habakkuk",
+  "date": "Late 7th c. BC",
+  "traditional": "Habakkuk",
+  "critical": "Unknown.",
+  "setting": "The prophet questions why God uses the brutal Babylonians; 'the righteous shall live by his faithfulness' (2:4).",
+  "purpose": "Faith under injustice; key text for Paul and the Qumran commentary.",
+  "history": [
+   {
+    "label": "Pesher on Habakkuk",
+    "url": "https://en.wikipedia.org/wiki/Pesher_on_Habakkuk"
+   }
+  ]
+ },
+ "Zeph": {
+  "wiki": "https://en.wikipedia.org/wiki/Book_of_Zephaniah",
+  "date": "Reign of Josiah (640–609 BC)",
+  "traditional": "Zephaniah",
+  "critical": "Unknown; a royal descendant (1:1).",
+  "setting": "The Day of the LORD against Judah and the nations; source of the 'Dies irae'.",
+  "purpose": "To support reform before judgment.",
+  "history": [
+   {
+    "label": "Josiah",
+    "url": "https://en.wikipedia.org/wiki/Josiah"
+   }
+  ]
+ },
+ "Hag": {
+  "wiki": "https://en.wikipedia.org/wiki/Book_of_Haggai",
+  "date": "520 BC",
+  "traditional": "Haggai",
+  "critical": "Dated speeches.",
+  "setting": "Urges the returned exiles to rebuild the Temple; promises Zerubbabel's exaltation.",
+  "purpose": "Temple rebuilding.",
+  "history": [
+   {
+    "label": "Zerubbabel",
+    "url": "https://en.wikipedia.org/wiki/Zerubbabel"
+   }
+  ]
+ },
+ "Zech": {
+  "wiki": "https://en.wikipedia.org/wiki/Book_of_Zechariah",
+  "date": "520–518 BC (1–8); later (9–14)",
+  "traditional": "Zechariah",
+  "critical": "Two or three parts (see Who wrote it).",
+  "setting": "Night visions about restoration; later oracles about a humble king and a final battle.",
+  "purpose": "Hope for the restored community.",
+  "history": [
+   {
+    "label": "Book of Zechariah",
+    "url": "https://en.wikipedia.org/wiki/Book_of_Zechariah"
+   }
+  ]
+ },
+ "Mal": {
+  "wiki": "https://en.wikipedia.org/wiki/Book_of_Malachi",
+  "date": "c. 450 BC",
+  "traditional": "'Malachi' (my messenger) may be a title, not a name",
+  "critical": "Anonymous, Persian period.",
+  "setting": "Rebukes careless priests and divorce; promises Elijah before the Day of the LORD.",
+  "purpose": "Last book of the Christian Old Testament.",
+  "history": [
+   {
+    "label": "Book of Malachi",
+    "url": "https://en.wikipedia.org/wiki/Book_of_Malachi"
+   }
+  ]
+ },
+ "Matt": {
+  "wiki": "https://en.wikipedia.org/wiki/Gospel_of_Matthew",
+  "date": "c. AD 80–90",
+  "traditional": "Matthew the tax collector",
+  "critical": "Anonymous; a Jewish-Christian writer who used Mark and Q, probably in Syria (Antioch).",
+  "setting": "Jesus as the new Moses and fulfiller of scripture, with five great discourses including the Sermon on the Mount.",
+  "purpose": "To show Jesus as Israel's Messiah to a community separating from the synagogue.",
+  "history": [
+   {
+    "label": "Synoptic Gospels",
+    "url": "https://en.wikipedia.org/wiki/Synoptic_Gospels"
+   }
+  ]
+ },
+ "Mark": {
+  "wiki": "https://en.wikipedia.org/wiki/Gospel_of_Mark",
+  "date": "c. AD 66–70",
+  "traditional": "John Mark, interpreter of Peter (Papias)",
+  "critical": "Anonymous; the earliest Gospel, written around the Jewish War.",
+  "setting": "A fast-paced account of Jesus' ministry and passion; disciples who misunderstand; ending at 16:8 with an empty tomb.",
+  "purpose": "To prepare followers for suffering.",
+  "history": [
+   {
+    "label": "Markan priority",
+    "url": "https://en.wikipedia.org/wiki/Markan_priority"
+   },
+   {
+    "label": "First Jewish–Roman War",
+    "url": "https://en.wikipedia.org/wiki/First_Jewish%E2%80%93Roman_War"
+   }
+  ]
+ },
+ "Luke": {
+  "wiki": "https://en.wikipedia.org/wiki/Gospel_of_Luke",
+  "date": "c. AD 80–90 (some later)",
+  "traditional": "Luke the physician, companion of Paul",
+  "critical": "Anonymous; same author as Acts; used Mark and Q.",
+  "setting": "Jesus' concern for the poor, women and outsiders; birth stories with the census of Quirinius.",
+  "purpose": "An 'orderly account' for Theophilus (1:1–4).",
+  "history": [
+   {
+    "label": "Census of Quirinius",
+    "url": "https://en.wikipedia.org/wiki/Census_of_Quirinius"
+   }
+  ]
+ },
+ "John": {
+  "wiki": "https://en.wikipedia.org/wiki/Gospel_of_John",
+  "date": "c. AD 90–110",
+  "traditional": "John son of Zebedee",
+  "critical": "Anonymous ('the beloved disciple'), layered composition.",
+  "setting": "Jesus as the divine Word; long speeches and 'I am' sayings; a three-year ministry.",
+  "purpose": "'That you may believe that Jesus is the Christ' (20:31).",
+  "history": [
+   {
+    "label": "Authorship of the Johannine works",
+    "url": "https://en.wikipedia.org/wiki/Authorship_of_the_Johannine_works"
+   }
+  ]
+ },
+ "Acts": {
+  "wiki": "https://en.wikipedia.org/wiki/Acts_of_the_Apostles",
+  "date": "c. AD 80–90 (some 110–120)",
+  "traditional": "Luke",
+  "critical": "Same author as Luke's Gospel.",
+  "setting": "The spread of the movement from Jerusalem to Rome; Peter and Paul.",
+  "purpose": "To show the church's growth and innocence before Rome.",
+  "history": [
+   {
+    "label": "Authorship of Luke–Acts",
+    "url": "https://en.wikipedia.org/wiki/Authorship_of_Luke%E2%80%93Acts"
+   }
+  ]
+ },
+ "Rom": {
+  "wiki": "https://en.wikipedia.org/wiki/Epistle_to_the_Romans",
+  "date": "c. AD 57",
+  "traditional": "Paul",
+  "critical": "Undisputed letter of Paul.",
+  "setting": "To a church Paul had not yet visited, written from Corinth.",
+  "purpose": "Paul's fullest argument: justification by faith for Jew and Gentile, and Israel's future (9–11).",
+  "history": [
+   {
+    "label": "Paul the Apostle",
+    "url": "https://en.wikipedia.org/wiki/Paul_the_Apostle"
+   }
+  ]
+ },
+ "1Cor": {
+  "wiki": "https://en.wikipedia.org/wiki/First_Epistle_to_the_Corinthians",
+  "date": "c. AD 53–55",
+  "traditional": "Paul",
+  "critical": "Undisputed letter of Paul.",
+  "setting": "To a divided church in Corinth, from Ephesus.",
+  "purpose": "Answers questions on factions, sex, food offered to idols, worship and resurrection (ch. 15).",
+  "history": [
+   {
+    "label": "Paul the Apostle",
+    "url": "https://en.wikipedia.org/wiki/Paul_the_Apostle"
+   }
+  ]
+ },
+ "2Cor": {
+  "wiki": "https://en.wikipedia.org/wiki/Second_Epistle_to_the_Corinthians",
+  "date": "c. AD 55–56",
+  "traditional": "Paul",
+  "critical": "Undisputed letter of Paul.",
+  "setting": "Probably several letters combined.",
+  "purpose": "Paul defends his apostleship against rival 'super-apostles'.",
+  "history": [
+   {
+    "label": "Paul the Apostle",
+    "url": "https://en.wikipedia.org/wiki/Paul_the_Apostle"
+   }
+  ]
+ },
+ "Gal": {
+  "wiki": "https://en.wikipedia.org/wiki/Epistle_to_the_Galatians",
+  "date": "c. AD 50–55",
+  "traditional": "Paul",
+  "critical": "Undisputed letter of Paul.",
+  "setting": "To churches in Galatia (central Turkey).",
+  "purpose": "Gentile believers must not be circumcised; includes Paul's own account of his early career.",
+  "history": [
+   {
+    "label": "Paul the Apostle",
+    "url": "https://en.wikipedia.org/wiki/Paul_the_Apostle"
+   }
+  ]
+ },
+ "Phil": {
+  "wiki": "https://en.wikipedia.org/wiki/Epistle_to_the_Philippians",
+  "date": "c. AD 55–62",
+  "traditional": "Paul",
+  "critical": "Undisputed letter of Paul.",
+  "setting": "Written from prison (Ephesus or Rome).",
+  "purpose": "Joy in suffering; the Christ hymn (2:6–11).",
+  "history": [
+   {
+    "label": "Paul the Apostle",
+    "url": "https://en.wikipedia.org/wiki/Paul_the_Apostle"
+   }
+  ]
+ },
+ "1Thess": {
+  "wiki": "https://en.wikipedia.org/wiki/First_Epistle_to_the_Thessalonians",
+  "date": "c. AD 50–51",
+  "traditional": "Paul",
+  "critical": "Undisputed letter of Paul.",
+  "setting": "The earliest surviving Christian writing.",
+  "purpose": "Encouragement to a young church and teaching on the Lord's return.",
+  "history": [
+   {
+    "label": "Paul the Apostle",
+    "url": "https://en.wikipedia.org/wiki/Paul_the_Apostle"
+   }
+  ]
+ },
+ "Phlm": {
+  "wiki": "https://en.wikipedia.org/wiki/Epistle_to_Philemon",
+  "date": "c. AD 55–62",
+  "traditional": "Paul",
+  "critical": "Undisputed letter of Paul.",
+  "setting": "A personal letter from prison.",
+  "purpose": "Asks Philemon to receive back Onesimus, a slave, 'as a brother'.",
+  "history": [
+   {
+    "label": "Paul the Apostle",
+    "url": "https://en.wikipedia.org/wiki/Paul_the_Apostle"
+   }
+  ]
+ },
+ "Eph": {
+  "wiki": "https://en.wikipedia.org/wiki/Epistle_to_the_Ephesians",
+  "date": "c. AD 80–100",
+  "traditional": "Paul",
+  "critical": "See Who wrote it.",
+  "setting": "A general letter probably by a follower of Paul.",
+  "purpose": "The universal church as Christ's body; household rules.",
+  "history": [
+   {
+    "label": "Authorship of the Pauline epistles",
+    "url": "https://en.wikipedia.org/wiki/Authorship_of_the_Pauline_epistles"
+   }
+  ]
+ },
+ "Col": {
+  "wiki": "https://en.wikipedia.org/wiki/Epistle_to_the_Colossians",
+  "date": "c. AD 70–90 if pseudonymous",
+  "traditional": "Paul",
+  "critical": "See Who wrote it.",
+  "setting": "Disputed authorship.",
+  "purpose": "Christ above all cosmic powers; against a 'philosophy' of rituals and angel worship.",
+  "history": [
+   {
+    "label": "Authorship of the Pauline epistles",
+    "url": "https://en.wikipedia.org/wiki/Authorship_of_the_Pauline_epistles"
+   }
+  ]
+ },
+ "2Thess": {
+  "wiki": "https://en.wikipedia.org/wiki/Second_Epistle_to_the_Thessalonians",
+  "date": "c. AD 80–100 if pseudonymous",
+  "traditional": "Paul",
+  "critical": "See Who wrote it.",
+  "setting": "Disputed authorship.",
+  "purpose": "The Day of the Lord has not come; signs must happen first.",
+  "history": [
+   {
+    "label": "Authorship of the Pauline epistles",
+    "url": "https://en.wikipedia.org/wiki/Authorship_of_the_Pauline_epistles"
+   }
+  ]
+ },
+ "1Tim": {
+  "wiki": "https://en.wikipedia.org/wiki/First_Epistle_to_Timothy",
+  "date": "c. AD 100–130",
+  "traditional": "Paul",
+  "critical": "See Who wrote it.",
+  "setting": "Pseudonymous (majority view).",
+  "purpose": "Church order: bishops, deacons, widows; women to be silent.",
+  "history": [
+   {
+    "label": "Authorship of the Pauline epistles",
+    "url": "https://en.wikipedia.org/wiki/Authorship_of_the_Pauline_epistles"
+   }
+  ]
+ },
+ "2Tim": {
+  "wiki": "https://en.wikipedia.org/wiki/Second_Epistle_to_Timothy",
+  "date": "c. AD 100–130",
+  "traditional": "Paul",
+  "critical": "See Who wrote it.",
+  "setting": "Pseudonymous (majority view), written as Paul's last testament.",
+  "purpose": "Endurance and sound teaching.",
+  "history": [
+   {
+    "label": "Authorship of the Pauline epistles",
+    "url": "https://en.wikipedia.org/wiki/Authorship_of_the_Pauline_epistles"
+   }
+  ]
+ },
+ "Titus": {
+  "wiki": "https://en.wikipedia.org/wiki/Epistle_to_Titus",
+  "date": "c. AD 100–130",
+  "traditional": "Paul",
+  "critical": "See Who wrote it.",
+  "setting": "Pseudonymous (majority view).",
+  "purpose": "Appointing elders in Crete; 'Cretans are always liars' (1:12, quoting Epimenides).",
+  "history": [
+   {
+    "label": "Authorship of the Pauline epistles",
+    "url": "https://en.wikipedia.org/wiki/Authorship_of_the_Pauline_epistles"
+   }
+  ]
+ },
+ "Heb": {
+  "wiki": "https://en.wikipedia.org/wiki/Epistle_to_the_Hebrews",
+  "date": "c. AD 60–95",
+  "traditional": "Paul (in the East from c. 200)",
+  "critical": "Anonymous.",
+  "setting": "A sermon arguing Jesus is a better high priest and sacrifice than the Levitical system.",
+  "purpose": "To keep believers from returning to Judaism.",
+  "history": [
+   {
+    "label": "Epistle to the Hebrews",
+    "url": "https://en.wikipedia.org/wiki/Epistle_to_the_Hebrews"
+   }
+  ]
+ },
+ "Jas": {
+  "wiki": "https://en.wikipedia.org/wiki/Epistle_of_James",
+  "date": "c. AD 60–100",
+  "traditional": "James the brother of Jesus",
+  "critical": "Debated.",
+  "setting": "Practical wisdom; 'faith without works is dead' (2:26).",
+  "purpose": "Ethical instruction; Luther called it 'an epistle of straw'.",
+  "history": [
+   {
+    "label": "James, brother of Jesus",
+    "url": "https://en.wikipedia.org/wiki/James,_brother_of_Jesus"
+   }
+  ]
+ },
+ "1Pet": {
+  "wiki": "https://en.wikipedia.org/wiki/First_Epistle_of_Peter",
+  "date": "c. AD 75–95",
+  "traditional": "Peter",
+  "critical": "Pseudonymous (majority view).",
+  "setting": "Encouragement to suffering Christians in Asia Minor.",
+  "purpose": "Hope under persecution.",
+  "history": [
+   {
+    "label": "Authorship of the Petrine epistles",
+    "url": "https://en.wikipedia.org/wiki/Authorship_of_the_Petrine_epistles"
+   }
+  ]
+ },
+ "2Pet": {
+  "wiki": "https://en.wikipedia.org/wiki/Second_Epistle_of_Peter",
+  "date": "c. AD 110–150",
+  "traditional": "Peter",
+  "critical": "Pseudonymous (near consensus).",
+  "setting": "Against false teachers and scoffers at the delayed return of Christ.",
+  "purpose": "Defends expectation of the end.",
+  "history": [
+   {
+    "label": "Second Epistle of Peter",
+    "url": "https://en.wikipedia.org/wiki/Second_Epistle_of_Peter"
+   }
+  ]
+ },
+ "1John": {
+  "wiki": "https://en.wikipedia.org/wiki/First_Epistle_of_John",
+  "date": "c. AD 100–110",
+  "traditional": "John the apostle",
+  "critical": "Anonymous, from the Johannine community.",
+  "setting": "A community split over whether Christ came 'in the flesh'.",
+  "purpose": "Love one another; test the spirits.",
+  "history": [
+   {
+    "label": "Authorship of the Johannine works",
+    "url": "https://en.wikipedia.org/wiki/Authorship_of_the_Johannine_works"
+   }
+  ]
+ },
+ "2John": {
+  "wiki": "https://en.wikipedia.org/wiki/Second_Epistle_of_John",
+  "date": "c. AD 100–110",
+  "traditional": "John the apostle",
+  "critical": "Anonymous, from the Johannine community.",
+  "setting": "A community split over whether Christ came 'in the flesh'.",
+  "purpose": "Love one another; test the spirits.",
+  "history": [
+   {
+    "label": "Authorship of the Johannine works",
+    "url": "https://en.wikipedia.org/wiki/Authorship_of_the_Johannine_works"
+   }
+  ]
+ },
+ "3John": {
+  "wiki": "https://en.wikipedia.org/wiki/Third_Epistle_of_John",
+  "date": "c. AD 100–110",
+  "traditional": "John the apostle",
+  "critical": "Anonymous, from the Johannine community.",
+  "setting": "A community split over whether Christ came 'in the flesh'.",
+  "purpose": "Love one another; test the spirits.",
+  "history": [
+   {
+    "label": "Authorship of the Johannine works",
+    "url": "https://en.wikipedia.org/wiki/Authorship_of_the_Johannine_works"
+   }
+  ]
+ },
+ "Jude": {
+  "wiki": "https://en.wikipedia.org/wiki/Epistle_of_Jude",
+  "date": "c. AD 70–100",
+  "traditional": "Jude, brother of James",
+  "critical": "Debated.",
+  "setting": "A warning against intruding false teachers, quoting 1 Enoch.",
+  "purpose": "Contend for 'the faith once delivered'.",
+  "history": [
+   {
+    "label": "Book of Enoch",
+    "url": "https://en.wikipedia.org/wiki/Book_of_Enoch"
+   }
+  ]
+ },
+ "Rev": {
+  "wiki": "https://en.wikipedia.org/wiki/Book_of_Revelation",
+  "date": "c. AD 95",
+  "traditional": "John the apostle",
+  "critical": "John of Patmos, a different author from the Gospel.",
+  "setting": "Apocalyptic visions: letters to seven churches, the beast (666/616), Babylon (Rome) falls, new Jerusalem.",
+  "purpose": "Encouragement against Roman power and emperor worship.",
+  "history": [
+   {
+    "label": "Domitian",
+    "url": "https://en.wikipedia.org/wiki/Domitian"
+   },
+   {
+    "label": "Number of the beast",
+    "url": "https://en.wikipedia.org/wiki/Number_of_the_beast"
+   }
+  ]
+ }
+}

@@ -1,0 +1,1190 @@
+{
+ "intro": "Ancient sources outside the Bible that describe the same people and events: inscriptions, chronicles, letters and historians, with where each object is held today. 'Confirms' means the outside source agrees on the point; 'Adds' gives information the Bible leaves out; 'Conflicts' means it disagrees on a detail; 'Background' explains the setting.",
+ "relations": {
+  "confirms": {
+   "label": "Confirms",
+   "color": "#2e7d32"
+  },
+  "adds": {
+   "label": "Adds information",
+   "color": "#1565c0"
+  },
+  "conflicts": {
+   "label": "Conflicts on details",
+   "color": "#c62828"
+  },
+  "context": {
+   "label": "Background",
+   "color": "#6d4c41"
+  }
+ },
+ "items": [
+  {
+   "id": "flood-tablet",
+   "refs": [
+    "Gen.6.5-9.17"
+   ],
+   "title": "Babylonian flood story",
+   "source": "Epic of Gilgamesh, Tablet XI (and the older Atrahasis epic)",
+   "kind": "Cuneiform tablet",
+   "date": "Atrahasis c. 1700 BC; this copy 7th century BC",
+   "held": "British Museum, K.3375 (from Ashurbanipal's library, Nineveh)",
+   "cite": "Gilgamesh XI",
+   "says": "The god Ea warns Utnapishtim to build a boat, take his family and animals, and survive a flood sent by the gods; the boat lands on a mountain and he sends out a dove, a swallow and a raven, then offers a sacrifice whose smell the gods gather around.",
+   "rel": "context",
+   "note": "The parallels (warning, boat, birds, landing on a mountain, sacrifice, the deity smelling it — compare Gen 8:21) are too close to be coincidence; most historians think the Genesis writers adapted a Mesopotamian tradition. George Smith announced the tablet in 1872.",
+   "links": [
+    {
+     "label": "British Museum collection: flood tablet",
+     "url": "https://www.britishmuseum.org/collection/search?keyword=flood%20tablet"
+    }
+   ],
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Gilgamesh_flood_myth",
+    "https://en.wikipedia.org/wiki/Atra-Hasis"
+   ],
+   "text": {
+    "status": "authentic",
+    "transmission": "Nineveh copy from Ashurbanipal's library (7th century BC); older Old Babylonian versions of Gilgamesh lack the flood episode, which was added from Atrahasis.",
+    "note": "The flood story was itself a later addition to the Gilgamesh epic."
+   }
+  },
+  {
+   "id": "merneptah",
+   "refs": [
+    "Exod.1.1-15.21",
+    "Josh.1.1-12.24"
+   ],
+   "title": "First mention of 'Israel' outside the Bible",
+   "source": "Merneptah Stele",
+   "kind": "Egyptian victory inscription",
+   "date": "c. 1208 BC",
+   "held": "Egyptian Museum, Cairo (JE 31408)",
+   "cite": "line 27",
+   "says": "Pharaoh Merneptah lists defeated peoples in Canaan: 'Israel is laid waste, its seed is not.' The hieroglyph marks Israel as a people, not a city-state.",
+   "rel": "adds",
+   "note": "Shows a group called Israel in Canaan by c. 1208 BC. No Egyptian source mentions Israelites in Egypt, the plagues or the Exodus.",
+   "links": [],
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Merneptah_Stele"
+   ],
+   "text": {
+    "status": "authentic",
+    "transmission": "Original stone.",
+    "note": "The reading 'Israel' is almost universally accepted; whether the hieroglyph marks a people or a land, and whether it refers to the same Israel as the Bible's, are debated."
+   }
+  },
+  {
+   "id": "deir-alla",
+   "refs": [
+    "Num.22.1-24.25"
+   ],
+   "title": "Balaam son of Beor in a non-Israelite text",
+   "source": "Deir 'Alla inscription",
+   "kind": "Ink inscription on plaster",
+   "date": "c. 800 BC",
+   "held": "Jordan Archaeological Museum, Amman",
+   "cite": "Combination I",
+   "says": "A text written on a wall in the Jordan valley calls 'Balaam son of Beor' a 'seer of the gods' who receives a night vision of disaster.",
+   "rel": "confirms",
+   "note": "The same seer as in Numbers, remembered by Israel's neighbours as a prophet of their gods. Found in 1967 by a Dutch expedition (H. J. Franken).",
+   "links": [],
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Deir_Alla_Inscription"
+   ],
+   "text": {
+    "status": "reconstructed",
+    "transmission": "Original plaster, found fallen in pieces after an earthquake and reassembled.",
+    "note": "Large parts are reconstructed; the language (Aramaic or a local dialect) is debated."
+   }
+  },
+  {
+   "id": "shishak",
+   "refs": [
+    "1Kgs.14.25-26",
+    "2Chr.12.2-9"
+   ],
+   "title": "Pharaoh Shishak's campaign",
+   "source": "Bubastite Portal, Karnak temple (Shoshenq I)",
+   "kind": "Temple relief and list of conquered towns",
+   "date": "c. 925 BC",
+   "held": "In place at Karnak, Luxor, Egypt",
+   "cite": "Shoshenq I topographical list",
+   "says": "Shoshenq I lists about 150 towns he conquered in Canaan, mostly in the north and the Negev.",
+   "rel": "adds",
+   "note": "Confirms an Egyptian campaign in Rehoboam's time, but Jerusalem is not in the surviving list, while Kings says Shishak took the Temple treasures.",
+   "links": [],
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Bubastite_Portal",
+    "https://en.wikipedia.org/wiki/Shoshenq_I"
+   ],
+   "text": {
+    "status": "propaganda",
+    "transmission": "Original relief.",
+    "note": "Egyptian royal lists can copy older lists and exaggerate; parts of the list are damaged, so Jerusalem's absence may be due to damage."
+   }
+  },
+  {
+   "id": "mesha",
+   "refs": [
+    "2Kgs.1.1",
+    "2Kgs.3.4-27"
+   ],
+   "title": "King Mesha of Moab tells his side",
+   "source": "Mesha Stele (Moabite Stone)",
+   "kind": "Royal inscription in Moabite",
+   "date": "c. 840 BC",
+   "held": "Louvre, Paris (AO 5066)",
+   "cite": "lines 4–9",
+   "says": "'Omri was king of Israel and oppressed Moab many days… his son succeeded him… but I triumphed over him and his house, and Israel has perished for ever.' Mesha says the god Chemosh ordered him to take Nebo from Israel and he dragged 'the vessels of YHWH' before Chemosh.",
+   "rel": "conflicts",
+   "note": "Confirms Omri, Israel's rule over Moab and Mesha's revolt, and is the earliest mention of YHWH outside the Bible; it presents the war of 2 Kings 3 as a Moabite victory. Found in 1868; broken by local Bedouin before the French could buy it, and reassembled from a paper squeeze.",
+   "links": [],
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Mesha_Stele"
+   ],
+   "text": {
+    "status": "reconstructed",
+    "transmission": "The stone was smashed by local Bedouin in 1869; about two-thirds was recovered and the rest restored from a paper squeeze taken before it was broken.",
+    "note": "Royal propaganda. Some readings in the damaged lines (e.g. a proposed 'House of David' in line 31) are disputed."
+   }
+  },
+  {
+   "id": "kurkh",
+   "refs": [
+    "1Kgs.22.1-40",
+    "1Kgs.16.29-34"
+   ],
+   "title": "Ahab at the battle of Qarqar",
+   "source": "Kurkh Monolith of Shalmaneser III",
+   "kind": "Assyrian royal inscription",
+   "date": "853 BC",
+   "held": "British Museum (BM 118884)",
+   "cite": "col. ii 91–92",
+   "says": "Shalmaneser III lists a coalition against him at Qarqar, including '2,000 chariots and 10,000 soldiers of Ahab the Israelite' — the largest chariot force in the coalition.",
+   "rel": "adds",
+   "note": "Shows Ahab as a major power allied with Damascus — a side of his reign the Bible does not mention; the Bible has him fighting Aram instead.",
+   "links": [
+    {
+     "label": "British Museum collection: Kurkh",
+     "url": "https://www.britishmuseum.org/collection/search?keyword=Kurkh"
+    }
+   ],
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Kurkh_Monoliths",
+    "https://en.wikipedia.org/wiki/Battle_of_Qarqar"
+   ],
+   "text": {
+    "status": "propaganda",
+    "transmission": "Original stone.",
+    "note": "Assyrian royal inscription; the figures for the coalition armies may be inflated, and the text has scribal errors."
+   }
+  },
+  {
+   "id": "tel-dan",
+   "refs": [
+    "2Kgs.8.28-9.28"
+   ],
+   "title": "'House of David' and the deaths of Joram and Ahaziah",
+   "source": "Tel Dan Stele",
+   "kind": "Aramaic victory inscription",
+   "date": "c. 840 BC",
+   "held": "Israel Museum, Jerusalem",
+   "cite": "lines 7–9",
+   "says": "An Aramean king (probably Hazael) claims he killed '[Jeho]ram son of [Ahab] king of Israel' and '[Ahaz]iah son of [Joram] of the House of David'.",
+   "rel": "conflicts",
+   "note": "The oldest reference to David's dynasty. 2 Kings 9 says Jehu killed both kings; the stele claims Hazael did — perhaps Jehu acted as his ally, or each side claimed the credit. Found 1993–94 by Avraham Biran.",
+   "links": [],
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Tel_Dan_stele"
+   ],
+   "text": {
+    "status": "disputed",
+    "transmission": "Original stone fragments (three pieces, found 1993–94).",
+    "note": "The reading 'House of David' (bytdwd) is accepted by most scholars; a minority proposed other meanings. The king's names are partly restored."
+   }
+  },
+  {
+   "id": "black-obelisk",
+   "refs": [
+    "2Kgs.9.1-10.36"
+   ],
+   "title": "Jehu bows before the king of Assyria",
+   "source": "Black Obelisk of Shalmaneser III",
+   "kind": "Assyrian relief with captions",
+   "date": "c. 841 BC (erected c. 825)",
+   "held": "British Museum (BM 118885)",
+   "cite": "second register",
+   "says": "A relief shows a man prostrate before Shalmaneser, captioned 'Tribute of Jehu, son of Omri: silver, gold…'",
+   "rel": "adds",
+   "note": "The only surviving picture of a king of Israel or Judah. The Bible does not mention Jehu's submission; 'son of Omri' means 'of the land of Omri's dynasty', though Jehu had wiped that dynasty out. Found by Austen Henry Layard at Nimrud in 1846.",
+   "links": [
+    {
+     "label": "British Museum collection: Black Obelisk",
+     "url": "https://www.britishmuseum.org/collection/search?keyword=Black%20Obelisk"
+    }
+   ],
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Black_Obelisk_of_Shalmaneser_III"
+   ],
+   "text": {
+    "status": "propaganda",
+    "transmission": "Original stone.",
+    "note": "Most scholars identify the kneeling figure as Jehu; P. Kyle McCarter suggested it is Joram. Royal propaganda: tribute is shown, not the circumstances."
+   }
+  },
+  {
+   "id": "tp3",
+   "refs": [
+    "2Kgs.15.19-20",
+    "2Kgs.15.29-30",
+    "2Kgs.16.5-10",
+    "Isa.7.1-9"
+   ],
+   "title": "Tiglath-Pileser III names Israel's and Judah's kings",
+   "source": "Annals and summary inscriptions of Tiglath-Pileser III",
+   "kind": "Assyrian royal inscriptions",
+   "date": "c. 740–727 BC",
+   "held": "Fragments from Nimrud (British Museum and others); edited in RINAP 1",
+   "cite": "RINAP 1",
+   "says": "Lists tribute from 'Menahem of Samaria' and 'Jehoahaz (Ahaz) of Judah'; says Israel's people 'overthrew Pekah their king and I installed Hoshea as king over them'; records the conquest of Damascus and Galilee.",
+   "rel": "confirms",
+   "note": "Matches the Syro-Ephraimite war of Isaiah 7 and 2 Kings 15–16 closely; Ahaz's full name Jehoahaz appears only here.",
+   "links": [
+    {
+     "label": "Royal Inscriptions of the Neo-Assyrian Period (University of Pennsylvania, ORACC)",
+     "url": "http://oracc.museum.upenn.edu/rinap/"
+    }
+   ],
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Tiglath-Pileser_III"
+   ],
+   "text": {
+    "status": "reconstructed",
+    "transmission": "Fragmentary slabs and copies; some original slabs were lost after Layard's excavation and survive only in his drawings.",
+    "note": "Names of kings are partly restored in places."
+   }
+  },
+  {
+   "id": "samaria",
+   "refs": [
+    "2Kgs.17.1-41",
+    "2Kgs.18.9-12"
+   ],
+   "title": "The fall of Samaria",
+   "source": "Babylonian Chronicle 1 and the annals of Sargon II",
+   "kind": "Chronicle and royal inscriptions",
+   "date": "722–720 BC",
+   "held": "British Museum (chronicle); Khorsabad inscriptions (Louvre, others)",
+   "cite": "ABC 1 i 28; Sargon's Great Display Inscription",
+   "says": "The chronicle says Shalmaneser V 'ravaged Samaria'; Sargon II claims he deported 27,290 people from Samaria and resettled it with people from other lands.",
+   "rel": "confirms",
+   "note": "Confirms the deportation and resettlement in 2 Kings 17:6, 24, though Assyrian records split the credit between two kings where Kings names only Shalmaneser.",
+   "links": [
+    {
+     "label": "Translation (Livius, after Grayson): ABC 1",
+     "url": "https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-1-from-nabu-nasir-to-samas-suma-ukin"
+    },
+    {
+     "label": "Royal Inscriptions of the Neo-Assyrian Period (University of Pennsylvania, ORACC)",
+     "url": "http://oracc.museum.upenn.edu/rinap/"
+    }
+   ],
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Assyrian_captivity_of_Israel",
+    "https://en.wikipedia.org/wiki/Sargon_II"
+   ],
+   "text": {
+    "status": "propaganda",
+    "transmission": "Babylonian chronicle copy of the 6th century BC; Sargon's inscriptions on the original palace walls.",
+    "note": "Sargon claims the conquest that the chronicle gives to his predecessor; Assyrian kings often took credit for earlier victories."
+   }
+  },
+  {
+   "id": "sennacherib-prism",
+   "refs": [
+    "2Kgs.18.13-19.37",
+    "Isa.36.1-37.38",
+    "2Chr.32.1-23"
+   ],
+   "title": "Sennacherib's account of the siege of Jerusalem",
+   "source": "Sennacherib's Annals (Taylor Prism; Oriental Institute Prism)",
+   "kind": "Assyrian royal inscription",
+   "date": "691–689 BC (describing 701 BC)",
+   "held": "British Museum (Taylor Prism, BM 91032); Institute for the Study of Ancient Cultures, Chicago",
+   "cite": "RINAP 3, Sennacherib 22 iii 18–49",
+   "says": "'As for Hezekiah the Judean… 46 of his strong walled cities I besieged and took… himself I shut up in Jerusalem like a bird in a cage.' He lists Hezekiah's tribute: 30 talents of gold, 800 of silver, his daughters and musicians.",
+   "rel": "conflicts",
+   "note": "Agrees that Judah's cities fell, that Jerusalem was not taken and that Hezekiah paid tribute (the gold figure matches 2 Kings 18:14). It says nothing of an angel destroying 185,000 soldiers (2 Kgs 19:35), and claims the tribute came afterwards to Nineveh.",
+   "links": [
+    {
+     "label": "British Museum collection: Sennacherib prism",
+     "url": "https://www.britishmuseum.org/collection/search?keyword=Sennacherib%20prism"
+    },
+    {
+     "label": "Royal Inscriptions of the Neo-Assyrian Period (University of Pennsylvania, ORACC)",
+     "url": "http://oracc.museum.upenn.edu/rinap/"
+    }
+   ],
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Sennacherib%27s_campaign_in_the_Levant",
+    "https://en.wikipedia.org/wiki/Taylor_prism"
+   ],
+   "text": {
+    "status": "propaganda",
+    "transmission": "Several original clay prisms written in Sennacherib's reign.",
+    "note": "Royal propaganda: deportation figures (200,150 people) are widely thought exaggerated, and the account passes over why Jerusalem was not taken."
+   }
+  },
+  {
+   "id": "lachish-reliefs",
+   "refs": [
+    "2Kgs.18.13-17",
+    "Mic.1.13"
+   ],
+   "title": "The siege of Lachish in pictures",
+   "source": "Lachish Reliefs, palace of Sennacherib, Nineveh",
+   "kind": "Stone wall reliefs",
+   "date": "c. 700 BC",
+   "held": "British Museum, Room 10",
+   "cite": "",
+   "says": "A 12-metre series shows battering rams on siege ramps, defenders on the walls, captives impaled and families deported, with Sennacherib on his throne receiving the spoil of Lachish.",
+   "rel": "confirms",
+   "note": "Excavations at Lachish found the Assyrian siege ramp, arrowheads and the counter-ramp. Sennacherib chose to display Lachish, not Jerusalem.",
+   "links": [
+    {
+     "label": "British Museum collection: Lachish",
+     "url": "https://www.britishmuseum.org/collection/search?keyword=Lachish"
+    }
+   ],
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Lachish_reliefs",
+    "https://en.wikipedia.org/wiki/Siege_of_Lachish"
+   ],
+   "text": {
+    "status": "propaganda",
+    "transmission": "Original reliefs.",
+    "note": "Palace art made to glorify the king."
+   }
+  },
+  {
+   "id": "siloam",
+   "refs": [
+    "2Kgs.20.20",
+    "2Chr.32.30",
+    "Isa.22.9-11"
+   ],
+   "title": "Hezekiah's tunnel",
+   "source": "Siloam Inscription",
+   "kind": "Hebrew inscription in a water tunnel",
+   "date": "c. 700 BC",
+   "held": "Istanbul Archaeology Museums",
+   "cite": "",
+   "says": "Describes two teams of diggers cutting from opposite ends until 'they heard each other's voices' and the water flowed 1,200 cubits to the pool.",
+   "rel": "confirms",
+   "note": "Matches the Bible's report that Hezekiah brought water into the city. Found in 1880; carried off to Istanbul (then capital of the Ottoman Empire, which ruled Jerusalem).",
+   "links": [],
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Siloam_inscription",
+    "https://en.wikipedia.org/wiki/Hezekiah%27s_Tunnel"
+   ],
+   "text": {
+    "status": "authentic",
+    "transmission": "Original inscription (cut out of the tunnel in 1891).",
+    "note": "A minority once proposed a Hasmonean date; paleography and radiocarbon dating of the tunnel support c. 700 BC."
+   }
+  },
+  {
+   "id": "esarhaddon-chron",
+   "refs": [
+    "2Kgs.19.36-37",
+    "Isa.37.37-38"
+   ],
+   "title": "Sennacherib murdered by his son",
+   "source": "Babylonian Chronicle (ABC 1) and inscriptions of Esarhaddon",
+   "kind": "Chronicle",
+   "date": "681 BC",
+   "held": "British Museum",
+   "cite": "ABC 1 iii 34–35",
+   "says": "'On the 20th of Tebet Sennacherib king of Assyria was killed by his son in a rebellion.' Esarhaddon's own inscription describes his brothers' revolt.",
+   "rel": "confirms",
+   "note": "Confirms the murder and that Esarhaddon succeeded; the Bible names two sons, the chronicle one. Kings places it soon after 701; it happened 20 years later.",
+   "links": [
+    {
+     "label": "Translation (Livius, after Grayson): ABC 1",
+     "url": "https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-1-from-nabu-nasir-to-samas-suma-ukin"
+    },
+    {
+     "label": "Translation (Livius, after Grayson): ABC 14",
+     "url": "https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-14-esarhaddon-chronicle"
+    }
+   ],
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Sennacherib"
+   ],
+   "text": {
+    "status": "authentic",
+    "transmission": "Babylonian chronicle tablets copied in the Persian period.",
+    "note": ""
+   }
+  },
+  {
+   "id": "megiddo-609",
+   "refs": [
+    "2Kgs.23.29-30",
+    "2Chr.35.20-25"
+   ],
+   "title": "Josiah and Pharaoh Necho",
+   "source": "Babylonian Chronicle (ABC 3, Fall of Nineveh Chronicle)",
+   "kind": "Chronicle",
+   "date": "609 BC",
+   "held": "British Museum",
+   "cite": "ABC 3 lines 66–70",
+   "says": "Records an Egyptian army marching to help the last Assyrian king at Harran in 609 BC.",
+   "rel": "adds",
+   "note": "Explains why Necho went north: to support Assyria against Babylon (Kings' Hebrew wording is ambiguous; Chronicles makes it clear). Josiah died trying to stop him.",
+   "links": [
+    {
+     "label": "Mesopotamian chronicles (Livius)",
+     "url": "https://www.livius.org/sources/content/mesopotamian-chronicles-content/"
+    }
+   ],
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Battle_of_Megiddo_(609_BC)"
+   ],
+   "text": {
+    "status": "authentic",
+    "transmission": "Babylonian chronicle tablet.",
+    "note": "The chronicle does not mention Josiah."
+   }
+  },
+  {
+   "id": "jerusalem-597",
+   "refs": [
+    "2Kgs.24.10-17",
+    "2Chr.36.9-10"
+   ],
+   "title": "Babylon takes Jerusalem, 597 BC",
+   "source": "Jerusalem Chronicle (ABC 5)",
+   "kind": "Babylonian chronicle",
+   "date": "597 BC",
+   "held": "British Museum (BM 21946)",
+   "cite": "reverse lines 11–13",
+   "says": "'In the seventh year… the king of Akkad… encamped against the city of Judah, and on the second day of the month Adar he seized the city and captured the king. He appointed there a king of his own choice, received its heavy tribute and sent it to Babylon.'",
+   "rel": "confirms",
+   "note": "Gives the exact date (16 March 597 BC) and matches 2 Kings: Jehoiachin captured, Zedekiah installed, treasures taken.",
+   "links": [
+    {
+     "label": "Translation (Livius, after Grayson): ABC 5",
+     "url": "https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-5-jerusalem-chronicle"
+    },
+    {
+     "label": "British Museum collection: Jerusalem Chronicle",
+     "url": "https://www.britishmuseum.org/collection/search?keyword=Jerusalem%20Chronicle"
+    }
+   ],
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(597_BC)"
+   ],
+   "text": {
+    "status": "authentic",
+    "transmission": "Original Babylonian tablet (BM 21946).",
+    "note": ""
+   }
+  },
+  {
+   "id": "lachish-letters",
+   "refs": [
+    "Jer.34.6-7",
+    "Jer.38.4"
+   ],
+   "title": "Lachish letters: the last days before Babylon",
+   "source": "Lachish Letters (ostraca)",
+   "kind": "Hebrew letters in ink on pottery",
+   "date": "c. 588 BC",
+   "held": "British Museum and Israel Museum",
+   "cite": "Letter 4",
+   "says": "An officer writes that 'we are watching for the signals of Lachish… for we cannot see Azekah'. Another complains that the officials' words 'weaken the hands' of the people.",
+   "rel": "confirms",
+   "note": "Jeremiah 34:7 says only Lachish and Azekah still held out; the letter suggests Azekah had just fallen. The 'weaken the hands' charge is the same phrase used against Jeremiah (38:4). Found 1935 by James Leslie Starkey.",
+   "links": [
+    {
+     "label": "British Museum collection: Lachish letter",
+     "url": "https://www.britishmuseum.org/collection/search?keyword=Lachish%20letter"
+    }
+   ],
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Lachish_letters"
+   ],
+   "text": {
+    "status": "disputed",
+    "transmission": "Original ostraca, faded ink.",
+    "note": "Some readings are uncertain; whether Letter 4's 'we cannot see Azekah' means Azekah had fallen is an interpretation."
+   }
+  },
+  {
+   "id": "jehoiachin-tablets",
+   "refs": [
+    "2Kgs.25.27-30",
+    "Jer.52.31-34"
+   ],
+   "title": "Jehoiachin's food rations in Babylon",
+   "source": "Jehoiachin's Rations Tablets",
+   "kind": "Babylonian administrative tablets",
+   "date": "c. 592–569 BC",
+   "held": "Vorderasiatisches Museum, Berlin",
+   "cite": "",
+   "says": "Palace ration lists record oil for 'Ya'ukin, king of the land of Yahud' and his five sons.",
+   "rel": "confirms",
+   "note": "Confirms that the exiled king lived at the Babylonian court and kept his royal title, as the last verses of 2 Kings say.",
+   "links": [],
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Jehoiachin%27s_Rations_Tablets"
+   ],
+   "text": {
+    "status": "authentic",
+    "transmission": "Original tablets from Babylon's palace archive.",
+    "note": ""
+   }
+  },
+  {
+   "id": "nabonidus",
+   "refs": [
+    "Dan.5.1-31",
+    "Dan.7.1",
+    "Dan.8.1"
+   ],
+   "title": "Belshazzar and the fall of Babylon",
+   "source": "Nabonidus Chronicle (ABC 7) and the Verse Account of Nabonidus",
+   "kind": "Babylonian chronicle",
+   "date": "After 539 BC",
+   "held": "British Museum (BM 35382)",
+   "cite": "ABC 7 iii 12–16",
+   "says": "King Nabonidus stayed in Tema in Arabia for years while 'the crown prince' (Belshazzar) ran Babylon; in 539 BC Cyrus' army entered Babylon 'without battle'.",
+   "rel": "conflicts",
+   "note": "Confirms Belshazzar existed and acted for his father, which Daniel gets right in part. But he was son of Nabonidus, not Nebuchadnezzar (Dan 5:2), never king, and Babylon fell to the Persians without a fight, not to 'Darius the Mede' (5:31).",
+   "links": [
+    {
+     "label": "Translation (Livius, after Grayson): ABC 7",
+     "url": "https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-7-nabonidus-chronicle"
+    },
+    {
+     "label": "British Museum collection: Nabonidus",
+     "url": "https://www.britishmuseum.org/collection/search?keyword=Nabonidus"
+    }
+   ],
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Belshazzar",
+    "https://en.wikipedia.org/wiki/Nabonidus_Chronicle"
+   ],
+   "text": {
+    "status": "reconstructed",
+    "transmission": "Babylonian tablet with large gaps (BM 35382).",
+    "note": "Written after Cyrus' conquest and favourable to him; damaged lines are restored."
+   }
+  },
+  {
+   "id": "cyrus-cylinder",
+   "refs": [
+    "Ezra.1.1-4",
+    "2Chr.36.22-23",
+    "Isa.44.28-45.4"
+   ],
+   "title": "Cyrus lets exiles go home",
+   "source": "Cyrus Cylinder",
+   "kind": "Babylonian royal inscription",
+   "date": "c. 539–530 BC",
+   "held": "British Museum (BM 90920)",
+   "cite": "lines 30–34",
+   "says": "Cyrus says Marduk chose him; he returned the gods of various cities to their sanctuaries and 'gathered all their people and returned them to their settlements'.",
+   "rel": "adds",
+   "note": "Confirms Cyrus' policy of restoring deported peoples and temples, but names only Mesopotamian cities, not Judah. Ezra's decree in Cyrus' name is not otherwise attested. Found by Hormuzd Rassam at Babylon in 1879.",
+   "links": [
+    {
+     "label": "British Museum collection: Cyrus Cylinder",
+     "url": "https://www.britishmuseum.org/collection/search?keyword=Cyrus%20Cylinder"
+    }
+   ],
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Cyrus_Cylinder"
+   ],
+   "text": {
+    "status": "propaganda",
+    "transmission": "Original clay cylinder.",
+    "note": "Written by Babylonian priests to present Cyrus as Marduk's chosen king; the 'policy of tolerance' is propaganda as much as history. It does not mention Jews."
+   }
+  },
+  {
+   "id": "elephantine",
+   "refs": [
+    "Neh.2.10",
+    "Neh.2.19",
+    "Neh.4.1-3",
+    "Neh.13.28"
+   ],
+   "title": "Sanballat and a Jewish temple in Egypt",
+   "source": "Elephantine Papyri (the 'Petition to Bagohi', Cowley 30)",
+   "kind": "Aramaic papyrus letters",
+   "date": "407 BC",
+   "held": "Egyptian Museum, Berlin (P. 13495) and others",
+   "cite": "Cowley 30",
+   "says": "Jews of a military colony at Elephantine on the Nile ask the Persian governor of Judah, Bagohi, for help rebuilding their temple to YHW; they mention having written to 'the sons of Sanballat, governor of Samaria'.",
+   "rel": "confirms",
+   "note": "Confirms Sanballat as governor of Samaria. Also shows Jews in Egypt sacrificing at their own temple to YHW, which Deuteronomy forbids, and a letter mentioning the goddess Anat-Yahu.",
+   "links": [],
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Elephantine_papyri"
+   ],
+   "text": {
+    "status": "authentic",
+    "transmission": "Original papyri, with a draft and a revised copy of the petition.",
+    "note": ""
+   }
+  },
+  {
+   "id": "antiochus-death",
+   "refs": [
+    "Dan.11.40-45"
+   ],
+   "title": "How Antiochus IV really died",
+   "source": "Polybius, Histories 31.9; 1 Maccabees 6:1–16",
+   "kind": "Greek historian; Jewish history",
+   "date": "Polybius c. 150 BC",
+   "held": "Text",
+   "cite": "Polybius 31.9",
+   "says": "Polybius: on his retreat from a failed attempt to rob a temple in Elymais, Antiochus 'died at Tabae in Persia, smitten with madness'.",
+   "rel": "conflicts",
+   "note": "Daniel 11:45 places his death 'between the seas and the holy mountain', i.e. in Israel. The mismatch is a main reason historians date Daniel's visions before late 164 BC.",
+   "links": [
+    {
+     "label": "Polybius, Histories 31.9 (LacusCurtius, University of Chicago)",
+     "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/31*.html"
+    }
+   ],
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Antiochus_IV_Epiphanes"
+   ],
+   "text": {
+    "status": "partial",
+    "transmission": "Book 31 of Polybius survives only in excerpts made for the Byzantine emperor Constantine VII (10th century).",
+    "note": "The excerpts are not the full text."
+   }
+  },
+  {
+   "id": "herod",
+   "refs": [
+    "Matt.2.1-22",
+    "Luke.1.5"
+   ],
+   "title": "Herod the Great",
+   "source": "Josephus, Antiquities books 14–17",
+   "kind": "Jewish historian",
+   "date": "c. AD 93",
+   "held": "Text",
+   "cite": "Antiquities 15–17",
+   "says": "Josephus gives a detailed, hostile account of Herod: his rebuilding of the Temple, his execution of his wife Mariamne and three of his sons, and his death in agony at Jericho, usually dated 4 BC.",
+   "rel": "adds",
+   "note": "Herod's cruelty is well attested, but Josephus — who records his crimes in detail — says nothing of a massacre of Bethlehem's infants. Herod's death in 4 BC means Jesus was born before then.",
+   "links": [
+    {
+     "label": "Josephus, Antiquities of the Jews (Whiston translation, Project Gutenberg)",
+     "url": "https://www.gutenberg.org/ebooks/2848"
+    }
+   ],
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Herod_the_Great"
+   ],
+   "text": {
+    "status": "transmission",
+    "transmission": "Greek manuscripts of the 11th century and later, copied by Christians; Josephus relied heavily on Nicolaus of Damascus, Herod's court historian.",
+    "note": ""
+   }
+  },
+  {
+   "id": "quirinius",
+   "refs": [
+    "Luke.2.1-5",
+    "Acts.5.37"
+   ],
+   "title": "The census of Quirinius",
+   "source": "Josephus, Antiquities 17.355; 18.1–10",
+   "kind": "Jewish historian",
+   "date": "c. AD 93",
+   "held": "Text",
+   "cite": "Antiquities 18.1–2",
+   "says": "When Archelaus was deposed (AD 6) and Judea became a Roman province, Quirinius, governor of Syria, came to take a census of property; Judas the Galilean led a revolt against it.",
+   "rel": "conflicts",
+   "note": "Luke dates Jesus' birth to this census, which took place in AD 6 — about ten years after Herod's death, while Matthew and Luke 1:5 place the birth under Herod. No Roman census required people to travel to ancestral towns.",
+   "links": [
+    {
+     "label": "Josephus, Antiquities of the Jews (Whiston translation, Project Gutenberg)",
+     "url": "https://www.gutenberg.org/ebooks/2848"
+    }
+   ],
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Census_of_Quirinius"
+   ],
+   "text": {
+    "status": "transmission",
+    "transmission": "As above.",
+    "note": "Some suggest Luke means an earlier census or that Quirinius held an earlier post; no evidence supports either."
+   }
+  },
+  {
+   "id": "baptist",
+   "refs": [
+    "Mark.6.14-29",
+    "Matt.14.1-12",
+    "Luke.3.19-20"
+   ],
+   "title": "John the Baptist's death",
+   "source": "Josephus, Antiquities 18.116–119",
+   "kind": "Jewish historian",
+   "date": "c. AD 93",
+   "held": "Text",
+   "cite": "Antiquities 18.116–119",
+   "says": "Josephus calls John 'a good man' who urged righteousness and baptism; Herod Antipas executed him at the fortress of Machaerus, fearing his influence might lead to rebellion.",
+   "rel": "adds",
+   "note": "Confirms John and his execution by Antipas, but gives a political motive rather than the story of Herodias' daughter's dance.",
+   "links": [
+    {
+     "label": "Josephus, Antiquities of the Jews (Whiston translation, Project Gutenberg)",
+     "url": "https://www.gutenberg.org/ebooks/2848"
+    }
+   ],
+   "wiki": [
+    "https://en.wikipedia.org/wiki/John_the_Baptist"
+   ],
+   "text": {
+    "status": "mostly-accepted",
+    "transmission": "Greek manuscripts of the 11th century and later; quoted by Origen (c. 248) and Eusebius (c. 324).",
+    "note": "Accepted as genuine by the great majority of historians; a few argue it was added or reworked by Christians."
+   }
+  },
+  {
+   "id": "pilate",
+   "refs": [
+    "Matt.27.1-26",
+    "Mark.15.1-15",
+    "Luke.23.1-25",
+    "John.18.28-19.16",
+    "Luke.13.1"
+   ],
+   "title": "Pontius Pilate",
+   "source": "Pilate Stone; Philo, Embassy to Gaius 299–305; Josephus, War 2.169–177",
+   "kind": "Inscription and Jewish writers",
+   "date": "c. AD 26–40",
+   "held": "Israel Museum, Jerusalem (Pilate Stone)",
+   "cite": "",
+   "says": "The Pilate Stone from Caesarea names 'Pontius Pilatus, prefect of Judea'. Philo describes him as inflexible, cruel and corrupt; Josephus describes riots over Roman standards and Temple funds used for an aqueduct.",
+   "rel": "conflicts",
+   "note": "Confirms Pilate and his title. The Gospels' hesitant, reluctant Pilate contrasts with the harsh governor of Philo and Josephus; Rome recalled him in AD 36 after a massacre of Samaritans.",
+   "links": [
+    {
+     "label": "Josephus, The Jewish War (Whiston translation, Project Gutenberg)",
+     "url": "https://www.gutenberg.org/ebooks/2850"
+    }
+   ],
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Pilate_stone",
+    "https://en.wikipedia.org/wiki/Pontius_Pilate"
+   ],
+   "text": {
+    "status": "authentic",
+    "transmission": "Pilate Stone: original (found 1961 in Caesarea's theatre). Philo and Josephus: medieval manuscripts.",
+    "note": "Philo's portrait is polemical: he was writing to show that Rome punished enemies of the Jews."
+   }
+  },
+  {
+   "id": "caiaphas",
+   "refs": [
+    "Matt.26.57-68",
+    "John.18.13-24"
+   ],
+   "title": "The high priest Caiaphas",
+   "source": "Caiaphas ossuary; Josephus, Antiquities 18.35, 18.95",
+   "kind": "Burial box and historian",
+   "date": "1st century AD",
+   "held": "Israel Museum, Jerusalem",
+   "cite": "",
+   "says": "An ornate bone box found in Jerusalem in 1990 is inscribed 'Joseph son of Caiaphas'. Josephus names 'Joseph called Caiaphas' as high priest from AD 18 to 36.",
+   "rel": "confirms",
+   "note": "",
+   "links": [
+    {
+     "label": "Josephus, Antiquities of the Jews (Whiston translation, Project Gutenberg)",
+     "url": "https://www.gutenberg.org/ebooks/2848"
+    }
+   ],
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Caiaphas_ossuary",
+    "https://en.wikipedia.org/wiki/Caiaphas"
+   ],
+   "text": {
+    "status": "disputed",
+    "transmission": "Original ossuary (found 1990).",
+    "note": "The identification of 'Yehosef bar Qayafa' with the high priest is widely accepted but not certain."
+   }
+  },
+  {
+   "id": "tacitus",
+   "refs": [
+    "Mark.15.1-39",
+    "Luke.23.1-25"
+   ],
+   "title": "A Roman historian on the crucifixion",
+   "source": "Tacitus, Annals 15.44",
+   "kind": "Roman historian",
+   "date": "c. AD 116",
+   "held": "Text",
+   "cite": "Annals 15.44",
+   "says": "After the fire of AD 64, Nero blamed the 'Christians'; their name came from 'Christus, who suffered the extreme penalty during the reign of Tiberius at the hands of one of our procurators, Pontius Pilatus'.",
+   "rel": "confirms",
+   "note": "Independent, hostile confirmation of the execution under Pilate. Tacitus calls Pilate 'procurator'; the Pilate Stone shows his title was 'prefect'.",
+   "links": [
+    {
+     "label": "Tacitus, Annals 15.44 (LacusCurtius, University of Chicago)",
+     "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Tacitus/Annals/15B*.html"
+    }
+   ],
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Tacitus_on_Jesus"
+   ],
+   "text": {
+    "status": "disputed",
+    "transmission": "Survives in one manuscript, the Second Medicean (Florence, Laurentian Library 68.2), copied at Monte Cassino in the 11th century.",
+    "note": "Ultraviolet examination shows 'Chrestianos' altered to 'Christianos'. The passage is accepted as genuine by nearly all historians; Richard Carrier argued the sentence about Christus is a later addition ('The Prospect of a Christian Interpolation in Tacitus, Annals 15.44', Vigiliae Christianae 68, 2014)."
+   }
+  },
+  {
+   "id": "theudas",
+   "refs": [
+    "Acts.5.34-39"
+   ],
+   "title": "Theudas: an anachronism in Acts?",
+   "source": "Josephus, Antiquities 20.97–98",
+   "kind": "Jewish historian",
+   "date": "c. AD 93",
+   "held": "Text",
+   "cite": "Antiquities 20.97–98",
+   "says": "Theudas, a self-proclaimed prophet, led followers to the Jordan promising to part it; the governor Fadus (AD 44–46) had him beheaded.",
+   "rel": "conflicts",
+   "note": "In Acts, Gamaliel mentions Theudas in a speech set around AD 33–35 — a decade before Theudas' revolt — and says Judas the Galilean (AD 6) came 'after him'. Many historians think Luke misread Josephus or a common source; others propose an earlier Theudas.",
+   "links": [
+    {
+     "label": "Josephus, Antiquities of the Jews (Whiston translation, Project Gutenberg)",
+     "url": "https://www.gutenberg.org/ebooks/2848"
+    }
+   ],
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Theudas"
+   ],
+   "text": {
+    "status": "transmission",
+    "transmission": "As Josephus above.",
+    "note": ""
+   }
+  },
+  {
+   "id": "famine",
+   "refs": [
+    "Acts.11.27-30"
+   ],
+   "title": "The famine under Claudius",
+   "source": "Josephus, Antiquities 20.51–53, 20.101; Suetonius, Claudius 18",
+   "kind": "Historians",
+   "date": "c. AD 45–48",
+   "held": "Text",
+   "cite": "",
+   "says": "Josephus describes a great famine in Judea under the governors Fadus and Tiberius Alexander (c. AD 46–48), relieved by Queen Helena of Adiabene buying grain from Egypt; Suetonius mentions grain shortages under Claudius.",
+   "rel": "confirms",
+   "note": "Agabus' prediction of a famine 'in the days of Claudius' fits.",
+   "links": [
+    {
+     "label": "Josephus, Antiquities of the Jews (Whiston translation, Project Gutenberg)",
+     "url": "https://www.gutenberg.org/ebooks/2848"
+    },
+    {
+     "label": "Suetonius, Life of Claudius (LacusCurtius, University of Chicago)",
+     "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Claudius*.html"
+    }
+   ],
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Helena_of_Adiabene"
+   ],
+   "text": {
+    "status": "transmission",
+    "transmission": "Josephus: as above; Suetonius: manuscripts from the 9th century.",
+    "note": ""
+   }
+  },
+  {
+   "id": "agrippa",
+   "refs": [
+    "Acts.12.1-4",
+    "Acts.12.20-23"
+   ],
+   "title": "The death of Herod Agrippa I",
+   "source": "Josephus, Antiquities 19.343–350",
+   "kind": "Jewish historian",
+   "date": "AD 44",
+   "held": "Text",
+   "cite": "Antiquities 19.343–350",
+   "says": "At games in Caesarea, Agrippa appeared in a robe of silver; flatterers called him a god; he was seized by violent stomach pains and died five days later.",
+   "rel": "confirms",
+   "note": "Both accounts have the shining robe, the acclaim as a god and a sudden death; Acts adds an angel and worms, Josephus an owl as an omen.",
+   "links": [
+    {
+     "label": "Josephus, Antiquities of the Jews (Whiston translation, Project Gutenberg)",
+     "url": "https://www.gutenberg.org/ebooks/2848"
+    }
+   ],
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Herod_Agrippa_I"
+   ],
+   "text": {
+    "status": "transmission",
+    "transmission": "As Josephus above.",
+    "note": "Eusebius quotes this passage but changes Josephus' owl to an angel to match Acts — an example of a Christian writer altering a source."
+   }
+  },
+  {
+   "id": "claudius-expulsion",
+   "refs": [
+    "Acts.18.1-3"
+   ],
+   "title": "Claudius expels the Jews from Rome",
+   "source": "Suetonius, Life of Claudius 25.4",
+   "kind": "Roman biographer",
+   "date": "c. AD 121",
+   "held": "Text",
+   "cite": "Claudius 25.4",
+   "says": "'Since the Jews constantly made disturbances at the instigation of Chrestus, he expelled them from Rome.'",
+   "rel": "confirms",
+   "note": "Matches Acts' report that Priscilla and Aquila had left Rome because Claudius ordered the Jews out (usually dated AD 49). 'Chrestus' is widely taken as a garbled 'Christus', pointing to conflict over Jesus in Rome's synagogues.",
+   "links": [
+    {
+     "label": "Suetonius, Life of Claudius (LacusCurtius, University of Chicago)",
+     "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Claudius*.html"
+    }
+   ],
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Claudius"
+   ],
+   "text": {
+    "status": "disputed",
+    "transmission": "Manuscripts of Suetonius from the 9th century on.",
+    "note": "'Chrestus' was a common name; whether Suetonius means Christ is debated. Cassius Dio (60.6) says Claudius did not expel the Jews but banned their meetings (AD 41). The date AD 49 comes from the 5th-century writer Orosius, who cites a passage of Josephus that is not in any surviving copy."
+   }
+  },
+  {
+   "id": "gallio",
+   "refs": [
+    "Acts.18.12-17"
+   ],
+   "title": "Gallio: the anchor for Paul's dates",
+   "source": "Delphi Inscription (letter of Claudius)",
+   "kind": "Greek inscription",
+   "date": "AD 52",
+   "held": "Delphi Archaeological Museum, Greece",
+   "cite": "",
+   "says": "A letter of the emperor Claudius inscribed at Delphi names 'Junius Gallio… proconsul' of Achaia.",
+   "rel": "confirms",
+   "note": "Dates Gallio's year in Corinth to about AD 51–52, the fixed point from which Paul's travels and letters are dated.",
+   "links": [],
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Delphi_Inscription"
+   ],
+   "text": {
+    "status": "reconstructed",
+    "transmission": "Nine stone fragments, assembled and published by Émile Bourguet (1905) and André Plassart (1970).",
+    "note": "Gallio's name and title are clear; the exact year depends on the reconstructed imperial acclamation."
+   }
+  },
+  {
+   "id": "egyptian",
+   "refs": [
+    "Acts.21.37-38"
+   ],
+   "title": "'The Egyptian' who led men into the desert",
+   "source": "Josephus, Jewish War 2.261–263; Antiquities 20.169–172",
+   "kind": "Jewish historian",
+   "date": "c. AD 55",
+   "held": "Text",
+   "cite": "War 2.261",
+   "says": "A false prophet from Egypt gathered followers on the Mount of Olives, promising the walls of Jerusalem would fall; the governor Felix attacked and the Egyptian escaped.",
+   "rel": "confirms",
+   "note": "Acts has the tribune mistake Paul for him. Numbers differ: Josephus 30,000, Acts 4,000 'assassins'.",
+   "links": [
+    {
+     "label": "Josephus, The Jewish War (Whiston translation, Project Gutenberg)",
+     "url": "https://www.gutenberg.org/ebooks/2850"
+    },
+    {
+     "label": "Josephus, Antiquities of the Jews (Whiston translation, Project Gutenberg)",
+     "url": "https://www.gutenberg.org/ebooks/2848"
+    }
+   ],
+   "wiki": [],
+   "text": {
+    "status": "transmission",
+    "transmission": "As Josephus above.",
+    "note": ""
+   }
+  },
+  {
+   "id": "james",
+   "refs": [
+    "Gal.1.19",
+    "Acts.15.13-21"
+   ],
+   "title": "The execution of James, Jesus' brother",
+   "source": "Josephus, Antiquities 20.197–203",
+   "kind": "Jewish historian",
+   "date": "AD 62",
+   "held": "Text",
+   "cite": "Antiquities 20.200",
+   "says": "Between governors, the high priest Ananus convened the Sanhedrin and had 'James, the brother of Jesus who was called Christ' and others stoned; Ananus was deposed for it.",
+   "rel": "adds",
+   "note": "Widely accepted as authentic; it independently confirms that Jesus had a brother James who led the Jerusalem church.",
+   "links": [
+    {
+     "label": "Josephus, Antiquities of the Jews (Whiston translation, Project Gutenberg)",
+     "url": "https://www.gutenberg.org/ebooks/2848"
+    }
+   ],
+   "wiki": [
+    "https://en.wikipedia.org/wiki/James,_brother_of_Jesus"
+   ],
+   "text": {
+    "status": "mostly-accepted",
+    "transmission": "Greek manuscripts of the 11th century and later.",
+    "note": "Accepted as genuine by most historians. A minority argue the words 'who was called Christ' were added (Richard Carrier, Journal of Early Christian Studies 20, 2012). Origen and Eusebius quote a different sentence, claiming Josephus blamed the fall of Jerusalem on James' death, which is not in any surviving manuscript — evidence of Christian additions circulating."
+   }
+  },
+  {
+   "id": "temple-70",
+   "refs": [
+    "Mark.13.1-37",
+    "Luke.19.41-44",
+    "Luke.21.5-24",
+    "Matt.24.1-35"
+   ],
+   "title": "The destruction of Jerusalem and the Temple",
+   "source": "Josephus, Jewish War books 5–6; Tacitus, Histories 5",
+   "kind": "Eyewitness historian",
+   "date": "AD 70",
+   "held": "Text",
+   "cite": "War 6.249–266",
+   "says": "Josephus, who watched from the Roman side, describes the siege, famine, the burning of the Temple on the 10th of Ab, and the city razed except three towers and part of the wall.",
+   "rel": "context",
+   "note": "The background for Jesus' predictions in the Gospels; the Arch of Titus in Rome shows the Temple's menorah carried in triumph.",
+   "links": [
+    {
+     "label": "Josephus, The Jewish War (Whiston translation, Project Gutenberg)",
+     "url": "https://www.gutenberg.org/ebooks/2850"
+    }
+   ],
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(70_CE)",
+    "https://en.wikipedia.org/wiki/Arch_of_Titus"
+   ],
+   "text": {
+    "status": "transmission",
+    "transmission": "As Josephus above; Tacitus' Histories survive in one 11th-century manuscript.",
+    "note": "An Old Slavonic version of the Jewish War contains long passages about John the Baptist and Jesus that are absent from the Greek; scholars regard them as medieval Christian additions."
+   }
+  },
+  {
+   "id": "aretas",
+   "refs": [
+    "2Cor.11.32-33",
+    "Acts.9.23-25"
+   ],
+   "title": "Aretas and Paul's escape from Damascus",
+   "source": "Josephus, Antiquities 18.109–125",
+   "kind": "Jewish historian",
+   "date": "c. AD 36–39",
+   "held": "Text",
+   "cite": "Antiquities 18.109ff",
+   "says": "Aretas IV, king of the Nabataeans, defeated Herod Antipas in battle after Antipas divorced Aretas' daughter to marry Herodias.",
+   "rel": "adds",
+   "note": "Paul says Aretas' governor guarded Damascus to seize him; Acts blames 'the Jews'. Helps date Paul's conversion to the mid-30s.",
+   "links": [
+    {
+     "label": "Josephus, Antiquities of the Jews (Whiston translation, Project Gutenberg)",
+     "url": "https://www.gutenberg.org/ebooks/2848"
+    }
+   ],
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Aretas_IV_Philopatris"
+   ],
+   "text": {
+    "status": "transmission",
+    "transmission": "As Josephus above.",
+    "note": ""
+   }
+  },
+  {
+   "id": "nero",
+   "refs": [
+    "Rev.13.1-18",
+    "Rev.17.9-11"
+   ],
+   "title": "666 and Nero",
+   "source": "Tacitus, Annals 15.44; Suetonius, Nero",
+   "kind": "Roman historians",
+   "date": "AD 64–68",
+   "held": "Text",
+   "cite": "",
+   "says": "Nero persecuted Christians in Rome after the fire of 64, having them burned and torn by dogs. After his suicide in 68, rumours spread that he would return from the East.",
+   "rel": "context",
+   "note": "'Nero Caesar' written in Hebrew letters adds up to 666; the Latin spelling 'Nero' gives 616, the variant reading in Papyrus 115 and known to Irenaeus. The 'beast who was and is not' (17:8–11) echoes the Nero-return legend.",
+   "links": [
+    {
+     "label": "Tacitus, Annals 15.44 (LacusCurtius, University of Chicago)",
+     "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Tacitus/Annals/15B*.html"
+    }
+   ],
+   "wiki": [
+    "https://en.wikipedia.org/wiki/Number_of_the_beast",
+    "https://en.wikipedia.org/wiki/Nero_Redivivus_legend"
+   ],
+   "text": {
+    "status": "transmission",
+    "transmission": "Tacitus as above; Suetonius from the 9th century.",
+    "note": "The 666 = Nero calculation is the most common scholarly reading, not the only one."
+   }
+  }
+ ],
+ "textStatus": {
+  "authentic": {
+   "label": "Original or reliably copied",
+   "color": "#2e7d32"
+  },
+  "mostly-accepted": {
+   "label": "Accepted by most; a minority dispute it",
+   "color": "#7cb342"
+  },
+  "transmission": {
+   "label": "Known only from medieval copies",
+   "color": "#78909c"
+  },
+  "partial": {
+   "label": "Survives only in excerpts",
+   "color": "#8d6e63"
+  },
+  "reconstructed": {
+   "label": "Damaged and partly reconstructed",
+   "color": "#b7791f"
+  },
+  "propaganda": {
+   "label": "Royal propaganda — read critically",
+   "color": "#ef6c00"
+  },
+  "disputed": {
+   "label": "Contains disputed or added wording",
+   "color": "#c62828"
+  }
+ }
+}
