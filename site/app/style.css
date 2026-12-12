@@ -409,3 +409,6 @@ details.fold > summary::before { content: "▸ "; color: var(--muted); } details
 .assist-box { margin-bottom: 1rem; } .assist-box .row { justify-content: space-between; flex-wrap: wrap; gap: .5rem; }
 .tabs .sm { display: none; }
 @media (max-width: 760px) { .tabs .lg { display: none; } .tabs .sm { display: inline; } .suggest { position: fixed; left: .5rem; right: .5rem; width: auto; top: 52px; } }
+/* long link labels and wide selects must wrap on phones */
+.ext-list a.ext, .ext-list .ext, main p a.ext, main li a.ext { white-space: normal; overflow-wrap: anywhere; }
+@media (max-width: 760px) { a.ext { white-space: normal; overflow-wrap: anywhere; } main select { max-width: 100%; } }
