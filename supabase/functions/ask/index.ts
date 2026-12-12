@@ -2,7 +2,7 @@
 // Deploy:  supabase functions deploy ask --no-verify-jwt
 // Secret:  supabase secrets set ANTHROPIC_API_KEY=sk-ant-...   (billed to your Anthropic account)
 // Then put the function URL in site/app/config.js as aiProxyUrl.
-const ALLOWED_ORIGINS = ["https://bibletruth.com", "https://www.bibletruth.com", "https://croberts203.github.io"];
+const ALLOWED_ORIGINS = ["https://biblestruth.com", "https://www.biblestruth.com", "https://croberts203.github.io"];
 const MAX_TOKENS = 1800;
 const MODELS = new Set(["claude-sonnet-5-5", "claude-haiku-5-5"]);
 const hits = new Map<string, { n: number; t: number }>();   // simple per-IP limit: 30 questions per hour
