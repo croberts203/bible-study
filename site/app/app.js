@@ -184,6 +184,103 @@ function refLink(ref, label) {
   return h("a", { href: `#/read/${r.b}/${r.c}${r.v ? "/" + r.v : ""}`, onclick: closePanel }, label || fmtRef(ref));
 }
 
+// ---------------------------------------------------------------- tool finder (header search suggestions)
+const TOOLS = [
+  ["#/hard", "⚠", "Atrocities and hard passages", "atrocity atrocities genocide massacre slaughter violence war rape slavery slave killing herem moral hard cruel"],
+  ["#/discrepancies", "⇆", "New Testament vs the Hebrew Bible", "nt new testament hebrew bible old testament differ discrepancy departs misquote"],
+  ["#/septuagint", "Λ", "Hebrew vs the Greek Septuagint", "septuagint lxx greek old testament mistranslation virgin almah"],
+  ["#/compare2", "⚖", "Compare a verse in Hebrew/Greek and English", "compare translation word by word interlinear bias"],
+  ["#/accuracy", "🏆", "Translation accuracy ranking", "accuracy ranking best translation faithful kjv niv esv nrsv"],
+  ["#/translations", "📚", "Which translation should I read?", "translation version guide literal paraphrase recommend"],
+  ["#/prophecy", "🔮", "Prophecies in their original context", "prophecy prophecies messiah failed fulfilled isaiah daniel"],
+  ["#/prophecy?status=failed", "✗", "Failed prophecies", "failed prophecy unfulfilled tyre"],
+  ["#/ntcontext", "⤴", "Hebrew Bible passages used out of context", "context misread quoted out of context matthew"],
+  ["#/quotes", "⛓", "Quotation chains", "quotation quote chain cites"],
+  ["#/nthebrew", "✡✝", "Teachings that differ", "teaching doctrine law torah hell afterlife satan trinity"],
+  ["#/contradictions", "⚖", "Contradictions", "contradiction contradictions conflict inconsistent genealogy"],
+  ["#/authorship", "✍", "Who really wrote it? (authorship)", "author authorship wrote moses paul pastoral pseudepigrapha documentary hypothesis"],
+  ["#/books", "📘", "Introductions to the books", "book introduction date summary"],
+  ["#/manuscripts", "📜", "The oldest manuscripts", "manuscript papyrus codex sinaiticus vaticanus oldest copy"],
+  ["#/early", "🏺", "Early Christian writings & Dead Sea Scrolls", "dead sea scrolls qumran early christian church fathers didache gospel thomas"],
+  ["#/ancient", "🗝", "Ancient sources outside the Bible", "josephus tacitus ancient historian extra biblical inscription"],
+  ["#/history?tab=claims", "🏛", "The Bible vs the historical record", "history archaeology exodus historical evidence"],
+  ["#/history", "⏳", "Timeline", "timeline history date when"],
+  ["#/differences", "⚑", "Text differences between manuscripts", "variant textual difference added verse disputed ending mark"],
+  ["#/topic", "🔍", "Look up a topic", "topic subject theme"],
+  ["#/ask", "💬", "BibleFacts AI assistant", "ask question ai biblefacts chat help"],
+  ["/tour.html", "▶", "Video tour (7 minutes)", "video tour help how to tutorial guide"],
+  ["#/plans", "🗓", "Reading plans", "reading plan schedule daily"],
+  ["#/saved", "★", "Saved bookmarks, highlights and notes", "saved bookmark highlight note"],
+];
+function toolMatches(q, n = 5) {
+  const STOP = new Set("the a an of in on to and or is are was were do does did who what when where why how bible about for with from it this that me tell show really".split(" "));
+  const words = q.toLowerCase().split(/[^a-z0-9]+/).filter((w) => w.length > 2 && !STOP.has(w));
+  if (!words.length) return [];
+  const need = Math.max(1, Math.ceil(words.length / 2));
+  return TOOLS.map((t) => { const keys = (t[2] + " " + t[3]).toLowerCase().split(/[^a-z0-9]+/);
+    const score = words.reduce((a, w) => a + (keys.some((k) => k.length > 2 && (k.startsWith(w) || w.startsWith(k))) ? 1 : 0), 0); return [score, t]; })
+    .filter(([sc]) => sc >= need).sort((a, b) => b[0] - a[0]).map(([, t]) => t).slice(0, n);
+}
+// speech-to-text (Web Speech API; hidden where the browser lacks it)
+const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+function micButton(onText, { live } = {}) {
+  if (!SR) return null;
+  let rec = null;
+  const btn = h("button", { type: "button", class: "mic", title: "Speak instead of typing", "aria-label": "Speak instead of typing" }, "🎤");
+  btn.onclick = () => {
+    if (rec) { rec.stop(); return; }
+    rec = new SR();
+    rec.lang = navigator.language || "en-US"; rec.interimResults = Boolean(live); rec.maxAlternatives = 1;
+    btn.classList.add("on"); btn.textContent = "●";
+    rec.onresult = (e) => { const r = e.results[e.results.length - 1]; onText(r[0].transcript.trim(), r.isFinal); };
+    rec.onerror = (e) => { if (e.error === "not-allowed") alertMic(btn); };
+    rec.onend = () => { rec = null; btn.classList.remove("on"); btn.textContent = "🎤"; };
+    try { rec.start(); } catch { rec = null; btn.classList.remove("on"); btn.textContent = "🎤"; }
+  };
+  return btn;
+}
+function alertMic(btn) { btn.title = "Microphone blocked — allow it in your browser's site settings (the icon left of the address bar)."; btn.classList.add("blocked"); }
+function looksLikeQuestion(q) { return /\?$/.test(q) || /^(who|what|when|where|why|how|did|does|do|is|are|was|were|can|should|explain|tell)\b/i.test(q) || q.split(/\s+/).length >= 5; }
+function setupQuickSuggest() {
+  const form = $("#quick"), input = form.q;
+  const box = h("div", { class: "suggest", role: "listbox", hidden: true });
+  form.append(box);
+  const mic = micButton((t, fin) => { input.value = t; if (fin) { input.focus(); input.dispatchEvent(new Event("input")); } }, { live: true });
+  if (mic) form.insertBefore(mic, box);
+  let items = [], sel = -1;
+  const go = (href) => { box.hidden = true; input.value = ""; input.blur(); if (href.startsWith("#")) location.hash = href; else window.open(href, "_blank", "noopener"); };
+  const render = () => {
+    const q = input.value.trim();
+    items = [];
+    if (q) {
+      const ref = parseUserRef(q);
+      if (ref && /\d/.test(q)) items.push([`#/read/${ref.b}/${ref.c}${ref.v ? "/" + ref.v : ""}`, "📖", `Go to ${book(ref.b)?.name || ref.b} ${ref.c}${ref.v ? ":" + ref.v : ""}`]);
+      if (/^[HG]0*\d{1,5}$/i.test(q)) items.push([`#/search?q=${encodeURIComponent(q)}`, "Aא", `Word study: ${q.toUpperCase()}`]);
+      const askIt = [`#/ask?q=${encodeURIComponent(q)}`, "💬", `Ask BibleFacts: “${q}”`];
+      if (looksLikeQuestion(q)) items.push(askIt);
+      for (const t of toolMatches(q)) items.push(t);
+      items.push([`#/search?q=${encodeURIComponent(q)}`, "⌕", `Search the Bible text for “${q}”`]);
+      if (!looksLikeQuestion(q)) items.push(askIt);
+    }
+    sel = items.length && (/\d/.test(q) || looksLikeQuestion(q)) ? 0 : -1;
+    fill(box, items.map((it, i) => h("a", { class: "sg" + (i === sel ? " on" : ""), href: it[0], role: "option",
+      onmousedown: (e) => { e.preventDefault(); go(it[0]); } }, h("span", { class: "sg-i" }, it[1]), h("span", {}, it[2]))));
+    box.hidden = !items.length;
+  };
+  input.addEventListener("input", render);
+  window.addEventListener("hashchange", () => { box.hidden = true; });
+  input.addEventListener("focus", render);
+  input.addEventListener("blur", () => setTimeout(() => (box.hidden = true), 150));
+  input.addEventListener("keydown", (e) => {
+    if (box.hidden || !items.length) return;
+    if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+      e.preventDefault(); sel = (sel + (e.key === "ArrowDown" ? 1 : -1) + items.length) % items.length;
+      [...box.children].forEach((c, i) => c.classList.toggle("on", i === sel));
+    } else if (e.key === "Enter" && sel >= 0) { e.preventDefault(); go(items[sel][0]); }
+    else if (e.key === "Escape") box.hidden = true;
+  });
+}
+
 // ---------------------------------------------------------------- router
 const routes = { read: viewRead, search: viewSearch, differences: viewDifferences, compare: viewCompare, contradictions: viewContradictions, topic: viewTopic, study: viewStudy, hard: viewHard, history: viewHistory, prophecy: viewProphecy, accuracy: viewAccuracy, discrepancies: viewDiscrepancies, ntcontext: viewNtContext, ask: viewAsk, ancient: viewAncient, books: viewBooks, compare2: viewHebCompare, quotes: viewQuotes, authorship: viewAuthorship, manuscripts: viewManuscripts, early: viewEarly, septuagint: viewSeptuagint, nthebrew: viewNtHebrew, translations: viewTranslations, colors: viewColors, full: viewFull, plans: viewPlans,
   saved: viewSaved, settings: viewSettings, about: viewAbout };
@@ -195,8 +292,15 @@ function route() {
   for (const a of document.querySelectorAll("nav a")) a.classList.toggle("active", a.dataset.r === (tabOf[name] || name));
   closePanel();
   stopSpeech();
+  navCount++;
+  const parent = tabOf[name];
+  const crumb = $("#crumb");
+  if (crumb) fill(crumb, parent && parent !== name && parent !== "read" && name !== "search" ? h("a", { class: "crumb", href: "#/" + parent,
+    onclick: (e) => { if (navCount > 1) { e.preventDefault(); history.back(); } } }, "‹ Back") : null);
   routes[name](parts.slice(1), new URLSearchParams(query || ""));
+  window.scrollTo(0, 0);
 }
+let navCount = 0;
 window.addEventListener("hashchange", route);
 
 // ---------------------------------------------------------------- reader
@@ -1518,7 +1622,7 @@ async function viewSearch(_p, q) {
   const form = h("form", { class: "search-form", onsubmit: (e) => {
     e.preventDefault();
     location.hash = `#/search?q=${encodeURIComponent(input.value.trim())}&v=${verSel.value}`;
-  } }, input, verSel, h("button", { class: "btn primary" }, "Search"));
+  } }, input, micButton((t, fin) => { input.value = t; if (fin) form.requestSubmit(); }, { live: true }), verSel, h("button", { class: "btn primary" }, "Search"));
   fill(main(), h("h1", {}, "Search"), form, results);
   if (!query) { results.append(h("p", { class: "muted" }, "Tip: tap any Hebrew or Greek word in the reader to search for every place it's used.")); return; }
 
@@ -1563,7 +1667,12 @@ async function viewSearch(_p, q) {
         broad ? null : h("ul", {}, atro.map((x) => h("li", {}, h("button", { class: "linkish", onclick: () => hardPanel(x) }, x.title), " ", h("span", { class: "muted small" }, x.refs.map(fmtRef).join("; "))))),
         h("a", { class: "btn", href: `#/hard${broad ? "" : "?q=" + encodeURIComponent(query)}` }, "Open the atrocities list ›"))
     : null;
-  fill(results, atroBox,
+  const tm = toolMatches(query, 4).filter((t) => t[0] !== "#/hard" || !atroBox);
+  const helpBox = h("div", { class: "card assist-box" },
+    h("div", { class: "row" }, h("strong", {}, "💬 Want an explanation instead of a word list?"),
+      h("a", { class: "btn primary", href: `#/ask?q=${encodeURIComponent(query)}` }, `Ask BibleFacts about “${query}”`)),
+    tm.length ? h("p", { class: "small" }, "Related study tools: ", tm.map((t, i) => [i ? " · " : "", h("a", { href: t[0], ...(t[0].startsWith("/") ? { target: "_blank" } : {}) }, t[1] + " " + t[2])])) : null);
+  fill(results, helpBox, atroBox,
     h("p", {}, `${hits.length}${hits.length >= 1000 ? "+" : ""} verse${hits.length === 1 ? "" : "s"} in ${ver.toUpperCase()}`),
     h("ol", { class: "occ" }, hits.slice(0, 500).map(([bi, c, v, t]) => {
       const r = `${BOOKS[bi].osis}.${c}.${v}`;
@@ -1737,6 +1846,7 @@ async function boot() {
   if (dif) diffs = dif;
   document.title = CONFIG.appName;
   $("#brand").textContent = CONFIG.appName;
+  setupQuickSuggest();
   $("#quick").addEventListener("submit", (e) => {
     e.preventDefault();
     const q = e.target.q.value.trim();
@@ -2660,10 +2770,11 @@ function viewAsk(_p, q) {
       h("div", { class: "row small" }, "Model: ", model)),
     h("div", { class: "chips" }, examples.map((e) => h("button", { class: "chip", onclick: () => { input.value = e; send(); } }, e))),
     log,
-    h("div", { class: "chat-input" }, input, sendBtn),
+    h("div", { class: "chat-input" }, input, micButton((t, fin) => { input.value = t; if (fin) send(); }, { live: true }), sendBtn),
     h("p", { class: "muted tiny" }, "BibleFacts answers are AI-generated and can be wrong. Check them against the linked entries, the original-language text and the scholarship cited."));
   const ref = q?.get("ref");
   if (ref) { input.value = `Explain ${fmtRef(ref)}: its context, history, original wording, and any translation or textual issues.`; send(); }
+  else if (q?.get("q")) { input.value = q.get("q"); send(); }
 }
 
 /** A warning chip if a Bias-watch entry for this verse rates this translation. */

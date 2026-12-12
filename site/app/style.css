@@ -390,3 +390,22 @@ details.fold > summary::before { content: "▸ "; color: var(--muted); } details
 .panel-body .ext-list a { white-space: normal; }
 .atro-box { border-left: 4px solid #ad1457; margin-bottom: 1rem; }
 .atro-box h2 { margin-top: 0; font-size: 1.15rem; }
+
+/* header suggestions, mic, back link */
+.quick { position: relative; display: flex; gap: .35rem; align-items: center; }
+.suggest { position: absolute; top: calc(100% + 4px); left: 0; width: min(520px, 92vw); background: var(--card); color: var(--fg); border: 1px solid var(--line);
+  border-radius: 10px; box-shadow: 0 8px 24px rgba(0,0,0,.18); z-index: 60; overflow: hidden; }
+.suggest .sg { display: flex; gap: .6rem; align-items: center; padding: .55rem .8rem; color: var(--fg); text-decoration: none; border-bottom: 1px solid var(--line); }
+.suggest .sg:last-child { border-bottom: 0; }
+.suggest .sg.on, .suggest .sg:hover { background: color-mix(in srgb, var(--accent-2) 14%, transparent); }
+.sg-i { width: 1.6rem; text-align: center; flex: none; }
+.mic { border: 0; border-radius: 8px; padding: .4rem .55rem; background: rgba(255,255,255,.18); color: inherit; cursor: pointer; font-size: 1rem; line-height: 1; flex: none; }
+.chat-input .mic, .search-form .mic { background: var(--card); border: 1px solid var(--line); }
+.mic.on { background: #c0392b; color: #fff; animation: micpulse 1s infinite; }
+.mic.blocked { opacity: .5; }
+@keyframes micpulse { 50% { opacity: .6; } }
+#crumb { max-width: 1280px; margin: 0 auto; padding: 0 1rem; }
+#crumb .crumb { display: inline-block; margin-top: .6rem; font-weight: 600; text-decoration: none; }
+.assist-box { margin-bottom: 1rem; } .assist-box .row { justify-content: space-between; flex-wrap: wrap; gap: .5rem; }
+.tabs .sm { display: none; }
+@media (max-width: 760px) { .tabs .lg { display: none; } .tabs .sm { display: inline; } .suggest { position: fixed; left: .5rem; right: .5rem; width: auto; top: 52px; } }
