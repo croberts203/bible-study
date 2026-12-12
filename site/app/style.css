@@ -383,3 +383,8 @@ details.fold > summary::before { content: "▸ "; color: var(--muted); } details
 .lv-faithful { background: #2e7d32; } .lv-other { background: #78909c; } .lv-slanted { background: #ef6c00; } .lv-departs { background: #c62828; }
 .mrow { border-top: 1px solid var(--line); padding: .5rem 0; } .mrow > div { margin: .15rem 0; }
 .mchips { margin-bottom: .25rem; } .mchip { border: 0; background: none; padding: 0; cursor: pointer; }
+/* entry references wrap instead of running off the panel */
+.refs-block .ext-list li, .refs-block .ext-list a { white-space: normal; overflow-wrap: anywhere; }
+.refs-block .ext-list li { margin: .25rem 0; line-height: 1.35; }
+.panel-body .ext-list { max-width: 100%; }
+.panel-body .ext-list a { white-space: normal; }

@@ -1942,6 +1942,15 @@ function viewSeptuagint(_p, q) {
     h("p", {}, h("a", { class: "btn", href: "#/differences" }, "More: Hebrew, Septuagint & New Testament quotations ›"), " ",
       h("a", { class: "btn", href: "#/compare/Gen" }, "Scan any book verse by verse ›")));
 }
+/** Sources for an entry: primary texts first, then scholarship. */
+function refsBlock(refs) {
+  if (!refs?.length) return null;
+  const prim = refs.filter((r) => r.kind === "primary"), sch = refs.filter((r) => r.kind !== "primary");
+  return h("div", { class: "refs-block" },
+    prim.length ? [h("h3", {}, "Primary texts"), h("ul", { class: "ext-list" }, prim.map((r) => h("li", {}, extLink(r.url, r.label))))] : null,
+    sch.length ? [h("h3", {}, "Scholarship"), h("ul", { class: "ext-list" }, sch.map((r) => h("li", {}, extLink(r.url, r.label)))),
+      h("p", { class: "muted small" }, "Book links open a library catalogue search (WorldCat) so you can find a copy near you.")] : null);
+}
 function lxxPanel(x) {
   const ty = lxxd.types[x.type] || {};
   openPanel(x.title,
@@ -1951,6 +1960,7 @@ function lxxPanel(x) {
       h("tr", {}, h("th", {}, "Greek (Septuagint)"), h("td", {}, x.greek)),
       h("tr", {}, h("th", {}, "Effect"), h("td", {}, x.effect))),
     x.note ? h("p", { class: "def" }, x.note) : null,
+    refsBlock(x.refs),
     h("h3", {}, "The Hebrew verse in context"), passageBox(widen(x.ref), [x.ref]),
     x.nt?.length ? [h("h3", {}, "Where the New Testament uses it"), x.nt.map((r) => [h("h4", {}, refLink(r)), passageBox(r, [r])])] : null,
     passageLinks(x.ref),
