@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Watch the tour — biblestruth.com</title>
+  <meta name="description" content="A 7-minute narrated tour of every feature of biblestruth.com: the Hebrew Bible and Greek Septuagint side by side with English, translation checks, prophecies in context, atrocities, manuscripts and the BibleFacts AI assistant.">
+  <style>
+    body { margin: 0; font-family: Inter, system-ui, sans-serif; background: #1e263a; color: #e8ecf5; }
+    header { display: flex; justify-content: space-between; align-items: center; padding: 14px 24px; }
+    header a { color: #fff; text-decoration: none; font-weight: 700; }
+    .open { background: #f59e0b; color: #1e263a; padding: 9px 16px; border-radius: 10px; }
+    main { max-width: 1100px; margin: 0 auto; padding: 0 20px 40px; }
+    h1 { font-size: clamp(1.5rem, 3vw, 2.2rem); margin: 8px 0 6px; }
+    p.lead { color: #c2cbe0; margin: 0 0 16px; }
+    video { width: 100%; border-radius: 14px; background: #000; box-shadow: 0 10px 40px #0007; }
+    h2 { font-size: 1.1rem; margin: 22px 0 8px; }
+    ol { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 6px; }
+    ol button { width: 100%; text-align: left; background: #2a3450; color: #e8ecf5; border: 0; border-radius: 8px; padding: 9px 12px; cursor: pointer; font: inherit; }
+    ol button:hover { background: #34406a; }
+    .t { color: #fdd68c; font-variant-numeric: tabular-nums; margin-right: 6px; }
+  </style>
+</head>
+<body>
+  <header><a href="/">biblestruth.com</a><a class="open" href="/app/">Open the app</a></header>
+  <main>
+    <h1>A tour of every feature</h1>
+    <p class="lead">Seven minutes, narrated: how to read the Hebrew and Greek beside your English Bible, check your translation, and use every study tool. Captions are available in the player.</p>
+    <video id="v" controls preload="metadata" playsinline>
+      <source src="biblestruth-tour.mp4" type="video/mp4">
+      <track kind="captions" src="biblestruth-tour.vtt" srclang="en" label="English">
+    </video>
+    <h2>Jump to a section</h2>
+    <ol>
+      <li><button data-t="0"><span class="t">0:00</span> Welcome</button></li>
+      <li><button data-t="22"><span class="t">0:22</span> Reading a chapter</button></li>
+      <li><button data-t="48"><span class="t">0:48</span> Chapter facts and study notes</button></li>
+      <li><button data-t="82"><span class="t">1:22</span> Studying a Hebrew or Greek word</button></li>
+      <li><button data-t="103"><span class="t">1:43</span> The verse panel</button></li>
+      <li><button data-t="128"><span class="t">2:08</span> Display and notes settings</button></li>
+      <li><button data-t="147"><span class="t">2:27</span> Searching</button></li>
+      <li><button data-t="168"><span class="t">2:48</span> Compare: the original vs English Bibles</button></li>
+      <li><button data-t="202"><span class="t">3:22</span> New Testament vs the Hebrew Bible</button></li>
+      <li><button data-t="234"><span class="t">3:54</span> The Study tab</button></li>
+      <li><button data-t="248"><span class="t">4:08</span> Prophecies in context</button></li>
+      <li><button data-t="285"><span class="t">4:45</span> Where the Septuagint departs from the Hebrew</button></li>
+      <li><button data-t="313"><span class="t">5:13</span> How faithful is my translation?</button></li>
+      <li><button data-t="336"><span class="t">5:36</span> Who really wrote it?</button></li>
+      <li><button data-t="365"><span class="t">6:05</span> Oldest copies, early writings and the Dead Sea Scrolls</button></li>
+      <li><button data-t="393"><span class="t">6:33</span> History outside the Bible</button></li>
+      <li><button data-t="413"><span class="t">6:53</span> BibleFacts AI assistant</button></li>
+      <li><button data-t="433"><span class="t">7:13</span> More, and getting started</button></li>
+    </ol>
+  </main>
+  <script>
+    const v = document.getElementById("v");
+    document.querySelectorAll("ol button").forEach((b) => b.addEventListener("click", () => { v.currentTime = +b.dataset.t; v.play(); window.scrollTo({ top: 0, behavior: "smooth" }); }));
+    const t = +(new URLSearchParams(location.search).get("t") || 0); if (t) v.currentTime = t;
+  </script>
+</body>
+</html>

@@ -1017,6 +1017,7 @@ async function hardPanel(x) {
     x.refs.map((r, i) => h("div", { class: "con-passage" }, h("h4", {}, refLink(r), h("span", { class: "muted small" }, ` · ${ver.toUpperCase()}`)),
       h("p", { class: "verse-quote" }, texts[i] || h("em", { class: "muted" }, "Text not loaded.")), passageLinks(r))),
     x.views?.length ? [h("h3", {}, "How readers interpret it"), h("ul", {}, x.views.map((v) => h("li", {}, v)))] : null,
+    refsBlock(x.sources),
     await crossRefSection(x.refs, hard.items.filter((y) => y !== x && (y.cat === x.cat || y.stance === x.stance && y.cat !== "law")), hardPanel),
     learnMore(x.title, x.refs, x.wiki, "morality"),
     h("h3", {}, "Your verdict"), sel, notes,
@@ -1086,7 +1087,8 @@ function startHere() {
       step(2, "Tap a verse number", "See the oldest copy of that verse, who wrote it, and buttons to compare it with the Hebrew or Greek or to ask about it."),
       step(3, "Compare", "The Compare tab puts the original language beside every English translation and highlights where they differ."),
       step(4, "Ask BibleFacts", "Type any question in plain English; answers link to the evidence in the app.")),
-    h("p", { class: "small muted" }, "Every topic shows both the traditional reading and what historians conclude, with the sources so you can check."));
+    h("p", { class: "small muted" }, "Every topic shows both the traditional reading and what historians conclude, with the sources so you can check."),
+    h("p", {}, h("a", { class: "btn primary", href: "/tour.html", target: "_blank", rel: "noopener" }, "▶ Watch the 7-minute video tour")));
 }
 
 // ---------------------------------------------------------------- history
@@ -1441,6 +1443,7 @@ async function contraPanel(x) {
       h("mark", { class: "only-lxx" }, "wording only in this passage")),
     blocks,
     x.explanations?.length ? [h("h3", {}, "Common explanations"), h("ul", {}, x.explanations.map((e) => h("li", {}, e)))] : null,
+    refsBlock(x.sources),
     await crossRefSection(x.passages.map((p) => p.ref), contra.items.filter((y) => y !== x && y.cat === x.cat), contraPanel),
     learnMore(x.title, x.passages.map((p) => p.ref), x.wiki, "contradiction"),
     x.note ? [h("h3", {}, "Manuscript evidence"), h("p", { class: "def" }, x.note)] : null,
