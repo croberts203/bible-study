@@ -37,6 +37,9 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/build_data.py --out site/data
 
+      - name: Score translations against the Hebrew and Greek
+        run: node scripts/accuracy.mjs site/data
+
       - name: Show build summary
         run: |
           python -c "import json;m=json.load(open('site/data/manifest.json'));print(json.dumps({k:m[k] for k in ('translations','lxx','original','xref','errors')},indent=1,ensure_ascii=False))"

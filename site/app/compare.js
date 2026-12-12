@@ -20,9 +20,17 @@ const MAP = {
   jehovah: "lord", yahweh: "lord", lo: "there", behold: "there", look: "there", himself: "he", herself: "she", themselves: "they", created: "made", create: "make", plain: "field",
   // common KJV <-> Brenton word-choice pairs that are not textual differences
   bare: "bore", firstlings: "firstborn", firstling: "firstborn", wroth: "angry", wrath: "anger",
-  slew: "killed", slay: "kill", smote: "struck", smite: "strike", spoken: "said", spake: "said", spoke: "said",
+  slew: "killed", slay: "kill", smote: "strike", struck: "strike", smite: "strike", spoken: "say", spake: "say", spoke: "say", speak: "say",
   host: "army", hosts: "armies", raiment: "garment", raiments: "garments", victuals: "food",
   begat: "fathered", begot: "fathered", whither: "where", whence: "where", thereof: "of",
+  // irregular verb forms and common equivalents (wording, not meaning)
+  went: "go", gone: "go", goes: "go", came: "come", comes: "come", gave: "give", given: "give", took: "take", taken: "take",
+  made: "make", saw: "see", seen: "see", brought: "bring", said: "say", saying: "say", says: "say", told: "say", tell: "say",
+  ate: "eat", eaten: "eat", knew: "know", known: "know", rose: "arise", arose: "arise", risen: "arise", rise: "arise",
+  stood: "stand", sat: "sit", fell: "fall", fallen: "fall", bore: "bear", born: "bear", begotten: "father", fathered: "father",
+  sent: "send", built: "build", heard: "hear", hearken: "hear", hearkened: "hear", listen: "hear", listened: "hear",
+  shew: "show", shewed: "show", showed: "show", wherefore: "therefore", lest: "not", ere: "before", afore: "before",
+  peoples: "people", folk: "people", men: "man", women: "woman",
 };
 const NUMBERS = new Set(("one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen " +
   "sixteen seventeen eighteen nineteen twenty thirty forty fifty sixty seventy eighty ninety hundred hundreds " +
@@ -40,8 +48,17 @@ function nameLike(a, b) {
   return prev[b.length] <= Math.max(1, Math.floor(a.length / 4));
 }
 
+/** Early-modern spelling (Geneva 1599, KJV 1611): vnto → unto, heauen → heaven, iudge → judge, sonne → son. */
+export function oldSpelling(s) {
+  if (/^v[^aeiouy]/.test(s)) s = "u" + s.slice(1);
+  s = s.replace(/([aeiou])u([aeiou])/g, "$1v$2");
+  if (/^i[aeou]/.test(s) && s.length > 2) s = "j" + s.slice(1);
+  s = s.replace(/([^aeiou])\1e$/, "$1").replace(/ie$/, "y").replace(/^shal$/, "shall");
+  return s;
+}
 export function stem(w) {
   let s = w.toLowerCase().replace(/[’']s$/, "").replace(/[^a-z]/g, "");
+  s = oldSpelling(s);
   s = MAP[s] || s;
   if (s.length > 5 && s.endsWith("eth")) s = s.slice(0, -3);
   else if (s.length > 5 && s.endsWith("est")) s = s.slice(0, -3);
@@ -191,4 +208,9 @@ export function chapterStats(cmp) {
     extra: cmp.extra.length,
     total: vs.length,
   };
+}
+
+/** A whole text in modern spelling (lower case), for pattern tests on early-modern Bibles. */
+export function modernize(text) {
+  return String(text || "").toLowerCase().replace(/[a-z]+/g, (w) => oldSpelling(w));
 }

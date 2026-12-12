@@ -4,6 +4,7 @@ import { MODES, speak, stop as stopSpeech, speakable, availability } from "./spe
 import { store } from "./store.js";
 import { decode } from "./morph.js";
 import { compareChapter, chapterStats, level, LEVEL_LABEL, compareTexts } from "./compare.js";
+import { rateVerse, LEVEL_SCORE } from "./biastest.js";
 import {
   BOOKS, setBooks, book, parseOsis, fmtRef, parseUserRef, lxxChapters, lxxNote, planDays, PLANS,
 } from "./refs.js";
@@ -101,7 +102,7 @@ async function verseText(ver, ref) {
 // ---------------------------------------------------------------- settings
 const SKEY = "bible-study:settings:v1";
 const settings = Object.assign(
-  { versionsOT: ["kjv"], versionsNT: ["kjv"], histLayer: true, vsOrig: false, aiModel: "claude-sonnet-5-5", original: true, gloss: true, lxx: false, lxxeng: false, compare: false, hard: true, footnotes: true, explain: true, noteSource: "tyndale",
+  { versionsOT: ["kjv"], versionsNT: ["kjv"], histLayer: false, vsOrig: false, aiModel: "claude-sonnet-5-5", original: true, gloss: true, lxx: false, lxxeng: false, compare: false, hard: true, footnotes: true, explain: true, noteSource: "tyndale",
     script: "masoretic", rate: 0.85, size: 18, theme: "auto" },
   (() => { try { return JSON.parse(localStorage.getItem(SKEY)) || {}; } catch { return {}; } })(),
 );
@@ -184,13 +185,13 @@ function refLink(ref, label) {
 }
 
 // ---------------------------------------------------------------- router
-const routes = { read: viewRead, search: viewSearch, differences: viewDifferences, compare: viewCompare, contradictions: viewContradictions, topic: viewTopic, study: viewStudy, hard: viewHard, history: viewHistory, prophecy: viewProphecy, ntcontext: viewNtContext, ask: viewAsk, ancient: viewAncient, books: viewBooks, compare2: viewHebCompare, quotes: viewQuotes, authorship: viewAuthorship, manuscripts: viewManuscripts, early: viewEarly, septuagint: viewSeptuagint, nthebrew: viewNtHebrew, translations: viewTranslations, colors: viewColors, full: viewFull, plans: viewPlans,
+const routes = { read: viewRead, search: viewSearch, differences: viewDifferences, compare: viewCompare, contradictions: viewContradictions, topic: viewTopic, study: viewStudy, hard: viewHard, history: viewHistory, prophecy: viewProphecy, accuracy: viewAccuracy, discrepancies: viewDiscrepancies, ntcontext: viewNtContext, ask: viewAsk, ancient: viewAncient, books: viewBooks, compare2: viewHebCompare, quotes: viewQuotes, authorship: viewAuthorship, manuscripts: viewManuscripts, early: viewEarly, septuagint: viewSeptuagint, nthebrew: viewNtHebrew, translations: viewTranslations, colors: viewColors, full: viewFull, plans: viewPlans,
   saved: viewSaved, settings: viewSettings, about: viewAbout };
 function route() {
   const [path, query] = location.hash.replace(/^#\/?/, "").split("?");
   const parts = path.split("/").filter(Boolean).map(decodeURIComponent);
   const name = routes[parts[0]] ? parts[0] : "read";
-  const tabOf = { compare: "study", differences: "study", contradictions: "study", topic: "study", hard: "study", history: "study", prophecy: "study", ntcontext: "study", ask: "ask", ancient: "study", books: "study", quotes: "study", authorship: "study", manuscripts: "study", early: "study", septuagint: "study", nthebrew: "study", translations: "study", colors: "study", full: "read", about: "settings" };
+  const tabOf = { compare: "study", differences: "study", contradictions: "study", topic: "study", hard: "study", history: "study", prophecy: "study", ntcontext: "study", ask: "ask", ancient: "study", books: "study", quotes: "study", authorship: "study", manuscripts: "study", early: "study", septuagint: "study", nthebrew: "study", translations: "study", colors: "study", full: "read", about: "settings", search: "settings", plans: "settings", saved: "settings", accuracy: "study", discrepancies: "discrepancies" };
   for (const a of document.querySelectorAll("nav a")) a.classList.toggle("active", a.dataset.r === (tabOf[name] || name));
   closePanel();
   stopSpeech();
@@ -281,10 +282,7 @@ async function viewRead([b, c, v]) {
   if (isOT && settings.lxx && !lg) missing.push("Septuagint");
   const chapter = h("div", { id: "chapter", class: `cols-${cols.length}`, style: `--ncols:${cols.length}` },
     h("h1", { class: "ch-title" }, `${bk.name} ${c}`),
-    historyStrip(bk, c),
-    bookIntro(bk, c),
-    authorStrip(bk, c),
-    msStrip(bk, c),
+    chapterInfo(bk, c),
     comm?.i ? h("details", { class: "notice chapter-intro" }, h("summary", {}, `About ${bk.name} ${c} — ${ns.name}`), h("p", {}, comm.i)) : null,
     note ? h("p", { class: "notice" }, note) : null,
     missing.length && manifest.built ? h("p", { class: "muted small" }, `Not available for this chapter: ${missing.join(", ")}.`) : null,
@@ -425,8 +423,8 @@ function buildFootnotes(bk, c, nVerses, words, diffByVerse, comm, ns) {
 function footnoteList(bk, c, notes) {
   return h("section", { class: "footnotes" },
     h("h2", {}, "Notes"),
-    h("p", { class: "muted small" }, "Tap a letter in the text, or a note below, for the full explanation. ",
-      Object.entries(FN_KIND).map(([k, l]) => h("span", { class: `fn-legend fn-${k}`, style: `color:${KIND_COLOR[k] || ""}` }, `${FN_ICON[k]} ${l}`)),
+    h("p", { class: "muted small" }, "Tap a letter in the text, or a note below, for the full explanation. In this chapter: ",
+      Object.entries(FN_KIND).filter(([k]) => [...notes.values()].some((list) => list.some((n) => n.kind === k))).map(([k, l]) => h("span", { class: `fn-legend fn-${k}`, style: `color:${KIND_COLOR[k] || ""}` }, `${FN_ICON[k]} ${l}`)),
       h("a", { href: "#/colors", class: "small" }, " Color key ›")),
     h("ol", { class: "fn-list" }, [...notes.entries()].flatMap(([v, list]) => list.map((n) =>
       h("li", { class: `fn-${n.kind}` },
@@ -620,21 +618,22 @@ function readerToolbar(bk, c) {
     ? h("a", { class: "chip", href: `#/full/${bk.osis}/${c}` }, "🔊 Listen", h("span", { class: "hide-sm" }, bk.t === "OT" ? " · full Hebrew" : " · full Greek")) : null;
   const hasOrig = Boolean(manifest.original?.hebrew || manifest.original?.greek);
   const display = h("details", { class: "picker" },
-    h("summary", { class: "chip" }, "⚙ Display ▾"),
+    h("summary", { class: "chip" }, "⚙ Display & notes ▾"),
     h("div", { class: "picker-body right" },
       h("div", { class: "picker-lang" }, "Original language"),
       toggle("original", bk.t === "OT" ? "Hebrew text" : "Greek text", hasOrig, "tap any word for its meaning"),
       toggle("gloss", "English under each word", hasOrig),
       scriptSel,
-      h("div", { class: "picker-lang" }, "Notes"),
+      h("div", { class: "picker-lang" }, "Compare with the original"),
+      toggle("vsOrig", "Highlight where the English differs from the " + (bk.t === "OT" ? "Hebrew" : "Greek"), Boolean(manifest.original), "word by word"),
+      h("div", { class: "picker-lang" }, "Notes beside the verses"),
       toggle("explain", "Explanation footnotes", comms(bk.t).length > 0, "context for each verse"),
       comms(bk.t).length > 1 ? h("label", { class: "picker-item" }, "Explanations from: ",
         h("select", { onchange: (e) => { settings.noteSource = e.target.value; saveSettings(); route(); } },
           comms(bk.t).map((x) => h("option", { value: x.id, selected: noteSource(bk.t)?.id === x.id }, x.name)))) : null,
-      toggle("footnotes", "Study footnotes", true, "Hebrew/Greek words, history, differences"),
+      toggle("footnotes", "Study notes (colored letters)", true, "prophecy, history, translation and text notes"),
       toggle("hard", "Mark hard passages", hard.items.length > 0),
-      toggle("vsOrig", "Highlight where each English translation differs from the Hebrew / Greek", Boolean(manifest.original), "word by word"),
-      toggle("histLayer", "People, places & events under each verse", Boolean(manifest.history), "with links to the history"),
+      toggle("histLayer", "Show people, places and events under each verse", Boolean(manifest.history), "tap one for its history"),
       bk.t === "OT" ? [h("div", { class: "picker-lang" }, "Septuagint (Greek Old Testament)"),
         toggle("lxx", "Septuagint in Greek", hasLxx(lxxG())),
         toggle("lxxeng", "Septuagint in English", hasLxx(lxxE())),
@@ -1013,34 +1012,66 @@ async function hardPanel(x) {
 }
 
 // ---------------------------------------------------------------- study hub
-function viewStudy() {
-  const card = (href, icon, title, text) => h("a", { class: "card study-card", href }, h("div", { class: "study-icon" }, icon),
+function viewStudy(_p, q) {
+  const n = (x) => x.toLocaleString();
+  const reapplied = proph.items.filter((p) => p.status === "reapplied").length;
+  // Each section answers one question a reader might have.
+  const SECTIONS = [
+    { title: "What does the original say?", sub: "The Hebrew and Greek behind your English Bible, and how translations handle it.", items: [
+      ["#/compare2", "⚖", "Compare any verse", `The Hebrew or Greek word by word beside every English translation, with differences highlighted and ${bias.items.length} known translation problems flagged.`],
+      ["#/septuagint", "Λ", "Hebrew vs the Greek Septuagint", `${lxxd.items.length} places the Greek translators misread or changed the Hebrew — and the times the Greek kept the older reading.`],
+      ["#/compare/Gen", "⇄", "Scan a whole book: Hebrew vs Septuagint", "Every Old Testament verse compared automatically, biggest differences first."],
+      ["#/accuracy", "🏆", "How faithful is my translation?", "Every translation ranked by whether it keeps the original meaning in the passages where it matters most."],
+      ["#/translations", "📚", "Which translation should I read?", "Every translation rated from word-for-word to paraphrase, with recommendations."],
+      [`#/full/Gen/1`, "🔊", "Listen in Hebrew or Greek", "Whole chapters read aloud in the original language."]] },
+    { title: "Prophecy and the New Testament", sub: "What the prophets meant in their own time, and how the New Testament used them.", items: [
+      ["#/discrepancies", "⇆", "New Testament vs Hebrew Bible", "Every place the New Testament quotes, retells or interprets the Hebrew Bible differently — side by side, with the reason."],
+      ["#/prophecy", "🔮", "Prophecies in context", `${proph.items.length} prophecies: who said it, when and why, what actually happened, and which came true, failed or were reinterpreted.`],
+      ["#/ntcontext", "⤴", "Hebrew Bible passages used out of context", `${n(ntctx.items.length + reapplied)} places where a New Testament writer reads a passage differently from its original meaning — and whether it was a misunderstanding or a known Jewish method.`],
+      ["#/quotes", "⛓", "Quotation chains", "Hebrew → Greek Septuagint → New Testament: which text the New Testament followed."],
+      ["#/nthebrew", "✡✝", "Teachings that differ", "God, the Law, the Messiah, Satan and the afterlife in the Hebrew Bible vs the New Testament."]] },
+    { title: "Who wrote it, and when?", sub: "What historians have concluded, and the oldest copies that survive.", items: [
+      ["#/books", "📘", "Introductions to the 66 books", "When each book was written, by whom according to tradition and to historians, and why."],
+      ["#/authorship", "✍", "Who really wrote it?", `${auth.items.length} studies — the sources of Genesis, the three Isaiahs, Daniel's date, the disputed and forged letters of Paul — with the evidence.`],
+      ["#/manuscripts", "📜", "The oldest copies", "The earliest surviving manuscript of every verse: where it is now and how it was found."],
+      ["#/early", "🏺", "Early Christian writings & the Dead Sea Scrolls", `${early.items.length} writings outside the Bible, plus modern forgeries to be aware of.`]] },
+    { title: "History and archaeology", sub: "What outside evidence says about the people and events.", items: [
+      ["#/ancient", "🗝", "Ancient sources outside the Bible", `${anc.items.length} inscriptions, chronicles and historians that confirm, add to or contradict the biblical account.`],
+      ["#/history?tab=claims", "🏛", "The Bible vs the historical record", `${(history.claims || []).length} claims rated against archaeology and science.`],
+      ["#/history", "⏳", "Timeline", "Periods, background to every book, and how the Hebrew text was written down."]] },
+    { title: "Hard questions", sub: "Problems readers often ask about, with the explanations offered on all sides.", items: [
+      ["#/contradictions", "⚖", "Contradictions", `${contra.items.length} passages that appear to conflict, with possible explanations.`],
+      ["#/hard", "⚠", "Morally difficult passages", `${hard.items.length} passages on violence, slavery, women and more.`],
+      ["#/differences", "⚑", "Text differences", `${diffs.items.length} places where the Hebrew, Greek and New Testament quotations differ.`],
+      ["#/topic", "🔍", "Look up a topic", "What the whole Bible says on a subject, and where it disagrees."]] },
+  ];
+  const filter = (q?.get("q") || "").toLowerCase();
+  const card = ([href, icon, title, text]) => h("a", { class: "card study-card", href }, h("div", { class: "study-icon" }, icon),
     h("div", {}, h("strong", {}, title), h("p", { class: "small muted" }, text)));
+  const search = h("input", { type: "search", class: "study-search", placeholder: "Find a study tool… (e.g. prophecy, Paul, Septuagint)", value: filter,
+    oninput: (e) => { const v = e.target.value.toLowerCase(); document.querySelectorAll(".study-card").forEach((c) => (c.style.display = c.textContent.toLowerCase().includes(v) ? "" : "none"));
+      document.querySelectorAll(".study-section").forEach((sct) => (sct.style.display = [...sct.querySelectorAll(".study-card")].some((c) => c.style.display !== "none") ? "" : "none")); } });
   fill(main(), h("h1", {}, "Study"),
-    h("p", { class: "lead" }, "Tools for digging deeper. Everything here is also linked from the footnotes as you read."),
-    h("div", { class: "study-grid" },
-      card("#/ntcontext", "⤴", "Where the New Testament reads the Hebrew Bible out of context", `${ntctx.items.length + proph.items.filter((p) => p.status === "reapplied").length} passages: the original setting, what the New Testament writer did with it, and whether scholars see a misunderstanding or a deliberate Jewish method of interpretation.`),
-      card("#/ancient", "🗝", "History outside the Bible, verse by verse", `${anc.items.length} ancient inscriptions, chronicles and historians that describe the same people and events — where they confirm, add to or conflict with the Bible, and where their own text is disputed.`),
-      card("#/books", "📘", "Introductions to all 66 books", "When each book was written, who tradition and historians say wrote it, its historical setting and purpose."),
-      card("#/compare2", "⚖", "Hebrew & Greek vs English Bibles", `Any verse in the original beside every English translation, plus ${bias.items.length} documented places where translations steer the reader.`),
-      card("#/quotes", "⛓", "Hebrew → Septuagint → New Testament", "Every quotation chain: what the Hebrew says, what the Greek translators made of it, and which one the New Testament used."),
-      card("#/authorship", "✍", "Who really wrote it?", `${auth.items.length} studies of authorship: the sources of the Pentateuch, the three Isaiahs, Daniel's date, the disputed and forged letters of Paul, later additions — with the evidence and the historians.`),
-      card("#/manuscripts", "📜", "The oldest copies", `The earliest surviving manuscript of every verse — catalogue number, date, where it is now, and how it was found.`),
-      card("#/early", "🏺", "Early Christian writings & Dead Sea Scrolls", `${early.items.length} writings: the Apostolic Fathers, other gospels, the forming of the canon, Roman and Jewish witnesses, and the Dead Sea Scrolls.`),
-      card("#/prophecy", "🔮", "Prophecies in context", `${proph.items.length} prophecies: each Hebrew passage explained (who, what, when, why) with its history, what happened, fulfilled and failed — color-coded.`),
-      card("#/nthebrew", "✡✝", "New Testament vs the Hebrew Bible", `Where the New Testament reads the Hebrew Bible differently, and why — teachings, quotations and details.`),
-      card("#/septuagint", "Λ", "Where the Septuagint departs from the Hebrew", `${lxxd.items.length} places the Greek translators misread, reinterpreted, or followed a different Hebrew text.`),
-      card("#/translations", "📚", "Which translation is best?", "Every translation in the app rated from word-for-word to paraphrase, with recommendations."),
-      card("#/colors", "🎨", "Color key", "What each color means in the reader and the study pages."),
-      card("#/contradictions", "⚖", "Contradictions", `${contra.items.length} passages that appear to conflict — numbers, events, teachings — with explanations, evidence and links.`),
-      card("#/hard", "⚠", "Morality: hard passages", `${hard.items.length} passages on violence, sexual abuse, slavery, harsh laws, treatment of women and God's own actions — with links to both sides.`),
-      card("#/topic", "🔍", "Topic: find contradictions", "Enter any subject. See what the whole Bible says, in Hebrew, Greek and translation, and where it seems to disagree."),
-      card("#/differences", "⚑", "Hebrew, Septuagint & New Testament", `${diffs.items.length} places where the Hebrew, the Greek Old Testament and New Testament quotes differ.`),
-      card("#/compare/Gen", "⇄", "Hebrew vs Septuagint scanner", "Every Old Testament verse compared automatically, with differences highlighted."),
-      card("#/history", "🏛", "History & archaeology", "Timeline, background to every book, archaeological finds, and how the Hebrew text was written down."),
-      card("#/history?tab=claims", "📜", "Bible vs the historical record", `${(history.claims || []).length} claims rated against inscriptions, archaeology and science.`),
-      
-      card(`#/full/Gen/1`, "🔊", "Listen in Hebrew or Greek", "Full chapters in the original language, read aloud in modern or ancient pronunciation.")));
+    h("p", { class: "lead" }, "Pick a question below. Everything here is also linked from the colored notes beside the verses as you read."),
+    startHere(),
+    h("div", { class: "row" }, search, h("a", { class: "btn", href: "#/ask" }, "💬 Or just ask a question")),
+    SECTIONS.map((sct) => h("section", { class: "study-section" }, h("h2", {}, sct.title), h("p", { class: "muted small" }, sct.sub),
+      h("div", { class: "study-grid" }, sct.items.map(card)))),
+    h("p", { class: "small" }, h("a", { href: "#/colors" }, "🎨 What do the colors mean?")));
+  if (filter) search.dispatchEvent(new Event("input"));
+}
+/** A short, dismissible guide for first-time readers. */
+function startHere() {
+  if (settings.startHidden) return h("p", { class: "small" }, h("button", { class: "linkish", onclick: () => { settings.startHidden = false; saveSettings(); route(); } }, "Show the 'how to use this app' guide"));
+  const step = (n, title, text) => h("li", {}, h("strong", {}, title), h("div", { class: "small" }, text));
+  return h("section", { class: "card start-here" },
+    h("div", { class: "row space" }, h("h2", {}, "How to use this app"), h("button", { class: "icon", title: "Hide", onclick: () => { settings.startHidden = true; saveSettings(); route(); } }, "✕")),
+    h("ol", { class: "steps" },
+      step(1, "Read", "Open any chapter. A colored bar beside a verse means there is a note: tap the small letter to read it."),
+      step(2, "Tap a verse number", "See the oldest copy of that verse, who wrote it, and buttons to compare it with the Hebrew or Greek or to ask about it."),
+      step(3, "Compare", "The Compare tab puts the original language beside every English translation and highlights where they differ."),
+      step(4, "Ask", "Type any question in plain English; answers link to the evidence in the app.")),
+    h("p", { class: "small muted" }, "Every topic shows both the traditional reading and what historians conclude, with the sources so you can check."));
 }
 
 // ---------------------------------------------------------------- history
@@ -1616,6 +1647,10 @@ function viewSettings() {
   availability().then((av) => fill(voiceBox, !av.supported ? "This browser can't speak text." :
     Object.entries(MODES).map(([k, m]) => h("div", {}, av[k] ? "✓ " : "✗ ", m.label, av[k] ? "" : " — no voice installed (Android: Settings → System → Text-to-speech → install voice data)"))));
   fill(main(), h("h1", {}, "More"),
+    h("div", { class: "study-grid more-links" },
+      h("a", { class: "card study-card", href: "#/search" }, h("div", { class: "study-icon" }, "⌕"), h("div", {}, h("strong", {}, "Search"), h("p", { class: "small muted" }, "Words, phrases, Hebrew and Greek words, or Strong's numbers."))),
+      h("a", { class: "card study-card", href: "#/plans" }, h("div", { class: "study-icon" }, "🗓"), h("div", {}, h("strong", {}, "Reading plans"), h("p", { class: "small muted" }, "Read through the Bible on a schedule."))),
+      h("a", { class: "card study-card", href: "#/saved" }, h("div", { class: "study-icon" }, "★"), h("div", {}, h("strong", {}, "Saved"), h("p", { class: "small muted" }, "Your bookmarks, highlights, notes and verdicts.")))),
     h("section", {}, h("h2", {}, "About & sources"), h("p", {}, h("a", { href: "#/about" }, `About ${CONFIG.appName}, translations and data sources ›`))),
     h("section", {}, h("h2", {}, "Audio"), voiceBox),
     h("section", {}, h("h2", {}, "Reading"),
@@ -1841,47 +1876,49 @@ function viewProphecy(_p, q) {
         h("td", { class: "small" }, x.happened.length > 260 ? x.happened.slice(0, 260) + "…" : x.happened)))))),
     h("p", {}, h("a", { href: "#/septuagint" }, "Where the Greek Septuagint changed the Hebrew wording ›"), " · ", h("a", { href: "#/nthebrew" }, "New Testament vs Hebrew Bible ›")));
 }
+const fold = (title, open, ...content) => h("details", { class: "fold", open: open || null }, h("summary", {}, title), h("div", { class: "fold-body" }, ...content));
 function prophecyPanel(x) {
   const st = proph.statuses[x.status] || {};
   const c = x.context || {};
   const diff = x.diff && diffs.items.find((d) => d.id === x.diff);
   const lx = lxxd.items.filter((l) => x.prophecy.some((r) => { const a = parseOsis(r), b = parseOsis(l.ref); return a && b && a.b === b.b && b.c >= a.c && b.c <= (a.c2 || a.c); }));
+  const rs = [...x.prophecy, ...(x.fulfil || []), ...(c.passage ? [c.passage] : [])];
+  const ancHit = anc.items.filter((a) => a.refs.some((ar) => rs.some((r) => { const p = parseOsis(r), q = parseOsis(ar); return p && q && p.b === q.b && !((q.c2 || q.c) < p.c || q.c > (p.c2 || p.c)); })));
   const verdict = store.get("verdicts", "p:" + x.id) || {};
   const sel = h("select", {}, ["", "Fulfilled as written", "Fulfilled in a symbolic / deeper sense", "Written after the event", "Conditional — called off",
     "Not fulfilled", "Still to come", "Not a prediction of this event at all", "Undecided"].map((v) => h("option", { value: v, selected: verdict.verdict === v }, v || "— choose —")));
   const notes = h("textarea", { rows: 3, placeholder: "Your reasoning…" }, verdict.note || "");
   openPanel(x.title,
-    h("p", {}, statusChip(st), " ", h("span", { class: "muted small" }, st.desc || "")),
-    h("section", { class: "ctx-card" },
-      h("h3", {}, "📜 The Hebrew passage in its own context"),
-      c.passage ? h("p", { class: "small" }, "Passage: ", refLink(c.passage)) : null,
+    h("p", {}, statusChip(st), " ", refList(x.prophecy.slice(0, 2))),
+    h("div", { class: "in-short" },
+      h("p", {}, h("strong", {}, "The prophecy: "), x.says),
+      h("p", {}, h("strong", {}, "What happened: "), x.happened),
+      h("p", { class: "muted small" }, st.desc || "")),
+    fold("📜 The original passage — who, what, when and why", true,
       h("dl", { class: "w5" },
         c.who ? [h("dt", {}, "Who"), h("dd", {}, c.who)] : null,
-        c.setting ? [h("dt", {}, "What was happening"), h("dd", {}, c.setting)] : null,
         c.when ? [h("dt", {}, "When"), h("dd", {}, c.when)] : null,
+        c.setting ? [h("dt", {}, "What was happening"), h("dd", {}, c.setting)] : null,
         c.why ? [h("dt", {}, "Why it was said"), h("dd", {}, c.why)] : null,
         c.original ? [h("dt", {}, "What it meant then"), h("dd", {}, c.original)] : null),
-      c.history?.length ? [h("h4", {}, "The history behind it"), h("ul", { class: "ext-list" }, c.history.map((l) => h("li", {}, extLink(l.url, l.label))))] : null),
-    h("h3", {}, "What it says"), h("p", {}, x.says),
-    h("details", { open: true }, h("summary", {}, `Read the whole passage: ${fmtRef(c.passage || x.prophecy[0])}`), h("p", { class: "muted small" }, "Highlighted: the verses the prophecy or quotation uses."),
-      passageBox(c.passage || x.prophecy[0], x.prophecy)),
-    h("h3", {}, "What happened"), h("p", {}, x.happened),
-    (() => { const rs = [...x.prophecy, ...(x.fulfil || []), ...(c.passage ? [c.passage] : [])];
-      const hit = anc.items.filter((a) => a.refs.some((ar) => rs.some((r) => { const p = parseOsis(r), q = parseOsis(ar); return p && q && p.b === q.b && !((q.c2 || q.c) < p.c || q.c > (p.c2 || p.c)); })));
-      return hit.length ? [h("h4", {}, "🗝 Ancient sources on these events"), h("ul", {}, hit.map((a) => h("li", {}, h("button", { class: "linkish", onclick: () => ancientPanel(a) }, a.title), " ", statusChip(anc.relations[a.rel]), " ", textChip(a.text?.status))))] : null; })(),
-    x.fulfil?.length ? h("details", {}, h("summary", {}, "Passages said to fulfil it"), x.fulfil.map((r) => [h("h4", {}, refLink(r)), passageBox(r, [r])])) : null,
-    h("div", { class: "two-views" },
-      h("div", {}, h("h4", {}, "How believers read it"), h("p", { class: "small" }, x.believers)),
-      h("div", {}, h("h4", {}, "How critical & Jewish scholars read it"), h("p", { class: "small" }, x.critics))),
-    diff || lx.length ? [h("h3", {}, "Hebrew vs Greek wording"),
-      diff ? h("p", {}, h("button", { class: "linkish", onclick: () => diffPanel(diff) }, `⚑ ${diff.title}`), ` — Hebrew: ${diff.mt}; Septuagint: ${diff.lxx}`) : null,
-      lx.map((l) => h("p", {}, h("button", { class: "linkish", onclick: () => lxxPanel(l) }, `Λ ${l.title}`), " ", statusChip(lxxd.types[l.type])))] : null,
-    h("h3", {}, "Learn more"), h("ul", { class: "ext-list" }, wikiLinks(x.wiki)),
-    learnMore(x.title, x.prophecy, [], "history").slice(1),
-    h("h3", {}, "Your verdict"), sel, notes,
-    h("button", { class: "btn primary", onclick: () => {
-      store.set("verdicts", "p:" + x.id, sel.value || notes.value.trim() ? { verdict: sel.value, note: notes.value.trim() } : null); closePanel();
-    } }, "Save verdict"));
+      c.history?.length ? h("ul", { class: "ext-list small" }, c.history.map((l) => h("li", {}, extLink(l.url, l.label)))) : null),
+    fold(`📖 Read the whole passage (${fmtRef(c.passage || x.prophecy[0])})`, false, h("p", { class: "muted small" }, "Highlighted: the verses the prophecy or quotation uses."), passageBox(c.passage || x.prophecy[0], x.prophecy)),
+    fold("⚖ Two ways to read it", true,
+      h("div", { class: "two-views" },
+        h("div", {}, h("h4", {}, "Believers"), h("p", { class: "small" }, x.believers)),
+        h("div", {}, h("h4", {}, "Historians & Jewish readers"), h("p", { class: "small" }, x.critics)))),
+    fold("🗝 Evidence and sources", false,
+      ancHit.length ? [h("h4", {}, "Ancient sources outside the Bible"), h("ul", {}, ancHit.map((a) => h("li", {}, h("button", { class: "linkish", onclick: () => ancientPanel(a) }, a.title), " ", statusChip(anc.relations[a.rel]), " ", textChip(a.text?.status))))] : null,
+      x.fulfil?.length ? [h("h4", {}, "Passages said to fulfil it"), x.fulfil.map((r) => h("details", {}, h("summary", {}, fmtRef(r)), passageBox(r, [r])))] : null,
+      diff || lx.length ? [h("h4", {}, "Hebrew vs Greek wording"),
+        diff ? h("p", { class: "small" }, h("button", { class: "linkish", onclick: () => diffPanel(diff) }, diff.title), ` — Hebrew: ${diff.mt}; Septuagint: ${diff.lxx}`) : null,
+        lx.map((l) => h("p", { class: "small" }, h("button", { class: "linkish", onclick: () => lxxPanel(l) }, l.title), " ", statusChip(lxxd.types[l.type])))] : null,
+      h("h4", {}, "Further reading"), h("ul", { class: "ext-list" }, wikiLinks(x.wiki))),
+    fold("✎ Your verdict", Boolean(verdict.verdict), sel, notes,
+      h("button", { class: "btn primary", onclick: () => {
+        store.set("verdicts", "p:" + x.id, sel.value || notes.value.trim() ? { verdict: sel.value, note: notes.value.trim() } : null); closePanel();
+      } }, "Save verdict")),
+    h("p", {}, h("a", { class: "btn", href: `#/ask?ref=${x.prophecy[0]}`, onclick: closePanel }, "💬 Ask a question about this")));
 }
 
 // ================================================================ Septuagint vs Hebrew
@@ -2062,17 +2099,16 @@ function viewAuthorship(_p, q) {
 function authPanel(x) {
   openPanel(x.title,
     h("p", {}, h("span", { class: `cons cons-${x.consensus}` }, auth.consensus[x.consensus]), " ", h("span", { class: "muted small" }, x.dates || "")),
-    h("p", {}, x.summary),
-    h("h3", {}, "The evidence"),
-    h("dl", { class: "w5" }, x.evidence.map(([k, t]) => [h("dt", {}, k[0].toUpperCase() + k.slice(1)), h("dd", {}, t)])),
-    x.counter ? [h("h3", {}, "Other views"), h("p", { class: "small" }, x.counter)] : null,
-    x.sections.length ? [h("h3", {}, "Section by section"), h("table", { class: "readings" }, x.sections.map(([r, k, lab]) =>
-      h("tr", {}, h("th", {}, refLink(r)), h("td", {}, statusChip(auth.sources[k]), lab ? h("span", { class: "small" }, " ", lab) : null))))] : null,
-    x.notes ? h("p", { class: "muted small" }, x.notes) : null,
-    h("h3", {}, "Historians and their work"),
-    h("ul", { class: "ext-list" }, x.scholars.map((s) => h("li", {}, h("strong", {}, s.name), h("span", { class: "muted small" }, ` (${s.where})`), " — ", extLink(s.url, `${s.work}, ${s.year}`)))),
-    h("p", { class: "muted tiny" }, "Links go to the work or scholar's Wikipedia page where one exists, otherwise to a Google Scholar search for the title."),
-    h("h3", {}, "Background"), h("ul", { class: "ext-list" }, wikiLinks(x.wiki)));
+    h("div", { class: "in-short" }, h("p", {}, x.summary)),
+    fold("🔎 How historians know — the evidence", true, h("dl", { class: "w5" }, x.evidence.map(([k, t]) => [h("dt", {}, k[0].toUpperCase() + k.slice(1)), h("dd", {}, t)]))),
+    x.counter ? fold("⚖ Other views", true, h("p", { class: "small" }, x.counter)) : null,
+    x.sections.length ? fold("📍 Section by section", false, h("table", { class: "readings" }, x.sections.map(([r, k, lab]) =>
+      h("tr", {}, h("th", {}, refLink(r)), h("td", {}, statusChip(auth.sources[k]), lab ? h("span", { class: "small" }, " ", lab) : null)))),
+      x.notes ? h("p", { class: "muted small" }, x.notes) : null) : null,
+    fold("📚 Historians and their books", false,
+      h("ul", { class: "ext-list" }, x.scholars.map((s) => h("li", {}, h("strong", {}, s.name), h("span", { class: "muted small" }, ` (${s.where})`), " — ", extLink(s.url, `${s.work}, ${s.year}`)))),
+      h("p", { class: "muted tiny" }, "Book links open the library catalogue (WorldCat) so you can find a copy."),
+      h("ul", { class: "ext-list" }, wikiLinks(x.wiki))));
 }
 
 // ================================================================ earliest manuscripts
@@ -2220,7 +2256,7 @@ async function viewHebCompare([b, c, v], q) {
   const il = await interlinear(bk.osis, c);
   const ws = il?.[String(v)] || [];
   const eng = manifest.translations.filter((t) => (t.lang || "en") === "en" && t[bk.t.toLowerCase()]);
-  const texts = await Promise.all(eng.map(async (t) => { const ch = await chapterOf(t.id, bk.osis, c); return [t, ch ? (Array.isArray(ch) ? ch[v - 1] : ch[String(v)]) : ""]; }));
+  const texts = await Promise.all(eng.map(async (t) => { const ch = await chapterOf(t.id, bk.osis, c); return [t, ch?.[v - 1] || "", ch || []]; }));
   let lxxRows = [];
   if (isOT) {
     const lc = lxxChapters(bk.osis, c)[0];
@@ -2243,11 +2279,12 @@ async function viewHebCompare([b, c, v], q) {
       h("p", { class: "small" }, x.why))) : null,
     h("div", { class: "table-wrap" }, h("table", { class: "xsection" },
       h("thead", {}, h("tr", {}, h("th", {}, "English translation"), h("th", {}, "Text"))),
-      h("tbody", {}, texts.filter(([, t]) => t).map(([t, txt]) => {
+      h("tbody", {}, texts.filter(([, t]) => t).map(([t, txt, ch]) => {
         const it = tguide.items.find((i) => i.id === t.id); const ap = tguide.approaches[it?.approach];
-        return h("tr", { class: "status-row", style: `--sc:${ap?.color || "#999"}` }, h("td", { class: "small" }, h("strong", {}, t.label.replace(/\s*\(.*\)/, "")), ap ? h("div", {}, statusChip(ap)) : null, flagFor(t.label, here)), h("td", { class: "cell" }, ws.length ? vsOrig(txt, glossOf(ws), bk.t) : txt));
+        return h("tr", { class: "status-row", style: `--sc:${ap?.color || "#999"}` }, h("td", { class: "small" }, h("strong", {}, t.label.replace(/\s*\(.*\)/, "")), ap ? h("div", {}, statusChip(ap)) : null), h("td", { class: "cell" }, meaningChips(here, txt, ch, v), ws.length ? vsOrig(txt, glossOf(ws), bk.t) : txt));
       })))),
-    ws.length ? h("p", { class: "muted small" }, h("mark", { class: "vs-add" }, "highlighted"), ` = words with no matching word in the ${isOT ? "Hebrew" : "Greek"} (compared with a word-by-word gloss — additions, paraphrase or a different word choice; not all are errors). Purple = original words the translation leaves without an equivalent.`) : null,
+    here.some((x) => x.test) ? h("p", { class: "small" }, "The colored label on each translation is the meaning check for this verse: ", levelChip("faithful"), " ", levelChip("other"), " ", levelChip("slanted"), " ", levelChip("departs")) : null,
+    ws.length ? h("p", { class: "muted small" }, "Smaller wording differences: ", h("mark", { class: "vs-add" }, "highlighted"), ` = words with no matching word in the ${isOT ? "Hebrew" : "Greek"} (compared with a word-by-word gloss — additions, paraphrase or a different word choice; not all are errors). Purple = original words the translation leaves without an equivalent.`) : null,
     onlineBox(bk, c, v, ws, here),
     h("p", { class: "small" }, "Copyrighted translations (NIV, ESV, NASB, NRSVue…) can't be included in full: ",
       extLink(`https://www.biblegateway.com/verse/en/${encodeURIComponent(fmtRef(ref))}`, "see this verse in every English translation on BibleGateway")));
@@ -2410,7 +2447,7 @@ const glossOf = (ws) => (ws || []).map((w) => (w[2] || "").replace(/[\/\\]/g, " 
 function vsOrig(text, gloss, t) {
   const cmp = compareTexts(text, gloss);
   const lang = t === "OT" ? "Hebrew" : "Greek";
-  const missing = cmp.b.filter((x) => x.word && x.show).map((x) => x.t);
+  const missing = cmp.b.filter((x) => x.word && x.show && !x.stop).map((x) => x.t);
   const pct = Math.round(cmp.score * 100);
   return [
     ...cmp.a.map((x) => (x.word && x.show ? h("mark", { class: "vs-add", title: `No matching word in the ${lang} here — added, paraphrased or a different word choice` }, x.t) : x.t)),
@@ -2605,13 +2642,13 @@ function onlineBox(bk, c, v, ws, here) {
     if (!lib.length) { fill(box, h("p", { class: "muted small" }, "The online library couldn't be reached.")); return; }
     const rows = [];
     let i = 0;
-    const work = async () => { while (i < lib.length) { const t = lib[i++]; try { const ch = await remoteChapter(t.id, bk.osis, c); if (ch?.[v - 1]) rows.push([t, ch[v - 1]]); } catch {} } };
+    const work = async () => { while (i < lib.length) { const t = lib[i++]; try { const ch = await remoteChapter(t.id, bk.osis, c); if (ch?.[v - 1]) rows.push([t, ch[v - 1], ch]); } catch {} } };
     await Promise.all(Array.from({ length: 6 }, work));
     rows.sort((a, z) => a[0].label.localeCompare(z[0].label));
     fill(box, h("h3", {}, `${rows.length} more English translations from the online library`),
-      h("div", { class: "table-wrap" }, h("table", { class: "xsection" }, h("tbody", {}, rows.map(([t, txt]) => h("tr", {},
-        h("td", { class: "small" }, h("strong", {}, t.label), h("div", { class: "muted" }, t.license || ""), flagFor(t.short || t.label, here)),
-        h("td", { class: "cell" }, ws.length ? vsOrig(txt, glossOf(ws), bk.t) : txt)))))));
+      h("div", { class: "table-wrap" }, h("table", { class: "xsection" }, h("tbody", {}, rows.map(([t, txt, ch]) => h("tr", {},
+        h("td", { class: "small" }, h("strong", {}, t.label), h("div", { class: "muted" }, t.license || "")),
+        h("td", { class: "cell" }, meaningChips(here, txt, ch, v), ws.length ? vsOrig(txt, glossOf(ws), bk.t) : txt)))))));
   } }, "Load every English translation in the online library");
   fill(box, btn);
   return box;
@@ -2651,4 +2688,175 @@ function viewNtContext(_p, q) {
         h("div", { class: "small" }, refList(x.prophecy.slice(0, 1)), " → ", refList((x.fulfil || []).filter((r) => book(parseOsis(r).b).t === "NT").slice(0, 2))),
         h("p", { class: "small" }, x.context?.original || ""))))] : null,
     h("p", {}, h("a", { href: "#/quotes" }, "Every quotation chain: Hebrew → Septuagint → New Testament ›"), " · ", h("a", { href: "#/nthebrew" }, "Teachings that differ ›")));
+}
+
+
+// ================================================================ one tidy "about this chapter" bar
+function chapterInfo(bk, c) {
+  const x = intros[bk.osis];
+  const ps = history.periods.length ? periodsFor(bk.osis, c) : [];
+  const arts = history.periods.length ? artifactsFor(bk.osis, c) : [];
+  const au = auth.items.filter((a) => a.books.includes(bk.osis));
+  const ancHere = anc.items.filter((a) => a.refs.some((r) => { const p = parseOsis(r); return p.b === bk.osis && c >= p.c && c <= (p.c2 || p.c); }));
+  const oldest = mss.items.filter((m) => (m.contents || []).some((r) => Array.from({ length: 180 }, (_, i) => i + 1).some((v) => msCovers(r, bk.osis, c, v))) || (m.books || []).includes(bk.osis)).sort((a, z) => a.y - z.y)[0];
+  const pill = (icon, label, sub, onclick) => h("button", { class: "info-pill", onclick }, h("span", { class: "ip-icon" }, icon), h("span", {}, h("span", { class: "ip-label" }, label), sub ? h("span", { class: "ip-sub" }, sub) : null));
+  const listPanel = (title, items) => openPanel(title, h("ul", {}, items.map(([label, fn]) => h("li", {}, h("button", { class: "linkish", onclick: fn }, label)))));
+  return h("div", { class: "chapter-info" },
+    pill("📘", `About ${bk.name}`, x?.date ? `written ${x.date.replace(/;.*/, "")}` : null, () => bookPanel(bk)),
+    au.length ? pill("✍", "Who wrote it", au.length === 1 ? auth.consensus[au[0].consensus] : `${au.length} studies`, () => au.length === 1 ? authPanel(au[0]) : listPanel("Who wrote it", au.map((a) => [a.title, () => authPanel(a)]))) : null,
+    ps.length ? pill("⏳", ps[0].name, ps[0].dates.replace(/^Traditional:\s*/, ""), () => periodPanel(ps[0])) : null,
+    ancHere.length || arts.length ? pill("🗝", "Outside evidence", `${ancHere.length + arts.length} source${ancHere.length + arts.length > 1 ? "s" : ""}`, () => listPanel("Evidence outside the Bible for this chapter",
+      [...ancHere.map((a) => [`${a.title} — ${anc.relations[a.rel]?.label}`, () => ancientPanel(a)]), ...arts.map((a) => [`🏺 ${a.name} (${a.date})`, () => artifactPanel(a)])])) : null,
+    oldest ? pill("📜", "Oldest copy", `${oldest.name.replace(/ \(.*\)$/, "")} · ${oldest.date.replace(/\s*\(.*\)/, "")}`, () => msPanel(oldest, (oldest.books || []).includes(bk.osis) ? bk.osis : null)) : null);
+}
+
+// ================================================================ one tab for every NT ↔ Hebrew Bible discrepancy
+const DISC_KIND = {
+  wording: ["Quoted from the Greek, not the Hebrew", "#e65100"],
+  context: ["Used out of its original context", "#8e24aa"],
+  prophecy: ["Prophecy given a new meaning", "#6a1b9a"],
+  teaching: ["Teaching differs", "#1565c0"],
+  facts: ["Facts or names differ", "#c62828"],
+  noSource: ["Quoted 'scripture' not found", "#5d4037"],
+};
+function discItems() {
+  const out = [];
+  const ntOnly = (refs) => (refs || []).filter((r) => book(parseOsis(r)?.b)?.t === "NT");
+  const otOnly = (refs) => (refs || []).filter((r) => book(parseOsis(r)?.b)?.t === "OT");
+  for (const x of ntctx.items) out.push({ key: "c:" + x.id, kind: x.method === "lxx" ? "wording" : x.method === "error" || x.method === "misattribution" ? "facts" : "context", title: x.title,
+    ot: [x.ot], nt: [x.nt], heb: x.original, ntSays: x.ntSays, why: `${x.explanation} ${x.misread}`, open: () => ntctxPanel(x) });
+  const usedDiff = new Set();
+  for (const p of proph.items.filter((p) => p.status === "reapplied")) {
+    if (p.diff) usedDiff.add(p.diff);
+    const nt = ntOnly(p.fulfil); if (!nt.length) continue;
+    out.push({ key: "p:" + p.id, kind: "prophecy", title: p.title, ot: otOnly(p.prophecy), nt, heb: p.context?.original || p.says, ntSays: p.happened, why: p.critics, open: () => prophecyPanel(p) });
+  }
+  for (const d of diffs.items.filter((d) => d.nt?.length && !usedDiff.has(d.id))) {
+    const kind = d.cat === "nt-lxx" ? "wording" : d.cat === "nt-neither" ? "noSource" : d.cat === "narrative" ? "facts" : "wording";
+    out.push({ key: "d:" + d.id, kind, title: d.title, ot: [d.ot], nt: d.nt, heb: d.mt, lxx: d.lxx, ntSays: d.ntr, why: d.note, open: () => diffPanel(d) });
+  }
+  for (const x of nth.items) out.push({ key: "t:" + x.id, kind: x.cat === "detail" ? "facts" : x.cat === "quote" ? "noSource" : "teaching", title: x.title,
+    ot: x.hebrew.refs, nt: x.nt.refs, heb: x.hebrew.says, ntSays: x.nt.says, why: x.why, open: () => nthPanel(x) });
+  const ord = (r) => { const p = parseOsis(r || ""); return p ? BOOKS.findIndex((b) => b.osis === p.b) * 1e5 + p.c * 200 + (p.v || 0) : 1e9; };
+  return out.sort((a, z) => ord(a.nt[0]) - ord(z.nt[0]));
+}
+function viewDiscrepancies(_p, q) {
+  const kind = q.get("k") || "", nb = q.get("b") || "";
+  const all = discItems();
+  const items = all.filter((x) => (!kind || x.kind === kind) && (!nb || x.nt.some((r) => parseOsis(r)?.b === nb)));
+  const qs = (o) => "#/discrepancies?" + new URLSearchParams(Object.entries({ k: kind, b: nb, ...o }).filter(([, v]) => v));
+  const ntBooks = BOOKS.filter((b) => b.t === "NT" && all.some((x) => x.nt.some((r) => parseOsis(r)?.b === b.osis)));
+  const search = h("input", { type: "search", class: "study-search", placeholder: "Search… (e.g. virgin, Jonah, Moses, Paul)",
+    oninput: (e) => { const v = e.target.value.toLowerCase(); document.querySelectorAll(".disc-card").forEach((c) => (c.style.display = c.textContent.toLowerCase().includes(v) ? "" : "none")); } });
+  const card = (x) => {
+    const [label, color] = DISC_KIND[x.kind];
+    const texts = h("div", { class: "disc-texts" });
+    let shown = false;
+    return h("article", { class: "card disc-card", style: `--sc:${color}` },
+      h("div", { class: "disc-head" }, h("button", { class: "linkish disc-title", onclick: x.open }, x.title), statusChip({ color }, label)),
+      h("div", { class: "disc-cols" },
+        h("div", { class: "disc-col heb" }, h("div", { class: "disc-label" }, "✡ Hebrew Bible ", refList(x.ot.slice(0, 2))), h("p", {}, x.heb || "—"),
+          x.lxx ? h("p", { class: "small muted" }, h("strong", {}, "Greek Septuagint: "), x.lxx) : null),
+        h("div", { class: "disc-arrow" }, "→"),
+        h("div", { class: "disc-col nt" }, h("div", { class: "disc-label" }, "✝ New Testament ", refList(x.nt.slice(0, 2))), h("p", {}, x.ntSays || "—"))),
+      x.why ? h("p", { class: "disc-why small" }, h("strong", {}, "Why they differ: "), x.why.length > 360 ? x.why.slice(0, 360) + "…" : x.why) : null,
+      h("div", { class: "row" },
+        h("button", { class: "btn", onclick: async () => {
+          shown = !shown;
+          if (!shown) { fill(texts); return; }
+          fill(texts, h("div", { class: "disc-cols" },
+            h("div", {}, x.ot.slice(0, 1).map((r) => [h("h4", {}, fmtRef(r)), passageBox(widen(r), [r])])),
+            h("div", {}, x.nt.slice(0, 1).map((r) => [h("h4", {}, fmtRef(r)), passageBox(r, [r])]))));
+        } }, "Show both passages"),
+        h("button", { class: "btn", onclick: x.open }, "Full explanation"),
+        x.ot[0] ? h("a", { class: "btn", href: `#/compare2/${parseOsis(x.ot[0]).b}/${parseOsis(x.ot[0]).c}/${parseOsis(x.ot[0]).v || 1}` }, "Hebrew word by word") : null),
+      texts);
+  };
+  fill(main(), h("h1", {}, "New Testament vs the Hebrew Bible"),
+    h("p", { class: "lead" }, `${all.length} places where the New Testament quotes, retells or interprets the Hebrew Bible differently from what the Hebrew says — side by side, with the reason. Like Matthew reading Isaiah's "young woman" as "virgin" from the Greek translation.`),
+    h("details", { class: "card small" }, h("summary", {}, "Why do these differences exist?"),
+      h("p", {}, "The New Testament was written in Greek, mostly by and for Greek speakers, so its writers usually quoted the Greek translation (the Septuagint), which differs from the Hebrew in places. They also read scripture with the methods of their day — finding hidden meanings, applying old texts to new events, linking verses by shared words — the same methods found in the Dead Sea Scrolls and later rabbinic writings. Some differences are simple mistakes of memory or fact. Each entry says which explanation historians favour, and gives the traditional Christian reading too.")),
+    h("div", { class: "chips" }, h("a", { class: `chip${!kind ? " on" : ""}`, href: qs({ k: "" }) }, `All (${all.length})`),
+      Object.entries(DISC_KIND).map(([k, [l, col]]) => { const n = all.filter((x) => x.kind === k).length; return n ? h("a", { class: `chip status-pick${kind === k ? " on" : ""}`, style: `--sc:${col}`, href: qs({ k }) }, h("span", { class: "sdot" }), `${l} (${n})`) : null; })),
+    h("div", { class: "row" }, h("select", { onchange: (e) => (location.hash = qs({ b: e.target.value })) },
+      h("option", { value: "" }, "All New Testament books"), ntBooks.map((b) => h("option", { value: b.osis, selected: nb === b.osis }, b.name))), search),
+    items.length ? items.map(card) : h("p", { class: "muted" }, "Nothing matches these filters."));
+}
+
+// ================================================================ accuracy ranking
+const BIAS_NAME = { kjv: "KJV", jps: "JPS 1917", bsb: "BSB", asv: "ASV", web: "WEB", lsv: "LSV", ylt: "YLT", geneva: "Geneva" };
+function biasRecord(name) {
+  const rec = { departs: 0, slanted: 0, faithful: 0, other: 0, total: 0, items: [] };
+  for (const x of bias.items) for (const [t, txt, lv] of x.r) if (t === name || t.split(" ")[0] === name) { rec[lv] = (rec[lv] || 0) + 1; rec.total++; rec.items.push([x, txt, lv]); }
+  return rec;
+}
+function recordPanel(name, rec) {
+  openPanel(`${name}: known problem passages`,
+    h("p", { class: "small" }, `How ${name} renders the ${rec.total} test passages in the Bias watch where it has been checked.`),
+    h("ul", {}, rec.items.map(([x, txt, lv]) => h("li", {}, levelChip(lv), " ", h("button", { class: "linkish", onclick: () => biasPanel(x) }, x.title), h("div", { class: "small muted" }, `“${txt}”`)))));
+}
+async function viewAccuracy(_p, q) {
+  const data = await getJSON(`${D}accuracy.json`);
+  const meaning = (data?.meaning || []).filter((m) => m.tested >= 5).sort((a, z) => z.score - a.score || z.tested - a.tested);
+  const literal = (t) => (data?.translations || []).filter((x) => x.testament === t);
+  const bar = (pct, good = true) => h("div", { class: "acc-bar" }, h("span", { style: `width:${Math.max(0, Math.min(100, pct))}%;${good ? "" : "background:#90a4ae"}` }), h("b", {}, `${pct}%`));
+  const lv = (k, n) => n ? h("span", { class: `lvcount lv-${k}`, title: bias.levels[k]?.label }, `${n} ${k === "other" ? "interpretive" : k}`) : null;
+  const outside = ["NIV", "ESV", "NASB", "NRSV", "NRSVue", "CSB", "NKJV", "NJPS", "NET", "RSV (1952)"].map((n) => [n, biasRecord(n)]).filter(([, r]) => r.total >= 3)
+    .map(([n, r]) => [n, r, Math.round(((r.faithful * 1 + (r.other || 0) * 0.75 + r.slanted * 0.35) / r.total) * 100)]).sort((a, z) => z[2] - a[2]);
+  fill(main(), h("h1", {}, "How faithful is my translation?"),
+    h("p", { class: "lead" }, `Translations are ranked by how they handle the ${bias.items.filter((x) => x.test).length} passages where the meaning is actually at stake — "young woman" or "virgin", "murder" or "kill", "Sheol" or "hell", added verses, changed numbers, women made into men. Each translation's own text is checked automatically.`),
+    meaning.length ? h("div", { class: "table-wrap" }, h("table", { class: "xsection acc" },
+      h("thead", {}, h("tr", {}, h("th", {}, "#"), h("th", {}, "Translation"), h("th", {}, "Keeps the original meaning"), h("th", {}, "Verdicts"), h("th", {}, "How literal (OT)"))),
+      h("tbody", {}, meaning.map((m, i) => {
+        const it = tguide.items.find((g) => g.id === m.id); const ap = tguide.approaches[it?.approach];
+        const lit = literal("OT").find((x) => x.id === m.id);
+        return h("tr", { class: "status-row", style: `--sc:${ap?.color || "#999"}` },
+          h("td", { class: "acc-rank" }, i + 1),
+          h("td", {}, h("strong", {}, m.label.replace(/\s*\(.*\)/, "")), ap ? h("div", {}, statusChip(ap)) : null),
+          h("td", {}, bar(m.score), h("button", { class: "linkish small", onclick: () => meaningPanel(m) }, `see all ${m.tested} passages ›`)),
+          h("td", { class: "small" }, lv("faithful", m.faithful), " ", lv("other", m.other), " ", lv("slanted", m.slanted), " ", lv("departs", m.departs)),
+          h("td", { class: "small" }, lit ? [bar(lit.score, false), h("button", { class: "linkish tiny", onclick: () => literalPanel(lit) }, "by book")] : "—"));
+      })))) : h("p", { class: "notice" }, "The ranking is calculated when the site is built and will appear after the next build."),
+    h("details", { class: "card", open: true }, h("summary", {}, "How the ranking works"),
+      h("ul", { class: "small" },
+        h("li", {}, h("strong", {}, "Keeps the original meaning: "), "for each documented problem passage, the translation's actual wording is checked (e.g. does Isaiah 7:14 say 'virgin' or 'young woman'?). Faithful = 100%, interpretive = 75%, slanted = 35%, departs = 0%, averaged."),
+        h("li", {}, h("strong", {}, "Departs "), "means the English says something the Hebrew or Greek does not; ", h("strong", {}, "slanted "), "means a possible reading chosen to fit a doctrine; ", h("strong", {}, "interpretive "), "means a defensible choice that changes the feel."),
+        h("li", {}, h("strong", {}, "How literal "), "is a secondary measure: how many of the translation's words match a word-for-word gloss of the Hebrew. Spelling, verb forms and common synonyms are ignored. A low figure can simply mean natural English."),
+        h("li", {}, "The test passages are the ones scholars most often discuss; they are not a random sample. Tap 'see all passages' to check each verdict yourself."))),
+    h("h2", {}, "Popular translations not in the app"),
+    h("p", { class: "small" }, "Their full text is copyrighted, so they are rated on the passages where their wording has been checked by hand:"),
+    h("div", { class: "table-wrap" }, h("table", { class: "xsection" },
+      h("thead", {}, h("tr", {}, h("th", {}, "Translation"), h("th", {}, "Keeps the original meaning"), h("th", {}, "Verdicts"))),
+      h("tbody", {}, outside.map(([n, r, pct]) => h("tr", {},
+        h("td", {}, h("strong", {}, n), h("div", { class: "muted tiny" }, bias.translations[n] || "")),
+        h("td", {}, bar(pct), h("button", { class: "linkish small", onclick: () => recordPanel(n, r) }, `see ${r.total} passages ›`)),
+        h("td", { class: "small" }, lv("faithful", r.faithful), " ", lv("other", r.other), " ", lv("slanted", r.slanted), " ", lv("departs", r.departs))))))),
+    h("p", { class: "muted small" }, "Figures based on few checked passages are less reliable."),
+    h("p", {}, h("a", { href: "#/translations" }, "Which translation should I read? ›"), " · ", h("a", { href: "#/compare2" }, "Compare any verse ›")));
+}
+async function meaningPanel(m) {
+  const body = h("div", {}, loading());
+  openPanel(`${m.label.replace(/\s*\(.*\)/, "")}: meaning check`, h("p", { class: "small" }, "Each documented problem passage, with this translation's own wording and the verdict."), body);
+  const rows = await Promise.all(m.rated.map(async ([id, lv]) => {
+    const x = bias.items.find((b) => b.id === id); if (!x) return null;
+    const p = parseOsis(x.ref); const ch = await chapterOf(m.id, p.b, p.c);
+    return [x, lv, ch?.[p.v - 1] || "(verse not present)"];
+  }));
+  const order = { departs: 0, slanted: 1, other: 2, faithful: 3 };
+  fill(body, rows.filter(Boolean).sort((a, z) => order[a[1]] - order[z[1]]).map(([x, lv, txt]) => h("div", { class: "mrow" },
+    h("div", {}, levelChip(lv), " ", h("button", { class: "linkish", onclick: () => biasPanel(x) }, x.title)),
+    h("div", { class: "small" }, h("strong", {}, `${fmtRef(x.ref)}: `), txt),
+    h("div", { class: "small muted" }, `Original: “${x.lit}”`))));
+}
+function literalPanel(lit) {
+  openPanel(`${lit.label.replace(/\s*\(.*\)/, "")}: how literal, book by book`,
+    h("p", { class: "small" }, "Share of the translation's words that match a word-for-word gloss of the Hebrew. Higher = closer to the Hebrew wording, not necessarily better."),
+    h("div", { class: "acc-book-grid" }, BOOKS.filter((b) => lit.books[b.osis] != null).map((b) => h("a", { href: `#/compare2/${b.osis}/1/1`, onclick: closePanel },
+      h("span", {}, b.name), h("div", { class: "acc-bar" }, h("span", { style: `width:${lit.books[b.osis]}%;background:#90a4ae` }), h("b", {}, `${lit.books[b.osis]}%`))))));
+}
+
+/** Meaning verdicts for one translation's verse, from the Bias-watch tests for this verse. */
+function meaningChips(here, txt, ch, v) {
+  const out = here.filter((x) => x.test).map((x) => { const lv = rateVerse(x.test, txt, [ch?.[v - 2], ch?.[v]]); return lv && h("button", { class: "mchip", onclick: () => biasPanel(x), title: x.title }, levelChip(lv)); }).filter(Boolean);
+  return out.length ? h("div", { class: "mchips" }, out) : null;
 }

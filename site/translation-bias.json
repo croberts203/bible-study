@@ -128,7 +128,11 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/Isaiah_7:14"
-   ]
+   ],
+   "test": {
+    "d": "\\bvirgin",
+    "f": "young woman|maiden|damsel|young girl|young lady"
+   }
   },
   {
    "id": "ps-22-16",
@@ -187,7 +191,12 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/Psalm_22"
-   ]
+   ],
+   "test": {
+    "s": "pierc|\\bdug\\b|bored|gouged",
+    "f": "\\blions?\\b",
+    "near": 1
+   }
   },
   {
    "id": "ps-2-12",
@@ -241,7 +250,12 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/Psalm_2"
-   ]
+   ],
+   "test": {
+    "s": "kiss (the|his) son|homage to the son|worship the son|son,? lest",
+    "f": "purity|\\bpure\\b|sincer|good faith|his feet|discipline|instruction",
+    "near": 1
+   }
   },
   {
    "id": "isa-9-6",
@@ -286,7 +300,11 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/Isaiah_9:6"
-   ]
+   ],
+   "test": {
+    "f": "Pele|has been born|hath been born|was born to us|has been named|is named",
+    "s": "shall be called|will be called|is called"
+   }
   },
   {
    "id": "dan-9-25",
@@ -334,7 +352,13 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/Prophecy_of_Seventy_Weeks"
-   ]
+   ],
+   "test": {
+    "d": "the Messiah the Prince|unto Messiah the Prince|until Messiah the Prince",
+    "s": "the Anointed One",
+    "f": "\\ban anointed|one anointed|anointed (prince|ruler|leader)",
+    "cs": false
+   }
   },
   {
    "id": "mic-5-2",
@@ -382,7 +406,11 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/Book_of_Micah"
-   ]
+   ],
+   "test": {
+    "s": "everlasting|eternity|eternal",
+    "f": "ancient (days|times)|days of old|days of antiquity|of old"
+   }
   },
   {
    "id": "dan-3-25",
@@ -430,7 +458,12 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/Fiery_furnace"
-   ]
+   ],
+   "test": {
+    "d": "the Son of God",
+    "f": "son of (the )?gods|a son of god|like a god|divine being|angel",
+    "cs": true
+   }
   },
   {
    "id": "gen-1-2",
@@ -478,7 +511,12 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/Genesis_creation_narrative"
-   ]
+   ],
+   "test": {
+    "s": "\\bSpirit of God\\b",
+    "f": "\\bwind\\b|spirit of God|breath of God",
+    "cs": true
+   }
   },
   {
    "id": "gen-1-1",
@@ -523,7 +561,10 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/Creatio_ex_nihilo"
-   ]
+   ],
+   "test": {
+    "f": "when God began|when God created|in the beginning of God|at the start of"
+   }
   },
   {
    "id": "sheol",
@@ -567,7 +608,11 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/Sheol"
-   ]
+   ],
+   "test": {
+    "d": "\\bhell\\b",
+    "f": "sheol|\\bgrave\\b|\\bpit\\b|nether|realm of the dead|underworld|death"
+   }
   },
   {
    "id": "ps-8-5",
@@ -621,7 +666,13 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/Psalm_8"
-   ]
+   ],
+   "test": {
+    "d": "\\bangels\\b",
+    "o": "heavenly beings|divine beings",
+    "f": "than God|than god|divine|than the gods|elohim",
+    "near": 1
+   }
   },
   {
    "id": "isa-14-12",
@@ -664,7 +715,11 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/Lucifer"
-   ]
+   ],
+   "test": {
+    "d": "Lucifer",
+    "f": "day ?star|morning star|shining one|son of (the )?dawn|light-bringer"
+   }
   },
   {
    "id": "jer-7-22",
@@ -702,7 +757,11 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/Book_of_Jeremiah"
-   ]
+   ],
+   "test": {
+    "d": "not just|not only|not merely",
+    "f": "spake not|spoke not|did not speak|didn't speak|commanded them not|nor command|did not command"
+   }
   },
   {
    "id": "2sam-21-19",
@@ -746,7 +805,11 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/Goliath"
-   ]
+   ],
+   "test": {
+    "d": "brother of Goliath",
+    "f": "Goliath"
+   }
   },
   {
    "id": "isa-45-7",
@@ -789,7 +852,11 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/Problem_of_evil"
-   ]
+   ],
+   "test": {
+    "f": "\\bevil\\b",
+    "o": "calamit|disaster|woe|adversity|trouble|bad times|doom"
+   }
   },
   {
    "id": "exod-21-22",
@@ -838,7 +905,12 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/Exodus_21"
-   ]
+   ],
+   "test": {
+    "s": "prematur|gives birth|give birth|born early|birth to",
+    "o": "miscarr",
+    "f": "fruit depart|children come out|child come out|fruit go out|her children|her child"
+   }
   },
   {
    "id": "gen-2-18",
@@ -882,7 +954,11 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/Adam_and_Eve"
-   ]
+   ],
+   "test": {
+    "f": "partner|counterpart|corresponding|equal to|opposite him|like him",
+    "o": "help meet|helper|help mate|help suitable|helpmate|help fit"
+   }
   },
   {
    "id": "rom-16-7",
@@ -936,7 +1012,12 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/Junia"
-   ]
+   ],
+   "test": {
+    "d": "Junias\\b",
+    "s": "(well )?known to the apostles|esteemed by the apostles|in the eyes of the apostles",
+    "f": "Junia\\b|Julia\\b"
+   }
   },
   {
    "id": "rom-16-1",
@@ -974,7 +1055,11 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/Phoebe_(biblical_figure)"
-   ]
+   ],
+   "test": {
+    "s": "\\bservant\\b",
+    "f": "deacon|minister|deaconess|leader|official"
+   }
   },
   {
    "id": "1tim-3-11",
@@ -1017,7 +1102,11 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/Deaconess"
-   ]
+   ],
+   "test": {
+    "d": "\\btheir wives\\b|\\bwives\\b",
+    "f": "\\bwomen\\b"
+   }
   },
   {
    "id": "1cor-6-9",
@@ -1061,7 +1150,11 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/Arsenokoitai"
-   ]
+   ],
+   "test": {
+    "s": "homosexual|men who have sex with men|sodomit|gay",
+    "o": "effeminate|abusers|male prostitutes|catamites"
+   }
   },
   {
    "id": "mark-7-19",
@@ -1099,7 +1192,11 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/Kashrut"
-   ]
+   ],
+   "test": {
+    "s": "declared all foods clean|declaring all foods clean|he declared|Jesus declared",
+    "f": "purging all|purifying all|cleansing all|purgeth|which purifies"
+   }
   },
   {
    "id": "prov-8-22",
@@ -1142,7 +1239,12 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/Arianism"
-   ]
+   ],
+   "test": {
+    "s": "possessed",
+    "f": "created|made me|formed me",
+    "o": "brought me forth|acquired|got me"
+   }
   },
   {
    "id": "job-19-26",
@@ -1175,7 +1277,10 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/Book_of_Job"
-   ]
+   ],
+   "test": {
+    "d": "worms"
+   }
   },
   {
    "id": "acts-12-4",
@@ -1208,7 +1313,11 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/Easter"
-   ]
+   ],
+   "test": {
+    "d": "Easter",
+    "f": "Passover|passover|Pascha"
+   }
   },
   {
    "id": "yhwh",
@@ -1256,7 +1365,12 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/Tetragrammaton"
-   ]
+   ],
+   "test": {
+    "f": "Yahweh|YHWH|Jehovah|JEHOVAH|YAHWEH|Yahveh",
+    "o": "LORD|Lord",
+    "cs": true
+   }
   },
   {
    "id": "exod-20-13",
@@ -1299,7 +1413,11 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/Thou_shalt_not_kill"
-   ]
+   ],
+   "test": {
+    "d": "\\bkill\\b",
+    "f": "murder"
+   }
   },
   {
    "id": "num-23-22",
@@ -1337,7 +1455,11 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/Re%27em"
-   ]
+   ],
+   "test": {
+    "d": "unicorn",
+    "f": "wild ox|wild-ox|buffalo|aurochs|wild bull|rhinoceros"
+   }
   },
   {
    "id": "1tim-6-10",
@@ -1375,7 +1497,11 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/First_Epistle_to_Timothy"
-   ]
+   ],
+   "test": {
+    "d": "the root of all evil|root of all evils",
+    "f": "a root of all|root of all kinds|a root of every kind|root of every kind"
+   }
   },
   {
    "id": "heb-4-8",
@@ -1408,7 +1534,12 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/Joshua"
-   ]
+   ],
+   "test": {
+    "d": "\\bJesus\\b|\\bJesu\\b",
+    "f": "Joshua|Josue|Jehoshua",
+    "cs": true
+   }
   },
   {
    "id": "rev-22-19",
@@ -1446,7 +1577,11 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/Textus_Receptus"
-   ]
+   ],
+   "test": {
+    "d": "book of life",
+    "f": "tree of life"
+   }
   },
   {
    "id": "acts-8-37",
@@ -1484,7 +1619,11 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/Acts_8"
-   ]
+   ],
+   "test": {
+    "d": "believe|believest|Son of God",
+    "missingFaithful": true
+   }
   },
   {
    "id": "matt-6-13",
@@ -1517,7 +1656,11 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/Lord%27s_Prayer"
-   ]
+   ],
+   "test": {
+    "d": "thine is the kingdom|yours is the kingdom|thine is the Kingdom|kingdom and the power",
+    "dflt": "f"
+   }
   },
   {
    "id": "john-3-16",
@@ -1555,7 +1698,11 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/Monogen%C4%93s"
-   ]
+   ],
+   "test": {
+    "s": "only begotten|only-begotten",
+    "f": "only son|one and only|unique|only Son|one-of-a-kind"
+   }
   },
   {
    "id": "ps-23-6",
@@ -1598,7 +1745,12 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/Psalm_23"
-   ]
+   ],
+   "test": {
+    "s": "for ever|forever|eternity|evermore",
+    "f": "length of days|whole life|long life|many long years|for long|all my life|long as I live",
+    "near": 1
+   }
   },
   {
    "id": "job-13-15",
@@ -1642,7 +1794,11 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/Book_of_Job"
-   ]
+   ],
+   "test": {
+    "s": "trust in him|hope in him|wait for him|I will hope",
+    "f": "no hope|will not wait|have no hope|not hope"
+   }
   },
   {
    "id": "exod-22-18",
@@ -1680,7 +1836,11 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/Witch_trials_in_the_early_modern_period"
-   ]
+   ],
+   "test": {
+    "o": "\\bwitch",
+    "f": "sorceress|sorcerer|magician|practitioner|enchantress|witchcraft"
+   }
   },
   {
    "id": "gal-2-16",
@@ -1719,7 +1879,11 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/Faith_of_Christ"
-   ]
+   ],
+   "test": {
+    "s": "faith in (Jesus )?Christ|faith in Christ Jesus|believing in",
+    "f": "faith of (Jesus )?Christ|faith of Christ Jesus|faithfulness of"
+   }
   },
   {
    "id": "rom-3-4",
@@ -1752,7 +1916,11 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/Epistle_to_the_Romans"
-   ]
+   ],
+   "test": {
+    "o": "God forbid",
+    "f": "by no means|not at all|certainly not|may it never|let it not be|no way|absolutely not|far from it|of course not"
+   }
   },
   {
    "id": "gen-1-28",
@@ -1785,7 +1953,11 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/Gap_creationism"
-   ]
+   ],
+   "test": {
+    "o": "replenish",
+    "f": "\\bfill\\b"
+   }
   },
   {
    "id": "1sam-13-1",
@@ -1818,7 +1990,11 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/Saul"
-   ]
+   ],
+   "test": {
+    "s": "thirty years|forty[- ]two|forty years|reigned one year|reigned a year|one year old",
+    "f": "\\.\\.\\.|…|\\[|unknown|\\(\\?\\)"
+   }
   },
   {
    "id": "2chr-22-2",
@@ -1851,7 +2027,11 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/Ahaziah_of_Judah"
-   ]
+   ],
+   "test": {
+    "d": "twenty[- ]two|twenty and two|\\b22\\b",
+    "f": "forty[- ]two|forty and two|\\b42\\b"
+   }
   },
   {
    "id": "1kgs-4-26",
@@ -1879,7 +2059,11 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/Solomon"
-   ]
+   ],
+   "test": {
+    "d": "four thousand|\\b4,?000\\b",
+    "f": "forty thousand|\\b40,?000\\b"
+   }
   },
   {
    "id": "2chr-36-9",
@@ -1907,7 +2091,11 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/Jeconiah"
-   ]
+   ],
+   "test": {
+    "d": "eighteen|\\b18\\b",
+    "f": "eight years|\\b8 years"
+   }
   },
   {
    "id": "2tim-3-16",
@@ -1940,7 +2128,10 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/Biblical_inspiration"
-   ]
+   ],
+   "test": {
+    "f": "every scripture inspired|every inspired|each Scripture breathed"
+   }
   },
   {
    "id": "rom-9-5",
