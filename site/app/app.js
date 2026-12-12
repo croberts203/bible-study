@@ -1070,7 +1070,7 @@ function viewStudy(_p, q) {
   fill(main(), h("h1", {}, "Study"),
     h("p", { class: "lead" }, "Pick a question below. Everything here is also linked from the colored notes beside the verses as you read."),
     startHere(),
-    h("div", { class: "row" }, search, h("a", { class: "btn", href: "#/ask" }, "💬 Or just ask a question")),
+    h("div", { class: "row" }, search, h("a", { class: "btn", href: "#/ask" }, "💬 Or just ask a question"), h("a", { class: "btn", href: "/tour.html", target: "_blank", rel: "noopener" }, "▶ Watch the video tour")),
     SECTIONS.map((sct) => h("section", { class: "study-section" }, h("h2", {}, sct.title), h("p", { class: "muted small" }, sct.sub),
       h("div", { class: "study-grid" }, sct.items.map(card)))),
     h("p", { class: "small" }, h("a", { href: "#/colors" }, "🎨 What do the colors mean?")));
@@ -1675,6 +1675,7 @@ function viewSettings() {
     Object.entries(MODES).map(([k, m]) => h("div", {}, av[k] ? "✓ " : "✗ ", m.label, av[k] ? "" : " — no voice installed (Android: Settings → System → Text-to-speech → install voice data)"))));
   fill(main(), h("h1", {}, "More"),
     h("div", { class: "study-grid more-links" },
+      h("a", { class: "card study-card", href: "/tour.html", target: "_blank", rel: "noopener" }, h("div", { class: "study-icon" }, "▶"), h("div", {}, h("strong", {}, "Video tour"), h("p", { class: "small muted" }, "A 7-minute narrated walk-through of every feature."))),
       h("a", { class: "card study-card", href: "#/search" }, h("div", { class: "study-icon" }, "⌕"), h("div", {}, h("strong", {}, "Search"), h("p", { class: "small muted" }, "Words, phrases, Hebrew and Greek words, or Strong's numbers."))),
       h("a", { class: "card study-card", href: "#/plans" }, h("div", { class: "study-icon" }, "🗓"), h("div", {}, h("strong", {}, "Reading plans"), h("p", { class: "small muted" }, "Read through the Bible on a schedule."))),
       h("a", { class: "card study-card", href: "#/saved" }, h("div", { class: "study-icon" }, "★"), h("div", {}, h("strong", {}, "Saved"), h("p", { class: "small muted" }, "Your bookmarks, highlights, notes and verdicts.")))),
