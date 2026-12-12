@@ -47,7 +47,24 @@
     "status": "authentic",
     "transmission": "Nineveh copy from Ashurbanipal's library (7th century BC); older Old Babylonian versions of Gilgamesh lack the flood episode, which was added from Atrahasis.",
     "note": "The flood story was itself a later addition to the Gilgamesh epic."
-   }
+   },
+   "sources": [
+    {
+     "label": "Andrew George, The Babylonian Gilgamesh Epic (Oxford, 2003)",
+     "url": "https://search.worldcat.org/search?q=George%20Babylonian%20Gilgamesh%20Epic",
+     "kind": "scholarship"
+    },
+    {
+     "label": "W. G. Lambert & A. R. Millard, Atra-ḫasīs: The Babylonian Story of the Flood (1969)",
+     "url": "https://search.worldcat.org/search?q=Lambert%20Millard%20Atrahasis%20Babylonian%20Story%20of%20the%20Flood",
+     "kind": "scholarship"
+    },
+    {
+     "label": "James B. Pritchard (ed.), Ancient Near Eastern Texts Relating to the Old Testament, 3rd ed. (Princeton, 1969)",
+     "url": "https://search.worldcat.org/search?q=Pritchard%20Ancient%20Near%20Eastern%20Texts%20Relating%20to%20the%20Old%20Testament",
+     "kind": "scholarship"
+    }
+   ]
   },
   {
    "id": "merneptah",
@@ -72,7 +89,29 @@
     "status": "authentic",
     "transmission": "Original stone.",
     "note": "The reading 'Israel' is almost universally accepted; whether the hieroglyph marks a people or a land, and whether it refers to the same Israel as the Bible's, are debated."
-   }
+   },
+   "sources": [
+    {
+     "label": "William W. Hallo & K. Lawson Younger (eds.), The Context of Scripture, 4 vols. (Brill, 1997–2017) — translations of the inscriptions",
+     "url": "https://search.worldcat.org/search?q=Hallo%20Younger%20The%20Context%20of%20Scripture",
+     "kind": "scholarship"
+    },
+    {
+     "label": "James B. Pritchard (ed.), Ancient Near Eastern Texts Relating to the Old Testament, 3rd ed. (Princeton, 1969)",
+     "url": "https://search.worldcat.org/search?q=Pritchard%20Ancient%20Near%20Eastern%20Texts%20Relating%20to%20the%20Old%20Testament",
+     "kind": "scholarship"
+    },
+    {
+     "label": "K. A. Kitchen, On the Reliability of the Old Testament (Eerdmans, 2003)",
+     "url": "https://search.worldcat.org/search?q=Kitchen%20On%20the%20Reliability%20of%20the%20Old%20Testament",
+     "kind": "scholarship"
+    },
+    {
+     "label": "Lester L. Grabbe, Ancient Israel: What Do We Know and How Do We Know It? (T&T Clark, 2nd ed. 2017)",
+     "url": "https://search.worldcat.org/search?q=Grabbe%20Ancient%20Israel%20What%20Do%20We%20Know%20and%20How%20Do%20We%20Know%20It",
+     "kind": "scholarship"
+    }
+   ]
   },
   {
    "id": "deir-alla",
@@ -96,7 +135,19 @@
     "status": "reconstructed",
     "transmission": "Original plaster, found fallen in pieces after an earthquake and reassembled.",
     "note": "Large parts are reconstructed; the language (Aramaic or a local dialect) is debated."
-   }
+   },
+   "sources": [
+    {
+     "label": "J. Hoftijzer & G. van der Kooij, Aramaic Texts from Deir ʿAlla (Brill, 1976)",
+     "url": "https://search.worldcat.org/search?q=Hoftijzer%20van%20der%20Kooij%20Aramaic%20Texts%20from%20Deir%20Alla",
+     "kind": "scholarship"
+    },
+    {
+     "label": "William W. Hallo & K. Lawson Younger (eds.), The Context of Scripture, 4 vols. (Brill, 1997–2017) — translations of the inscriptions",
+     "url": "https://search.worldcat.org/search?q=Hallo%20Younger%20The%20Context%20of%20Scripture",
+     "kind": "scholarship"
+    }
+   ]
   },
   {
    "id": "shishak",
@@ -122,7 +173,24 @@
     "status": "propaganda",
     "transmission": "Original relief.",
     "note": "Egyptian royal lists can copy older lists and exaggerate; parts of the list are damaged, so Jerusalem's absence may be due to damage."
-   }
+   },
+   "sources": [
+    {
+     "label": "K. A. Kitchen, The Third Intermediate Period in Egypt (1100–650 BC), 3rd ed. (1996)",
+     "url": "https://search.worldcat.org/search?q=Kitchen%20Third%20Intermediate%20Period%20in%20Egypt",
+     "kind": "scholarship"
+    },
+    {
+     "label": "William W. Hallo & K. Lawson Younger (eds.), The Context of Scripture, 4 vols. (Brill, 1997–2017) — translations of the inscriptions",
+     "url": "https://search.worldcat.org/search?q=Hallo%20Younger%20The%20Context%20of%20Scripture",
+     "kind": "scholarship"
+    },
+    {
+     "label": "Lester L. Grabbe, Ancient Israel: What Do We Know and How Do We Know It? (T&T Clark, 2nd ed. 2017)",
+     "url": "https://search.worldcat.org/search?q=Grabbe%20Ancient%20Israel%20What%20Do%20We%20Know%20and%20How%20Do%20We%20Know%20It",
+     "kind": "scholarship"
+    }
+   ]
   },
   {
    "id": "mesha",
@@ -147,7 +215,29 @@
     "status": "reconstructed",
     "transmission": "The stone was smashed by local Bedouin in 1869; about two-thirds was recovered and the rest restored from a paper squeeze taken before it was broken.",
     "note": "Royal propaganda. Some readings in the damaged lines (e.g. a proposed 'House of David' in line 31) are disputed."
-   }
+   },
+   "sources": [
+    {
+     "label": "Louvre collections search: Mesha",
+     "url": "https://collections.louvre.fr/en/recherche?q=Mesha",
+     "kind": "primary"
+    },
+    {
+     "label": "Andrew Dearman (ed.), Studies in the Mesha Inscription and Moab (Scholars Press, 1989)",
+     "url": "https://search.worldcat.org/search?q=Dearman%20Studies%20in%20the%20Mesha%20Inscription%20and%20Moab",
+     "kind": "scholarship"
+    },
+    {
+     "label": "William W. Hallo & K. Lawson Younger (eds.), The Context of Scripture, 4 vols. (Brill, 1997–2017) — translations of the inscriptions",
+     "url": "https://search.worldcat.org/search?q=Hallo%20Younger%20The%20Context%20of%20Scripture",
+     "kind": "scholarship"
+    },
+    {
+     "label": "James B. Pritchard (ed.), Ancient Near Eastern Texts Relating to the Old Testament, 3rd ed. (Princeton, 1969)",
+     "url": "https://search.worldcat.org/search?q=Pritchard%20Ancient%20Near%20Eastern%20Texts%20Relating%20to%20the%20Old%20Testament",
+     "kind": "scholarship"
+    }
+   ]
   },
   {
    "id": "kurkh",
@@ -178,7 +268,24 @@
     "status": "propaganda",
     "transmission": "Original stone.",
     "note": "Assyrian royal inscription; the figures for the coalition armies may be inflated, and the text has scribal errors."
-   }
+   },
+   "sources": [
+    {
+     "label": "William W. Hallo & K. Lawson Younger (eds.), The Context of Scripture, 4 vols. (Brill, 1997–2017) — translations of the inscriptions",
+     "url": "https://search.worldcat.org/search?q=Hallo%20Younger%20The%20Context%20of%20Scripture",
+     "kind": "scholarship"
+    },
+    {
+     "label": "James B. Pritchard (ed.), Ancient Near Eastern Texts Relating to the Old Testament, 3rd ed. (Princeton, 1969)",
+     "url": "https://search.worldcat.org/search?q=Pritchard%20Ancient%20Near%20Eastern%20Texts%20Relating%20to%20the%20Old%20Testament",
+     "kind": "scholarship"
+    },
+    {
+     "label": "Lester L. Grabbe, Ancient Israel: What Do We Know and How Do We Know It? (T&T Clark, 2nd ed. 2017)",
+     "url": "https://search.worldcat.org/search?q=Grabbe%20Ancient%20Israel%20What%20Do%20We%20Know%20and%20How%20Do%20We%20Know%20It",
+     "kind": "scholarship"
+    }
+   ]
   },
   {
    "id": "tel-dan",
@@ -202,7 +309,24 @@
     "status": "disputed",
     "transmission": "Original stone fragments (three pieces, found 1993–94).",
     "note": "The reading 'House of David' (bytdwd) is accepted by most scholars; a minority proposed other meanings. The king's names are partly restored."
-   }
+   },
+   "sources": [
+    {
+     "label": "Avraham Biran & Joseph Naveh, 'An Aramaic Stele Fragment from Tel Dan', Israel Exploration Journal 43 (1993) 81–98",
+     "url": "https://search.worldcat.org/search?q=Biran%20Naveh%20Aramaic%20Stele%20Fragment%20from%20Tel%20Dan",
+     "kind": "scholarship"
+    },
+    {
+     "label": "George Athas, The Tel Dan Inscription: A Reappraisal and a New Interpretation (2003)",
+     "url": "https://search.worldcat.org/search?q=Athas%20Tel%20Dan%20Inscription%20Reappraisal",
+     "kind": "scholarship"
+    },
+    {
+     "label": "William W. Hallo & K. Lawson Younger (eds.), The Context of Scripture, 4 vols. (Brill, 1997–2017) — translations of the inscriptions",
+     "url": "https://search.worldcat.org/search?q=Hallo%20Younger%20The%20Context%20of%20Scripture",
+     "kind": "scholarship"
+    }
+   ]
   },
   {
    "id": "black-obelisk",
@@ -231,7 +355,24 @@
     "status": "propaganda",
     "transmission": "Original stone.",
     "note": "Most scholars identify the kneeling figure as Jehu; P. Kyle McCarter suggested it is Joram. Royal propaganda: tribute is shown, not the circumstances."
-   }
+   },
+   "sources": [
+    {
+     "label": "William W. Hallo & K. Lawson Younger (eds.), The Context of Scripture, 4 vols. (Brill, 1997–2017) — translations of the inscriptions",
+     "url": "https://search.worldcat.org/search?q=Hallo%20Younger%20The%20Context%20of%20Scripture",
+     "kind": "scholarship"
+    },
+    {
+     "label": "James B. Pritchard (ed.), Ancient Near Eastern Texts Relating to the Old Testament, 3rd ed. (Princeton, 1969)",
+     "url": "https://search.worldcat.org/search?q=Pritchard%20Ancient%20Near%20Eastern%20Texts%20Relating%20to%20the%20Old%20Testament",
+     "kind": "scholarship"
+    },
+    {
+     "label": "Lester L. Grabbe, Ancient Israel: What Do We Know and How Do We Know It? (T&T Clark, 2nd ed. 2017)",
+     "url": "https://search.worldcat.org/search?q=Grabbe%20Ancient%20Israel%20What%20Do%20We%20Know%20and%20How%20Do%20We%20Know%20It",
+     "kind": "scholarship"
+    }
+   ]
   },
   {
    "id": "tp3",
@@ -263,7 +404,19 @@
     "status": "reconstructed",
     "transmission": "Fragmentary slabs and copies; some original slabs were lost after Layard's excavation and survive only in his drawings.",
     "note": "Names of kings are partly restored in places."
-   }
+   },
+   "sources": [
+    {
+     "label": "Hayim Tadmor & Shigeo Yamada, The Royal Inscriptions of Tiglath-pileser III (RINAP 1, Eisenbrauns, 2011)",
+     "url": "https://search.worldcat.org/search?q=Tadmor%20Yamada%20Royal%20Inscriptions%20of%20Tiglath-pileser%20III",
+     "kind": "scholarship"
+    },
+    {
+     "label": "William W. Hallo & K. Lawson Younger (eds.), The Context of Scripture, 4 vols. (Brill, 1997–2017) — translations of the inscriptions",
+     "url": "https://search.worldcat.org/search?q=Hallo%20Younger%20The%20Context%20of%20Scripture",
+     "kind": "scholarship"
+    }
+   ]
   },
   {
    "id": "samaria",
@@ -365,7 +518,19 @@
     "status": "propaganda",
     "transmission": "Original reliefs.",
     "note": "Palace art made to glorify the king."
-   }
+   },
+   "sources": [
+    {
+     "label": "David Ussishkin, The Conquest of Lachish by Sennacherib (Tel Aviv University, 1982)",
+     "url": "https://search.worldcat.org/search?q=Ussishkin%20Conquest%20of%20Lachish%20by%20Sennacherib",
+     "kind": "scholarship"
+    },
+    {
+     "label": "William W. Hallo & K. Lawson Younger (eds.), The Context of Scripture, 4 vols. (Brill, 1997–2017) — translations of the inscriptions",
+     "url": "https://search.worldcat.org/search?q=Hallo%20Younger%20The%20Context%20of%20Scripture",
+     "kind": "scholarship"
+    }
+   ]
   },
   {
    "id": "siloam",
@@ -392,7 +557,24 @@
     "status": "authentic",
     "transmission": "Original inscription (cut out of the tunnel in 1891).",
     "note": "A minority once proposed a Hasmonean date; paleography and radiocarbon dating of the tunnel support c. 700 BC."
-   }
+   },
+   "sources": [
+    {
+     "label": "Ronny Reich & Eli Shukron, 'The Date of the Siloam Tunnel Reconsidered', Tel Aviv 38 (2011)",
+     "url": "https://search.worldcat.org/search?q=Reich%20Shukron%20Date%20of%20the%20Siloam%20Tunnel%20Reconsidered",
+     "kind": "scholarship"
+    },
+    {
+     "label": "William W. Hallo & K. Lawson Younger (eds.), The Context of Scripture, 4 vols. (Brill, 1997–2017) — translations of the inscriptions",
+     "url": "https://search.worldcat.org/search?q=Hallo%20Younger%20The%20Context%20of%20Scripture",
+     "kind": "scholarship"
+    },
+    {
+     "label": "James B. Pritchard (ed.), Ancient Near Eastern Texts Relating to the Old Testament, 3rd ed. (Princeton, 1969)",
+     "url": "https://search.worldcat.org/search?q=Pritchard%20Ancient%20Near%20Eastern%20Texts%20Relating%20to%20the%20Old%20Testament",
+     "kind": "scholarship"
+    }
+   ]
   },
   {
    "id": "esarhaddon-chron",
@@ -456,7 +638,19 @@
     "status": "authentic",
     "transmission": "Babylonian chronicle tablet.",
     "note": "The chronicle does not mention Josiah."
-   }
+   },
+   "sources": [
+    {
+     "label": "A. Kirk Grayson, Assyrian and Babylonian Chronicles (1975; repr. Eisenbrauns, 2000)",
+     "url": "https://search.worldcat.org/search?q=Grayson%20Assyrian%20and%20Babylonian%20Chronicles",
+     "kind": "scholarship"
+    },
+    {
+     "label": "British Museum collection search: Babylonian Chronicle",
+     "url": "https://www.britishmuseum.org/collection/search?keyword=Babylonian%20Chronicle",
+     "kind": "primary"
+    }
+   ]
   },
   {
    "id": "jerusalem-597",
@@ -520,7 +714,24 @@
     "status": "disputed",
     "transmission": "Original ostraca, faded ink.",
     "note": "Some readings are uncertain; whether Letter 4's 'we cannot see Azekah' means Azekah had fallen is an interpretation."
-   }
+   },
+   "sources": [
+    {
+     "label": "Harry Torczyner, Lachish I: The Lachish Letters (Oxford, 1938)",
+     "url": "https://search.worldcat.org/search?q=Torczyner%20Lachish%20Letters",
+     "kind": "scholarship"
+    },
+    {
+     "label": "William W. Hallo & K. Lawson Younger (eds.), The Context of Scripture, 4 vols. (Brill, 1997–2017) — translations of the inscriptions",
+     "url": "https://search.worldcat.org/search?q=Hallo%20Younger%20The%20Context%20of%20Scripture",
+     "kind": "scholarship"
+    },
+    {
+     "label": "James B. Pritchard (ed.), Ancient Near Eastern Texts Relating to the Old Testament, 3rd ed. (Princeton, 1969)",
+     "url": "https://search.worldcat.org/search?q=Pritchard%20Ancient%20Near%20Eastern%20Texts%20Relating%20to%20the%20Old%20Testament",
+     "kind": "scholarship"
+    }
+   ]
   },
   {
    "id": "jehoiachin-tablets",
@@ -545,7 +756,24 @@
     "status": "authentic",
     "transmission": "Original tablets from Babylon's palace archive.",
     "note": ""
-   }
+   },
+   "sources": [
+    {
+     "label": "Ernst F. Weidner, 'Jojachin, König von Juda, in babylonischen Keilschrifttexten', Mélanges syriens offerts à René Dussaud II (1939) 923–935",
+     "url": "https://search.worldcat.org/search?q=Weidner%20Jojachin%20Konig%20von%20Juda%20babylonischen%20Keilschrifttexten",
+     "kind": "scholarship"
+    },
+    {
+     "label": "James B. Pritchard (ed.), Ancient Near Eastern Texts Relating to the Old Testament, 3rd ed. (Princeton, 1969)",
+     "url": "https://search.worldcat.org/search?q=Pritchard%20Ancient%20Near%20Eastern%20Texts%20Relating%20to%20the%20Old%20Testament",
+     "kind": "scholarship"
+    },
+    {
+     "label": "Lester L. Grabbe, Ancient Israel: What Do We Know and How Do We Know It? (T&T Clark, 2nd ed. 2017)",
+     "url": "https://search.worldcat.org/search?q=Grabbe%20Ancient%20Israel%20What%20Do%20We%20Know%20and%20How%20Do%20We%20Know%20It",
+     "kind": "scholarship"
+    }
+   ]
   },
   {
    "id": "nabonidus",
@@ -612,7 +840,19 @@
     "status": "propaganda",
     "transmission": "Original clay cylinder.",
     "note": "Written by Babylonian priests to present Cyrus as Marduk's chosen king; the 'policy of tolerance' is propaganda as much as history. It does not mention Jews."
-   }
+   },
+   "sources": [
+    {
+     "label": "Irving Finkel (ed.), The Cyrus Cylinder: The Great Persian Edict from Babylon (I.B. Tauris, 2013)",
+     "url": "https://search.worldcat.org/search?q=Finkel%20The%20Cyrus%20Cylinder%20Great%20Persian%20Edict",
+     "kind": "scholarship"
+    },
+    {
+     "label": "William W. Hallo & K. Lawson Younger (eds.), The Context of Scripture, 4 vols. (Brill, 1997–2017) — translations of the inscriptions",
+     "url": "https://search.worldcat.org/search?q=Hallo%20Younger%20The%20Context%20of%20Scripture",
+     "kind": "scholarship"
+    }
+   ]
   },
   {
    "id": "elephantine",
@@ -639,7 +879,24 @@
     "status": "authentic",
     "transmission": "Original papyri, with a draft and a revised copy of the petition.",
     "note": ""
-   }
+   },
+   "sources": [
+    {
+     "label": "Bezalel Porten, The Elephantine Papyri in English (Brill, 1996)",
+     "url": "https://search.worldcat.org/search?q=Porten%20Elephantine%20Papyri%20in%20English",
+     "kind": "scholarship"
+    },
+    {
+     "label": "A. E. Cowley, Aramaic Papyri of the Fifth Century B.C. (Oxford, 1923)",
+     "url": "https://search.worldcat.org/search?q=Cowley%20Aramaic%20Papyri%20of%20the%20Fifth%20Century",
+     "kind": "scholarship"
+    },
+    {
+     "label": "William W. Hallo & K. Lawson Younger (eds.), The Context of Scripture, 4 vols. (Brill, 1997–2017) — translations of the inscriptions",
+     "url": "https://search.worldcat.org/search?q=Hallo%20Younger%20The%20Context%20of%20Scripture",
+     "kind": "scholarship"
+    }
+   ]
   },
   {
    "id": "antiochus-death",
@@ -668,7 +925,19 @@
     "status": "partial",
     "transmission": "Book 31 of Polybius survives only in excerpts made for the Byzantine emperor Constantine VII (10th century).",
     "note": "The excerpts are not the full text."
-   }
+   },
+   "sources": [
+    {
+     "label": "1 Maccabees 6 (Sefaria / NRSV via Bible Gateway)",
+     "url": "https://www.biblegateway.com/passage/?search=1+Maccabees+6&version=NRSVUE",
+     "kind": "primary"
+    },
+    {
+     "label": "John J. Collins, Daniel (Hermeneia, Fortress, 1993)",
+     "url": "https://search.worldcat.org/search?q=Collins%20Daniel%20Hermeneia",
+     "kind": "scholarship"
+    }
+   ]
   },
   {
    "id": "herod",
@@ -698,7 +967,19 @@
     "status": "transmission",
     "transmission": "Greek manuscripts of the 11th century and later, copied by Christians; Josephus relied heavily on Nicolaus of Damascus, Herod's court historian.",
     "note": ""
-   }
+   },
+   "sources": [
+    {
+     "label": "Steve Mason, Josephus and the New Testament, 2nd ed. (Hendrickson, 2003)",
+     "url": "https://search.worldcat.org/search?q=Mason%20Josephus%20and%20the%20New%20Testament",
+     "kind": "scholarship"
+    },
+    {
+     "label": "Peter Richardson, Herod: King of the Jews and Friend of the Romans (1996)",
+     "url": "https://search.worldcat.org/search?q=Richardson%20Herod%20King%20of%20the%20Jews%20and%20Friend%20of%20the%20Romans",
+     "kind": "scholarship"
+    }
+   ]
   },
   {
    "id": "quirinius",
@@ -728,7 +1009,19 @@
     "status": "transmission",
     "transmission": "As above.",
     "note": "Some suggest Luke means an earlier census or that Quirinius held an earlier post; no evidence supports either."
-   }
+   },
+   "sources": [
+    {
+     "label": "Steve Mason, Josephus and the New Testament, 2nd ed. (Hendrickson, 2003)",
+     "url": "https://search.worldcat.org/search?q=Mason%20Josephus%20and%20the%20New%20Testament",
+     "kind": "scholarship"
+    },
+    {
+     "label": "Raymond E. Brown, The Birth of the Messiah, updated ed. (Doubleday, 1993) — appendix on the census",
+     "url": "https://search.worldcat.org/search?q=Brown%20The%20Birth%20of%20the%20Messiah",
+     "kind": "scholarship"
+    }
+   ]
   },
   {
    "id": "baptist",
@@ -759,7 +1052,19 @@
     "status": "mostly-accepted",
     "transmission": "Greek manuscripts of the 11th century and later; quoted by Origen (c. 248) and Eusebius (c. 324).",
     "note": "Accepted as genuine by the great majority of historians; a few argue it was added or reworked by Christians."
-   }
+   },
+   "sources": [
+    {
+     "label": "Steve Mason, Josephus and the New Testament, 2nd ed. (Hendrickson, 2003)",
+     "url": "https://search.worldcat.org/search?q=Mason%20Josephus%20and%20the%20New%20Testament",
+     "kind": "scholarship"
+    },
+    {
+     "label": "Joan E. Taylor, The Immerser: John the Baptist within Second Temple Judaism (Eerdmans, 1997)",
+     "url": "https://search.worldcat.org/search?q=Taylor%20The%20Immerser%20John%20the%20Baptist",
+     "kind": "scholarship"
+    }
+   ]
   },
   {
    "id": "pilate",
@@ -793,7 +1098,19 @@
     "status": "authentic",
     "transmission": "Pilate Stone: original (found 1961 in Caesarea's theatre). Philo and Josephus: medieval manuscripts.",
     "note": "Philo's portrait is polemical: he was writing to show that Rome punished enemies of the Jews."
-   }
+   },
+   "sources": [
+    {
+     "label": "Steve Mason, Josephus and the New Testament, 2nd ed. (Hendrickson, 2003)",
+     "url": "https://search.worldcat.org/search?q=Mason%20Josephus%20and%20the%20New%20Testament",
+     "kind": "scholarship"
+    },
+    {
+     "label": "Helen K. Bond, Pontius Pilate in History and Interpretation (Cambridge, 1998)",
+     "url": "https://search.worldcat.org/search?q=Bond%20Pontius%20Pilate%20in%20History%20and%20Interpretation",
+     "kind": "scholarship"
+    }
+   ]
   },
   {
    "id": "caiaphas",
@@ -824,7 +1141,19 @@
     "status": "disputed",
     "transmission": "Original ossuary (found 1990).",
     "note": "The identification of 'Yehosef bar Qayafa' with the high priest is widely accepted but not certain."
-   }
+   },
+   "sources": [
+    {
+     "label": "Steve Mason, Josephus and the New Testament, 2nd ed. (Hendrickson, 2003)",
+     "url": "https://search.worldcat.org/search?q=Mason%20Josephus%20and%20the%20New%20Testament",
+     "kind": "scholarship"
+    },
+    {
+     "label": "Helen K. Bond, Caiaphas: Friend of Rome and Judge of Jesus? (Westminster John Knox, 2004)",
+     "url": "https://search.worldcat.org/search?q=Bond%20Caiaphas%20Friend%20of%20Rome",
+     "kind": "scholarship"
+    }
+   ]
   },
   {
    "id": "tacitus",
@@ -854,7 +1183,24 @@
     "status": "disputed",
     "transmission": "Survives in one manuscript, the Second Medicean (Florence, Laurentian Library 68.2), copied at Monte Cassino in the 11th century.",
     "note": "Ultraviolet examination shows 'Chrestianos' altered to 'Christianos'. The passage is accepted as genuine by nearly all historians; Richard Carrier argued the sentence about Christus is a later addition ('The Prospect of a Christian Interpolation in Tacitus, Annals 15.44', Vigiliae Christianae 68, 2014)."
-   }
+   },
+   "sources": [
+    {
+     "label": "E. P. Sanders, The Historical Figure of Jesus (Penguin, 1993)",
+     "url": "https://search.worldcat.org/search?q=Sanders%20The%20Historical%20Figure%20of%20Jesus",
+     "kind": "scholarship"
+    },
+    {
+     "label": "John P. Meier, A Marginal Jew, vol. 1 (Doubleday, 1991) — on Josephus and Tacitus",
+     "url": "https://search.worldcat.org/search?q=Meier%20A%20Marginal%20Jew%20volume%201",
+     "kind": "scholarship"
+    },
+    {
+     "label": "Robert E. Van Voorst, Jesus Outside the New Testament (Eerdmans, 2000)",
+     "url": "https://search.worldcat.org/search?q=Van%20Voorst%20Jesus%20Outside%20the%20New%20Testament",
+     "kind": "scholarship"
+    }
+   ]
   },
   {
    "id": "theudas",
@@ -883,7 +1229,19 @@
     "status": "transmission",
     "transmission": "As Josephus above.",
     "note": ""
-   }
+   },
+   "sources": [
+    {
+     "label": "Steve Mason, Josephus and the New Testament, 2nd ed. (Hendrickson, 2003)",
+     "url": "https://search.worldcat.org/search?q=Mason%20Josephus%20and%20the%20New%20Testament",
+     "kind": "scholarship"
+    },
+    {
+     "label": "Richard I. Pervo, Acts (Hermeneia, Fortress, 2009)",
+     "url": "https://search.worldcat.org/search?q=Pervo%20Acts%20Hermeneia",
+     "kind": "scholarship"
+    }
+   ]
   },
   {
    "id": "famine",
@@ -946,7 +1304,19 @@
     "status": "transmission",
     "transmission": "As Josephus above.",
     "note": "Eusebius quotes this passage but changes Josephus' owl to an angel to match Acts — an example of a Christian writer altering a source."
-   }
+   },
+   "sources": [
+    {
+     "label": "Steve Mason, Josephus and the New Testament, 2nd ed. (Hendrickson, 2003)",
+     "url": "https://search.worldcat.org/search?q=Mason%20Josephus%20and%20the%20New%20Testament",
+     "kind": "scholarship"
+    },
+    {
+     "label": "Daniel R. Schwartz, Agrippa I: The Last King of Judaea (Mohr Siebeck, 1990)",
+     "url": "https://search.worldcat.org/search?q=Schwartz%20Agrippa%20I%20Last%20King%20of%20Judaea",
+     "kind": "scholarship"
+    }
+   ]
   },
   {
    "id": "claudius-expulsion",
@@ -975,7 +1345,19 @@
     "status": "disputed",
     "transmission": "Manuscripts of Suetonius from the 9th century on.",
     "note": "'Chrestus' was a common name; whether Suetonius means Christ is debated. Cassius Dio (60.6) says Claudius did not expel the Jews but banned their meetings (AD 41). The date AD 49 comes from the 5th-century writer Orosius, who cites a passage of Josephus that is not in any surviving copy."
-   }
+   },
+   "sources": [
+    {
+     "label": "Robert E. Van Voorst, Jesus Outside the New Testament (Eerdmans, 2000)",
+     "url": "https://search.worldcat.org/search?q=Van%20Voorst%20Jesus%20Outside%20the%20New%20Testament",
+     "kind": "scholarship"
+    },
+    {
+     "label": "Leonard Victor Rutgers, 'Roman Policy towards the Jews: Expulsions from the City of Rome', Classical Antiquity 13 (1994)",
+     "url": "https://search.worldcat.org/search?q=Rutgers%20Roman%20Policy%20towards%20the%20Jews%20Expulsions",
+     "kind": "scholarship"
+    }
+   ]
   },
   {
    "id": "gallio",
@@ -999,7 +1381,19 @@
     "status": "reconstructed",
     "transmission": "Nine stone fragments, assembled and published by Émile Bourguet (1905) and André Plassart (1970).",
     "note": "Gallio's name and title are clear; the exact year depends on the reconstructed imperial acclamation."
-   }
+   },
+   "sources": [
+    {
+     "label": "Jerome Murphy-O'Connor, St. Paul's Corinth: Texts and Archaeology, 3rd ed. (Liturgical Press, 2002)",
+     "url": "https://search.worldcat.org/search?q=Murphy-O%27Connor%20St.%20Paul%27s%20Corinth%20Texts%20and%20Archaeology",
+     "kind": "scholarship"
+    },
+    {
+     "label": "Douglas A. Campbell, Framing Paul: An Epistolary Biography (Eerdmans, 2014)",
+     "url": "https://search.worldcat.org/search?q=Campbell%20Framing%20Paul",
+     "kind": "scholarship"
+    }
+   ]
   },
   {
    "id": "egyptian",
@@ -1060,7 +1454,19 @@
     "status": "mostly-accepted",
     "transmission": "Greek manuscripts of the 11th century and later.",
     "note": "Accepted as genuine by most historians. A minority argue the words 'who was called Christ' were added (Richard Carrier, Journal of Early Christian Studies 20, 2012). Origen and Eusebius quote a different sentence, claiming Josephus blamed the fall of Jerusalem on James' death, which is not in any surviving manuscript — evidence of Christian additions circulating."
-   }
+   },
+   "sources": [
+    {
+     "label": "Steve Mason, Josephus and the New Testament, 2nd ed. (Hendrickson, 2003)",
+     "url": "https://search.worldcat.org/search?q=Mason%20Josephus%20and%20the%20New%20Testament",
+     "kind": "scholarship"
+    },
+    {
+     "label": "John Painter, Just James: The Brother of Jesus in History and Tradition (1997)",
+     "url": "https://search.worldcat.org/search?q=Painter%20Just%20James%20Brother%20of%20Jesus",
+     "kind": "scholarship"
+    }
+   ]
   },
   {
    "id": "temple-70",
@@ -1093,7 +1499,19 @@
     "status": "transmission",
     "transmission": "As Josephus above; Tacitus' Histories survive in one 11th-century manuscript.",
     "note": "An Old Slavonic version of the Jewish War contains long passages about John the Baptist and Jesus that are absent from the Greek; scholars regard them as medieval Christian additions."
-   }
+   },
+   "sources": [
+    {
+     "label": "Steve Mason, Josephus and the New Testament, 2nd ed. (Hendrickson, 2003)",
+     "url": "https://search.worldcat.org/search?q=Mason%20Josephus%20and%20the%20New%20Testament",
+     "kind": "scholarship"
+    },
+    {
+     "label": "Martin Goodman, Rome and Jerusalem: The Clash of Ancient Civilizations (2007)",
+     "url": "https://search.worldcat.org/search?q=Goodman%20Rome%20and%20Jerusalem%20Clash%20of%20Ancient%20Civilizations",
+     "kind": "scholarship"
+    }
+   ]
   },
   {
    "id": "aretas",
@@ -1123,7 +1541,19 @@
     "status": "transmission",
     "transmission": "As Josephus above.",
     "note": ""
-   }
+   },
+   "sources": [
+    {
+     "label": "Steve Mason, Josephus and the New Testament, 2nd ed. (Hendrickson, 2003)",
+     "url": "https://search.worldcat.org/search?q=Mason%20Josephus%20and%20the%20New%20Testament",
+     "kind": "scholarship"
+    },
+    {
+     "label": "Douglas A. Campbell, 'An Anchor for Pauline Chronology: Paul's Flight from the Ethnarch of King Aretas', JBL 121 (2002)",
+     "url": "https://search.worldcat.org/search?q=Campbell%20Anchor%20for%20Pauline%20Chronology%20Aretas",
+     "kind": "scholarship"
+    }
+   ]
   },
   {
    "id": "nero",
@@ -1154,7 +1584,19 @@
     "status": "transmission",
     "transmission": "Tacitus as above; Suetonius from the 9th century.",
     "note": "The 666 = Nero calculation is the most common scholarly reading, not the only one."
-   }
+   },
+   "sources": [
+    {
+     "label": "E. P. Sanders, The Historical Figure of Jesus (Penguin, 1993)",
+     "url": "https://search.worldcat.org/search?q=Sanders%20The%20Historical%20Figure%20of%20Jesus",
+     "kind": "scholarship"
+    },
+    {
+     "label": "Brent D. Shaw, 'The Myth of the Neronian Persecution', Journal of Roman Studies 105 (2015) — and the replies to it",
+     "url": "https://search.worldcat.org/search?q=Shaw%20Myth%20of%20the%20Neronian%20Persecution",
+     "kind": "scholarship"
+    }
+   ]
   }
  ],
  "textStatus": {

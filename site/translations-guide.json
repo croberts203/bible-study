@@ -1,55 +1,320 @@
 {
-  "approaches": {
-    "original": { "label": "Original language", "color": "#6a1b9a", "desc": "The Hebrew, Aramaic or Greek itself." },
-    "literal": { "label": "Word for word", "color": "#1565c0", "desc": "Keeps the original word order and idioms where English allows. Best for study; can read stiffly." },
-    "balanced": { "label": "Balanced", "color": "#2e7d32", "desc": "Accurate to the words but in natural English. The best all-round choice." },
-    "dynamic": { "label": "Thought for thought", "color": "#ef6c00", "desc": "Translates the meaning of each sentence; easy to read, but more interpretation is built in." },
-    "paraphrase": { "label": "Paraphrase", "color": "#c62828", "desc": "Free retelling. Good for a first reading, not for checking what the text says." }
+ "approaches": {
+  "original": {
+   "label": "Original language",
+   "color": "#6a1b9a",
+   "desc": "The Hebrew, Aramaic or Greek itself."
   },
-  "recommend": [
-    { "for": "Best overall in this app", "pick": "bsb", "why": "Berean Standard Bible (2022, public domain since 2023): modern, accurate, translated from the oldest manuscripts (critical Greek text; Leningrad Hebrew), readable aloud. Its word-for-word interlinear lines up with the Hebrew and Greek shown in the app." },
-    { "for": "Closest to the Hebrew and Greek words", "pick": "lsv", "why": "Literal Standard Version (2020): a modern update of Young's Literal Translation, preserves Hebrew verb tenses and the divine name (YHWH). Use it beside the BSB to see what is being smoothed over." },
-    { "for": "The Hebrew Bible on its own terms", "pick": "jps", "why": "JPS Tanakh 1917: the Jewish Publication Society's translation from the Hebrew, without Christian interpretation (e.g. 'young woman' in Isaiah 7:14). Use it for the Old Testament prophecy studies." },
-    { "for": "The Greek Old Testament the apostles quoted", "pick": "lxxeng2", "why": "Updated Brenton Septuagint: shows what Greek-speaking readers, including the New Testament writers, read." },
-    { "for": "Scholarly standard (outside this app)", "pick": null, "name": "NRSVue (New Revised Standard Version Updated Edition, 2021)", "why": "Prepared by an ecumenical committee including Jewish scholars; the usual choice in universities. Copyrighted, so it can't be bundled; the 'Compare translations' link opens it on BibleGateway." },
-    { "for": "Best translator's notes (outside this app)", "pick": null, "name": "NET Bible", "why": "Free to read online with about 60,000 notes explaining every difficult translation choice and textual variant." }
-  ],
-  "items": [
-    { "id": "wlc", "approach": "original", "year": "c. 1008", "basis": "Leningrad Codex, the oldest complete Hebrew Bible", "note": "Standard text of modern Hebrew Bibles (BHS)." },
-    { "id": "aleppo", "approach": "original", "year": "c. 930", "basis": "Aleppo Codex", "note": "Older and more carefully vowel-pointed than Leningrad, but most of the Torah was lost in 1947." },
-    { "id": "tr", "approach": "original", "year": "1550", "basis": "Stephanus' Textus Receptus", "note": "The Greek behind the KJV, based on late medieval manuscripts. Includes passages absent from the oldest manuscripts (e.g. 1 John 5:7)." },
-    { "id": "lxx", "approach": "original", "year": "3rd–1st c. BC", "basis": "Septuagint (Greek Old Testament)", "note": "See the Septuagint study for where it departs from the Hebrew." },
-    { "id": "ylt", "approach": "literal", "year": "1898", "basis": "Masoretic Text; Textus Receptus", "note": "Extremely literal; uses 'Jehovah' for the divine name." },
-    { "id": "lsv", "approach": "literal", "year": "2020", "basis": "Masoretic Text; Textus Receptus with critical notes", "note": "Modern revision of YLT." },
-    { "id": "kjv", "approach": "literal", "year": "1611 (1769 ed.)", "basis": "Masoretic Text; Textus Receptus", "note": "Majestic and influential; archaic English and later-manuscript readings; some known mistranslations ('unicorn', 'Easter' in Acts 12:4)." },
-    { "id": "asv", "approach": "literal", "year": "1901", "basis": "Masoretic Text; Westcott–Hort Greek", "note": "Very literal; uses 'Jehovah'." },
-    { "id": "geneva", "approach": "literal", "year": "1599", "basis": "Masoretic Text; Textus Receptus", "note": "The Bible of Shakespeare and the Pilgrims." },
-    { "id": "dra", "approach": "literal", "year": "1582–1752", "basis": "Latin Vulgate", "note": "A translation of a translation (Latin); Catholic." },
-    { "id": "webster", "approach": "literal", "year": "1833", "basis": "KJV revised", "note": "KJV with updated words." },
-    { "id": "jps", "approach": "literal", "year": "1917", "basis": "Masoretic Text", "note": "Jewish translation; Old Testament only." },
-    { "id": "met", "approach": "balanced", "year": "2023", "basis": "Leningrad Codex (BSB conformed)", "note": "Old Testament only." },
-    { "id": "bsb", "approach": "balanced", "year": "2022", "basis": "Masoretic Text with DSS & LXX notes; critical Greek text", "note": "Recommended." },
-    { "id": "msb", "approach": "balanced", "year": "2022", "basis": "As BSB, but the Majority (Byzantine) Greek text", "note": "Shows what the BSB would look like from later manuscripts." },
-    { "id": "web", "approach": "balanced", "year": "2000–2020", "basis": "Masoretic Text; Majority Text", "note": "Modern, public domain; uses 'Yahweh'." },
-    { "id": "wmb", "approach": "balanced", "year": "2020", "basis": "WEB", "note": "Messianic Jewish wording of the WEB." },
-    { "id": "ulb", "approach": "literal", "year": "2017", "basis": "Critical texts", "note": "Made as a base for translators." },
-    { "id": "oeb", "approach": "dynamic", "year": "2010s (in progress)", "basis": "Critical texts", "note": "Incomplete Old Testament." },
-    { "id": "fbv", "approach": "dynamic", "year": "2018", "basis": "Critical Greek text", "note": "New Testament and Psalms." },
-    { "id": "t4t", "approach": "paraphrase", "year": "2008–2017", "basis": "Critical texts", "note": "Spells out every implied meaning; designed for translators." },
-    { "id": "lxxeng", "approach": "literal", "year": "1844", "basis": "Septuagint (Codex Vaticanus)", "note": "Brenton's English Septuagint." },
-    { "id": "lxxeng2", "approach": "literal", "year": "2020", "basis": "Septuagint", "note": "Updated Brenton." }
-  ],
-  "outside": [
-    { "name": "NRSVue", "approach": "balanced", "note": "Academic standard; ecumenical with Jewish participation." },
-    { "name": "ESV", "approach": "literal", "note": "Popular evangelical literal translation." },
-    { "name": "NASB 2020", "approach": "literal", "note": "One of the most literal modern translations." },
-    { "name": "NIV 2011", "approach": "balanced", "note": "Most widely read modern English Bible." },
-    { "name": "CSB", "approach": "balanced", "note": "'Optimal equivalence' between literal and readable." },
-    { "name": "NET", "approach": "balanced", "note": "Free online with extensive translator's notes." },
-    { "name": "JPS Tanakh (1985)", "approach": "balanced", "note": "Modern Jewish translation of the Hebrew Bible." },
-    { "name": "Robert Alter, The Hebrew Bible (2018)", "approach": "literal", "note": "Literary translation by a single scholar, with commentary." },
-    { "name": "NETS (New English Translation of the Septuagint)", "approach": "literal", "note": "Scholarly English Septuagint; free PDF from the translators." },
-    { "name": "NLT", "approach": "dynamic", "note": "Easy reading." },
-    { "name": "The Message", "approach": "paraphrase", "note": "One author's paraphrase." }
-  ]
+  "literal": {
+   "label": "Word for word",
+   "color": "#1565c0",
+   "desc": "Keeps the original word order and idioms where English allows. Best for study; can read stiffly."
+  },
+  "balanced": {
+   "label": "Balanced",
+   "color": "#2e7d32",
+   "desc": "Accurate to the words but in natural English. The best all-round choice."
+  },
+  "dynamic": {
+   "label": "Thought for thought",
+   "color": "#ef6c00",
+   "desc": "Translates the meaning of each sentence; easy to read, but more interpretation is built in."
+  },
+  "paraphrase": {
+   "label": "Paraphrase",
+   "color": "#c62828",
+   "desc": "Free retelling. Good for a first reading, not for checking what the text says."
+  }
+ },
+ "recommend": [
+  {
+   "for": "Best overall in this app",
+   "pick": "bsb",
+   "why": "Berean Standard Bible (2022, public domain since 2023): modern, accurate, translated from the oldest manuscripts (critical Greek text; Leningrad Hebrew), readable aloud. Its word-for-word interlinear lines up with the Hebrew and Greek shown in the app."
+  },
+  {
+   "for": "Closest to the Hebrew and Greek words",
+   "pick": "lsv",
+   "why": "Literal Standard Version (2020): a modern update of Young's Literal Translation, preserves Hebrew verb tenses and the divine name (YHWH). Use it beside the BSB to see what is being smoothed over."
+  },
+  {
+   "for": "The Hebrew Bible on its own terms",
+   "pick": "jps",
+   "why": "JPS Tanakh 1917: the Jewish Publication Society's translation from the Hebrew, without Christian interpretation (e.g. 'young woman' in Isaiah 7:14). Use it for the Old Testament prophecy studies."
+  },
+  {
+   "for": "The Greek Old Testament the apostles quoted",
+   "pick": "lxxeng2",
+   "why": "Updated Brenton Septuagint: shows what Greek-speaking readers, including the New Testament writers, read."
+  },
+  {
+   "for": "Scholarly standard (outside this app)",
+   "pick": null,
+   "name": "NRSVue (New Revised Standard Version Updated Edition, 2021)",
+   "why": "Prepared by an ecumenical committee including Jewish scholars; the usual choice in universities. Copyrighted, so it can't be bundled; the 'Compare translations' link opens it on BibleGateway."
+  },
+  {
+   "for": "Best translator's notes (outside this app)",
+   "pick": null,
+   "name": "NET Bible",
+   "why": "Free to read online with about 60,000 notes explaining every difficult translation choice and textual variant."
+  }
+ ],
+ "items": [
+  {
+   "id": "wlc",
+   "approach": "original",
+   "year": "c. 1008",
+   "basis": "Leningrad Codex, the oldest complete Hebrew Bible",
+   "note": "Standard text of modern Hebrew Bibles (BHS)."
+  },
+  {
+   "id": "aleppo",
+   "approach": "original",
+   "year": "c. 930",
+   "basis": "Aleppo Codex",
+   "note": "Older and more carefully vowel-pointed than Leningrad, but most of the Torah was lost in 1947."
+  },
+  {
+   "id": "tr",
+   "approach": "original",
+   "year": "1550",
+   "basis": "Stephanus' Textus Receptus",
+   "note": "The Greek behind the KJV, based on late medieval manuscripts. Includes passages absent from the oldest manuscripts (e.g. 1 John 5:7)."
+  },
+  {
+   "id": "lxx",
+   "approach": "original",
+   "year": "3rd–1st c. BC",
+   "basis": "Septuagint (Greek Old Testament)",
+   "note": "See the Septuagint study for where it departs from the Hebrew."
+  },
+  {
+   "id": "ylt",
+   "approach": "literal",
+   "year": "1898",
+   "basis": "Masoretic Text; Textus Receptus",
+   "note": "Extremely literal; uses 'Jehovah' for the divine name."
+  },
+  {
+   "id": "lsv",
+   "approach": "literal",
+   "year": "2020",
+   "basis": "Masoretic Text; Textus Receptus with critical notes",
+   "note": "Modern revision of YLT."
+  },
+  {
+   "id": "kjv",
+   "approach": "literal",
+   "year": "1611 (1769 ed.)",
+   "basis": "Masoretic Text; Textus Receptus",
+   "note": "Majestic and influential; archaic English and later-manuscript readings; some known mistranslations ('unicorn', 'Easter' in Acts 12:4)."
+  },
+  {
+   "id": "asv",
+   "approach": "literal",
+   "year": "1901",
+   "basis": "Masoretic Text; Westcott–Hort Greek",
+   "note": "Very literal; uses 'Jehovah'."
+  },
+  {
+   "id": "geneva",
+   "approach": "literal",
+   "year": "1599",
+   "basis": "Masoretic Text; Textus Receptus",
+   "note": "The Bible of Shakespeare and the Pilgrims."
+  },
+  {
+   "id": "dra",
+   "approach": "literal",
+   "year": "1582–1752",
+   "basis": "Latin Vulgate",
+   "note": "A translation of a translation (Latin); Catholic."
+  },
+  {
+   "id": "webster",
+   "approach": "literal",
+   "year": "1833",
+   "basis": "KJV revised",
+   "note": "KJV with updated words."
+  },
+  {
+   "id": "jps",
+   "approach": "literal",
+   "year": "1917",
+   "basis": "Masoretic Text",
+   "note": "Jewish translation; Old Testament only."
+  },
+  {
+   "id": "met",
+   "approach": "balanced",
+   "year": "2023",
+   "basis": "Leningrad Codex (BSB conformed)",
+   "note": "Old Testament only."
+  },
+  {
+   "id": "bsb",
+   "approach": "balanced",
+   "year": "2022",
+   "basis": "Masoretic Text with DSS & LXX notes; critical Greek text",
+   "note": "Recommended."
+  },
+  {
+   "id": "msb",
+   "approach": "balanced",
+   "year": "2022",
+   "basis": "As BSB, but the Majority (Byzantine) Greek text",
+   "note": "Shows what the BSB would look like from later manuscripts."
+  },
+  {
+   "id": "web",
+   "approach": "balanced",
+   "year": "2000–2020",
+   "basis": "Masoretic Text; Majority Text",
+   "note": "Modern, public domain; uses 'Yahweh'."
+  },
+  {
+   "id": "wmb",
+   "approach": "balanced",
+   "year": "2020",
+   "basis": "WEB",
+   "note": "Messianic Jewish wording of the WEB."
+  },
+  {
+   "id": "ulb",
+   "approach": "literal",
+   "year": "2017",
+   "basis": "Critical texts",
+   "note": "Made as a base for translators."
+  },
+  {
+   "id": "oeb",
+   "approach": "dynamic",
+   "year": "2010s (in progress)",
+   "basis": "Critical texts",
+   "note": "Incomplete Old Testament."
+  },
+  {
+   "id": "fbv",
+   "approach": "dynamic",
+   "year": "2018",
+   "basis": "Critical Greek text",
+   "note": "New Testament and Psalms."
+  },
+  {
+   "id": "t4t",
+   "approach": "paraphrase",
+   "year": "2008–2017",
+   "basis": "Critical texts",
+   "note": "Spells out every implied meaning; designed for translators."
+  },
+  {
+   "id": "lxxeng",
+   "approach": "literal",
+   "year": "1844",
+   "basis": "Septuagint (Codex Vaticanus)",
+   "note": "Brenton's English Septuagint."
+  },
+  {
+   "id": "lxxeng2",
+   "approach": "literal",
+   "year": "2020",
+   "basis": "Septuagint",
+   "note": "Updated Brenton."
+  }
+ ],
+ "outside": [
+  {
+   "name": "NRSVue",
+   "approach": "balanced",
+   "note": "Academic standard; ecumenical with Jewish participation."
+  },
+  {
+   "name": "ESV",
+   "approach": "literal",
+   "note": "Popular evangelical literal translation."
+  },
+  {
+   "name": "NASB 2020",
+   "approach": "literal",
+   "note": "One of the most literal modern translations."
+  },
+  {
+   "name": "NIV 2011",
+   "approach": "balanced",
+   "note": "Most widely read modern English Bible."
+  },
+  {
+   "name": "CSB",
+   "approach": "balanced",
+   "note": "'Optimal equivalence' between literal and readable."
+  },
+  {
+   "name": "NET",
+   "approach": "balanced",
+   "note": "Free online with extensive translator's notes."
+  },
+  {
+   "name": "JPS Tanakh (1985)",
+   "approach": "balanced",
+   "note": "Modern Jewish translation of the Hebrew Bible."
+  },
+  {
+   "name": "Robert Alter, The Hebrew Bible (2018)",
+   "approach": "literal",
+   "note": "Literary translation by a single scholar, with commentary."
+  },
+  {
+   "name": "NETS (New English Translation of the Septuagint)",
+   "approach": "literal",
+   "note": "Scholarly English Septuagint; free PDF from the translators."
+  },
+  {
+   "name": "NLT",
+   "approach": "dynamic",
+   "note": "Easy reading."
+  },
+  {
+   "name": "The Message",
+   "approach": "paraphrase",
+   "note": "One author's paraphrase."
+  }
+ ],
+ "reading": [
+  {
+   "label": "Bruce M. Metzger, The Bible in Translation: Ancient and English Versions (Baker, 2001)",
+   "url": "https://search.worldcat.org/search?q=Metzger%20The%20Bible%20in%20Translation%20Ancient%20and%20English%20Versions",
+   "kind": "scholarship"
+  },
+  {
+   "label": "Gordon D. Fee & Mark L. Strauss, How to Choose a Translation for All Its Worth (Zondervan, 2007)",
+   "url": "https://search.worldcat.org/search?q=Fee%20Strauss%20How%20to%20Choose%20a%20Translation%20for%20All%20Its%20Worth",
+   "kind": "scholarship"
+  },
+  {
+   "label": "Eugene A. Nida & Charles R. Taber, The Theory and Practice of Translation (Brill, 1969)",
+   "url": "https://search.worldcat.org/search?q=Nida%20Taber%20Theory%20and%20Practice%20of%20Translation",
+   "kind": "scholarship"
+  },
+  {
+   "label": "David Daniell, The Bible in English: Its History and Influence (Yale, 2003)",
+   "url": "https://search.worldcat.org/search?q=Daniell%20The%20Bible%20in%20English%20History%20and%20Influence",
+   "kind": "scholarship"
+  },
+  {
+   "label": "Leland Ryken, The Word of God in English (Crossway, 2002) — the case for word-for-word translation",
+   "url": "https://search.worldcat.org/search?q=Ryken%20The%20Word%20of%20God%20in%20English",
+   "kind": "scholarship"
+  },
+  {
+   "label": "Jason BeDuhn, Truth in Translation: Accuracy and Bias in English Translations of the New Testament (2003)",
+   "url": "https://search.worldcat.org/search?q=BeDuhn%20Truth%20in%20Translation%20Accuracy%20and%20Bias",
+   "kind": "scholarship"
+  },
+  {
+   "label": "Compare English translations of any verse side by side (Bible Gateway)",
+   "url": "https://www.biblegateway.com/",
+   "kind": "primary"
+  }
+ ]
 }

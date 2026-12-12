@@ -1788,7 +1788,7 @@ function viewSettings() {
       h("a", { class: "card study-card", href: "#/search" }, h("div", { class: "study-icon" }, "⌕"), h("div", {}, h("strong", {}, "Search"), h("p", { class: "small muted" }, "Words, phrases, Hebrew and Greek words, or Strong's numbers."))),
       h("a", { class: "card study-card", href: "#/plans" }, h("div", { class: "study-icon" }, "🗓"), h("div", {}, h("strong", {}, "Reading plans"), h("p", { class: "small muted" }, "Read through the Bible on a schedule."))),
       h("a", { class: "card study-card", href: "#/saved" }, h("div", { class: "study-icon" }, "★"), h("div", {}, h("strong", {}, "Saved"), h("p", { class: "small muted" }, "Your bookmarks, highlights, notes and verdicts.")))),
-    h("section", {}, h("h2", {}, "About & sources"), h("p", {}, h("a", { href: "#/about" }, `About ${CONFIG.appName}, translations and data sources ›`))),
+    h("section", {}, h("h2", {}, "About & sources"), h("p", {}, h("a", { href: "#/about" }, `About ${CONFIG.appName}, translations and data sources ›`)), h("p", {}, h("a", { href: "/privacy.html" }, "Privacy and terms ›"), " · ", h("a", { href: "mailto:chris@biblestruth.com" }, "Contact / report a mistake"))),
     h("section", {}, h("h2", {}, "Audio"), voiceBox),
     h("section", {}, h("h2", {}, "Reading"),
       h("label", { class: "field" }, "Text size ",
@@ -2150,6 +2150,7 @@ function nthPanel(x) {
     h("h3", {}, "✝ New Testament"), h("p", {}, x.nt.says),
     x.nt.refs.map((r) => h("details", {}, h("summary", {}, fmtRef(r)), passageBox(r, [r]))),
     h("h3", {}, "Why they don't agree"), h("p", { class: "def" }, x.why),
+    refsBlock(x.sources),
     h("h3", {}, "Learn more"), h("ul", { class: "ext-list" }, wikiLinks(x.wiki)),
     learnMore(x.title, [...x.hebrew.refs, ...x.nt.refs], [], "contradiction").slice(1));
 }
@@ -2184,7 +2185,8 @@ function viewTranslations() {
     h("p", { class: "muted small" }, "Plus the foreign-language Bibles, and about 1,500 more from the online library (Read → Translations)."),
     h("h2", {}, "Well-known translations that can't be included"),
     h("p", { class: "small" }, "These are copyrighted; the 'Compare translations' link on any verse opens them on BibleGateway."),
-    h("ul", {}, tguide.outside.map((o) => h("li", {}, statusChip(A[o.approach], A[o.approach]?.label), " ", h("strong", {}, o.name), ` — ${o.note}`))));
+    h("ul", {}, tguide.outside.map((o) => h("li", {}, statusChip(A[o.approach], A[o.approach]?.label), " ", h("strong", {}, o.name), ` — ${o.note}`))),
+    tguide.reading?.length ? [h("h2", {}, "Further reading"), refsBlock(tguide.reading)] : null);
 }
 
 // ================================================================ color key
@@ -2312,7 +2314,8 @@ function msPanel(m, forBook) {
       f.who ? [h("dt", {}, "By whom"), h("dd", {}, f.who)] : null,
       f.context ? [h("dt", {}, "The story"), h("dd", {}, f.context)] : null),
     m.note ? h("p", { class: "def" }, m.note) : null,
-    h("ul", { class: "ext-list" }, (m.links || []).map((u) => h("li", {}, extLink(u, u.includes("ntvmr") ? "Official manuscript register (INTF, Münster)" : u.includes("deadseascrolls") ? "Leon Levy Dead Sea Scrolls Digital Library" : u.includes("wikipedia") ? `Wikipedia: ${decodeURIComponent(u.split("/wiki/")[1]).replace(/_/g, " ")}` : u)))));
+    h("ul", { class: "ext-list" }, (m.links || []).map((u) => h("li", {}, extLink(u, u.includes("ntvmr") ? "Official manuscript register (INTF, Münster)" : u.includes("deadseascrolls") ? "Leon Levy Dead Sea Scrolls Digital Library" : u.includes("wikipedia") ? `Wikipedia: ${decodeURIComponent(u.split("/wiki/")[1]).replace(/_/g, " ")}` : u)))),
+    refsBlock(m.sources));
 }
 function viewManuscripts() {
   const list = [...mss.items].sort((a, z) => a.y - z.y);
@@ -2566,7 +2569,8 @@ function ancientPanel(x) {
     h("h3", {}, "The biblical passages"), x.refs.map((ref) => h("details", {}, h("summary", {}, fmtRef(ref)), passageBox(ref, [ref]))),
     h("h3", {}, "Read the source"), h("ul", { class: "ext-list" }, x.links.map((l) => h("li", {}, extLink(l.url, l.label)))),
     x.links.length ? null : h("p", { class: "muted small" }, "No reliable free online edition; see the museum or the published edition named above."),
-    x.wiki?.length ? h("ul", { class: "ext-list" }, wikiLinks(x.wiki)) : null);
+    x.wiki?.length ? h("ul", { class: "ext-list" }, wikiLinks(x.wiki)) : null,
+    refsBlock(x.sources));
 }
 function viewAncient(_p, q) {
   const rel = q.get("rel") || "", t = q.get("t") || "";
