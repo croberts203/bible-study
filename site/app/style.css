@@ -388,3 +388,5 @@ details.fold > summary::before { content: "▸ "; color: var(--muted); } details
 .refs-block .ext-list li { margin: .25rem 0; line-height: 1.35; }
 .panel-body .ext-list { max-width: 100%; }
 .panel-body .ext-list a { white-space: normal; }
+.atro-box { border-left: 4px solid #ad1457; margin-bottom: 1rem; }
+.atro-box h2 { margin-top: 0; font-size: 1.15rem; }

@@ -191,7 +191,7 @@ function route() {
   const [path, query] = location.hash.replace(/^#\/?/, "").split("?");
   const parts = path.split("/").filter(Boolean).map(decodeURIComponent);
   const name = routes[parts[0]] ? parts[0] : "read";
-  const tabOf = { compare: "study", differences: "study", contradictions: "study", topic: "study", hard: "study", history: "study", prophecy: "study", ntcontext: "study", ask: "ask", ancient: "study", books: "study", quotes: "study", authorship: "study", manuscripts: "study", early: "study", septuagint: "study", nthebrew: "study", translations: "study", colors: "study", full: "read", about: "settings", search: "settings", plans: "settings", saved: "settings", accuracy: "study", discrepancies: "discrepancies" };
+  const tabOf = { compare: "study", differences: "study", contradictions: "study", topic: "study", hard: "hard", history: "study", prophecy: "study", ntcontext: "study", ask: "ask", ancient: "study", books: "study", quotes: "study", authorship: "study", manuscripts: "study", early: "study", septuagint: "study", nthebrew: "study", translations: "study", colors: "study", full: "read", about: "settings", search: "settings", plans: "settings", saved: "settings", accuracy: "study", discrepancies: "discrepancies" };
   for (const a of document.querySelectorAll("nav a")) a.classList.toggle("active", a.dataset.r === (tabOf[name] || name));
   closePanel();
   stopSpeech();
@@ -960,13 +960,28 @@ const HARD_SHORT = { god: "God's actions", sexual: "Sexual violence", massacre: 
 const HARD_VERDICTS = ["", "The text condemns it", "The text commands or approves it", "Reported without judgment",
   "Wrong, whatever the text intends", "Justified in its context", "Hyperbole or imagery, not literal", "Unresolved"];
 
+/** Atrocity / hard-passage entries that match a free-text query (title, description, category, book). */
+function hardMatches(query) {
+  const terms = query.toLowerCase().split(/\s+/).filter(Boolean);
+  if (!terms.length) return hard.items;
+  const syn = { atrocity: "", atrocities: "", genocide: "massacre", massacres: "massacre", slaughter: "massacre", killing: "massacre", war: "massacre", rape: "sexual", slaves: "slavery", slave: "slavery", sacrifice: "children", children: "children", women: "women", punishment: "law", stoning: "law", violence: "" };
+  return hard.items.filter((x) => {
+    const hay = [x.title, x.what, hard.categories[x.cat], HARD_SHORT[x.cat], x.cat, ...(x.refs || []).map(fmtRef), ...(x.views || [])].join(" ").toLowerCase();
+    return terms.every((t) => (t in syn) ? (!syn[t] || x.cat === syn[t] || hay.includes(t)) : hay.includes(t));
+  });
+}
 function viewHard(_p, q) {
   const cat = q.get("cat") || "";
   const stance = q.get("stance") || "";
-  const items = hard.items.filter((x) => (!cat || x.cat === cat) && (!stance || x.stance === stance || (stance === "commanded" && x.stance === "law")));
+  const tq = q.get("q") || "";
+  const items = hardMatches(tq).filter((x) => (!cat || x.cat === cat) && (!stance || x.stance === stance || (stance === "commanded" && x.stance === "law")));
   const chip = (id, label) => h("a", { class: `chip${cat === id ? " on" : ""}`, href: `#/hard${id ? "?cat=" + id : ""}` }, label);
+  const box = h("input", { type: "search", class: "study-search", value: tq, placeholder: "Search atrocities — e.g. Midian, children, Jericho, slavery, Judges 19",
+    onkeydown: (e) => { if (e.key === "Enter") { const p = new URLSearchParams(); if (box.value.trim()) p.set("q", box.value.trim()); if (cat) p.set("cat", cat); if (stance) p.set("stance", stance); location.hash = "#/hard" + (p.toString() ? "?" + p : ""); } } });
   fill(main(),
-    h("h1", {}, "Morality: hard passages"),
+    h("h1", {}, "Atrocities and hard passages"),
+    h("div", { class: "row" }, box, tq ? h("a", { class: "btn", href: "#/hard" }, "Clear") : null),
+    tq ? h("p", { class: "muted small" }, `${items.length} entr${items.length === 1 ? "y" : "ies"} match “${tq}”`) : null,
     h("p", { class: "lead" }, "Passages describing or commanding sexual violence, mass killing, violence against children, slavery and harsh punishments — and texts later used to justify harm. Each entry says what happens (without graphic detail), how the text itself presents it, and the main ways readers interpret it. These verses are marked in the reader."),
     h("div", { class: "chips" }, chip("", `All (${hard.items.length})`),
       Object.keys(hard.categories).map((k) => chip(k, `${HARD_SHORT[k] || k} (${hard.items.filter((x) => x.cat === k).length})`))),
@@ -1536,7 +1551,16 @@ async function viewSearch(_p, q) {
     const re = new RegExp(`(${words.map((x) => x.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|")})`, "ig");
     return t.split(re).map((part, i) => (i % 2 ? h("mark", {}, part) : part));
   };
-  fill(results, 
+  const broad = /atroc|genocid|massacr|slaughter|violen|rape|slaver|hard passage/i.test(query);
+  const atro = broad ? hard.items : hardMatches(query);
+  const atroBox = (broad || (atro.length && atro.length <= 12))
+    ? h("div", { class: "card atro-box" },
+        h("h2", {}, "⚠ Atrocities and hard passages"),
+        h("p", { class: "small" }, broad ? `The site lists ${hard.items.length} passages describing or commanding mass killing, sexual violence, violence against children, slavery and harsh punishments.` : `${atro.length} entr${atro.length === 1 ? "y" : "ies"} in the atrocities list match your search:`),
+        broad ? null : h("ul", {}, atro.map((x) => h("li", {}, h("button", { class: "linkish", onclick: () => hardPanel(x) }, x.title), " ", h("span", { class: "muted small" }, x.refs.map(fmtRef).join("; "))))),
+        h("a", { class: "btn", href: `#/hard${broad ? "" : "?q=" + encodeURIComponent(query)}` }, "Open the atrocities list ›"))
+    : null;
+  fill(results, atroBox,
     h("p", {}, `${hits.length}${hits.length >= 1000 ? "+" : ""} verse${hits.length === 1 ? "" : "s"} in ${ver.toUpperCase()}`),
     h("ol", { class: "occ" }, hits.slice(0, 500).map(([bi, c, v, t]) => {
       const r = `${BOOKS[bi].osis}.${c}.${v}`;
