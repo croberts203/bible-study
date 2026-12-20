@@ -2836,7 +2836,7 @@ function viewProphecyCheck(_p, q) { location.replace("#/ask" + (q?.get("q") ? "?
 let ntq = null, qmatch = null;
 const pr = (r) => { const m = /^([1-3]?[A-Za-z]+)\.(\d+)\.(\d+)(?:-(\d+))?$/.exec(r || ""); return m ? { b: m[1], c: +m[2], v1: +m[3], v2: +(m[4] || m[3]) } : null; };
 const overlaps = (a, z) => { const p = pr(a), q = pr(z) || (() => { const o = parseOsis(z); return o ? { b: o.b, c: o.c, v1: o.v || 1, v2: o.v2 || o.v || 200 } : null; })(); return p && q && p.b === q.b && p.c === q.c && p.v1 <= q.v2 && q.v1 <= p.v2; };
-const MATCH = [[65, "Same wording as the Greek Septuagint", "#1565c0"], [40, "Close to the Septuagint, with changes", "#5c6bc0"], [0, "Own wording — differs from the Septuagint", "#8d6e63"]];
+const MATCH = [[60, "Same wording as the Greek Septuagint", "#1565c0"], [45, "Close to the Septuagint, with changes", "#5c6bc0"], [0, "Own wording — differs from the Septuagint", "#8d6e63"]];
 const matchBand = (s) => MATCH.find(([lo]) => s >= lo);
 async function loadNtq() {
   if (!ntq) ntq = (await getJSON("../nt-quotes.json")) || { items: [], flags: {} };

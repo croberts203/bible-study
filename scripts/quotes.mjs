@@ -29,7 +29,8 @@ for (const q of quotes.items) {
     const chs = new Set(r.b === "Ps" ? lxxPsalm(r.c) : [r.c]);
     for (const d of [-1, 1]) if (bk[String(r.c + d)]) chs.add(r.c + d);       // numbering differences (e.g. Joel 2:28 = 3:1, Mal 4 = 3)
     if (r.b === "Jer" && r.c >= 25) for (const k of Object.keys(bk)) chs.add(+k); // the Septuagint orders Jeremiah differently
-    let best = { score: 0 };
+    let best = { score: 0 }, home = { score: -1 };
+    const homeChs = new Set(r.b === "Ps" ? lxxPsalm(r.c) : [r.c]);
     for (const c of chs) {
       const ch = bk[String(c)]; if (!ch) continue;
       const vs = Object.keys(ch).map(Number).sort((a, z) => a - z);
@@ -38,9 +39,14 @@ for (const q of quotes.items) {
         if (!L.size) continue;
         let hit = 0; for (const s of N) if (L.has(s)) hit++;
         const score = hit / Math.min(N.size, L.size);
-        if (score > best.score) best = { score, at: `${r.b}.${c}.${vs[i]}${w > 1 ? "-" + vs[Math.min(i + w - 1, vs.length - 1)] : ""}` };
+        const at = `${r.b}.${c}.${vs[i]}${w > 1 ? "-" + vs[Math.min(i + w - 1, vs.length - 1)] : ""}`;
+        if (score > best.score) best = { score, at };
+        // the passage where the quotation should be (same chapter; Psalms may be one verse off because of titles)
+        if (homeChs.has(c) && vs[i] >= r.v1 - 1 && vs[i] <= r.v1 + 1 && score > home.score) home = { score, at };
       }
     }
+    // keep the expected place unless the wording is clearly found somewhere else (e.g. Septuagint chapter numbering)
+    if (home.at && !(best.score >= 0.5 && best.score >= home.score + 0.15)) best = home;
     if (best.at) per.push({ ot: o, lxxAt: best.at, score: Math.round(best.score * 100) });
   }
   if (!per.length) continue;
@@ -51,5 +57,5 @@ for (const q of quotes.items) {
 writeFileSync(join(out, "quote-match.json"), JSON.stringify(result));
 const vals = Object.values(result.items).map((x) => x.lxx);
 const band = (lo, hi) => vals.filter((v) => v >= lo && v < hi).length;
-console.log(`QUOTES matched ${done}/${quotes.items.length} (no Septuagint book for ${missingLxx}); >=75: ${band(75, 101)}, 50-74: ${band(50, 75)}, <50: ${band(0, 50)}`);
+console.log(`QUOTES matched ${done}/${quotes.items.length} (no Septuagint book for ${missingLxx}); >=60: ${band(60, 101)}, 45-59: ${band(45, 60)}, <45: ${band(0, 45)}`);
 for (const id of ["matt-1-23", "heb-10-5-7", "john-19-37", "acts-15-16-17", "matt-2-15", "rom-11-26-27"]) console.log("QUOTE", id, JSON.stringify(result.items[id] || null));
