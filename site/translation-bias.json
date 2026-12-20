@@ -117,6 +117,21 @@
      "NJPS (1985)",
      "the young woman is with child",
      "faithful"
+    ],
+    [
+     "NKJV",
+     "Behold, the virgin shall conceive",
+     "departs"
+    ],
+    [
+     "NET",
+     "Look, this young woman is about to conceive",
+     "faithful"
+    ],
+    [
+     "NLT",
+     "The virgin will conceive a child!",
+     "departs"
     ]
    ],
    "why": "ʿAlmah means a young woman of marriageable age; Hebrew's word for virgin is betulah. Harah is an adjective, 'pregnant', describing a present condition. Translations that read 'virgin… shall conceive' follow Matthew 1:23, which quotes the Septuagint's parthenos, so that the Old Testament matches the Christian reading.",
@@ -182,6 +197,21 @@
      "NET",
      "like a lion they pin my hands and feet",
      "faithful"
+    ],
+    [
+     "NKJV",
+     "They pierced My hands and My feet",
+     "slanted"
+    ],
+    [
+     "CSB",
+     "they pierced my hands and my feet",
+     "slanted"
+    ],
+    [
+     "NLT",
+     "They have pierced my hands and feet",
+     "slanted"
     ]
    ],
    "why": "The standard Hebrew text reads kaʾari, 'like a lion'. 'Pierced' follows the Septuagint (ōryxan, 'they dug') and assumes a Hebrew verb kaʾaru. A fragment from Naḥal Ḥever may support a verb, so this is a genuine textual question — but translations that print 'pierced' without a note give the reader a crucifixion prophecy the standard Hebrew does not contain.",
@@ -241,6 +271,26 @@
      "NJPS",
      "pay homage in good faith",
      "faithful"
+    ],
+    [
+     "NKJV",
+     "Kiss the Son",
+     "slanted"
+    ],
+    [
+     "NET",
+     "Give sincere homage!",
+     "faithful"
+    ],
+    [
+     "CSB",
+     "Pay homage to the Son",
+     "slanted"
+    ],
+    [
+     "NLT",
+     "Submit to God's royal son",
+     "slanted"
     ]
    ],
    "why": "The psalm uses the Hebrew word ben for 'son' in verse 7; bar here would be an Aramaic word in a Hebrew poem. Capitalised 'Son' turns an obscure phrase into a statement about the second person of the Trinity. The Septuagint, Aquila, Symmachus and Jerome all translated it without 'son'.",
@@ -290,6 +340,31 @@
      "JPS 1917",
      "For a child is born unto us… his name is called Pele-joez-el-gibbor-Abi-ad-sar-shalom",
      "faithful"
+    ],
+    [
+     "NKJV",
+     "His name will be called Wonderful, Counselor, Mighty God",
+     "slanted"
+    ],
+    [
+     "NET",
+     "He will be called: Extraordinary Strategist, Mighty God",
+     "slanted"
+    ],
+    [
+     "CSB",
+     "He will be named Wonderful Counselor, Mighty God",
+     "slanted"
+    ],
+    [
+     "NASB",
+     "His name will be called Wonderful Counselor, Mighty God",
+     "slanted"
+    ],
+    [
+     "NLT",
+     "he will be called: Wonderful Counselor, Mighty God",
+     "slanted"
     ]
    ],
    "why": "The Hebrew verbs are past (perfect) and the name is a sentence-name praising God, like Isaiah's own children's names (Shear-jashub, Maher-shalal-hash-baz) and kings' names (Hezekiah, 'YHWH strengthens'). Rendering the verbs as future and the name as a list of titles makes the child himself 'Mighty God' and 'Everlasting Father' — a reading Christian doctrine needs and the grammar does not require.",
@@ -344,6 +419,26 @@
      "JPS 1917",
      "unto one anointed, a prince",
      "faithful"
+    ],
+    [
+     "NKJV",
+     "until Messiah the Prince",
+     "departs"
+    ],
+    [
+     "NET",
+     "until an anointed one, a prince arrives",
+     "faithful"
+    ],
+    [
+     "CSB",
+     "until an Anointed One, the ruler",
+     "slanted"
+    ],
+    [
+     "NLT",
+     "until a ruler — the Anointed One — comes",
+     "slanted"
     ]
    ],
    "why": "There is no definite article: mashiach ('anointed') is used in the Hebrew Bible of kings, priests and even Cyrus (Isa 45:1). Adding 'the' and capitals turns 'an anointed leader' (in context probably Zerubbabel or Joshua the high priest, or Onias III) into a title for Jesus.",
@@ -398,6 +493,26 @@
      "JPS 1917",
      "whose goings forth are from of old, from ancient days",
      "faithful"
+    ],
+    [
+     "NKJV",
+     "whose goings forth are from of old, from everlasting",
+     "slanted"
+    ],
+    [
+     "NET",
+     "whose origins are in the distant past",
+     "faithful"
+    ],
+    [
+     "CSB",
+     "his origin is from antiquity, from ancient times",
+     "faithful"
+    ],
+    [
+     "NLT",
+     "whose origins are in the distant past",
+     "faithful"
     ]
    ],
    "why": "Yeme ʿolam, 'days of old', is used for Israel's past (Amos 9:11 'as in the days of old'; Mal 3:4). The point is that the ruler comes from David's ancient Bethlehem family. 'From everlasting' / 'days of eternity' imply a pre-existent, eternal being.",
@@ -449,6 +564,21 @@
     [
      "JPS 1917",
      "is like a son of the gods",
+     "faithful"
+    ],
+    [
+     "NET",
+     "like a son of the gods",
+     "faithful"
+    ],
+    [
+     "CSB",
+     "like a son of the gods",
+     "faithful"
+    ],
+    [
+     "NLT",
+     "the fourth looks like a god!",
      "faithful"
     ]
    ],
@@ -503,6 +633,31 @@
      "JPS 1917",
      "the spirit of God hovered",
      "faithful"
+    ],
+    [
+     "NKJV",
+     "the Spirit of God was hovering",
+     "slanted"
+    ],
+    [
+     "NET",
+     "the Spirit of God was moving over the surface",
+     "slanted"
+    ],
+    [
+     "CSB",
+     "the Spirit of God was hovering",
+     "slanted"
+    ],
+    [
+     "NASB",
+     "the Spirit of God was moving over the surface",
+     "slanted"
+    ],
+    [
+     "NLT",
+     "the Spirit of God was hovering",
+     "slanted"
     ]
    ],
    "why": "Ruach means wind, breath or spirit; in a scene of primeval waters (compare the wind that drives back the flood, Gen 8:1) 'wind' is natural. The capital S reads the Holy Spirit, a later Christian concept, into Genesis.",
@@ -551,6 +706,31 @@
      "NRSVue",
      "In the beginning when God created",
      "faithful"
+    ],
+    [
+     "NKJV",
+     "In the beginning God created",
+     "other"
+    ],
+    [
+     "NET",
+     "In the beginning God created",
+     "other"
+    ],
+    [
+     "CSB",
+     "In the beginning God created",
+     "other"
+    ],
+    [
+     "NASB",
+     "In the beginning God created",
+     "other"
+    ],
+    [
+     "NLT",
+     "In the beginning God created",
+     "other"
     ]
    ],
    "why": "Bereshit has no definite article and normally begins a dependent clause ('in the beginning of…'), as Rashi already noted in the 11th century. Read this way, the formless earth and waters already exist when God begins, as in other ancient Near Eastern creation stories; 'creation out of nothing' (creatio ex nihilo) is a later doctrine (2 Maccabees 7:28; 2nd-century Christian theologians). Both renderings are defended by Hebraists, so this is a choice rather than an error — but the traditional one is not neutral.",
@@ -598,6 +778,31 @@
     [
      "JPS 1917",
      "thou wilt not abandon my soul to the nether-world",
+     "faithful"
+    ],
+    [
+     "NKJV",
+     "You will not leave my soul in Sheol",
+     "faithful"
+    ],
+    [
+     "NET",
+     "you will not abandon me to Sheol",
+     "faithful"
+    ],
+    [
+     "CSB",
+     "you will not abandon me to Sheol",
+     "faithful"
+    ],
+    [
+     "NASB",
+     "You will not abandon my soul to Sheol",
+     "faithful"
+    ],
+    [
+     "NLT",
+     "you will not leave my soul among the dead",
      "faithful"
     ]
    ],
@@ -657,6 +862,26 @@
      "NJPS",
      "little less than divine",
      "faithful"
+    ],
+    [
+     "NKJV",
+     "a little lower than the angels",
+     "departs"
+    ],
+    [
+     "NET",
+     "a little less than the heavenly beings",
+     "other"
+    ],
+    [
+     "CSB",
+     "You made him little less than God",
+     "faithful"
+    ],
+    [
+     "NLT",
+     "only a little lower than God",
+     "faithful"
     ]
    ],
    "why": "Elohim is the ordinary word for God. 'Angels' comes from the Septuagint (angelous), which Hebrews 2:7 quotes to apply the psalm to Jesus being briefly 'made lower than the angels'. Here even the Jewish JPS 1917 followed the traditional rendering.",
@@ -707,6 +932,26 @@
      "NRSV",
      "O Day Star, son of Dawn",
      "faithful"
+    ],
+    [
+     "NET",
+     "you shining one, son of the dawn",
+     "faithful"
+    ],
+    [
+     "CSB",
+     "Shining morning star, son of the dawn",
+     "faithful"
+    ],
+    [
+     "NASB",
+     "star of the morning, son of the dawn",
+     "faithful"
+    ],
+    [
+     "NLT",
+     "you shining star, son of the morning",
+     "faithful"
     ]
    ],
    "why": "The poem is a taunt against 'the king of Babylon' (14:4), comparing his fall to the morning star fading at sunrise (echoing a Canaanite myth). 'Lucifer' ('light-bringer') is the Latin Vulgate's word for the morning star; later Christian tradition made it a name of Satan, and keeping it as a proper name in English reads that later legend into Isaiah.",
@@ -748,6 +993,16 @@
     [
      "NRSV",
      "I did not speak to them or command them concerning burnt offerings",
+     "faithful"
+    ],
+    [
+     "NKJV",
+     "I did not speak to your fathers, or command them… concerning burnt offerings",
+     "faithful"
+    ],
+    [
+     "NASB",
+     "I did not speak to your fathers, or command them… concerning burnt offerings",
      "faithful"
     ]
    ],
@@ -796,6 +1051,26 @@
      "JPS 1917",
      "slew Goliath the Gittite",
      "faithful"
+    ],
+    [
+     "NET",
+     "killed the brother of Goliath the Gittite",
+     "departs"
+    ],
+    [
+     "CSB",
+     "Elhanan… killed Goliath of Gath",
+     "faithful"
+    ],
+    [
+     "NASB",
+     "Elhanan… killed Goliath the Gittite",
+     "faithful"
+    ],
+    [
+     "NLT",
+     "killed the brother of Goliath of Gath",
+     "departs"
     ]
    ],
    "why": "1 Samuel 17 credits David; this verse credits Elhanan. 1 Chronicles 20:5 already harmonised it ('Lahmi the brother of Goliath'). Translations that insert 'the brother of' import Chronicles' fix into Samuel so the reader never sees the conflict. The KJV at least marks the added words in italics; most readers don't know what italics mean.",
@@ -843,6 +1118,31 @@
     [
      "NRSV",
      "I make weal and create woe",
+     "other"
+    ],
+    [
+     "NKJV",
+     "I make peace and create calamity",
+     "other"
+    ],
+    [
+     "NET",
+     "I bring about peace and create calamity",
+     "other"
+    ],
+    [
+     "CSB",
+     "creating well-being and disaster",
+     "other"
+    ],
+    [
+     "NASB",
+     "causing well-being and creating disaster",
+     "other"
+    ],
+    [
+     "NLT",
+     "I send good times and bad times",
      "other"
     ]
    ],
@@ -1231,6 +1531,21 @@
      "NJPS",
      "The LORD created me",
      "faithful"
+    ],
+    [
+     "NKJV",
+     "The LORD possessed me",
+     "slanted"
+    ],
+    [
+     "NET",
+     "The LORD created me as the beginning of his works",
+     "faithful"
+    ],
+    [
+     "NLT",
+     "The LORD formed me from the beginning",
+     "faithful"
     ]
    ],
    "why": "The Septuagint has ektisen, 'created'. In the 4th century Arius used this verse (with Wisdom identified as Christ) to argue the Son was created; orthodox writers then preferred 'possessed'. Most Hebraists read 'created' or 'brought forth' given the birth language in 8:24–25.",
@@ -1357,6 +1672,26 @@
      "Jerusalem Bible",
      "Yahweh, the God of your fathers",
      "faithful"
+    ],
+    [
+     "NKJV",
+     "The LORD God of your fathers",
+     "other"
+    ],
+    [
+     "NET",
+     "The LORD — the God of your fathers",
+     "other"
+    ],
+    [
+     "CSB",
+     "The LORD, the God of your ancestors",
+     "other"
+    ],
+    [
+     "NLT",
+     "Yahweh, the God of your ancestors",
+     "faithful"
     ]
    ],
    "why": "God's personal name occurs about 6,800 times. Following the Jewish custom of not pronouncing it (reading Adonai, 'Lord'), most English Bibles replace it with 'LORD' in small capitals. The effect is that readers can't see where the text uses a name and where a title — e.g. Psalm 110:1, 'The LORD (YHWH) said to my Lord (adoni)', which the New Testament argues from.",
@@ -1405,6 +1740,31 @@
      "JPS 1917",
      "Thou shalt not murder",
      "faithful"
+    ],
+    [
+     "NKJV",
+     "You shall not murder",
+     "faithful"
+    ],
+    [
+     "NET",
+     "You shall not murder",
+     "faithful"
+    ],
+    [
+     "CSB",
+     "Do not murder",
+     "faithful"
+    ],
+    [
+     "NASB",
+     "You shall not murder",
+     "faithful"
+    ],
+    [
+     "NLT",
+     "You must not murder",
+     "faithful"
     ]
    ],
    "why": "Ratsach is used for unlawful killing (murder, and manslaughter in Numbers 35), never for war or judicial execution, which the same law commands. 'Kill' makes the commandment seem to forbid all killing — a reading pacifists and opponents of capital punishment have built on.",
@@ -1446,6 +1806,26 @@
     [
      "NRSV",
      "he is like the horns of a wild ox",
+     "faithful"
+    ],
+    [
+     "NKJV",
+     "the strength of a wild ox",
+     "faithful"
+    ],
+    [
+     "NET",
+     "the strength of a wild ox",
+     "faithful"
+    ],
+    [
+     "NASB",
+     "the horns of the wild ox",
+     "faithful"
+    ],
+    [
+     "NLT",
+     "as strong as a wild ox",
      "faithful"
     ]
    ],
@@ -1737,6 +2117,31 @@
      "NJPS",
      "I shall dwell in the house of the LORD for many long years",
      "faithful"
+    ],
+    [
+     "NKJV",
+     "I will dwell in the house of the LORD forever",
+     "slanted"
+    ],
+    [
+     "NET",
+     "I will live in the LORD's house for the rest of my life",
+     "faithful"
+    ],
+    [
+     "CSB",
+     "I will dwell in the house of the LORD as long as I live",
+     "faithful"
+    ],
+    [
+     "NASB",
+     "I will dwell in the house of the LORD forever",
+     "slanted"
+    ],
+    [
+     "NLT",
+     "I will live in the house of the LORD forever",
+     "slanted"
     ]
    ],
    "why": "Orekh yamim, 'length of days', means a long life (Deut 30:20; Ps 91:16). 'For ever' turns a hope of lifelong worship at the Temple into a statement about eternal life in heaven.",
@@ -1785,6 +2190,26 @@
      "NJPS",
      "He may well slay me; I may have no hope",
      "faithful"
+    ],
+    [
+     "NKJV",
+     "Though He slay me, yet will I trust Him",
+     "slanted"
+    ],
+    [
+     "NET",
+     "Even if he slays me, I will hope in him",
+     "slanted"
+    ],
+    [
+     "CSB",
+     "Even if he kills me, I will hope in him",
+     "slanted"
+    ],
+    [
+     "NASB",
+     "Though He slays me, I will hope in Him",
+     "slanted"
     ]
    ],
    "why": "The written Hebrew has lo, 'not' (I have no hope); the scribes' marginal correction reads the same-sounding lo, 'to him'. Yachal means 'wait', not 'trust'. In context Job is defiant (13:15b 'but I will argue my ways to his face'), not submissive — the famous line reverses his meaning.",

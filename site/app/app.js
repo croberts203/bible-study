@@ -3243,7 +3243,7 @@ const FAMILIES = [
   ["Young's Literal family", "Word-for-word translations", [["ylt", "1898 · Robert Young"], ["lsv", "Literal Standard Version · revision of Young's"]]],
   ["Jewish Publication Society", "Jewish translations of the Hebrew Bible", [["jps", "1917"], ["@NJPS", "1985 · New JPS Tanakh"]]],
   ["Catholic", "Translations used in the Catholic Church", [["dra", "Douay-Rheims · from the Latin Vulgate"], ["@Jerusalem Bible", "1966"]]],
-  ["Other translations", "Independent translations", [["wyc", "1380s · Wycliffe, from the Latin"], ["darby", "1890 · John Nelson Darby"], ["bbe", "1965 · Bible in Basic English"], ["oeb", "Open English Bible"], ["ulb", "Unlocked Literal Bible"], ["t4t", "Translation for Translators"], ["fbv", "Free Bible Version · NT and Psalms"], ["emtv", "English Majority Text Version · NT"], ["@CSB", "2017 · Christian Standard Bible"], ["@NET", "New English Translation"]]],
+  ["Other translations", "Independent translations", [["wyc", "1380s · Wycliffe, from the Latin"], ["darby", "1890 · John Nelson Darby"], ["bbe", "1965 · Bible in Basic English"], ["oeb", "Open English Bible"], ["ulb", "Unlocked Literal Bible"], ["t4t", "Translation for Translators"], ["fbv", "Free Bible Version · NT and Psalms"], ["emtv", "English Majority Text Version · NT"], ["@CSB", "2017 · Christian Standard Bible"], ["@NET", "New English Translation"], ["@NLT", "1996/2015 · New Living Translation (meaning-based)"]]],
 ];
 const W = { faithful: 1, other: 0.75, convention: 0.75, slanted: 0.35, departs: 0 };
 /** Hand-checked ratings for one edition; with a parent, the parent's ratings fill in where the edition itself has none. */
@@ -3287,7 +3287,7 @@ async function viewAccuracy(_p, q) {
   const literal = (t) => (data?.translations || []).filter((x) => x.testament === t);
   const bar = (pct, good = true) => h("div", { class: "acc-bar" }, h("span", { style: `width:${Math.max(0, Math.min(100, pct))}%;${good ? "" : "background:#90a4ae"}` }), h("b", {}, `${pct}%`));
   const lv = (k, n) => n ? h("span", { class: `lvcount lv-${k}`, title: bias.levels[k]?.label }, `${n} ${k === "other" ? "interpretive" : k}`) : null;
-  const outside = ["NIV", "ESV", "NASB", "NRSV", "NRSVue", "CSB", "NKJV", "NJPS", "NET", "RSV (1952)"].map((n) => [n, biasRecord(n)]).filter(([, r]) => r.total >= 3)
+  const outside = ["NIV", "ESV", "NASB", "NRSV", "NRSVue", "CSB", "NKJV", "NJPS", "NET", "NLT", "RSV (1952)"].map((n) => [n, biasRecord(n)]).filter(([, r]) => r.total >= 3)
     .map(([n, r]) => [n, r, Math.round(((r.faithful * 1 + (r.other || 0) * 0.75 + r.slanted * 0.35) / r.total) * 100)]).sort((a, z) => z[2] - a[2]);
   fill(main(), h("h1", {}, "How faithful is my translation?"),
     h("p", { class: "lead" }, `Translations are ranked by how they handle the ${bias.items.filter((x) => x.test).length} passages where the meaning is actually at stake — "young woman" or "virgin", "murder" or "kill", "Sheol" or "hell", added verses, changed numbers, women made into men. Each translation's own text is checked automatically.`),
