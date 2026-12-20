@@ -45,7 +45,8 @@
     [
      "Mark.2.23-28"
     ]
-   ]
+   ],
+   "first": "Yes, as far as surviving records show: no older text gives a weekly day off to slaves, foreigners and animals."
   },
   {
    "id": "image",
@@ -71,7 +72,8 @@
     "childbirth-impurity",
     "wives-submit",
     "lev-25-slaves"
-   ]
+   ],
+   "first": "Partly. Egypt and Assyria already called the king the god's image; the Bible was the first to give the title to every man and woman."
   },
   {
    "id": "neighbor",
@@ -106,7 +108,8 @@
      "Deut.23.20",
      "Lev.25.44-46"
     ]
-   ]
+   ],
+   "first": "Yes for the wording: no older text commands loving a neighbour, or a foreigner, as yourself. Kindness to the weak was taught earlier."
   },
   {
    "id": "fugitive",
@@ -135,7 +138,8 @@
     [
      "Phlm.1.12"
     ]
-   ]
+   ],
+   "first": "Yes. Every other known ancient law and treaty required runaways to be returned."
   },
   {
    "id": "slaves",
@@ -162,7 +166,8 @@
     "daughter-sold",
     "lev-25-slaves",
     "nt-slaves"
-   ]
+   ],
+   "first": "Partly. Hammurabi freed debt-slaves after three years, but freeing a slave because the master injured them is not found earlier."
   },
   {
    "id": "debt",
@@ -186,7 +191,8 @@
    "against": [
     "lev-25-slaves",
     "daughter-sold"
-   ]
+   ],
+   "first": "No. Babylonian kings cancelled debts earlier; the Bible was first to put release on a fixed calendar as law."
   },
   {
    "id": "poor",
@@ -210,7 +216,8 @@
    "against": [
     "daughter-sold",
     "siege-cannibalism"
-   ]
+   ],
+   "first": "Largely. Kings promised to protect the poor long before, but a share of every harvest as the poor's right is not found earlier."
   },
   {
    "id": "workers",
@@ -233,7 +240,8 @@
    "against": [
     "lev-25-slaves",
     "slave-wife"
-   ]
+   ],
+   "first": "Largely. Older laws set wage rates; paying the poor worker the same day for his sake is not found earlier."
   },
   {
    "id": "king",
@@ -260,7 +268,8 @@
     "nob",
     "ammonite-captives",
     "census-plague"
-   ]
+   ],
+   "first": "Yes. No older law code limits the king's own wealth and power or makes him study and obey the law."
   },
   {
    "id": "equal",
@@ -288,7 +297,8 @@
     "vows-annulled",
     "numbers-5",
     "childbirth-impurity"
-   ]
+   ],
+   "first": "No. Egypt praised fair judges earlier; the Bible's step was dropping Hammurabi's class-based penalties for free people."
   },
   {
    "id": "own-sin",
@@ -323,7 +333,8 @@
     [
      "Exod.20.5"
     ]
-   ]
+   ],
+   "first": "Yes. Older laws punished children for their parents' crimes; Deuteronomy is the first known law to forbid it."
   },
   {
    "id": "lashes",
@@ -348,7 +359,8 @@
     "hand-cut",
     "witch",
     "sabbath-sticks"
-   ]
+   ],
+   "first": "Largely. Older laws set beatings and mutilations; a fixed limit to protect the offender's dignity is not found earlier."
   },
   {
    "id": "animals",
@@ -380,7 +392,8 @@
     [
      "Judg.15.4-5"
     ]
-   ]
+   ],
+   "first": "Largely. Older laws treated animals only as property; duties to the animal for its own sake are not found earlier."
   },
   {
    "id": "peace",
@@ -411,7 +424,8 @@
     [
      "Joel.3.10"
     ]
-   ]
+   ],
+   "first": "Yes. Older royal texts saw peace as conquest; no earlier text imagines all nations giving up war."
   },
   {
    "id": "prophets",
@@ -437,7 +451,8 @@
     "elijah-baal",
     "ezekiel-16-23",
     "hos-13-16"
-   ]
+   ],
+   "first": "Partly. Prophets advised kings earlier, but sustained attacks on one's own nation's injustice begin with Amos and Isaiah."
   },
   {
    "id": "history",
@@ -467,7 +482,8 @@
     [
      "1Chr.20.1"
     ]
-   ]
+   ],
+   "first": "Probably. Some historians call it the first critical national history; others note Greek and Hittite parallels."
   },
   {
    "id": "one-god",
@@ -494,7 +510,343 @@
     "pharaoh-heart",
     "uzzah",
     "ezek-20-25"
-   ]
+   ],
+   "first": "No. Akhenaten worshipped one god earlier; the Bible's lasting step was a single God whose chief demand is justice."
+  },
+  {
+   "t": "OT",
+   "id": "interest",
+   "title": "No interest on loans to the poor",
+   "rating": "first",
+   "refs": [
+    "Exod.22.25",
+    "Lev.25.35-37",
+    "Deut.23.19",
+    "Ps.15.5"
+   ],
+   "says": "'If you lend money to any of my people who is poor, you shall not act like a creditor; you shall not charge him interest.' Leviticus adds: 'that your brother may live beside you.'",
+   "before": "Mesopotamian law accepted interest and only capped it: Hammurabi's laws set maximum rates of about 20% on silver and 33% on grain.",
+   "new": "The earliest known law that forbids lending at interest to a poor neighbour at all, treating a loan as help rather than business.",
+   "legacy": "Shaped Jewish, Christian and Islamic rules against usury for centuries.",
+   "limits": "Interest could still be charged to foreigners (Deut 23:20).",
+   "scholars": [
+    "Hammurabi's laws on interest, trans. Martha Roth (1997)",
+    "Jacob Milgrom, Leviticus 23–27 (Anchor Bible, 2001)"
+   ],
+   "against": [],
+   "againstNote": [
+    "Interest may be charged to a foreigner.",
+    [
+     "Deut.23.20"
+    ]
+   ],
+   "first": "Yes. Older laws only capped interest; this is the first known ban on charging it to the poor."
+  },
+  {
+   "t": "OT",
+   "id": "pledge",
+   "title": "A poor man's cloak goes back before night",
+   "rating": "early",
+   "refs": [
+    "Exod.22.26-27",
+    "Deut.24.6",
+    "Deut.24.10-13",
+    "Deut.24.17"
+   ],
+   "says": "A lender who takes a poor man's cloak as security must return it by sunset — 'it is his only covering… in what else shall he sleep?' No one may take a family's millstone, or go into a borrower's house to seize the pledge, or take a widow's garment.",
+   "before": "Mesopotamian creditors could seize a debtor's wife, children or slaves as security (Hammurabi §114–117). A Hebrew letter from Mesad Hashavyahu (c. 630 BC) shows a farm worker pleading with an official to return his confiscated garment — the law at work.",
+   "new": "Limits on debt collection to protect the borrower's dignity, home and means of living.",
+   "legacy": "Echoed in modern laws that protect tools of a trade, the home and basic clothing from seizure for debt.",
+   "limits": "Debt slavery itself was still allowed.",
+   "scholars": [
+    "Jeffrey Tigay, Deuteronomy (1996)",
+    "Mesad Hashavyahu ostracon, in Context of Scripture 3.41"
+   ],
+   "against": [
+    "daughter-sold"
+   ],
+   "first": "Largely. No earlier law is known that protects a debtor's cloak, millstone and home from the creditor."
+  },
+  {
+   "t": "OT",
+   "id": "trees",
+   "title": "Don't cut down the enemy's fruit trees",
+   "rating": "first",
+   "refs": [
+    "Deut.20.19-20"
+   ],
+   "says": "In a siege, 'you shall not destroy its trees by wielding an axe against them… Are the trees in the field human, that they should be besieged by you?'",
+   "before": "Assyrian kings boasted of cutting down enemy orchards; Shalmaneser III records felling the gardens around Damascus (841 BC).",
+   "new": "A limit on the destruction of war, protecting what the land needs to feed people after the fighting.",
+   "legacy": "Cited by Jewish law (bal tashchit, 'do not destroy') as a general rule against waste and environmental damage.",
+   "limits": "Only fruit trees are protected; other trees may be cut for siege works.",
+   "scholars": [
+    "Jacob Wright, 'Warfare and Wanton Destruction', JBL 127 (2008)"
+   ],
+   "against": [
+    "herem-command"
+   ],
+   "againstNote": [
+    "Israel is told to cut down every good tree in Moab.",
+    [
+     "2Kgs.3.19",
+     "2Kgs.3.25"
+    ]
+   ],
+   "first": "Yes. Assyrian kings boasted of cutting orchards; this is the first known law against it."
+  },
+  {
+   "t": "OT",
+   "id": "exempt",
+   "title": "Newlyweds, new homeowners and the afraid are excused from war",
+   "rating": "first",
+   "refs": [
+    "Deut.20.5-8",
+    "Deut.24.5"
+   ],
+   "says": "Before battle, any man who has built a house, planted a vineyard or become engaged goes home, and so does anyone afraid. A newly married man is free from army service for a year 'to bring happiness to the wife he has married'.",
+   "before": "The Ugaritic Epic of Kirta (c. 1300 BC) describes the opposite: even the newly married bridegroom marches out to war.",
+   "new": "Personal and family life given legal priority over the king's army.",
+   "legacy": "An early form of what later became exemptions and conscientious objection.",
+   "limits": "The same chapter commands total destruction of the Canaanite cities (Deut 20:16–17).",
+   "scholars": [
+    "Jeffrey Tigay, Deuteronomy (1996)",
+    "Epic of Kirta, in Context of Scripture 1.102"
+   ],
+   "against": [
+    "herem-command"
+   ],
+   "first": "Yes. No earlier law is known, and an older Ugaritic epic describes even the bridegroom marching to war."
+  },
+  {
+   "t": "OT",
+   "id": "witnesses",
+   "title": "No conviction on one witness, and false witnesses get the penalty",
+   "rating": "early",
+   "refs": [
+    "Deut.17.6",
+    "Deut.19.15-21",
+    "Num.35.30",
+    "Exod.23.1-2"
+   ],
+   "says": "'A single witness shall not suffice to convict a person of any crime… only on the evidence of two or three witnesses.' A false witness receives the punishment he meant for the accused.",
+   "before": "Hammurabi's laws also punished false accusers (§1–3), but many cases were settled by oath or by throwing the accused into the river as an ordeal (§2, §132).",
+   "new": "A rule of evidence: conviction needs corroboration, not just one person's word.",
+   "legacy": "The two-witness rule passed into church law and English and American law (for example, the US Constitution's rule for treason).",
+   "limits": "Biblical law also kept an ordeal for a wife suspected of adultery (Num 5).",
+   "scholars": [
+    "Bernard Jackson, Wisdom-Laws (2006)"
+   ],
+   "against": [
+    "numbers-5"
+   ],
+   "first": "Partly. Older laws punished false accusers; requiring two or three witnesses to convict is not found earlier."
+  },
+  {
+   "t": "OT",
+   "id": "refuge",
+   "title": "Accidental killing is not murder: cities of refuge",
+   "rating": "built",
+   "refs": [
+    "Num.35.9-28",
+    "Deut.19.1-13",
+    "Exod.21.12-14",
+    "Josh.20.1-9"
+   ],
+   "says": "Someone who kills by accident can flee to a city of refuge, where the community judges whether it was intentional; the dead man's avenger may not kill him there.",
+   "before": "The Hittite laws (c. 1500 BC) already set lower penalties when 'only his hand sins' than when someone kills in anger.",
+   "new": "A public system of asylum and trial to break the cycle of blood revenge between families.",
+   "legacy": "Behind the legal distinction between murder and manslaughter and the idea of sanctuary.",
+   "limits": "The avenger may still kill him if he leaves the city before the high priest dies.",
+   "scholars": [
+    "Hittite Laws §1–4, trans. Harry Hoffner (1997)",
+    "Moshe Greenberg, 'The Biblical Conception of Asylum', JBL 78 (1959)"
+   ],
+   "against": [
+    "phinehas",
+    "achan"
+   ],
+   "first": "No. Hittite law distinguished accidental from deliberate killing earlier; cities of refuge were the new part."
+  },
+  {
+   "t": "OT",
+   "id": "land",
+   "title": "The land rests every seventh year, and the poor eat from it",
+   "rating": "early",
+   "refs": [
+    "Exod.23.10-11",
+    "Lev.25.1-7"
+   ],
+   "says": "Every seventh year the fields are not sown, 'so that the poor of your people may eat; and what they leave the wild animals may eat'.",
+   "before": "Farmers around the Mediterranean let fields lie fallow to restore them, but as farming practice, not law.",
+   "new": "Rest for the land written into law, with its produce shared by the poor and wild animals.",
+   "legacy": "Still kept in a modified form in Israel (shmita) and cited in modern thinking about the care of land.",
+   "limits": "Hard to keep; 2 Chronicles 36:21 says the exile repaid the land's neglected rests.",
+   "scholars": [
+    "Jacob Milgrom, Leviticus 23–27 (2001)"
+   ],
+   "against": [],
+   "first": "Partly. Fallowing was common farm practice; a nationwide rest year shared with the poor was new."
+  },
+  {
+   "t": "OT",
+   "id": "read",
+   "title": "The law read aloud to everyone, women, children and foreigners included",
+   "rating": "early",
+   "refs": [
+    "Deut.31.10-13",
+    "Neh.8.1-3",
+    "Deut.6.6-9"
+   ],
+   "says": "Every seventh year the whole law is read to 'men, women and little ones, and the foreigner within your towns, that they may hear and learn'. Parents are to teach it to their children at home.",
+   "before": "Hammurabi's stele was set up in public, and its epilogue invites a wronged man to have it read to him. But law in the ancient world was mostly kept by scribes and kings.",
+   "new": "The law as the possession of the whole people, every household responsible for knowing it.",
+   "legacy": "Behind the Jewish emphasis on universal study, and later Protestant pushes for literacy so everyone could read the Bible.",
+   "limits": "Women were later restricted in study and teaching in both Judaism and the church.",
+   "scholars": [
+    "Joshua Berman, Created Equal (2008)"
+   ],
+   "against": [
+    "women-silent"
+   ],
+   "first": "Partly. Hammurabi's laws were displayed in public; reading the whole law to everyone, children included, was new."
+  },
+  {
+   "t": "OT",
+   "id": "disabled",
+   "title": "Don't curse the deaf or trip the blind",
+   "rating": "built",
+   "refs": [
+    "Lev.19.14",
+    "Deut.27.18"
+   ],
+   "says": "'You shall not curse the deaf or put a stumbling block before the blind, but you shall fear your God.' 'Cursed be anyone who misleads a blind man on the road.'",
+   "before": "The Egyptian Instruction of Amenemope (c. 1100 BC) already says: 'Do not laugh at a blind man, nor tease a dwarf, nor cause hardship for the lame.'",
+   "new": "Made a law and tied to the fear of God rather than good manners.",
+   "legacy": "Jewish law widened 'stumbling block' to mean misleading anyone who can't see the danger.",
+   "limits": "Priests with a disability were barred from serving at the altar.",
+   "scholars": [
+    "Instruction of Amenemope ch. 25, in Context of Scripture 1.47"
+   ],
+   "against": [],
+   "againstNote": [
+    "Priests with any disability may not offer sacrifices; David's men bar 'the blind and the lame'.",
+    [
+     "Lev.21.16-23",
+     "2Sam.5.8"
+    ]
+   ],
+   "first": "No. Egypt's Instruction of Amenemope said much the same earlier; the Bible made it law."
+  },
+  {
+   "t": "OT",
+   "id": "weights",
+   "title": "Honest weights and measures",
+   "rating": "built",
+   "refs": [
+    "Lev.19.35-36",
+    "Deut.25.13-16",
+    "Prov.11.1",
+    "Amos.8.4-6"
+   ],
+   "says": "'You shall have honest scales, honest weights.' Proverbs: 'A false balance is an abomination to the LORD.' Amos condemns merchants who 'make the ephah small and the shekel great'.",
+   "before": "The Egyptian Book of the Dead (ch. 125) has the dead swear 'I have not falsified the scales', and Mesopotamian laws punished cheating merchants.",
+   "new": "Fair trade treated as a matter of justice to the poor, not only commercial order.",
+   "legacy": "A standard theme of Western business ethics.",
+   "limits": "None noted; the prophets show it was often broken.",
+   "scholars": [
+    "Moshe Weinfeld, Social Justice in Ancient Israel (1995)"
+   ],
+   "against": [],
+   "first": "No. Egypt and Mesopotamia already condemned false weights."
+  },
+  {
+   "t": "OT",
+   "id": "child-sacrifice",
+   "title": "No sacrificing children",
+   "rating": "early",
+   "refs": [
+    "Lev.18.21",
+    "Deut.12.31",
+    "Deut.18.10",
+    "Jer.7.31",
+    "Mic.6.7-8"
+   ],
+   "says": "Israel must never 'make a son or daughter pass through the fire'. Jeremiah has God say of child sacrifice: 'which I did not command, nor did it come into my mind'.",
+   "before": "Child sacrifice is attested among Israel's neighbours: the king of Moab sacrifices his son (2 Kgs 3:27), and Phoenician and Carthaginian burial grounds (tophets) are widely read as sites of it.",
+   "new": "A flat ban, with God himself declaring it abhorrent.",
+   "legacy": "Part of the ancient world's turn away from human sacrifice.",
+   "limits": "Older stories show it as a live possibility, and Ezekiel even says God gave 'statutes that were not good' involving it.",
+   "scholars": [
+    "Jon Levenson, The Death and Resurrection of the Beloved Son (1993)",
+    "Francesca Stavrakopoulou, King Manasseh and Child Sacrifice (2004)"
+   ],
+   "against": [
+    "isaac",
+    "jephthah",
+    "ezek-20-25",
+    "mesha"
+   ],
+   "first": "Partly. Other peoples also turned away from human sacrifice, but this is an early and absolute ban."
+  },
+  {
+   "t": "OT",
+   "id": "captives",
+   "title": "Feed your enemy's soldiers and send them home",
+   "rating": "early",
+   "refs": [
+    "2Kgs.6.20-23",
+    "2Chr.28.8-15",
+    "Prov.25.21"
+   ],
+   "says": "Elisha tells the king of Israel not to kill captured Aramean soldiers but to give them a feast and send them home, and 'the raiders did not come again'. Israelite captors clothe, feed and return 200,000 captives from Judah.",
+   "before": "Assyrian reliefs and inscriptions proudly show captives impaled, flayed or deported.",
+   "new": "Mercy to prisoners presented as wise and right, and as the way to end the raiding.",
+   "legacy": "An ancestor of rules on treating prisoners of war; the Chronicles story is thought to lie behind the parable of the Good Samaritan.",
+   "limits": "Other passages command killing captives.",
+   "scholars": [
+    "Sara Japhet, I & II Chronicles (1993)"
+   ],
+   "against": [
+    "midian-captives",
+    "ammonite-captives",
+    "captive-bride"
+   ],
+   "first": "Largely. Mercy to prisoners is rare in older records, which celebrate cruelty to captives."
+  },
+  {
+   "t": "OT",
+   "id": "nations",
+   "title": "God cares for every nation, even Israel's enemies",
+   "rating": "early",
+   "refs": [
+    "Jonah.4.10-11",
+    "Isa.56.3-7",
+    "Isa.19.23-25",
+    "Ruth.4.13-17",
+    "Amos.9.7"
+   ],
+   "says": "God spares Nineveh, Israel's enemy, and rebukes Jonah for resenting it. Isaiah says foreigners and eunuchs who keep the covenant are welcome: 'my house shall be called a house of prayer for all peoples'. Ruth, a Moabite, becomes King David's great-grandmother.",
+   "before": "National gods in the ancient world protected their own people against others.",
+   "new": "One God concerned for all peoples, including enemies, with outsiders welcome to join.",
+   "legacy": "Quoted by Jesus (Mark 11:17); central to Jewish and Christian universalism.",
+   "limits": "Other texts exclude Moabites from the community and make Israelites send away foreign wives.",
+   "scholars": [
+    "Phyllis Trible, Rhetorical Criticism: Context, Method and the Book of Jonah (1994)"
+   ],
+   "against": [
+    "herem-command",
+    "amalek"
+   ],
+   "againstNote": [
+    "No Moabite may enter the assembly, even to the tenth generation; Ezra and Nehemiah expel foreign wives.",
+    [
+     "Deut.23.3",
+     "Ezra.10.2-3",
+     "Neh.13.23-25"
+    ]
+   ],
+   "first": "Largely. Ancient gods were national; a God caring for Israel's enemies and welcoming foreigners is new."
   },
   {
    "t": "NT",
@@ -527,7 +879,8 @@
     [
      "Luke.19.27"
     ]
-   ]
+   ],
+   "first": "No. Proverbs, the Buddha and Socrates taught against returning evil for evil; Jesus made love of enemies central for everyone."
   },
   {
    "t": "NT",
@@ -554,7 +907,8 @@
     "wives-submit",
     "nt-slaves",
     "curse-ham"
-   ]
+   ],
+   "first": "Partly. Stoic thinkers spoke of one humanity; the churches were the first to put it into practice in mixed communities."
   },
   {
    "t": "NT",
@@ -580,7 +934,100 @@
    "against": [
     "eternal-punishment",
     "ananias"
-   ]
+   ],
+   "first": "Partly. Healing temples and army hospitals existed; organised care for anyone in need as a sacred duty is new."
+  },
+  {
+   "t": "NT",
+   "id": "golden",
+   "title": "The Golden Rule in its positive form",
+   "rating": "built",
+   "refs": [
+    "Matt.7.12",
+    "Luke.6.31"
+   ],
+   "says": "'Whatever you wish that others would do to you, do also to them, for this is the Law and the Prophets.'",
+   "before": "Confucius taught 'What you do not want done to yourself, do not do to others' (Analects 15.24); so did Tobit 4:15 and Hillel, all in the negative form.",
+   "new": "Put as an active duty — do good as you would want it — rather than only refraining from harm.",
+   "legacy": "One of the most quoted moral rules in the world.",
+   "limits": "None noted.",
+   "scholars": [
+    "Jeffrey Wattles, The Golden Rule (1996)"
+   ],
+   "against": [],
+   "first": "No. Confucius, Tobit and Hillel taught it earlier in negative form; the positive form is Jesus'."
+  },
+  {
+   "t": "NT",
+   "id": "children",
+   "title": "Children valued as persons",
+   "rating": "built",
+   "refs": [
+    "Mark.10.13-16",
+    "Matt.18.1-6",
+    "Matt.18.10"
+   ],
+   "says": "'Let the children come to me… for to such belongs the kingdom of God.' Jesus sets a child in the middle of his disciples as the model of greatness and warns against harming 'one of these little ones'.",
+   "before": "Abandoning unwanted babies was common in the Roman world; a letter from Egypt (1 BC) tells a wife, 'if it is a girl, cast it out'. Jews already rejected the practice (Tacitus, Histories 5.5).",
+   "new": "Children, the lowest in status, held up as the model for adults.",
+   "legacy": "Early Christian writings forbid abandoning or killing infants (Didache 2.2), and Christian emperors later outlawed it.",
+   "limits": "Other passages show violence against children (see Difficult passages).",
+   "scholars": [
+    "O. M. Bakke, When Children Became People (2005)",
+    "Oxyrhynchus Papyrus 744"
+   ],
+   "against": [
+    "bears",
+    "ps-137",
+    "hos-13-16"
+   ],
+   "first": "No. Jews already rejected abandoning infants; Jesus made the child the model for adults."
+  },
+  {
+   "t": "NT",
+   "id": "servant",
+   "title": "Leaders as servants",
+   "rating": "early",
+   "refs": [
+    "Mark.10.42-45",
+    "John.13.12-17",
+    "Phil.2.5-8"
+   ],
+   "says": "'Whoever would be great among you must be your servant… for the Son of Man came not to be served but to serve.' Jesus washes his disciples' feet, a slave's task.",
+   "before": "Greek and Roman ideals of leadership prized honour and rule over others; serving was for slaves.",
+   "new": "Greatness redefined as service, with the leader taking the lowest role.",
+   "legacy": "The root of the modern idea of 'servant leadership'.",
+   "limits": "Church leaders soon claimed authority and honour of their own.",
+   "scholars": [
+    "Martin Hengel, Crucifixion (1977)",
+    "Robert Greenleaf, Servant Leadership (1977)"
+   ],
+   "against": [],
+   "first": "Largely. Greek and Roman ideals were the reverse; leadership as service is new."
+  },
+  {
+   "t": "NT",
+   "id": "mutual",
+   "title": "Husband and wife have equal rights over each other",
+   "rating": "early",
+   "refs": [
+    "1Cor.7.3-5",
+    "Eph.5.25",
+    "Col.3.19"
+   ],
+   "says": "'The wife does not have authority over her own body, but the husband does. Likewise the husband does not have authority over his own body, but the wife does.' Husbands are to love their wives 'as Christ loved the church and gave himself up for her'.",
+   "before": "Greek and Roman law gave husbands authority over wives and allowed men, but not women, sex outside marriage.",
+   "new": "A matching duty in both directions, binding the husband as much as the wife.",
+   "legacy": "Cited in Christian teaching on marriage as a partnership.",
+   "limits": "The same letters tell wives to submit to their husbands and women to be silent in church.",
+   "scholars": [
+    "Wayne Meeks, The First Urban Christians (1983)"
+   ],
+   "against": [
+    "wives-submit",
+    "women-silent"
+   ],
+   "first": "Largely. Equal marital rights for husband and wife are not found in earlier Greek or Roman law."
   }
  ]
 }

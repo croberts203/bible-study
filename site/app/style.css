@@ -447,3 +447,4 @@ p.footnote { border-top: 1px solid var(--line); padding-top: .5rem; margin-top: 
 .fr-against ul { margin: .4rem 0; } .fr-count { color: #a0522d; }
 @media (max-width: 1250px) { .tabs .lg { display: none; } .tabs .sm { display: inline; } }
 @media (max-width: 600px) { .tabs a { white-space: normal; text-align: center; line-height: 1.1; min-width: 0; flex: 1 1 0; } }
+.fr-first { background: color-mix(in srgb, var(--accent-2, #1565c0) 6%, transparent); padding: .5rem .7rem; border-radius: 6px; }
