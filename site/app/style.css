@@ -420,3 +420,6 @@ table.fam .fam-head td { background: color-mix(in srgb, var(--accent-2, #c8a24a)
 table.fam .fam-v { padding-left: 1.4rem; }
 sup.fn { color: #c62828; font-weight: 700; margin-left: 2px; cursor: help; }
 p.footnote { border-top: 1px solid var(--line); padding-top: .5rem; margin-top: .4rem; color: var(--muted, #667); }
+.ctx-strip { display: flex; gap: .6rem; align-items: flex-start; margin: .6rem 0 .8rem; padding: .6rem .8rem; border-left: 3px solid #8d6e63; background: color-mix(in srgb, #8d6e63 8%, transparent); border-radius: 6px; font-size: .92rem; }
+.ctx-strip .ctx-icon { font-size: 1.2rem; line-height: 1.2; }
+.ctx-group { margin: .5rem 0 .8rem; }

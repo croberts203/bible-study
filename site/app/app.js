@@ -388,6 +388,7 @@ async function viewRead([b, c, v]) {
   const chapter = h("div", { id: "chapter", class: `cols-${cols.length}`, style: `--ncols:${cols.length}` },
     h("h1", { class: "ch-title" }, `${bk.name} ${c}`),
     chapterInfo(bk, c),
+    chapterContextStrip(bk, c),
     comm?.i ? h("details", { class: "notice chapter-intro" }, h("summary", {}, `About ${bk.name} ${c} — ${ns.name}`), h("p", {}, comm.i)) : null,
     note ? h("p", { class: "notice" }, note) : null,
     missing.length && manifest.built ? h("p", { class: "muted small" }, `Not available for this chapter: ${missing.join(", ")}.`) : null,
@@ -1840,6 +1841,7 @@ async function boot() {
   intros = (await getJSON("../book-intros.json")) || {};
   anc = (await getJSON("../ancient-sources.json")) || anc;
   ntctx = (await getJSON("../nt-context.json")) || ntctx;
+  chctx = (await getJSON("../chapter-context.json")) || null;
   if (con) contra = con;
   if (hp) hard = hp;
   setBooks(books || []);
@@ -2972,6 +2974,45 @@ function viewNtContext(_p, q) {
 
 
 // ================================================================ one tidy "about this chapter" bar
+
+// ---------------------------------------------------------------- historical context per Hebrew Bible chapter
+let chctx = null;
+const ctxFor = (b, c) => { const B = chctx?.books?.[b]; if (!B) return null; const sec = B.sections.find((s) => c >= s.ch[0] && c <= s.ch[1]); return sec || B.chapters[String(c)] ? { sec, note: B.chapters[String(c)] } : null; };
+const groupsFor = (b, c) => (chctx?.groups || []).filter((g) => g.refs.some((r) => { const [rb, rc] = r.split("."); return rb === b && +rc === c; }));
+const GROUP_KIND = { unit: "Belongs together", doublet: "The same story told more than once", parallel: "Told again elsewhere" };
+function chapterContextStrip(bk, c) {
+  const x = ctxFor(bk.osis, c); if (!x) return null;
+  const gs = groupsFor(bk.osis, c);
+  return h("div", { class: "ctx-strip" }, h("span", { class: "ctx-icon" }, "🏛"),
+    h("div", {}, x.sec ? h("strong", {}, `${x.sec.title} (chapters ${x.sec.ch[0]}${x.sec.ch[1] !== x.sec.ch[0] ? "–" + x.sec.ch[1] : ""}). `) : null, x.note || "",
+      h("div", {}, h("button", { class: "linkish small", onclick: () => chapterCtxPanel(bk, c) }, "Historical context ›"),
+        gs.length ? [" · ", h("span", { class: "small muted" }, "Goes with: "), gs.slice(0, 2).map((g, i) => [i ? "; " : "", h("button", { class: "linkish small", onclick: () => chapterCtxPanel(bk, c) }, g.title)])] : null)));
+}
+function ctxRefLink(r, bk, c) {
+  const [b, ch, v] = r.split("."); const here = b === bk.osis && +ch === c;
+  const label = fmtRef(v ? r : `${b}.${ch}`);
+  return here ? h("strong", {}, label) : h("a", { href: `#/read/${b}/${ch}${v ? "/" + v : ""}`, onclick: closePanel }, label);
+}
+function chapterCtxPanel(bk, c) {
+  const x = ctxFor(bk.osis, c); if (!x) return;
+  const s = x.sec; const gs = groupsFor(bk.osis, c);
+  const ev = s?.evidence?.map((id) => anc.items.find((a) => a.id === id)).filter(Boolean) || [];
+  const others = s ? Array.from({ length: s.ch[1] - s.ch[0] + 1 }, (_, i) => s.ch[0] + i) : [];
+  openPanel(`${bk.name} ${c}: historical context`,
+    x.note ? h("p", {}, h("strong", {}, `${bk.name} ${c}: `), x.note) : null,
+    s ? [h("h3", {}, s.title, h("span", { class: "muted small" }, ` — chapters ${s.ch[0]}–${s.ch[1]}`)),
+      h("p", {}, h("strong", {}, "Setting: "), s.setting),
+      h("p", {}, h("strong", {}, "When written: "), s.written),
+      h("p", {}, h("strong", {}, "What was happening: "), s.then),
+      others.length > 1 ? h("p", { class: "small" }, h("strong", {}, "Chapters in this section: "), others.map((n, i) => [i ? " · " : "", n === c ? h("strong", {}, n) : h("a", { href: `#/read/${bk.osis}/${n}`, onclick: closePanel }, n)])) : null] : null,
+    gs.length ? [h("h3", {}, "Chapters that belong together"), gs.map((g) => h("div", { class: "ctx-group" },
+      h("div", {}, h("strong", {}, g.title), " ", statusChip({ color: g.kind === "doublet" ? "#6a1b9a" : g.kind === "parallel" ? "#1565c0" : "#2e7d32" }, GROUP_KIND[g.kind])),
+      h("div", { class: "small" }, g.refs.map((r, i) => [i ? " · " : "", ctxRefLink(r, bk, c)])),
+      g.note ? h("div", { class: "small muted" }, g.note) : null))] : null,
+    ev.length ? [h("h3", {}, "Evidence outside the Bible"), h("ul", {}, ev.map((a) => h("li", {}, h("button", { class: "linkish", onclick: () => ancientPanel(a) }, a.title))))] : null,
+    h("p", {}, h("a", { class: "btn", href: `#/ask?q=${encodeURIComponent(`What was happening historically when ${bk.name} ${c} was written, and what was it set against?`)}`, onclick: closePanel }, "💬 Ask a question about this chapter's history")),
+    h("p", { class: "muted tiny" }, "Dates and authorship follow mainstream historical scholarship; where scholars disagree, the text says so. Traditional views are given in the book introduction."));
+}
 function chapterInfo(bk, c) {
   const x = intros[bk.osis];
   const ps = history.periods.length ? periodsFor(bk.osis, c) : [];
@@ -2983,6 +3024,7 @@ function chapterInfo(bk, c) {
   const listPanel = (title, items) => openPanel(title, h("ul", {}, items.map(([label, fn]) => h("li", {}, h("button", { class: "linkish", onclick: fn }, label)))));
   return h("div", { class: "chapter-info" },
     pill("📘", `About ${bk.name}`, x?.date ? `written ${x.date.replace(/;.*/, "")}` : null, () => bookPanel(bk)),
+    ctxFor(bk.osis, c) ? pill("🏛", "Historical context", ctxFor(bk.osis, c).sec?.title || null, () => chapterCtxPanel(bk, c)) : null,
     au.length ? pill("✍", "Who wrote it", au.length === 1 ? auth.consensus[au[0].consensus] : `${au.length} studies`, () => au.length === 1 ? authPanel(au[0]) : listPanel("Who wrote it", au.map((a) => [a.title, () => authPanel(a)]))) : null,
     ps.length ? pill("⏳", ps[0].name, ps[0].dates.replace(/^Traditional:\s*/, ""), () => periodPanel(ps[0])) : null,
     ancHere.length || arts.length ? pill("🗝", "Outside evidence", `${ancHere.length + arts.length} source${ancHere.length + arts.length > 1 ? "s" : ""}`, () => listPanel("Evidence outside the Bible for this chapter",
