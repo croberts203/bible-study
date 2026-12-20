@@ -42,7 +42,7 @@ for (const q of quotes.items) {
         const at = `${r.b}.${c}.${vs[i]}${w > 1 ? "-" + vs[Math.min(i + w - 1, vs.length - 1)] : ""}`;
         if (score > best.score) best = { score, at };
         // the passage where the quotation should be (same chapter; Psalms may be one verse off because of titles)
-        if (homeChs.has(c) && vs[i] >= r.v1 - 1 && vs[i] <= r.v1 + 1 && score > home.score) home = { score, at };
+        if (homeChs.has(c) && vs[i] >= r.v1 - 1 && vs[i] <= r.v1 + 1 && (score > home.score || (score === home.score && vs[i] === r.v1 && w === n))) home = { score, at };
       }
     }
     // keep the expected place unless the wording is clearly found somewhere else (e.g. Septuagint chapter numbering)
