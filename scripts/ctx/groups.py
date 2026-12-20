@@ -101,4 +101,19 @@ GROUPS = [
  {"title": "The righteous shall live by faith(fulness)", "kind": "parallel", "refs": ["Hab.2", "Rom.1", "Gal.3", "Heb.10"], "note": "Paul and Hebrews quote Habakkuk 2:4 in different forms."},
  {"title": "Hosea's marriage", "kind": "unit", "refs": ["Hos.1", "Hos.2", "Hos.3"], "note": "Hosea's family life as a sign of Israel's unfaithfulness."},
  {"title": "Amos at Bethel", "kind": "parallel", "refs": ["Amos.7", "1Kgs.12", "1Kgs.13", "2Kgs.23"], "note": "The royal sanctuary of the north, later destroyed by Josiah."},
+
+ # --- Psalms and wisdom
+ {"title": "The same psalm twice", "kind": "doublet", "refs": ["Ps.14", "Ps.53"], "note": "Psalm 53 uses 'God' (Elohim) where Psalm 14 uses YHWH."},
+ {"title": "Psalms built from other psalms", "kind": "doublet", "refs": ["Ps.108", "Ps.57", "Ps.60", "Ps.70", "Ps.40"], "note": "Psalm 108 joins parts of 57 and 60; Psalm 70 repeats the end of Psalm 40."},
+ {"title": "The Hallel (Passover psalms)", "kind": "unit", "refs": ["Ps.113", "Ps.114", "Ps.115", "Ps.116", "Ps.117", "Ps.118", "Matt.26"], "note": "Sung at Passover; 'when they had sung a hymn' (Matthew 26:30)."},
+ {"title": "The Songs of Ascents", "kind": "unit", "refs": ["Ps.120", "Ps.121", "Ps.122", "Ps.123", "Ps.124", "Ps.125", "Ps.126", "Ps.127", "Ps.128", "Ps.129", "Ps.130", "Ps.131", "Ps.132", "Ps.133", "Ps.134"], "note": "Pilgrim songs for going up to Jerusalem."},
+ {"title": "'The LORD is king' — the enthronement psalms", "kind": "unit", "refs": ["Ps.47", "Ps.93", "Ps.95", "Ps.96", "Ps.97", "Ps.98", "Ps.99"], "note": "God's kingship after the human monarchy fell."},
+ {"title": "Laments for the destroyed temple", "kind": "parallel", "refs": ["Ps.74", "Ps.79", "Ps.89", "Ps.137", "Lam.1", "Lam.2", "Lam.5"], "note": "Responses to 587/586 BC."},
+ {"title": "Israel's history in the psalms", "kind": "parallel", "refs": ["Ps.78", "Ps.105", "Ps.106", "Ps.135", "Ps.136", "Neh.9"], "note": "Retellings of the exodus and wilderness."},
+ {"title": "Royal psalms", "kind": "unit", "refs": ["Ps.2", "Ps.18", "Ps.20", "Ps.21", "Ps.45", "Ps.72", "Ps.89", "Ps.101", "Ps.110", "Ps.132", "Ps.144"], "note": "Psalms about the Judean king, later read messianically."},
+ {"title": "Creation and the sea monster", "kind": "parallel", "refs": ["Ps.74", "Ps.89", "Ps.104", "Job.26", "Job.41", "Isa.27", "Isa.51"], "note": "God's victory over Leviathan, Rahab and the sea — imagery shared with Canaanite myth."},
+ {"title": "The satan in the heavenly court", "kind": "parallel", "refs": ["Job.1", "Job.2", "Zech.3", "1Chr.21", "Num.22"], "note": "In the Hebrew Bible 'the satan' is an accuser or adversary, not yet the devil."},
+ {"title": "Lady Wisdom", "kind": "parallel", "refs": ["Prov.1", "Prov.8", "Prov.9", "Job.28", "John.1"], "note": "Wisdom present at creation, an influence on John's Logos."},
+ {"title": "Proverbs and Egypt's Instruction of Amenemope", "kind": "unit", "refs": ["Prov.22", "Prov.23", "Prov.24"], "note": "Proverbs 22:17–24:22 adapts the Egyptian text."},
+ {"title": "No hope after death", "kind": "parallel", "refs": ["Ps.6", "Ps.88", "Ps.115", "Eccl.9", "Job.14", "Isa.38"], "note": "The dead do not praise God — before belief in resurrection (Daniel 12)."},
 ]
