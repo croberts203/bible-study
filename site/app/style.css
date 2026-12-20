@@ -414,3 +414,4 @@ details.fold > summary::before { content: "▸ "; color: var(--muted); } details
 @media (max-width: 760px) { a.ext { white-space: normal; overflow-wrap: anywhere; } main select { max-width: 100%; } }
 .ai-answer blockquote.ai-quote { margin: .5rem 0; padding: .5rem .9rem; border-left: 3px solid var(--accent-2, #c8a24a); background: color-mix(in srgb, var(--accent-2, #c8a24a) 8%, transparent); border-radius: 6px; }
 .ai-answer blockquote.ai-quote span[dir="auto"] { unicode-bidi: plaintext; }
+@media (max-width: 1000px) { .tabs .lg { display: none; } .tabs .sm { display: inline; } }

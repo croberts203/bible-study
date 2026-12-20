@@ -186,7 +186,7 @@ function refLink(ref, label) {
 
 // ---------------------------------------------------------------- tool finder (header search suggestions)
 const TOOLS = [
-  ["#/hard", "⚠", "Atrocities and hard passages", "atrocity atrocities genocide massacre slaughter violence war rape slavery slave killing herem moral hard cruel"],
+  ["#/hard", "⚠", "Difficult Bible verses", "difficult verses passages atrocity atrocities genocide massacre slaughter violence war rape slavery slave killing herem moral hard cruel"],
   ["#/discrepancies", "⇆", "New Testament vs the Hebrew Bible", "nt new testament hebrew bible old testament differ discrepancy departs misquote"],
   ["#/septuagint", "Λ", "Hebrew vs the Greek Septuagint", "septuagint lxx greek old testament mistranslation virgin almah"],
   ["#/compare2", "⚖", "Compare a verse in Hebrew/Greek and English", "compare translation word by word interlinear bias"],
@@ -1080,10 +1080,10 @@ function viewHard(_p, q) {
   const tq = q.get("q") || "";
   const items = hardMatches(tq).filter((x) => (!cat || x.cat === cat) && (!stance || x.stance === stance || (stance === "commanded" && x.stance === "law")));
   const chip = (id, label) => h("a", { class: `chip${cat === id ? " on" : ""}`, href: `#/hard${id ? "?cat=" + id : ""}` }, label);
-  const box = h("input", { type: "search", class: "study-search", value: tq, placeholder: "Search atrocities — e.g. Midian, children, Jericho, slavery, Judges 19",
+  const box = h("input", { type: "search", class: "study-search", value: tq, placeholder: "Search difficult verses — e.g. Midian, children, Jericho, slavery, Judges 19",
     onkeydown: (e) => { if (e.key === "Enter") { const p = new URLSearchParams(); if (box.value.trim()) p.set("q", box.value.trim()); if (cat) p.set("cat", cat); if (stance) p.set("stance", stance); location.hash = "#/hard" + (p.toString() ? "?" + p : ""); } } });
   fill(main(),
-    h("h1", {}, "Atrocities and hard passages"),
+    h("h1", {}, "Difficult Bible verses"),
     h("div", { class: "row" }, box, tq ? h("a", { class: "btn", href: "#/hard" }, "Clear") : null),
     tq ? h("p", { class: "muted small" }, `${items.length} entr${items.length === 1 ? "y" : "ies"} match “${tq}”`) : null,
     h("p", { class: "lead" }, "Passages describing or commanding sexual violence, mass killing, violence against children, slavery and harsh punishments — and texts later used to justify harm. Each entry says what happens (without graphic detail), how the text itself presents it, and the main ways readers interpret it. These verses are marked in the reader."),
@@ -1659,14 +1659,14 @@ async function viewSearch(_p, q) {
     const re = new RegExp(`(${words.map((x) => x.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|")})`, "ig");
     return t.split(re).map((part, i) => (i % 2 ? h("mark", {}, part) : part));
   };
-  const broad = /atroc|genocid|massacr|slaughter|violen|rape|slaver|hard passage/i.test(query);
+  const broad = /difficult (bible )?(verse|passage)|atroc|genocid|massacr|slaughter|violen|rape|slaver|hard passage/i.test(query);
   const atro = broad ? hard.items : hardMatches(query);
   const atroBox = (broad || (atro.length && atro.length <= 12))
     ? h("div", { class: "card atro-box" },
-        h("h2", {}, "⚠ Atrocities and hard passages"),
+        h("h2", {}, "⚠ Difficult Bible verses"),
         h("p", { class: "small" }, broad ? `The site lists ${hard.items.length} passages describing or commanding mass killing, sexual violence, violence against children, slavery and harsh punishments.` : `${atro.length} entr${atro.length === 1 ? "y" : "ies"} in the atrocities list match your search:`),
         broad ? null : h("ul", {}, atro.map((x) => h("li", {}, h("button", { class: "linkish", onclick: () => hardPanel(x) }, x.title), " ", h("span", { class: "muted small" }, x.refs.map(fmtRef).join("; "))))),
-        h("a", { class: "btn", href: `#/hard${broad ? "" : "?q=" + encodeURIComponent(query)}` }, "Open the atrocities list ›"))
+        h("a", { class: "btn", href: `#/hard${broad ? "" : "?q=" + encodeURIComponent(query)}` }, "Open Difficult Bible verses ›"))
     : null;
   const tm = toolMatches(query, 4).filter((t) => t[0] !== "#/hard" || !atroBox);
   const helpBox = h("div", { class: "card assist-box" },
