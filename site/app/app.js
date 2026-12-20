@@ -2699,6 +2699,7 @@ function mdLite(text, docs) {
       target.innerHTML = target.innerHTML.replace(/\[(\d+)\]/g, (m0, n) => docs[n - 1] ? `<button class="cite" data-n="${n}" title="${esc(docs[n - 1].kind + ": " + docs[n - 1].title)}">${n}</button>` : m0);
       target.querySelectorAll("button.cite").forEach((btn) => (btn.onclick = () => docs[+btn.dataset.n - 1].open()));
     };
+    if (lines.every((l) => /^\s*>/.test(l))) { const bq = h("blockquote", { class: "ai-quote" }); lines.forEach((l, i) => { const sp = h("span", { dir: "auto" }); fillLine(sp, l.replace(/^\s*>\s?/, "")); if (i) bq.append(h("br")); bq.append(sp); }); wrap.append(bq); continue; }
     if (isList) for (const l of lines) { const li = h("li", {}); fillLine(li, l.replace(/^\s*([-*]|\d+\.)\s+/, "")); el.append(li); }
     else if (/^#{1,4}\s/.test(bl)) { const hh = h("h4", {}); fillLine(hh, bl.replace(/^#+\s*/, "")); wrap.append(hh); continue; }
     else fillLine(el, bl);

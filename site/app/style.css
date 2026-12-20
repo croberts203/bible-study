@@ -412,3 +412,5 @@ details.fold > summary::before { content: "▸ "; color: var(--muted); } details
 /* long link labels and wide selects must wrap on phones */
 .ext-list a.ext, .ext-list .ext, main p a.ext, main li a.ext { white-space: normal; overflow-wrap: anywhere; }
 @media (max-width: 760px) { a.ext { white-space: normal; overflow-wrap: anywhere; } main select { max-width: 100%; } }
+.ai-answer blockquote.ai-quote { margin: .5rem 0; padding: .5rem .9rem; border-left: 3px solid var(--accent-2, #c8a24a); background: color-mix(in srgb, var(--accent-2, #c8a24a) 8%, transparent); border-radius: 6px; }
+.ai-answer blockquote.ai-quote span[dir="auto"] { unicode-bidi: plaintext; }
