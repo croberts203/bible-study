@@ -206,6 +206,7 @@ const TOOLS = [
   ["#/ancient", "🗝", "Ancient sources outside the Bible", "josephus tacitus ancient historian extra biblical inscription"],
   ["#/history?tab=claims", "🏛", "The Bible vs the historical record", "history archaeology exodus historical evidence"],
   ["#/history", "⏳", "Timeline", "timeline history date when"],
+  ["#/setwritten", "🕰", "When it is set vs when it was written", "timeline date written set composed when written author dating"],
   ["#/differences", "⚑", "Text differences between manuscripts", "variant textual difference added verse disputed ending mark"],
   ["#/topic", "🔍", "Look up a topic", "topic subject theme"],
   ["#/ask", "💬", "Ask a question (BibleFacts AI)", "ask question ai biblefacts chat help prophecy claim fulfilled came true predicted test"],
@@ -283,13 +284,13 @@ function setupQuickSuggest() {
 }
 
 // ---------------------------------------------------------------- router
-const routes = { read: viewRead, search: viewSearch, differences: viewDifferences, compare: viewCompare, contradictions: viewContradictions, topic: viewTopic, study: viewStudy, hard: viewHard, history: viewHistory, prophecy: viewProphecy, prophecycheck: viewProphecyCheck, allquotes: viewAllQuotes, accuracy: viewAccuracy, discrepancies: viewDiscrepancies, ntcontext: viewNtContext, ask: viewAsk, ancient: viewAncient, books: viewBooks, compare2: viewHebCompare, quotes: viewQuotes, authorship: viewAuthorship, manuscripts: viewManuscripts, early: viewEarly, septuagint: viewSeptuagint, nthebrew: viewNtHebrew, translations: viewTranslations, colors: viewColors, full: viewFull, plans: viewPlans,
+const routes = { read: viewRead, search: viewSearch, differences: viewDifferences, compare: viewCompare, contradictions: viewContradictions, topic: viewTopic, study: viewStudy, hard: viewHard, history: viewHistory, prophecy: viewProphecy, prophecycheck: viewProphecyCheck, allquotes: viewAllQuotes, setwritten: viewSetWritten, accuracy: viewAccuracy, discrepancies: viewDiscrepancies, ntcontext: viewNtContext, ask: viewAsk, ancient: viewAncient, books: viewBooks, compare2: viewHebCompare, quotes: viewQuotes, authorship: viewAuthorship, manuscripts: viewManuscripts, early: viewEarly, septuagint: viewSeptuagint, nthebrew: viewNtHebrew, translations: viewTranslations, colors: viewColors, full: viewFull, plans: viewPlans,
   saved: viewSaved, settings: viewSettings, about: viewAbout };
 function route() {
   const [path, query] = location.hash.replace(/^#\/?/, "").split("?");
   const parts = path.split("/").filter(Boolean).map(decodeURIComponent);
   const name = routes[parts[0]] ? parts[0] : "read";
-  const tabOf = { compare: "study", differences: "study", contradictions: "study", topic: "study", hard: "hard", history: "study", prophecy: "study", prophecycheck: "ask", allquotes: "discrepancies", ntcontext: "study", ask: "ask", ancient: "study", books: "study", quotes: "study", authorship: "study", manuscripts: "study", early: "study", septuagint: "study", nthebrew: "study", translations: "study", colors: "study", full: "read", about: "settings", search: "settings", plans: "settings", saved: "settings", accuracy: "study", discrepancies: "discrepancies" };
+  const tabOf = { compare: "study", differences: "study", contradictions: "study", topic: "study", hard: "hard", history: "study", prophecy: "study", prophecycheck: "ask", allquotes: "discrepancies", setwritten: "study", ntcontext: "study", ask: "ask", ancient: "study", books: "study", quotes: "study", authorship: "study", manuscripts: "study", early: "study", septuagint: "study", nthebrew: "study", translations: "study", colors: "study", full: "read", about: "settings", search: "settings", plans: "settings", saved: "settings", accuracy: "study", discrepancies: "discrepancies" };
   for (const a of document.querySelectorAll("nav a")) a.classList.toggle("active", a.dataset.r === (tabOf[name] || name));
   closePanel();
   stopSpeech();
@@ -1149,6 +1150,7 @@ function viewStudy(_p, q) {
     { title: "Prophecy and the New Testament", sub: "What the prophets meant in their own time, and how the New Testament used them.", items: [
       ["#/discrepancies", "⇆", "New Testament vs Hebrew Bible", "Every place the New Testament quotes, retells or interprets the Hebrew Bible differently — side by side, with the reason."],
       ["#/prophecy", "🔮", "Prophecies in context", `${proph.items.length} prophecies: who said it, when and why, what actually happened, and which came true, failed or were reinterpreted.`],
+      ["#/setwritten", "🕰", "When it is set vs when it was written", "A timeline of every part of the Hebrew Bible: the date of its story beside the date scholars think it was written."],
       ["#/ask", "💬", "Ask a question (AI)", "Ask anything, or test a prophecy you think came true. BibleFacts checks the Hebrew, the verses around it and the history, and answers in your language."],
       ["#/ntcontext", "⤴", "Hebrew Bible passages used out of context", `${n(ntctx.items.length + reapplied)} places where a New Testament writer reads a passage differently from its original meaning — and whether it was a misunderstanding or a known Jewish method.`],
       ["#/quotes", "⛓", "Quotation chains", "Hebrew → Greek Septuagint → New Testament: which text the New Testament followed."],
@@ -2908,6 +2910,33 @@ async function allQuotePanel(x) {
   if (x.great) parts.push(h("p", {}, h("button", { class: "btn primary", onclick: x.great.open }, "★ Full explanation: ", x.great.title)));
   parts.push(h("p", {}, h("a", { class: "btn", href: `#/ask?q=${encodeURIComponent(`How does ${fmtRef(x.nt)} quote ${x.ot.map(fmtRef).join(" and ")}? Compare the Hebrew, the Septuagint and the New Testament wording, and the original context.`)}`, onclick: closePanel }, "💬 Ask a question about this quotation")));
   fill(body, parts);
+}
+
+// ---------------------------------------------------------------- set vs written timeline
+async function viewSetWritten() {
+  fill(main(), loading());
+  const d = await getJSON("../set-written.json"); if (!d) return fill(main(), h("p", {}, "Not available."));
+  const L = -2050, R = -100, pct = (y) => ((y - L) / (R - L)) * 100;
+  const yr = (y) => `${Math.abs(y)} BC`;
+  const span = (a) => a[0] === a[1] ? `c. ${yr(a[0])}` : `${-a[0]}–${yr(a[1])}`;
+  const ticks = [-2000, -1750, -1500, -1250, -1000, -750, -500, -250];
+  const marks = [[-1208, "Merneptah Stele: 'Israel'"], [-722, "Fall of Samaria"], [-587, "Fall of Jerusalem"], [-539, "Cyrus takes Babylon"], [-332, "Alexander"], [-167, "Antiochus IV"]];
+  fill(main(), h("h1", {}, "When it is set vs when it was written"),
+    h("p", { class: "lead" }, d.intro),
+    h("div", { class: "sw-legend small" }, h("span", { class: "sw-key set" }), " Story set ", h("span", { class: "sw-key trad" }), " Set by tradition only ", h("span", { class: "sw-key wr" }), " Written (scholarly estimate)"),
+    h("div", { class: "sw-chart" },
+      h("div", { class: "sw-row sw-axis" }, h("div", { class: "sw-label" }), h("div", { class: "sw-track" },
+        ticks.map((t) => h("span", { class: "sw-tick", style: `left:${pct(t)}%` }, `${-t}`)),
+        marks.map(([y, l]) => h("span", { class: "sw-mark", style: `left:${pct(y)}%`, title: `${l} (${yr(y)})` })))),
+      d.items.map((x) => h("div", { class: "sw-row" },
+        h("div", { class: "sw-label" }, h("a", { href: `#/read/${x.ref.replace(/\./g, "/")}` }, x.label)),
+        h("div", { class: "sw-track" },
+          marks.map(([y]) => h("span", { class: "sw-mark", style: `left:${pct(y)}%` })),
+          x.set ? h("span", { class: `sw-bar ${x.trad ? "trad" : "set"}`, style: `left:${pct(x.set[0])}%;width:${Math.max(0.6, pct(x.set[1]) - pct(x.set[0]))}%`, title: `Set: ${span(x.set)}${x.setNote ? " — " + x.setNote : ""}${x.trad ? " (traditional dating)" : ""}` }) : h("span", { class: "sw-none small muted", style: `left:1%` }, x.setNote || ""),
+          h("span", { class: "sw-bar wr", style: `left:${pct(x.w[0])}%;width:${Math.max(0.6, pct(x.w[1]) - pct(x.w[0]))}%`, title: `Written: ${span(x.w)}${x.wNote ? " — " + x.wNote : ""}` })),
+        h("div", { class: "sw-text small muted" }, x.set ? `Set ${span(x.set)}${x.trad ? " (tradition)" : ""}` : (x.setNote || ""), " · ", `Written ${span(x.w)}`, x.wNote ? ` — ${x.wNote}` : "")))),
+    h("p", { class: "small" }, "Vertical lines: ", marks.map(([y, l], i) => [i ? "; " : "", `${l} (${yr(y)})`])),
+    h("p", { class: "muted small" }, "Writing dates are the ranges most critical scholars accept; many books grew in stages, so the bar covers the main period of composition. Open any chapter's 🏛 Historical context for the details."));
 }
 
 /** A warning chip if a Bias-watch entry for this verse rates this translation. */
