@@ -71,4 +71,23 @@ GROUPS = [
  {"title": "Hezekiah and Sennacherib", "kind": "parallel", "refs": ["2Kgs.18", "2Kgs.19", "2Kgs.20", "Isa.36", "Isa.37", "Isa.38", "Isa.39", "2Chr.32"], "note": "Isaiah 36–39 copies 2 Kings 18–20; Sennacherib's annals give his side."},
  {"title": "Josiah's reform", "kind": "parallel", "refs": ["2Kgs.22", "2Kgs.23", "2Chr.34", "2Chr.35", "Deut.12"], "note": "The 'book of the law' is usually identified with Deuteronomy."},
  {"title": "The fall of Jerusalem", "kind": "parallel", "refs": ["2Kgs.24", "2Kgs.25", "Jer.39", "Jer.52", "2Chr.36", "Lam.1"], "note": "Jeremiah 52 repeats 2 Kings 24:18–25:30."},
+
+ # --- major prophets
+ {"title": "Swords into ploughshares — one oracle, two prophets", "kind": "parallel", "refs": ["Isa.2", "Mic.4", "Joel.3"], "note": "Isaiah 2:2–4 and Micah 4:1–3 are nearly identical; Joel 3:10 turns it around ('ploughshares into swords')."},
+ {"title": "The Syro-Ephraimite crisis (c. 734 BC)", "kind": "parallel", "refs": ["Isa.7", "Isa.8", "2Kgs.16", "2Chr.28", "Hos.5"], "note": "The setting of the Immanuel sign."},
+ {"title": "The royal child oracles", "kind": "unit", "refs": ["Isa.7", "Isa.9", "Isa.11"], "note": "Three oracles about a child or king, often read together."},
+ {"title": "Second Isaiah — comfort for the exiles", "kind": "unit", "refs": ["Isa.40", "Isa.41", "Isa.42", "Isa.43", "Isa.44", "Isa.45", "Isa.46", "Isa.47", "Isa.48", "Isa.49", "Isa.50", "Isa.51", "Isa.52", "Isa.53", "Isa.54", "Isa.55"], "note": "Written in Babylon c. 540 BC."},
+ {"title": "The Servant Songs", "kind": "unit", "refs": ["Isa.42", "Isa.49", "Isa.50", "Isa.52", "Isa.53"], "note": "42:1–9, 49:1–6, 50:4–9, 52:13–53:12. Isaiah 49:3 names the servant as Israel."},
+ {"title": "Cyrus in the Bible", "kind": "parallel", "refs": ["Isa.44", "Isa.45", "Ezra.1", "2Chr.36", "Dan.6"], "note": "The Persian king who let the exiles return."},
+ {"title": "The fall of Babylon", "kind": "parallel", "refs": ["Isa.13", "Isa.14", "Isa.21", "Isa.47", "Jer.50", "Jer.51", "Dan.5", "Rev.18"], "note": "Babylon fell to Cyrus in 539 BC without a battle; Revelation reuses the imagery for Rome."},
+ {"title": "Seventy years", "kind": "parallel", "refs": ["Jer.25", "Jer.29", "Zech.1", "Dan.9", "2Chr.36"], "note": "Jeremiah's seventy years, reinterpreted as seventy weeks of years in Daniel 9."},
+ {"title": "The new covenant", "kind": "parallel", "refs": ["Jer.31", "Ezek.36", "Ezek.11", "Heb.8", "Luke.22"], "note": "A covenant written on the heart; Hebrews reads it as replacing the old one."},
+ {"title": "Jeremiah's confessions", "kind": "unit", "refs": ["Jer.11", "Jer.12", "Jer.15", "Jer.17", "Jer.18", "Jer.20"], "note": "Personal laments unique among the prophets."},
+ {"title": "The last days of Jerusalem", "kind": "unit", "refs": ["Jer.37", "Jer.38", "Jer.39", "Jer.40", "Jer.41", "Jer.42", "Jer.43", "Jer.44"], "note": "From the siege to the flight to Egypt."},
+ {"title": "Each person responsible for their own sin", "kind": "parallel", "refs": ["Ezek.18", "Jer.31", "Deut.24", "Exod.20"], "note": "Ezekiel and Jeremiah reject 'the fathers have eaten sour grapes'; Exodus 20:5 punishes children for the fathers."},
+ {"title": "Against Tyre", "kind": "parallel", "refs": ["Isa.23", "Ezek.26", "Ezek.27", "Ezek.28", "Ezek.29", "Amos.1", "Joel.3"], "note": "Ezekiel 29:18 admits Nebuchadnezzar failed to take Tyre."},
+ {"title": "Against Edom", "kind": "parallel", "refs": ["Isa.34", "Isa.63", "Jer.49", "Ezek.25", "Ezek.35", "Obad.1", "Mal.1", "Ps.137"], "note": "Edom was hated for joining in Jerusalem's destruction."},
+ {"title": "God's glory leaves and returns to the temple", "kind": "unit", "refs": ["Ezek.10", "Ezek.11", "Ezek.43"], "note": "The glory departs before the destruction and returns in the vision of the new temple."},
+ {"title": "Ezekiel's new temple", "kind": "unit", "refs": ["Ezek.40", "Ezek.41", "Ezek.42", "Ezek.43", "Ezek.44", "Ezek.45", "Ezek.46", "Ezek.47", "Ezek.48", "Rev.21", "Rev.22"], "note": "Revelation's new Jerusalem and river of life draw on these chapters."},
+ {"title": "Lucifer and the king of Tyre", "kind": "parallel", "refs": ["Isa.14", "Ezek.28", "Luke.10"], "note": "Taunts over human kings later read as the fall of Satan."},
 ]
