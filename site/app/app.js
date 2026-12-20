@@ -212,7 +212,7 @@ const TOOLS = [
   ["#/differences", "⚑", "Text differences between manuscripts", "variant textual difference added verse disputed ending mark"],
   ["#/topic", "🔍", "Look up a topic", "topic subject theme"],
   ["#/ask", "💬", "Ask a question (BibleFacts AI)", "ask question ai biblefacts chat help prophecy claim fulfilled came true predicted test"],
-  ["/tour.html", "▶", "Video tour (7 minutes)", "video tour help how to tutorial guide"],
+  ["/tour.html", "▶", "Video tour (9 minutes)", "video tour help how to tutorial guide"],
   ["#/plans", "🗓", "Reading plans", "reading plan schedule daily"],
   ["#/saved", "★", "Saved bookmarks, highlights and notes", "saved bookmark highlight note"],
 ];
@@ -1242,7 +1242,7 @@ function startHere() {
       step(3, "Compare", "The Compare tab puts the original language beside every English translation and highlights where they differ."),
       step(4, "Ask BibleFacts", "Type any question in plain English; answers link to the evidence in the app.")),
     h("p", { class: "small muted" }, "Every topic shows both the traditional reading and what historians conclude, with the sources so you can check."),
-    h("p", {}, h("a", { class: "btn primary", href: "/tour.html", target: "_blank", rel: "noopener" }, "▶ Watch the 7-minute video tour")));
+    h("p", {}, h("a", { class: "btn primary", href: "/tour.html", target: "_blank", rel: "noopener" }, "▶ Watch the 9-minute video tour")));
 }
 
 // ---------------------------------------------------------------- history
@@ -1839,7 +1839,7 @@ function viewSettings() {
     Object.entries(MODES).map(([k, m]) => h("div", {}, av[k] ? "✓ " : "✗ ", m.label, av[k] ? "" : " — no voice installed (Android: Settings → System → Text-to-speech → install voice data)"))));
   fill(main(), h("h1", {}, "More"),
     h("div", { class: "study-grid more-links" },
-      h("a", { class: "card study-card", href: "/tour.html", target: "_blank", rel: "noopener" }, h("div", { class: "study-icon" }, "▶"), h("div", {}, h("strong", {}, "Video tour"), h("p", { class: "small muted" }, "A 7-minute narrated walk-through of every feature."))),
+      h("a", { class: "card study-card", href: "/tour.html", target: "_blank", rel: "noopener" }, h("div", { class: "study-icon" }, "▶"), h("div", {}, h("strong", {}, "Video tour"), h("p", { class: "small muted" }, "A 9-minute narrated walk-through of every feature."))),
       h("a", { class: "card study-card", href: "#/search" }, h("div", { class: "study-icon" }, "⌕"), h("div", {}, h("strong", {}, "Search"), h("p", { class: "small muted" }, "Words, phrases, Hebrew and Greek words, or Strong's numbers."))),
       h("a", { class: "card study-card", href: "#/plans" }, h("div", { class: "study-icon" }, "🗓"), h("div", {}, h("strong", {}, "Reading plans"), h("p", { class: "small muted" }, "Read through the Bible on a schedule."))),
       h("a", { class: "card study-card", href: "#/saved" }, h("div", { class: "study-icon" }, "★"), h("div", {}, h("strong", {}, "Saved"), h("p", { class: "small muted" }, "Your bookmarks, highlights, notes and verdicts.")))),
