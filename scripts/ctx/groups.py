@@ -90,4 +90,15 @@ GROUPS = [
  {"title": "God's glory leaves and returns to the temple", "kind": "unit", "refs": ["Ezek.10", "Ezek.11", "Ezek.43"], "note": "The glory departs before the destruction and returns in the vision of the new temple."},
  {"title": "Ezekiel's new temple", "kind": "unit", "refs": ["Ezek.40", "Ezek.41", "Ezek.42", "Ezek.43", "Ezek.44", "Ezek.45", "Ezek.46", "Ezek.47", "Ezek.48", "Rev.21", "Rev.22"], "note": "Revelation's new Jerusalem and river of life draw on these chapters."},
  {"title": "Lucifer and the king of Tyre", "kind": "parallel", "refs": ["Isa.14", "Ezek.28", "Luke.10"], "note": "Taunts over human kings later read as the fall of Satan."},
+
+ # --- the Twelve
+ {"title": "The day of the LORD", "kind": "parallel", "refs": ["Amos.5", "Joel.1", "Joel.2", "Zeph.1", "Obad.1", "Mal.4", "Isa.13"], "note": "Amos first turns the hoped-for day of victory into a day of judgment on Israel."},
+ {"title": "Edom's betrayal at Jerusalem's fall", "kind": "parallel", "refs": ["Obad.1", "Jer.49", "Ps.137", "Lam.4", "Ezek.35"], "note": "Obadiah 1–9 and Jeremiah 49:7–22 share much of their wording."},
+ {"title": "Nineveh: repentance and destruction", "kind": "parallel", "refs": ["Jonah.3", "Nah.2", "Nah.3", "Zeph.2"], "note": "Jonah has Nineveh spared; Nahum celebrates its fall in 612 BC."},
+ {"title": "Rebuilding the temple (520–515 BC)", "kind": "parallel", "refs": ["Hag.1", "Hag.2", "Zech.4", "Zech.6", "Ezra.5", "Ezra.6"], "note": "Haggai and Zechariah are named in Ezra 5:1."},
+ {"title": "Zechariah 9–14 in the gospels' passion story", "kind": "parallel", "refs": ["Zech.9", "Zech.11", "Zech.12", "Zech.13", "Matt.21", "Matt.26", "Matt.27", "John.19"], "note": "The donkey, the thirty pieces of silver, the pierced one, the struck shepherd."},
+ {"title": "Elijah to come", "kind": "parallel", "refs": ["Mal.3", "Mal.4", "Matt.11", "Matt.17", "Mark.9", "Luke.1"], "note": "The gospels identify John the Baptist as the promised Elijah."},
+ {"title": "The righteous shall live by faith(fulness)", "kind": "parallel", "refs": ["Hab.2", "Rom.1", "Gal.3", "Heb.10"], "note": "Paul and Hebrews quote Habakkuk 2:4 in different forms."},
+ {"title": "Hosea's marriage", "kind": "unit", "refs": ["Hos.1", "Hos.2", "Hos.3"], "note": "Hosea's family life as a sign of Israel's unfaithfulness."},
+ {"title": "Amos at Bethel", "kind": "parallel", "refs": ["Amos.7", "1Kgs.12", "1Kgs.13", "2Kgs.23"], "note": "The royal sanctuary of the north, later destroyed by Josiah."},
 ]
