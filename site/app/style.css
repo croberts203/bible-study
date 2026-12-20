@@ -416,3 +416,5 @@ details.fold > summary::before { content: "▸ "; color: var(--muted); } details
 .ai-answer blockquote.ai-quote span[dir="auto"] { unicode-bidi: plaintext; }
 @media (max-width: 1000px) { .tabs .lg { display: none; } .tabs .sm { display: inline; } }
 .aq-text { margin: .4rem 0 .7rem; } .aq-text .greek, .aq-text .hebrew { font-size: 1.1rem; } .aq-text .hebrew { text-align: right; }
+table.fam .fam-head td { background: color-mix(in srgb, var(--accent-2, #c8a24a) 12%, transparent); padding-top: .6rem; }
+table.fam .fam-v { padding-left: 1.4rem; }

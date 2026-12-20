@@ -3080,6 +3080,56 @@ function recordPanel(name, rec) {
     h("p", { class: "small" }, `How ${name} renders the ${rec.total} test passages in the Bias watch where it has been checked.`),
     h("ul", {}, rec.items.map(([x, txt, lv]) => h("li", {}, levelChip(lv), " ", h("button", { class: "linkish", onclick: () => biasPanel(x) }, x.title), h("div", { class: "small muted" }, `“${txt}”`)))));
 }
+
+// ---------------------------------------------------------------- translation families (accuracy page)
+const FAMILIES = [
+  ["King James family", "The 1611 King James Version, the Bible it was built on, and its revisions", [["geneva", "1599 · the main English Bible before the KJV"], ["kjv", "1611, text of 1769"], ["webster", "1833 · Noah Webster's light revision"], ["@NKJV", "1982 · New King James"]]],
+  ["Revised Version family", "The official 19th-century revision of the KJV, using older manuscripts", [["rv", "1885 · British revision"], ["asv", "1901 · American edition"]]],
+  ["Revised Standard Version family", "Revisions of the ASV in modern English", [["@RSV (1946)", "1946 · New Testament"], ["@RSV (1952)", "1952 · whole Bible"], ["@ESV", "2001/2016 · conservative revision of the RSV"], ["@NRSV", "1989"], ["@NRSVue", "2021 · updated edition"]]],
+  ["NASB family", "A literal revision of the ASV", [["@NASB 1995", "1995 edition", "NASB"], ["@NASB", "2020 edition"]]],
+  ["NIV family", "A fresh evangelical translation", [["@NIV 1984", "1984 edition", "NIV"], ["@NIV 2011", "2011 edition (current NIV)", "NIV"]]],
+  ["World English Bible family", "A public-domain update of the ASV", [["web", "World English Bible"], ["wmb", "World Messianic Bible · WEB with Hebrew names"]]],
+  ["Berean family", "Modern translations from the Berean project", [["bsb", "Berean Standard Bible"], ["msb", "Majority Standard Bible · BSB from the majority Greek text"], ["met", "Masoretic English Tanakh · BSB conformed to the Leningrad Codex"]]],
+  ["Young's Literal family", "Word-for-word translations", [["ylt", "1898 · Robert Young"], ["lsv", "Literal Standard Version · revision of Young's"]]],
+  ["Jewish Publication Society", "Jewish translations of the Hebrew Bible", [["jps", "1917"], ["@NJPS", "1985 · New JPS Tanakh"]]],
+  ["Catholic", "Translations used in the Catholic Church", [["dra", "Douay-Rheims · from the Latin Vulgate"], ["@Jerusalem Bible", "1966"]]],
+  ["Other translations", "Independent translations", [["wyc", "1380s · Wycliffe, from the Latin"], ["darby", "1890 · John Nelson Darby"], ["bbe", "1965 · Bible in Basic English"], ["oeb", "Open English Bible"], ["ulb", "Unlocked Literal Bible"], ["t4t", "Translation for Translators"], ["fbv", "Free Bible Version · NT and Psalms"], ["emtv", "English Majority Text Version · NT"], ["@CSB", "2017 · Christian Standard Bible"], ["@NET", "New English Translation"]]],
+];
+const W = { faithful: 1, other: 0.75, convention: 0.75, slanted: 0.35, departs: 0 };
+/** Hand-checked ratings for one edition; with a parent, the parent's ratings fill in where the edition itself has none. */
+function editionRec(name, parent) {
+  const by = new Map();
+  if (parent) for (const x of bias.items) for (const [t, txt, lv] of x.r) if (t === parent) by.set(x.id, [x, txt, lv]);
+  let own = 0;
+  for (const x of bias.items) for (const [t, txt, lv] of x.r) if (t === name || t === `${name} (1985)`) { by.set(x.id, [x, txt, lv]); own++; }
+  const items = [...by.values()];
+  const pct = (list) => list.length ? Math.round(list.reduce((a, [, , lv]) => a + (W[lv] ?? 0.5), 0) / list.length * 100) : null;
+  const ctx = items.filter(([x]) => isCtxItem(x));
+  return { items, own, total: items.length, pct: pct(items), ctx: ctx.length >= 3 ? pct(ctx) : null, ctxN: ctx.length };
+}
+function familyTable(meaning) {
+  const bar = (pct) => h("div", { class: "acc-bar" }, h("span", { style: `width:${Math.max(0, Math.min(100, pct))}%` }), h("b", {}, `${pct}%`));
+  const none = (t) => h("span", { class: "muted small" }, t);
+  return h("div", { class: "table-wrap" }, h("table", { class: "xsection fam" },
+    h("thead", {}, h("tr", {}, h("th", {}, "Translation and version"), h("th", {}, "Keeps the original meaning"), h("th", {}, "Keeps the Hebrew Bible's own meaning and context"), h("th", {}, "Based on"))),
+    FAMILIES.map(([fname, fnote, members]) => h("tbody", {},
+      h("tr", { class: "fam-head" }, h("td", { colspan: 4 }, h("strong", {}, fname), h("span", { class: "muted small" }, ` — ${fnote}`))),
+      members.map(([id, note, parent]) => {
+        if (!id.startsWith("@")) {
+          const m = meaning.find((x) => x.id === id); const t = manifest.translations.find((x) => x.id === id);
+          if (!t) return null;
+          return h("tr", {}, h("td", { class: "fam-v" }, t.label.replace(/\s*\(.*\)/, "").replace(/ — .*/, ""), h("div", { class: "muted tiny" }, note)),
+            h("td", {}, m && m.tested >= 3 ? [bar(m.score), h("button", { class: "linkish tiny", onclick: () => meaningPanel(m) }, `${m.tested} passages ›`)] : none("too few passages in this translation")),
+            h("td", {}, m && m.ctxTested >= 3 ? [bar(m.ctxScore), h("button", { class: "linkish tiny", onclick: () => meaningPanel(m, true) }, `${m.ctxTested} passages ›`)] : none("too few passages")),
+            h("td", { class: "small" }, "Its full text, checked automatically"));
+        }
+        const name = id.slice(1); const r = editionRec(name, parent);
+        return h("tr", {}, h("td", { class: "fam-v" }, name.replace(/ \(.*\)/, ""), h("div", { class: "muted tiny" }, note)),
+          h("td", {}, r.total >= 5 ? [bar(r.pct), h("button", { class: "linkish tiny", onclick: () => recordPanel(name, r) }, `${r.total} passages ›`)] : none(`only ${r.total} passage${r.total === 1 ? "" : "s"} checked`)),
+          h("td", {}, r.ctx != null ? bar(r.ctx) : none("too few passages")),
+          h("td", { class: "small" }, parent ? `Hand-checked: ${r.own} passage${r.own === 1 ? "" : "s"} where this edition's wording is known, the rest as in the ${parent}` : "Hand-checked passages (copyrighted text)"));
+      })))));
+}
 async function viewAccuracy(_p, q) {
   const data = await getJSON(`${D}accuracy.json`);
   const meaning = (data?.meaning || []).filter((m) => m.tested >= 5).sort((a, z) => z.score - a.score || z.tested - a.tested);
@@ -3110,6 +3160,9 @@ async function viewAccuracy(_p, q) {
         h("li", {}, h("strong", {}, "Keeps the Hebrew Bible's own meaning and context: "), "scored on 42 Hebrew Bible passages where a translation can read later ideas back into the text instead of letting it mean what it meant in its own time. 16 are from the Bias watch — Jesus (Isaiah 7:14 'virgin', Psalm 22:16 'pierced', Psalm 2:12 'Kiss the Son', Daniel 9:25 'the Messiah'), later doctrine (Genesis 1:2 'Spirit of God', Sheol as 'hell'), the Septuagint's wording, and 'Lucifer'. 26 more come from the ", h("a", { href: "#/discrepancies" }, "85 greatest differences between the New Testament and the Hebrew Bible"), ": verses where a translation can either keep the Hebrew or match the New Testament's version — Psalm 40:6 'ears' or 'a body', Amos 9:12 'Edom' or 'mankind', Isaiah 25:8 'forever' or 'in victory', Psalm 110:1 'my lord' or 'my Lord', Proverbs 3:34 'scorns the scorners' or 'opposes the proud'. A high score means the translation lets the Hebrew Bible speak in its own setting. (The other 85 entries can't be scored this way: every translation renders the Hebrew the same, and the difference lies in how the New Testament reads it.)"),
         h("li", {}, h("strong", {}, "How literal "), "is a secondary measure: how many of the translation's words match a word-for-word gloss of the Hebrew. Spelling, verb forms and common synonyms are ignored. A low figure can simply mean natural English."),
         h("li", {}, "The test passages are the ones scholars most often discuss; they are not a random sample. Tap 'see all passages' to check each verdict yourself."))),
+    h("h2", {}, "Scores by translation family"),
+    h("p", { class: "small" }, "Each translation with its earlier and later versions. Translations whose full text is in the app are checked automatically; copyrighted ones are rated on passages checked by hand."),
+    familyTable(meaning),
     h("h2", {}, "Popular translations not in the app"),
     h("p", { class: "small" }, "Their full text is copyrighted, so they are rated on the passages where their wording has been checked by hand:"),
     h("div", { class: "table-wrap" }, h("table", { class: "xsection" },
