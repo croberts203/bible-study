@@ -778,7 +778,14 @@ const DICTS = { es: {
 "Nothing matches.": "Nada coincide.",
 "For balance:": "Para equilibrar:",
 "Bible firsts — good ideas the Bible put forward before the cultures around it ›": "Ideas pioneras: buenas ideas que la Biblia planteó antes que las culturas de su entorno ›",
-"Search — e.g. slaves, Sabbath, poor, peace, workers": "Buscar (en inglés), p. ej. slaves, Sabbath, poor, peace"
+"Search — e.g. slaves, Sabbath, poor, peace, workers": "Buscar (en inglés), p. ej. slaves, Sabbath, poor, peace",
+"Good Ideas the Bible Introduced": "Buenas ideas que introdujo la Biblia",
+"Good Ideas": "Buenas ideas",
+"Good ideas the Bible introduced": "Buenas ideas que introdujo la Biblia",
+"Ideas ahead of their time — and where the Bible itself disagrees": "Ideas adelantadas a su tiempo, y dónde la propia Biblia discrepa",
+"⚖ Where the Bible pulls the other way": "⚖ Dónde la Biblia tira en sentido contrario",
+"All difficult Bible verses ›": "Todos los versículos difíciles ›",
+"Good ideas the Bible introduced — and where these difficult verses pull against them ›": "Buenas ideas que introdujo la Biblia, y dónde estos versículos difíciles van en contra ›"
 } };
 let dict = null, pats = [];
 const PATTERNS = { es: [

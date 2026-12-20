@@ -1,5 +1,5 @@
 {
- "intro": "The other side of the ledger: good ideas the Bible put in writing before, or more strongly than, the cultures around it, from the Hebrew Bible and the New Testament. Each one shows the verses, what the older law codes and texts said, what was new, and its limits, rated against the evidence the same way as the rest of this site.",
+ "intro": "Good ideas the Bible put in writing before, or more strongly than, the cultures around it: from the Hebrew Bible and the New Testament. For each one: the verses, what the older law codes and texts of Egypt and Mesopotamia said, what was new, its legacy, and — so the picture is honest — the places where other parts of the Bible pull the other way, linked to Difficult Bible verses. The rating says how sure we can be that it was first.",
  "ratings": {
   "first": [
    "Earliest known",
@@ -36,7 +36,16 @@
     "Jeffrey Tigay, Deuteronomy (JPS Torah Commentary, 1996)",
     "William W. Hallo, 'New Moons and Sabbaths', HUCA 48 (1977)"
    ],
-   "t": "OT"
+   "t": "OT",
+   "against": [
+    "sabbath-sticks"
+   ],
+   "againstNote": [
+    "Jesus' disciples pick grain on the Sabbath and he heals on it, setting aside the strict rule.",
+    [
+     "Mark.2.23-28"
+    ]
+   ]
   },
   {
    "id": "image",
@@ -56,7 +65,13 @@
     "J. Richard Middleton, The Liberating Image (2005)",
     "Edward Mason Curtis, 'Image of God', Anchor Bible Dictionary (1992)"
    ],
-   "t": "OT"
+   "t": "OT",
+   "against": [
+    "curse-ham",
+    "childbirth-impurity",
+    "wives-submit",
+    "lev-25-slaves"
+   ]
   },
   {
    "id": "neighbor",
@@ -78,7 +93,20 @@
     "Jacob Milgrom, Leviticus 17–22 (Anchor Bible, 2000)",
     "Hillel, in Babylonian Talmud, Shabbat 31a"
    ],
-   "t": "OT"
+   "t": "OT",
+   "against": [
+    "herem-command",
+    "amalek",
+    "kill-relatives",
+    "ps-137"
+   ],
+   "againstNote": [
+    "Foreigners may be charged interest and held as slaves, unlike fellow Israelites.",
+    [
+     "Deut.23.20",
+     "Lev.25.44-46"
+    ]
+   ]
   },
   {
    "id": "fugitive",
@@ -96,7 +124,18 @@
     "Jeffrey Tigay, Deuteronomy (1996)",
     "Laws of Hammurabi §15–16, trans. Martha Roth, Law Collections from Mesopotamia and Asia Minor (1997)"
    ],
-   "t": "OT"
+   "t": "OT",
+   "against": [
+    "lev-25-slaves",
+    "slave-beating",
+    "nt-slaves"
+   ],
+   "againstNote": [
+    "Paul sends the runaway slave Onesimus back to his master.",
+    [
+     "Phlm.1.12"
+    ]
+   ]
   },
   {
    "id": "slaves",
@@ -116,7 +155,14 @@
     "Raymond Westbrook, A History of Ancient Near Eastern Law (2003)",
     "Laws of Hammurabi §117, §199"
    ],
-   "t": "OT"
+   "t": "OT",
+   "against": [
+    "slave-beating",
+    "slave-wife",
+    "daughter-sold",
+    "lev-25-slaves",
+    "nt-slaves"
+   ]
   },
   {
    "id": "debt",
@@ -136,7 +182,11 @@
     "Moshe Weinfeld, Social Justice in Ancient Israel and in the Ancient Near East (1995)",
     "Michael Hudson, …and Forgive Them Their Debts (2018)"
    ],
-   "t": "OT"
+   "t": "OT",
+   "against": [
+    "lev-25-slaves",
+    "daughter-sold"
+   ]
   },
   {
    "id": "poor",
@@ -156,7 +206,11 @@
    "scholars": [
     "F. Charles Fensham, 'Widow, Orphan and the Poor in Ancient Near Eastern Legal and Wisdom Literature', JNES 21 (1962)"
    ],
-   "t": "OT"
+   "t": "OT",
+   "against": [
+    "daughter-sold",
+    "siege-cannibalism"
+   ]
   },
   {
    "id": "workers",
@@ -175,7 +229,11 @@
    "scholars": [
     "Moshe Weinfeld, Social Justice in Ancient Israel (1995)"
    ],
-   "t": "OT"
+   "t": "OT",
+   "against": [
+    "lev-25-slaves",
+    "slave-wife"
+   ]
   },
   {
    "id": "king",
@@ -196,7 +254,13 @@
     "Bernard Levinson, 'The Reconceptualization of Kingship in Deuteronomy', VT 51 (2001)",
     "Joshua Berman, Created Equal: How the Bible Broke with Ancient Political Thought (2008)"
    ],
-   "t": "OT"
+   "t": "OT",
+   "against": [
+    "bathsheba",
+    "nob",
+    "ammonite-captives",
+    "census-plague"
+   ]
   },
   {
    "id": "equal",
@@ -218,7 +282,13 @@
     "Joshua Berman, Created Equal (2008)",
     "Laws of Hammurabi §196–199"
    ],
-   "t": "OT"
+   "t": "OT",
+   "against": [
+    "slave-beating",
+    "vows-annulled",
+    "numbers-5",
+    "childbirth-impurity"
+   ]
   },
   {
    "id": "own-sin",
@@ -239,7 +309,21 @@
     "Moshe Greenberg, 'Some Postulates of Biblical Criminal Law' (1960)",
     "Laws of Hammurabi §210, §229–230"
    ],
-   "t": "OT"
+   "t": "OT",
+   "against": [
+    "achan",
+    "korah",
+    "gibeonites",
+    "firstborn",
+    "census-plague",
+    "blood-on-us"
+   ],
+   "againstNote": [
+    "The Ten Commandments themselves speak of God 'visiting the iniquity of the fathers upon the children'.",
+    [
+     "Exod.20.5"
+    ]
+   ]
   },
   {
    "id": "lashes",
@@ -257,7 +341,14 @@
     "Moshe Greenberg, 'Some Postulates of Biblical Criminal Law' (1960)",
     "Middle Assyrian Laws A, trans. Martha Roth (1997)"
    ],
-   "t": "OT"
+   "t": "OT",
+   "against": [
+    "death-penalties",
+    "stubborn-son",
+    "hand-cut",
+    "witch",
+    "sabbath-sticks"
+   ]
   },
   {
    "id": "animals",
@@ -278,7 +369,18 @@
    "scholars": [
     "Jeffrey Tigay, Deuteronomy (1996)"
    ],
-   "t": "OT"
+   "t": "OT",
+   "against": [
+    "flood",
+    "jericho",
+    "amalek"
+   ],
+   "againstNote": [
+    "Samson ties torches to 300 foxes' tails to burn the Philistines' fields.",
+    [
+     "Judg.15.4-5"
+    ]
+   ]
   },
   {
    "id": "peace",
@@ -297,7 +399,19 @@
    "scholars": [
     "Hans Wildberger, Isaiah 1–12 (Continental Commentary, 1991)"
    ],
-   "t": "OT"
+   "t": "OT",
+   "against": [
+    "herem-command",
+    "joshua-10",
+    "hos-13-16",
+    "revelation-blood"
+   ],
+   "againstNote": [
+    "Joel reverses Isaiah's words: 'Beat your ploughshares into swords.'",
+    [
+     "Joel.3.10"
+    ]
+   ]
   },
   {
    "id": "prophets",
@@ -318,7 +432,12 @@
     "Abraham Joshua Heschel, The Prophets (1962)",
     "Martti Nissinen, Prophets and Prophecy in the Ancient Near East (2003)"
    ],
-   "t": "OT"
+   "t": "OT",
+   "against": [
+    "elijah-baal",
+    "ezekiel-16-23",
+    "hos-13-16"
+   ]
   },
   {
    "id": "history",
@@ -338,7 +457,17 @@
     "John Van Seters, In Search of History (1983)",
     "Baruch Halpern, The First Historians (1988)"
    ],
-   "t": "OT"
+   "t": "OT",
+   "against": [
+    "esther-9",
+    "ammonite-captives"
+   ],
+   "againstNote": [
+    "Chronicles retells the same history but leaves out David's adultery and Solomon's idolatry.",
+    [
+     "1Chr.20.1"
+    ]
+   ]
   },
   {
    "id": "one-god",
@@ -359,7 +488,13 @@
     "Mark S. Smith, The Origins of Biblical Monotheism (2001)",
     "Jan Assmann, Of God and Gods (2008)"
    ],
-   "t": "OT"
+   "t": "OT",
+   "against": [
+    "lying-spirit",
+    "pharaoh-heart",
+    "uzzah",
+    "ezek-20-25"
+   ]
   },
   {
    "t": "NT",
@@ -379,6 +514,19 @@
    "scholars": [
     "William Klassen, Love of Enemies (1984)",
     "John Piper, Love Your Enemies (1979)"
+   ],
+   "against": [
+    "ps-137",
+    "amalek",
+    "elijah-baal",
+    "revelation-blood",
+    "eternal-punishment"
+   ],
+   "againstNote": [
+    "Jesus in Luke's parable: 'bring here those enemies of mine… and slay them before me.'",
+    [
+     "Luke.19.27"
+    ]
    ]
   },
   {
@@ -400,6 +548,12 @@
    "scholars": [
     "Wayne Meeks, The First Urban Christians (1983)",
     "Pliny the Younger, Letters 10.96"
+   ],
+   "against": [
+    "women-silent",
+    "wives-submit",
+    "nt-slaves",
+    "curse-ham"
    ]
   },
   {
@@ -422,6 +576,10 @@
     "Rodney Stark, The Rise of Christianity (1996)",
     "Gary Ferngren, Medicine and Health Care in Early Christianity (2009)",
     "Julian, Letter to Arsacius"
+   ],
+   "against": [
+    "eternal-punishment",
+    "ananias"
    ]
   }
  ]
