@@ -436,3 +436,5 @@ p.footnote { border-top: 1px solid var(--line); padding-top: .5rem; margin-top: 
 .sw-axis .sw-mark { background: rgba(198,40,40,.5); width: 2px; }
 .sw-none { position: absolute; top: 2px; }
 @media (max-width: 760px) { .sw-row { grid-template-columns: 1fr; } .sw-row .sw-text { grid-column: 1; } }
+.ai-actions { gap: .4rem; margin-top: .6rem; flex-wrap: wrap; } .ai-actions .chip { text-decoration: none; }
+.saved-ans summary { cursor: pointer; font-weight: 600; } .saved-ans { margin: .5rem 0; }

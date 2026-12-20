@@ -5,7 +5,7 @@
 
 import { CONFIG } from "./config.js";
 
-const KINDS = ["notes", "highlights", "bookmarks", "plans", "verdicts"];
+const KINDS = ["notes", "highlights", "bookmarks", "plans", "verdicts", "answers"];
 const LS = "bible-study:data:v1";
 const DIRTY = "bible-study:dirty:v1";
 

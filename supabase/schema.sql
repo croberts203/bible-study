@@ -3,7 +3,7 @@
 
 create table if not exists public.user_data (
   user_id    uuid        not null references auth.users (id) on delete cascade,
-  kind       text        not null check (kind in ('notes','highlights','bookmarks','plans','verdicts')),
+  kind       text        not null check (kind in ('notes','highlights','bookmarks','plans','verdicts','answers')),
   key        text        not null,
   value      jsonb       not null,
   updated_at timestamptz not null default now(),

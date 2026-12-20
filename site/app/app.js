@@ -1757,6 +1757,11 @@ async function viewSaved() {
     section("Bookmarks", "bookmarks", async (k) => h("span", { class: "small" }, await verseText(ver, k))),
     section("Highlights", "highlights", async (k) => h("span", { class: `small hl-${store.get("highlights", k)}` }, await verseText(ver, k))),
   ]);
+  const ans = Object.keys(store.all("answers") || {}).map((k) => [k, store.get("answers", k)]).filter(([, v]) => v && v.q).sort((a, b) => (b[1].at || "").localeCompare(a[1].at || ""));
+  parts.unshift(h("section", {}, h("h2", {}, `BibleFacts answers (${ans.length})`),
+    ans.length ? ans.map(([k, v]) => h("details", { class: "card saved-ans" }, h("summary", {}, v.q, " ", h("span", { class: "muted small" }, v.at || "")),
+      mdLite(v.a, []), h("div", { class: "row" }, h("a", { class: "chip", href: `#/ask?q=${encodeURIComponent(v.q)}` }, "Ask again"),
+        h("button", { class: "chip", onclick: () => { store.set("answers", k, null); viewSaved(); } }, "Remove")))) : h("p", { class: "muted" }, "Nothing yet. Tap ☆ Save answer under any BibleFacts answer.")));
   const fileIn = h("input", { type: "file", accept: "application/json", onchange: async (e) => {
     const f = e.target.files[0]; if (!f) return;
     try { store.importJSON(await f.text()); viewSaved(); } catch { alert("That file couldn't be read."); }
@@ -2716,6 +2721,23 @@ function sourcesList(docs) {
   return docs.length ? h("div", { class: "ai-sources" }, h("div", { class: "muted small" }, "From the app's library:"),
     docs.map((d, i) => h("button", { class: "chip", onclick: d.open, title: d.text.slice(0, 200) }, `${i + 1}. `, h("span", { class: "tag" }, d.kind), " ", d.title))) : null;
 }
+// save / copy / share a BibleFacts answer
+function answerActions(question, answer) {
+  const link = `https://biblestruth.com/app/#/ask?q=${encodeURIComponent(question)}`;
+  const plain = answer.replace(/\*\*(.+?)\*\*/g, "$1").replace(/\[(\d+)\]/g, "").replace(/^#+\s*/gm, "");
+  const msg = h("span", { class: "muted small" });
+  const say = (t) => { msg.textContent = t; setTimeout(() => (msg.textContent = ""), 2500); };
+  const id = "a" + Date.now().toString(36);
+  const saveBtn = h("button", { class: "chip", onclick: () => { store.set("answers", id, { q: question, a: answer, at: new Date().toISOString().slice(0, 10) }); saveBtn.textContent = "★ Saved"; saveBtn.disabled = true; say("Saved under More › Saved."); } }, "☆ Save answer");
+  const copyBtn = h("button", { class: "chip", onclick: async () => { try { await navigator.clipboard.writeText(`Q: ${question}\n\n${plain}\n\n— BibleFacts, Bible Sources: ${link}`); say("Copied."); } catch { say("Couldn't copy."); } } }, "⧉ Copy");
+  const shareBtn = h("button", { class: "chip", onclick: async () => {
+    const text = `${question}\n\n${plain.slice(0, 600)}${plain.length > 600 ? "…" : ""}`;
+    if (navigator.share) { try { await navigator.share({ title: "BibleFacts answer", text, url: link }); } catch {} }
+    else { try { await navigator.clipboard.writeText(link); say("Link copied — it re-asks this question."); } catch {} }
+  } }, "↗ Share");
+  const mail = h("a", { class: "chip", href: `mailto:?subject=${encodeURIComponent("BibleFacts: " + question.slice(0, 80))}&body=${encodeURIComponent(`${question}\n\n${plain.slice(0, 1500)}${plain.length > 1500 ? "…" : ""}\n\n${link}`)}` }, "✉ Email");
+  return h("div", { class: "ai-actions row" }, saveBtn, copyBtn, shareBtn, mail, msg);
+}
 async function askAI(question, log, input, sendBtn, opts = {}) {
   const refs = refsIn(question);
   const docs = askSearch(question, refs, opts.k || 8);
@@ -2758,6 +2780,7 @@ async function askAI(question, log, input, sendBtn, opts = {}) {
     }
     draw();
     if (cut) bot.append(h("p", { class: "small muted" }, "This answer hit its length limit. ", h("button", { class: "linkish", onclick: () => { input.value = "Please continue where you stopped."; sendBtn.click(); } }, "Continue the answer ›")));
+    bot.append(answerActions(question, out));
     hist.push({ role: "user", content: `${context}\n\n${qline}` }, { role: "assistant", content: out });
   } catch (e) {
     fill(bot, h("p", { class: "error" }, proxy ? (/^429:/.test(e.message) ? e.message.slice(5).trim() : "BibleFacts is not available right now.") : `The AI request failed: ${e.message}`), h("p", { class: "small" }, proxy ? "BibleFacts couldn't answer just now. Here is what the library has:" : "Check the key in AI settings. Library matches:"), sourcesList(docs));
