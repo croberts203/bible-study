@@ -1,0 +1,295 @@
+{
+ "intro": "Extra tests (besides the 16 Bias-watch passages) for the score 'Keeps the Hebrew Bible's own meaning and context'. Each comes from the 85 greatest differences between the New Testament and the Hebrew Bible: a Hebrew Bible verse where an English translation can either keep what the Hebrew says or bring it into line with the New Testament's version (often the Greek Septuagint's wording). Only the 85 entries where a translation's wording can show this are tested; in the others every translation renders the Hebrew the same way and the difference lies in how the New Testament reads it. d = follows the New Testament / Septuagint against the Hebrew, s = a possible reading chosen to match the New Testament, f = keeps the Hebrew.",
+ "items": [
+  {
+   "id": "ctx-dan-9-26",
+   "disc": "p:seventy-weeks",
+   "ref": "Dan.9.26",
+   "title": "Daniel 9:26 — 'Messiah shall be cut off' or 'an anointed one'",
+   "hebrew": "yikkaret mashiach: an anointed one shall be cut off",
+   "test": {
+    "d": "\\bMessiah\\b",
+    "f": "anointed",
+    "cs": true
+   }
+  },
+  {
+   "id": "ctx-mic-5-2",
+   "disc": "p:mic-5-2",
+   "ref": "Mic.5.2",
+   "title": "Micah 5:2 — Bethlehem 'little' or 'not the least'",
+   "hebrew": "tsaʿir: little, too small",
+   "test": {
+    "d": "not (the )?least|by no means least|no means the least",
+    "f": "little|small|least among|insignificant|too few"
+   }
+  },
+  {
+   "id": "ctx-zech-9-9",
+   "disc": "p:zech-9-9",
+   "ref": "Zech.9.9",
+   "title": "Zechariah 9:9 — one animal or two",
+   "hebrew": "ʿal-chamor we-ʿal-ʿayir: on a donkey, even on a colt (one animal, in Hebrew parallelism)",
+   "test": {
+    "s": "\\band (up)?on a colt|\\band a colt",
+    "f": "even (up)?on a colt|on a colt|a colt, the foal|a colt the foal"
+   }
+  },
+  {
+   "id": "ctx-ps-16-10",
+   "disc": "p:ps-16-10",
+   "ref": "Ps.16.10",
+   "title": "Psalm 16:10 — 'the pit' or 'corruption'",
+   "hebrew": "shachat: the pit, the grave",
+   "test": {
+    "d": "corruption|decay|\\brot\\b",
+    "f": "\\bpit\\b|grave|destruction|underworld"
+   }
+  },
+  {
+   "id": "ctx-gen-3-15",
+   "disc": "p:gen-3-15",
+   "ref": "Gen.3.15",
+   "title": "Genesis 3:15 — 'it/he' (the woman's offspring) or a capitalised 'He'",
+   "hebrew": "hu: he/it, referring to the offspring as a group",
+   "test": {
+    "s": "\\bHe (shall|will) (bruise|crush|strike)|\\bHe shall\\b|\\bHim\\b",
+    "f": "\\b(he|it|they) (shall|will) (bruise|crush|strike)|\\bit shall\\b|\\bthey shall\\b",
+    "cs": true
+   }
+  },
+  {
+   "id": "ctx-ps-110-1",
+   "disc": "p:ps-110",
+   "ref": "Ps.110.1",
+   "title": "Psalm 110:1 — 'to my lord' or 'to my Lord'",
+   "hebrew": "la-adoni: to my lord (a human king; never used of God)",
+   "test": {
+    "s": "(to|unto) my Lord\\b",
+    "f": "(to|unto) my lord\\b|my master|my sovereign|my king",
+    "cs": true
+   }
+  },
+  {
+   "id": "ctx-ps-40-6",
+   "disc": "d:ps-40-6",
+   "ref": "Ps.40.6",
+   "title": "Psalm 40:6 — 'ears' or 'a body'",
+   "hebrew": "oznayim karita li: ears you have dug for me",
+   "test": {
+    "d": "\\bbody\\b",
+    "f": "\\bears?\\b"
+   }
+  },
+  {
+   "id": "ctx-deut-32-43",
+   "disc": "d:deut-32-43",
+   "ref": "Deut.32.43",
+   "title": "Deuteronomy 32:43 — 'Rejoice, O nations' or 'all gods/angels worship him'",
+   "hebrew": "harninu goyim ʿammo: rejoice, O nations, (with) his people (the Masoretic text; a Dead Sea Scroll and the Septuagint are longer)",
+   "test": {
+    "s": "angels|all (you )?gods|worship him|bow down to him",
+    "f": "nations|Gentiles|peoples|heathen"
+   }
+  },
+  {
+   "id": "ctx-amos-9-12",
+   "disc": "d:amos-9-11",
+   "ref": "Amos.9.12",
+   "title": "Amos 9:12 — 'Edom' or 'mankind'",
+   "hebrew": "sheʾerit Edom: the remnant of Edom",
+   "test": {
+    "d": "mankind|all men|humanity|rest of men|of men",
+    "f": "Edom"
+   }
+  },
+  {
+   "id": "ctx-zech-12-10",
+   "disc": "d:zech-12-10",
+   "ref": "Zech.12.10",
+   "title": "Zechariah 12:10 — 'pierced' or 'mocked'",
+   "hebrew": "dakaru: they pierced",
+   "test": {
+    "d": "mocked|insulted|danced",
+    "f": "pierc|stabbed|thrust through"
+   }
+  },
+  {
+   "id": "ctx-gen-47-31",
+   "disc": "d:gen-47-31",
+   "ref": "Gen.47.31",
+   "title": "Genesis 47:31 — 'the head of the bed' or 'his staff'",
+   "hebrew": "rosh ha-mittah: the head of the bed (mattê, 'staff', with other vowels)",
+   "test": {
+    "d": "staff",
+    "f": "\\bbed|couch|bedhead|pillow"
+   }
+  },
+  {
+   "id": "ctx-gen-46-27",
+   "disc": "d:acts-7-14",
+   "ref": "Gen.46.27",
+   "title": "Genesis 46:27 — 'seventy' or 'seventy-five' souls",
+   "hebrew": "shivʿim: seventy",
+   "test": {
+    "d": "seventy-five|seventy five|seventy and five|\\b75\\b",
+    "f": "seventy|threescore and ten|\\b70\\b"
+   }
+  },
+  {
+   "id": "ctx-gen-11-12",
+   "disc": "d:luke-3-36",
+   "ref": "Gen.11.12",
+   "title": "Genesis 11:12 — Shelah, or the extra 'Cainan'",
+   "hebrew": "Arpachshad fathered Shelah (no Cainan)",
+   "test": {
+    "d": "Cainan|Kainan",
+    "f": "Shelah|Salah|Sala|Selah"
+   }
+  },
+  {
+   "id": "ctx-jer-31-32",
+   "disc": "d:jer-31-32",
+   "ref": "Jer.31.32",
+   "title": "Jeremiah 31:32 — 'I was a husband to them' or 'I disregarded them'",
+   "hebrew": "anoki baʿalti vam: I was husband/master over them",
+   "test": {
+    "d": "disregard|regarded them not|turned away from them|did not care|ignored them",
+    "f": "husband|master|married|lord over them|their Lord|was a Master"
+   }
+  },
+  {
+   "id": "ctx-ps-95-8",
+   "disc": "d:ps-95-8",
+   "ref": "Ps.95.8",
+   "title": "Psalm 95:8 — the places Meribah and Massah, or 'the provocation' and 'the testing'",
+   "hebrew": "ki-Merivah, ke-yom Massah: as at Meribah, as on the day at Massah (place names)",
+   "test": {
+    "s": "provocation|rebellion|day of temptation|day of testing|day of trial",
+    "f": "Meribah|Massah"
+   }
+  },
+  {
+   "id": "ctx-prov-3-34",
+   "disc": "d:prov-3-34",
+   "ref": "Prov.3.34",
+   "title": "Proverbs 3:34 — 'he scorns the scorners' or 'God opposes the proud'",
+   "hebrew": "im-la-letsim hu yalits: toward the scorners he is scornful",
+   "test": {
+    "d": "resist(s|eth)? the proud|opposes the proud|proud",
+    "f": "scorn|mock|scoff"
+   }
+  },
+  {
+   "id": "ctx-isa-28-16",
+   "disc": "d:isa-28-16",
+   "ref": "Isa.28.16",
+   "title": "Isaiah 28:16 — 'will not panic' or 'will not be put to shame'",
+   "hebrew": "lo yaḥish: will not hasten / panic",
+   "test": {
+    "d": "ashamed|shame|disappointed|confounded",
+    "f": "make haste|hasten|panic|in haste|shaken|dismayed|flee|waver|give way|be moved|alarmed|worried|disturbed|fear"
+   }
+  },
+  {
+   "id": "ctx-exod-12-40",
+   "disc": "d:exod-12-40",
+   "ref": "Exod.12.40",
+   "title": "Exodus 12:40 — 430 years in Egypt, or in Egypt and Canaan",
+   "hebrew": "430 years in Egypt (the Septuagint and Samaritan Torah add 'and in Canaan')",
+   "test": {
+    "d": "Canaan",
+    "f": "Egypt"
+   }
+  },
+  {
+   "id": "ctx-isa-25-8",
+   "disc": "d:isa-25-8",
+   "ref": "Isa.25.8",
+   "title": "Isaiah 25:8 — death swallowed up 'forever' or 'in victory'",
+   "hebrew": "billaʿ ha-mawet la-netsaḥ: he will swallow up death forever",
+   "test": {
+    "d": "in victory",
+    "f": "for ever|forever|for all time|eternally|permanently|perpetually"
+   }
+  },
+  {
+   "id": "ctx-isa-6-10",
+   "disc": "d:isa-6-9",
+   "ref": "Isa.6.10",
+   "title": "Isaiah 6:10 — 'make their heart fat' (a command) or 'their heart has grown dull'",
+   "hebrew": "hashmen lev-ha-ʿam: make the heart of this people fat (a command to the prophet)",
+   "test": {
+    "d": "has grown dull|have grown dull|has become (calloused|dull|hardened)|is waxed gross|became dull|have become calloused",
+    "f": "make (the|their|this)|render the|make heavy|harden the|dull the|fatten"
+   }
+  },
+  {
+   "id": "ctx-isa-29-13",
+   "disc": "d:isa-29-13",
+   "ref": "Isa.29.13",
+   "title": "Isaiah 29:13 — 'a commandment of men learned by rote' or 'in vain they worship me'",
+   "hebrew": "wattehi yirʾatam oti mitswat anashim melummadah: their fear of me is a commandment of men, learned",
+   "test": {
+    "d": "in vain",
+    "f": "command|rule|tradition|rote|learned|taught|precept"
+   }
+  },
+  {
+   "id": "ctx-ps-8-2",
+   "disc": "d:ps-8-2",
+   "ref": "Ps.8.2",
+   "title": "Psalm 8:2 — 'strength' or 'praise' from the mouths of babies",
+   "hebrew": "yissadta ʿoz: you have founded strength",
+   "test": {
+    "d": "praise",
+    "f": "strength|stronghold|bulwark|fortress|might|power|defen"
+   }
+  },
+  {
+   "id": "ctx-isa-40-3",
+   "disc": "d:isa-40-3",
+   "ref": "Isa.40.3",
+   "title": "Isaiah 40:3 — 'In the wilderness prepare the way' or 'a voice crying in the wilderness'",
+   "hebrew": "qol qoreʾ ba-midbar pannu derekh: a voice calls: In the wilderness prepare the way",
+   "test": {
+    "d": "crie(s|th) in the (wilderness|desert)|crying in the (wilderness|desert)|calling in the (wilderness|desert)|shouting in the (wilderness|desert)|calls out in the (wilderness|desert)",
+    "f": "(prepare|clear|make ready|make straight)( ye)? (in|through) the (wilderness|desert)|(in|through) the (wilderness|desert),? (prepare|clear|make)|: ?in the (wilderness|desert)|\"in the (wilderness|desert)|crie(s|th),? ([\"“]?)prepare|calls?,? ([\"“]?)(prepare|clear)"
+   }
+  },
+  {
+   "id": "ctx-ps-45-6",
+   "disc": "c:heb-1-catena",
+   "ref": "Ps.45.6",
+   "title": "Psalm 45:6 — 'Your throne, O God' or 'your divine throne'",
+   "hebrew": "kisʾakha elohim: your throne, O God / your throne is God's / your divine throne (the king is addressed)",
+   "test": {
+    "s": "thy throne, O God|your throne, O God",
+    "f": "divine throne|God is your throne|throne of God|God-given|God has given|God's throne|throne is God",
+    "near": 0
+   }
+  },
+  {
+   "id": "ctx-isa-59-20",
+   "disc": "d:rom-11-26",
+   "ref": "Isa.59.20",
+   "title": "Isaiah 59:20 — the redeemer comes 'to Zion' or 'from Zion'",
+   "hebrew": "u-va le-Tsiyyon goʾel: a redeemer shall come to Zion",
+   "test": {
+    "d": "out of Zion|from Zion",
+    "f": "to Zion|unto Zion|in Zion|into Zion|for Zion"
+   }
+  },
+  {
+   "id": "ctx-ps-68-18",
+   "disc": "d:eph-4-8",
+   "ref": "Ps.68.18",
+   "title": "Psalm 68:18 — God 'received gifts' or 'gave gifts'",
+   "hebrew": "laqaḥta mattanot ba-adam: you received gifts among men",
+   "test": {
+    "d": "gave gifts|gavest gifts|given gifts",
+    "f": "receiv|took gifts|taken gifts|accepted|tribute"
+   }
+  }
+ ]
+}

@@ -2833,7 +2833,7 @@ async function translationFor(lang) {
 function viewProphecyCheck(_p, q) { location.replace("#/ask" + (q?.get("q") ? "?q=" + encodeURIComponent(q.get("q")) : "")); }
 
 // ---------------------------------------------------------------- Every NT quotation of the Hebrew Bible
-let ntq = null, qmatch = null;
+let ntq = null, qmatch = null, ctxTests = null;
 const pr = (r) => { const m = /^([1-3]?[A-Za-z]+)\.(\d+)\.(\d+)(?:-(\d+))?$/.exec(r || ""); return m ? { b: m[1], c: +m[2], v1: +m[3], v2: +(m[4] || m[3]) } : null; };
 const overlaps = (a, z) => { const p = pr(a), q = pr(z) || (() => { const o = parseOsis(z); return o ? { b: o.b, c: o.c, v1: o.v || 1, v2: o.v2 || o.v || 200 } : null; })(); return p && q && p.b === q.b && p.c === q.c && p.v1 <= q.v2 && q.v1 <= p.v2; };
 const MATCH = [[60, "Same wording as the Greek Septuagint", "#1565c0"], [45, "Close to the Septuagint, with changes", "#5c6bc0"], [0, "Own wording — differs from the Septuagint", "#8d6e63"]];
@@ -3107,7 +3107,7 @@ async function viewAccuracy(_p, q) {
       h("ul", { class: "small" },
         h("li", {}, h("strong", {}, "Keeps the original meaning: "), "for each documented problem passage, the translation's actual wording is checked (e.g. does Isaiah 7:14 say 'virgin' or 'young woman'?). Faithful = 100%, interpretive = 75%, slanted = 35%, departs = 0%, averaged."),
         h("li", {}, h("strong", {}, "Departs "), "means the English says something the Hebrew or Greek does not; ", h("strong", {}, "slanted "), "means a possible reading chosen to fit a doctrine; ", h("strong", {}, "interpretive "), "means a defensible choice that changes the feel."),
-        h("li", {}, h("strong", {}, "Keeps the Hebrew Bible's own meaning and context: "), "scored only on Hebrew Bible passages where a translation can read later ideas back into the text instead of letting it mean what it meant in its own time — Jesus (Isaiah 7:14 'virgin', Psalm 22:16 'pierced', Psalm 2:12 'Kiss the Son', Daniel 9:25 'the Messiah'), later doctrine (Genesis 1:2 'Spirit of God', Sheol as 'hell'), the Septuagint's wording in place of the Hebrew, and 'Lucifer' in Isaiah 14:12. A high score means the translation lets the Hebrew Bible speak in its own setting."),
+        h("li", {}, h("strong", {}, "Keeps the Hebrew Bible's own meaning and context: "), "scored on 42 Hebrew Bible passages where a translation can read later ideas back into the text instead of letting it mean what it meant in its own time. 16 are from the Bias watch — Jesus (Isaiah 7:14 'virgin', Psalm 22:16 'pierced', Psalm 2:12 'Kiss the Son', Daniel 9:25 'the Messiah'), later doctrine (Genesis 1:2 'Spirit of God', Sheol as 'hell'), the Septuagint's wording, and 'Lucifer'. 26 more come from the ", h("a", { href: "#/discrepancies" }, "85 greatest differences between the New Testament and the Hebrew Bible"), ": verses where a translation can either keep the Hebrew or match the New Testament's version — Psalm 40:6 'ears' or 'a body', Amos 9:12 'Edom' or 'mankind', Isaiah 25:8 'forever' or 'in victory', Psalm 110:1 'my lord' or 'my Lord', Proverbs 3:34 'scorns the scorners' or 'opposes the proud'. A high score means the translation lets the Hebrew Bible speak in its own setting. (The other 85 entries can't be scored this way: every translation renders the Hebrew the same, and the difference lies in how the New Testament reads it.)"),
         h("li", {}, h("strong", {}, "How literal "), "is a secondary measure: how many of the translation's words match a word-for-word gloss of the Hebrew. Spelling, verb forms and common synonyms are ignored. A low figure can simply mean natural English."),
         h("li", {}, "The test passages are the ones scholars most often discuss; they are not a random sample. Tap 'see all passages' to check each verdict yourself."))),
     h("h2", {}, "Popular translations not in the app"),
@@ -3117,7 +3117,7 @@ async function viewAccuracy(_p, q) {
       h("tbody", {}, outside.map(([n, r, pct]) => h("tr", {},
         h("td", {}, h("strong", {}, n), h("div", { class: "muted tiny" }, bias.translations[n] || "")),
         h("td", {}, bar(pct), h("button", { class: "linkish small", onclick: () => recordPanel(n, r) }, `see ${r.total} passages ›`)),
-        h("td", {}, (() => { const c = ctxPct(r); return c ? [bar(c[0]), h("div", { class: "muted tiny" }, `${c[1]} passages`)] : h("span", { class: "muted small" }, "too few passages"); })()),
+        h("td", {}, (() => { const c = ctxPct(r); return c ? [bar(c[0]), h("div", { class: "muted tiny" }, `${c[1]} hand-checked passages`)] : h("span", { class: "muted small" }, "too few passages"); })()),
         h("td", { class: "small" }, lv("faithful", r.faithful), " ", lv("other", r.other), " ", lv("slanted", r.slanted), " ", lv("departs", r.departs))))))),
     h("p", { class: "muted small" }, "Figures based on few checked passages are less reliable."),
     h("p", {}, h("a", { href: "#/translations" }, "Which translation should I read? ›"), " · ", h("a", { href: "#/compare2" }, "Compare any verse ›")));
@@ -3125,14 +3125,19 @@ async function viewAccuracy(_p, q) {
 async function meaningPanel(m, ctxOnly = false) {
   const body = h("div", {}, loading());
   openPanel(`${m.label.replace(/\s*\(.*\)/, "")}: ${ctxOnly ? "Hebrew Bible context check" : "meaning check"}`, h("p", { class: "small" }, ctxOnly ? "Hebrew Bible passages where a translation can read later ideas back into the text, with this translation's own wording and the verdict." : "Each documented problem passage, with this translation's own wording and the verdict."), body);
-  const rows = await Promise.all(m.rated.filter(([id]) => !ctxOnly || isCtxItem(bias.items.find((b) => b.id === id) || {})).map(async ([id, lv]) => {
-    const x = bias.items.find((b) => b.id === id); if (!x) return null;
+  if (!ctxTests) ctxTests = (await getJSON("../context-tests.json")) || { items: [] };
+  const disc = ctxOnly ? discItems() : [];
+  const find = (id) => { const b = bias.items.find((z) => z.id === id); if (b) return b;
+    const c = ctxTests.items.find((z) => z.id === id); if (!c) return null; const d = disc.find((z) => z.key === c.disc);
+    return { ref: c.ref, title: c.title, lit: c.hebrew, open: d ? d.open : () => (location.hash = `#/compare2/${c.ref.replace(/\./g, "/")}`) }; };
+  const rows = await Promise.all(m.rated.filter(([id]) => ctxOnly ? (id.startsWith("ctx-") || isCtxItem(bias.items.find((b) => b.id === id) || {})) : !id.startsWith("ctx-")).map(async ([id, lv]) => {
+    const x = find(id); if (!x) return null;
     const p = parseOsis(x.ref); const ch = await chapterOf(m.id, p.b, p.c);
     return [x, lv, ch?.[p.v - 1] || "(verse not present)"];
   }));
   const order = { departs: 0, slanted: 1, other: 2, faithful: 3 };
   fill(body, rows.filter(Boolean).sort((a, z) => order[a[1]] - order[z[1]]).map(([x, lv, txt]) => h("div", { class: "mrow" },
-    h("div", {}, levelChip(lv), " ", h("button", { class: "linkish", onclick: () => biasPanel(x) }, x.title)),
+    h("div", {}, levelChip(lv), " ", h("button", { class: "linkish", onclick: () => (x.open ? x.open() : biasPanel(x)) }, x.title)),
     h("div", { class: "small" }, h("strong", {}, `${fmtRef(x.ref)}: `), txt),
     h("div", { class: "small muted" }, `Original: “${x.lit}”`))));
 }

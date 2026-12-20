@@ -18,6 +18,7 @@ const glossOf = (ws) => ws.map((w) => (w[2] || "").replace(/[\/\\]/g, " ").repla
 
 const result = { generated: new Date().toISOString().slice(0, 10), translations: [], meaning: [] };
 const bias = read(join(root, "translation-bias.json"));
+const ctxTests = read(join(root, "context-tests.json"));
 const parseRef = (r) => { const m = /^([1-3]?[A-Za-z]+)\.(\d+)\.(\d+)/.exec(r); return m && { b: m[1], c: +m[2], v: +m[3] }; };
 const english = manifest.translations.filter((t) => (t.lang || "en") === "en");
 for (const t of english) {
@@ -67,13 +68,21 @@ for (const t of english) {
     if (lv) rated.push([x.id, lv]);
   }
   if (!rated.length) continue;
-  const score = Math.round((rated.reduce((a, [, lv]) => a + LEVEL_SCORE[lv], 0) / rated.length) * 1000) / 10;
-  const count = (lv) => rated.filter((r) => r[1] === lv).length;
+  const main = rated.filter(([id]) => !id.startsWith("ctx-"));
+  const score = Math.round((main.reduce((a, [, lv]) => a + LEVEL_SCORE[lv], 0) / Math.max(main.length, 1)) * 1000) / 10;
+  const count = (lv) => main.filter((r) => r[1] === lv).length;
   // Hebrew-context check: only Hebrew Bible passages where a translation can read later ideas back into the text
   // (Jesus, later doctrine, the Septuagint's wording, 'Lucifer') instead of keeping the passage's own meaning and setting.
-  const ctx = rated.filter(([id]) => CONTEXT_IDS.has(id));
+  for (const x of ctxTests?.items || []) {
+    const r = parseRef(x.ref); if (!r) continue;
+    const text = read(join(out, "texts", t.id, `${r.b}.json`)); if (!text) continue;
+    const ch = text[r.c - 1] || [];
+    const lv = rateVerse(x.test, ch[r.v - 1], [ch[r.v - 2], ch[r.v]]);
+    if (lv) rated.push([x.id, lv]);
+  }
+  const ctx = rated.filter(([id]) => CONTEXT_IDS.has(id) || id.startsWith("ctx-"));
   const ctxScore = ctx.length ? Math.round((ctx.reduce((a, [, lv]) => a + LEVEL_SCORE[lv], 0) / ctx.length) * 1000) / 10 : null;
-  result.meaning.push({ id: t.id, label: t.label, tested: rated.length, score, departs: count("departs"), slanted: count("slanted"), faithful: count("faithful"), other: count("other"), rated,
+  result.meaning.push({ id: t.id, label: t.label, tested: main.length, score, departs: count("departs"), slanted: count("slanted"), faithful: count("faithful"), other: count("other"), rated,
     ctxTested: ctx.length, ctxScore });
 }
 writeFileSync(join(out, "accuracy.json"), JSON.stringify(result));
