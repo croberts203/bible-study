@@ -29,8 +29,8 @@ self.addEventListener("fetch", (e) => {
       return res;
     }));
   } else {
-    // network-first for the app shell so updates arrive promptly
-    e.respondWith(fetch(e.request).then((res) => {
+    // network-first, revalidating with the server so a new deploy is never hidden by the browser cache
+    e.respondWith(fetch(e.request, { cache: "no-cache" }).then((res) => {
       if (res.ok) caches.open(isData ? DATA : SHELL).then((c) => c.put(e.request, res.clone()));
       return res;
     }).catch(() => caches.match(e.request, { ignoreSearch: true })));

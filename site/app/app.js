@@ -35,9 +35,12 @@ const main = () => $("#main");
 
 // ---------------------------------------------------------------- data loading
 const cache = new Map();
+// Replaced with the commit id by the build, so every deploy fetches fresh data files.
+const BUILD = "dev";
+const bust = (path) => (/^https?:/.test(path) || BUILD === "dev" ? path : path + (path.includes("?") ? "&" : "?") + "b=" + BUILD);
 function getJSON(path) {
   if (!cache.has(path)) {
-    cache.set(path, fetch(path).then((r) => (r.ok ? r.json() : null)).catch(() => null));
+    cache.set(path, fetch(bust(path)).then((r) => (r.ok ? r.json() : null)).catch(() => null));
   }
   return cache.get(path);
 }
@@ -170,11 +173,46 @@ function openPanel(title, ...content) {
   fill(p, 
     h("div", { class: "panel-head" }, h("h2", {}, title),
       h("button", { class: "icon", "aria-label": "Close", onclick: closePanel }, "✕")),
-    h("div", { class: "panel-body" }, ...content),
+    h("div", { class: "panel-body" }, ...content, /^Welcome/.test(title) ? null : correctionBox(title)),
   );
   p.classList.add("open");
   document.body.classList.add("panel-open");
   p.querySelector(".panel-body").scrollTop = 0;
+}
+// ---------------------------------------------------------------- "Suggest a correction"
+// A small form at the foot of every detail panel and Good Ideas card. Suggestions go to the
+// corrections table (Supabase function "suggest"), already tagged with the page and entry.
+const SUGGEST_URL = "https://rkxzfzzjzrnkiyopbdke.supabase.co/functions/v1/suggest";
+function correctionBox(title, item) {
+  const wrap = h("div", { class: "corr" });
+  const page = location.pathname + location.hash;
+  const open = () => {
+    const msg = h("textarea", { rows: 4, maxlength: 4000, placeholder: "What should be corrected or added? A source helps." });
+    const contact = h("input", { type: "text", maxlength: 200, placeholder: "Your name or email (optional, if you'd like a reply)" });
+    const trap = h("input", { type: "text", name: "website", tabindex: "-1", autocomplete: "off", class: "corr-trap", "aria-hidden": "true" });
+    const status = h("p", { class: "small muted", role: "status" });
+    const send = h("button", { class: "btn", onclick: async () => {
+      if (msg.value.trim().length < 3) { status.textContent = "Please write a few words about what should change."; msg.focus(); return; }
+      send.disabled = true; status.textContent = "Sending…";
+      try {
+        const r = await fetch(SUGGEST_URL, { method: "POST", headers: { "content-type": "application/json" },
+          body: JSON.stringify({ page, item: item || "", title, message: msg.value, contact: contact.value, website: trap.value, lang: document.documentElement.lang || "en" }) });
+        const j = await r.json().catch(() => ({}));
+        if (!r.ok) throw new Error(j.error || "Could not send");
+        fill(wrap, h("p", { class: "small corr-done" }, "✓ Thank you — your suggestion was sent and will be reviewed."));
+      } catch (e) {
+        send.disabled = false;
+        status.textContent = (e.message && e.message !== "Failed to fetch" ? e.message + " " : "") + "You can also email it instead:";
+        status.append(" ", h("a", { href: `mailto:chris@biblestruth.com?subject=${encodeURIComponent("Correction: " + title)}&body=${encodeURIComponent(msg.value + "\n\nPage: " + location.href)}` }, "chris@biblestruth.com"));
+      }
+    } }, "Send suggestion");
+    fill(wrap, h("p", { class: "small" }, h("b", {}, "Suggest a correction"), " — about: ", title),
+      msg, contact, trap, h("div", { class: "corr-row" }, send, h("button", { class: "linkish small", onclick: () => fill(wrap, opener) }, "Cancel")), status);
+    msg.focus();
+  };
+  const opener = h("button", { class: "linkish small corr-open", onclick: open }, "✎ Suggest a correction");
+  wrap.append(opener);
+  return wrap;
 }
 function closePanel() { $("#panel").classList.remove("open"); document.body.classList.remove("panel-open"); }
 const loading = () => h("p", { class: "muted" }, "Loading…");
@@ -1115,7 +1153,7 @@ async function viewFirsts(_p, q) {
           x.againstNote ? h("li", {}, x.againstNote[0], " ", h("span", { class: "muted small" }, refLinks(x.againstNote[1]))) : null),
         h("p", { class: "small" }, h("a", { href: "#/hard" }, "All difficult passages ›"))) : null,
       h("p", { class: "small muted" }, "Sources: ", x.scholars.join("; ")),
-      h("p", { class: "small" }, h("a", { href: `#/ask?q=${encodeURIComponent("Was the Bible really first with this idea: " + x.title + " (" + x.refs.map(fmtRef).join(", ") + ")?")}` }, "💬 Ask BibleFacts about this ›"))))
+      h("p", { class: "small" }, h("a", { href: `#/ask?q=${encodeURIComponent("Was the Bible really first with this idea: " + x.title + " (" + x.refs.map(fmtRef).join(", ") + ")?")}` }, "💬 Ask BibleFacts about this ›")), correctionBox(x.title, x.id)))
       : h("p", { class: "muted" }, "Nothing matches."),
     h("p", { class: "muted small" }, "Ratings compare the Bible with the law codes and writings that survive from Egypt, Mesopotamia, Greece and elsewhere; a new discovery could change them. For the hard side of the same texts, see ", h("a", { href: "#/hard" }, "Difficult passages"), "."));
 }
