@@ -3110,7 +3110,7 @@ function editionRec(name, parent) {
 function familyTable(meaning) {
   const bar = (pct) => h("div", { class: "acc-bar" }, h("span", { style: `width:${Math.max(0, Math.min(100, pct))}%` }), h("b", {}, `${pct}%`));
   const none = (t) => h("span", { class: "muted small" }, t);
-  return h("div", { class: "table-wrap" }, h("table", { class: "xsection fam" },
+  return h("div", {}, h("div", { class: "table-wrap" }, h("table", { class: "xsection fam" },
     h("thead", {}, h("tr", {}, h("th", {}, "Translation and version"), h("th", {}, "Keeps the original meaning"), h("th", {}, "Keeps the Hebrew Bible's own meaning and context"), h("th", {}, "Based on"))),
     FAMILIES.map(([fname, fnote, members]) => h("tbody", {},
       h("tr", { class: "fam-head" }, h("td", { colspan: 4 }, h("strong", {}, fname), h("span", { class: "muted small" }, ` — ${fnote}`))),
@@ -3124,12 +3124,13 @@ function familyTable(meaning) {
             h("td", { class: "small" }, "Its full text, checked automatically"));
         }
         const name = id.slice(1); const r = editionRec(name, parent);
-        return h("tr", {}, h("td", { class: "fam-v" }, name.replace(/ \(.*\)/, ""), h("div", { class: "muted tiny" }, note)),
+        return h("tr", {}, h("td", { class: "fam-v" }, name.replace(/ \(.*\)/, ""), h("sup", { class: "fn", title: "Copyrighted translation — see the note below the table" }, "†"), h("div", { class: "muted tiny" }, note)),
           h("td", {}, r.total >= 5 ? [bar(r.pct), h("button", { class: "linkish tiny", onclick: () => recordPanel(name, r) }, `${r.total} passages ›`)] : none(`only ${r.total} passage${r.total === 1 ? "" : "s"} checked`)),
           h("td", {}, r.ctx != null ? bar(r.ctx) : none("too few passages")),
           h("td", { class: "small" }, parent ? `Hand-checked: ${r.own} passage${r.own === 1 ? "" : "s"} where this edition's wording is known, the rest as in the ${parent}` : "Hand-checked passages (copyrighted text)"));
-      })))));
+      }))))), h("p", { class: "footnote small" }, COPY_NOTE));
 }
+const COPY_NOTE = "† Copyrighted translation: its full text can't be checked automatically, so it is rated only on the passages checked by hand. These scores are a starting point, not a final verdict — if you rely on this translation, look further into how it handles the passages that matter to you: compare it verse by verse with the Hebrew or Greek (Compare tab) and check its own footnotes, which often give the literal reading.";
 async function viewAccuracy(_p, q) {
   const data = await getJSON(`${D}accuracy.json`);
   const meaning = (data?.meaning || []).filter((m) => m.tested >= 5).sort((a, z) => z.score - a.score || z.tested - a.tested);
@@ -3168,11 +3169,11 @@ async function viewAccuracy(_p, q) {
     h("div", { class: "table-wrap" }, h("table", { class: "xsection" },
       h("thead", {}, h("tr", {}, h("th", {}, "Translation"), h("th", {}, "Keeps the original meaning"), h("th", {}, "Keeps the Hebrew Bible's own meaning and context"), h("th", {}, "Verdicts"))),
       h("tbody", {}, outside.map(([n, r, pct]) => h("tr", {},
-        h("td", {}, h("strong", {}, n), h("div", { class: "muted tiny" }, bias.translations[n] || "")),
+        h("td", {}, h("strong", {}, n), h("sup", { class: "fn", title: "Copyrighted translation — see the note below the table" }, "†"), h("div", { class: "muted tiny" }, bias.translations[n] || "")),
         h("td", {}, bar(pct), h("button", { class: "linkish small", onclick: () => recordPanel(n, r) }, `see ${r.total} passages ›`)),
         h("td", {}, (() => { const c = ctxPct(r); return c ? [bar(c[0]), h("div", { class: "muted tiny" }, `${c[1]} hand-checked passages`)] : h("span", { class: "muted small" }, "too few passages"); })()),
         h("td", { class: "small" }, lv("faithful", r.faithful), " ", lv("other", r.other), " ", lv("slanted", r.slanted), " ", lv("departs", r.departs))))))),
-    h("p", { class: "muted small" }, "Figures based on few checked passages are less reliable."),
+    h("p", { class: "footnote small" }, COPY_NOTE, " Figures based on few checked passages are less reliable."),
     h("p", {}, h("a", { href: "#/translations" }, "Which translation should I read? ›"), " · ", h("a", { href: "#/compare2" }, "Compare any verse ›")));
 }
 async function meaningPanel(m, ctxOnly = false) {
