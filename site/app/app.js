@@ -187,7 +187,8 @@ function refLink(ref, label) {
 // ---------------------------------------------------------------- tool finder (header search suggestions)
 const TOOLS = [
   ["#/hard", "⚠", "Difficult Bible verses", "difficult verses passages atrocity atrocities genocide massacre slaughter violence war rape slavery slave killing herem moral hard cruel"],
-  ["#/discrepancies", "⇆", "New Testament vs the Hebrew Bible", "nt new testament hebrew bible old testament differ discrepancy departs misquote"],
+  ["#/discrepancies", "⇆", "New Testament vs the Hebrew Bible (85 greatest differences)", "nt new testament hebrew bible old testament differ discrepancy departs misquote"],
+  ["#/allquotes", "❝", "Every NT quotation of the Hebrew Bible", "all quotations quotes quoted cites new testament old testament septuagint list every"],
   ["#/septuagint", "Λ", "Hebrew vs the Greek Septuagint", "septuagint lxx greek old testament mistranslation virgin almah"],
   ["#/compare2", "⚖", "Compare a verse in Hebrew/Greek and English", "compare translation word by word interlinear bias"],
   ["#/accuracy", "🏆", "Translation accuracy ranking", "accuracy ranking best translation faithful kjv niv esv nrsv"],
@@ -282,13 +283,13 @@ function setupQuickSuggest() {
 }
 
 // ---------------------------------------------------------------- router
-const routes = { read: viewRead, search: viewSearch, differences: viewDifferences, compare: viewCompare, contradictions: viewContradictions, topic: viewTopic, study: viewStudy, hard: viewHard, history: viewHistory, prophecy: viewProphecy, prophecycheck: viewProphecyCheck, accuracy: viewAccuracy, discrepancies: viewDiscrepancies, ntcontext: viewNtContext, ask: viewAsk, ancient: viewAncient, books: viewBooks, compare2: viewHebCompare, quotes: viewQuotes, authorship: viewAuthorship, manuscripts: viewManuscripts, early: viewEarly, septuagint: viewSeptuagint, nthebrew: viewNtHebrew, translations: viewTranslations, colors: viewColors, full: viewFull, plans: viewPlans,
+const routes = { read: viewRead, search: viewSearch, differences: viewDifferences, compare: viewCompare, contradictions: viewContradictions, topic: viewTopic, study: viewStudy, hard: viewHard, history: viewHistory, prophecy: viewProphecy, prophecycheck: viewProphecyCheck, allquotes: viewAllQuotes, accuracy: viewAccuracy, discrepancies: viewDiscrepancies, ntcontext: viewNtContext, ask: viewAsk, ancient: viewAncient, books: viewBooks, compare2: viewHebCompare, quotes: viewQuotes, authorship: viewAuthorship, manuscripts: viewManuscripts, early: viewEarly, septuagint: viewSeptuagint, nthebrew: viewNtHebrew, translations: viewTranslations, colors: viewColors, full: viewFull, plans: viewPlans,
   saved: viewSaved, settings: viewSettings, about: viewAbout };
 function route() {
   const [path, query] = location.hash.replace(/^#\/?/, "").split("?");
   const parts = path.split("/").filter(Boolean).map(decodeURIComponent);
   const name = routes[parts[0]] ? parts[0] : "read";
-  const tabOf = { compare: "study", differences: "study", contradictions: "study", topic: "study", hard: "hard", history: "study", prophecy: "study", prophecycheck: "ask", ntcontext: "study", ask: "ask", ancient: "study", books: "study", quotes: "study", authorship: "study", manuscripts: "study", early: "study", septuagint: "study", nthebrew: "study", translations: "study", colors: "study", full: "read", about: "settings", search: "settings", plans: "settings", saved: "settings", accuracy: "study", discrepancies: "discrepancies" };
+  const tabOf = { compare: "study", differences: "study", contradictions: "study", topic: "study", hard: "hard", history: "study", prophecy: "study", prophecycheck: "ask", allquotes: "discrepancies", ntcontext: "study", ask: "ask", ancient: "study", books: "study", quotes: "study", authorship: "study", manuscripts: "study", early: "study", septuagint: "study", nthebrew: "study", translations: "study", colors: "study", full: "read", about: "settings", search: "settings", plans: "settings", saved: "settings", accuracy: "study", discrepancies: "discrepancies" };
   for (const a of document.querySelectorAll("nav a")) a.classList.toggle("active", a.dataset.r === (tabOf[name] || name));
   closePanel();
   stopSpeech();
@@ -2831,6 +2832,82 @@ async function translationFor(lang) {
 }
 function viewProphecyCheck(_p, q) { location.replace("#/ask" + (q?.get("q") ? "?q=" + encodeURIComponent(q.get("q")) : "")); }
 
+// ---------------------------------------------------------------- Every NT quotation of the Hebrew Bible
+let ntq = null, qmatch = null;
+const pr = (r) => { const m = /^([1-3]?[A-Za-z]+)\.(\d+)\.(\d+)(?:-(\d+))?$/.exec(r || ""); return m ? { b: m[1], c: +m[2], v1: +m[3], v2: +(m[4] || m[3]) } : null; };
+const overlaps = (a, z) => { const p = pr(a), q = pr(z) || (() => { const o = parseOsis(z); return o ? { b: o.b, c: o.c, v1: o.v || 1, v2: o.v2 || o.v || 200 } : null; })(); return p && q && p.b === q.b && p.c === q.c && p.v1 <= q.v2 && q.v1 <= p.v2; };
+const MATCH = [[65, "Same wording as the Greek Septuagint", "#1565c0"], [40, "Close to the Septuagint, with changes", "#5c6bc0"], [0, "Own wording — differs from the Septuagint", "#8d6e63"]];
+const matchBand = (s) => MATCH.find(([lo]) => s >= lo);
+async function loadNtq() {
+  if (!ntq) ntq = (await getJSON("../nt-quotes.json")) || { items: [], flags: {} };
+  if (!qmatch) qmatch = (await getJSON(`${D}quote-match.json`)) || { items: {} };
+  const disc = discItems();
+  for (const x of ntq.items) { x.great = disc.find((d) => d.nt.some((n) => overlaps(x.nt, n)) && (!x.ot.length || d.ot.some((o) => x.ot.some((oo) => overlaps(oo, o))))) || null; x.m = qmatch.items[x.id] || null; }
+  return ntq;
+}
+async function viewAllQuotes(_p, q) {
+  fill(main(), loading());
+  const d = await loadNtq();
+  const f = q.get("f") || "", nb = q.get("b") || "";
+  const qs = (o) => "#/allquotes?" + new URLSearchParams(Object.entries({ f, b: nb, ...o }).filter(([, v]) => v));
+  const keep = (x) => (!nb || pr(x.nt)?.b === nb) && (!f || (f === "great" ? x.great : f === "noted" ? (x.note || x.great || x.flag) : f.startsWith("m") ? (x.m && matchBand(x.m.lxx) === MATCH[+f.slice(1)]) : x.flag === f));
+  const items = d.items.filter(keep);
+  const ntBooks = BOOKS.filter((b) => b.t === "NT" && d.items.some((x) => pr(x.nt)?.b === b.osis));
+  const search = h("input", { type: "search", class: "study-search", placeholder: "Search… (e.g. Isaiah, Psalm 110, virgin, Septuagint)",
+    oninput: (e) => { const v = e.target.value.toLowerCase(); document.querySelectorAll("tr.aq").forEach((r) => (r.style.display = r.textContent.toLowerCase().includes(v) ? "" : "none")); } });
+  const cnt = (fn) => d.items.filter(fn).length;
+  fill(main(), h("h1", {}, "Every New Testament quotation of the Hebrew Bible"),
+    h("p", { class: "lead" }, `All ${d.items.length} places where the New Testament directly quotes the Hebrew Bible. Each one is checked against the Greek Septuagint automatically, and known differences from the Hebrew are noted. The ${discItems().length} greatest differences are marked and explained in full on the `, h("a", { href: "#/discrepancies" }, "New Testament vs the Hebrew Bible"), " page."),
+    h("div", { class: "chips" }, h("a", { class: `chip${!f ? " on" : ""}`, href: qs({ f: "" }) }, `All (${d.items.length})`),
+      h("a", { class: `chip${f === "great" ? " on" : ""}`, href: qs({ f: "great" }) }, `★ Greatest differences (${cnt((x) => x.great)})`),
+      h("a", { class: `chip${f === "noted" ? " on" : ""}`, href: qs({ f: "noted" }) }, `With a noted difference (${cnt((x) => x.note || x.great || x.flag)})`),
+      Object.entries(d.flags).map(([k, [l, c]]) => h("a", { class: `chip${f === k ? " on" : ""}`, href: qs({ f: k }), style: `--chip:${c}` }, `${l} (${cnt((x) => x.flag === k)})`))),
+    h("div", { class: "chips" }, h("span", { class: "small muted" }, "Greek wording: "), MATCH.map(([, l, c], i) => h("a", { class: `chip${f === "m" + i ? " on" : ""}`, href: qs({ f: "m" + i }), style: `--chip:${c}` }, `${l} (${cnt((x) => x.m && matchBand(x.m.lxx) === MATCH[i])})`))),
+    h("div", { class: "row" }, search, h("select", { onchange: (e) => (location.hash = qs({ b: e.target.value })) }, h("option", { value: "" }, "All New Testament books"), ntBooks.map((b) => h("option", { value: b.osis, selected: b.osis === nb }, b.name)))),
+    h("div", { class: "table-wrap" }, h("table", { class: "xsection" },
+      h("thead", {}, h("tr", {}, h("th", {}, "New Testament"), h("th", {}, "Quotes"), h("th", {}, "Greek wording vs the Septuagint"), h("th", {}, "Noted differences"))),
+      h("tbody", {}, items.map((x) => { const band = x.m ? matchBand(x.m.lxx) : null; const fl = x.flag ? d.flags[x.flag] : null;
+        return h("tr", { class: "aq status-row", style: `--sc:${x.great ? "#c62828" : fl ? fl[1] : band ? band[2] : "#bbb"}` },
+          h("td", {}, h("button", { class: "linkish", onclick: () => allQuotePanel(x) }, fmtRef(x.nt))),
+          h("td", { class: "small" }, x.ot.length ? refList(x.ot) : "—"),
+          h("td", { class: "small" }, x.m ? [h("div", { class: "acc-bar" }, h("span", { style: `width:${x.m.lxx}%;background:${band[2]}` }), h("b", {}, `${x.m.lxx}%`)), h("div", { class: "muted tiny" }, band[1])] : h("span", { class: "muted" }, x.ot.length ? "—" : "no Hebrew Bible source")),
+          h("td", { class: "small" }, x.great ? h("div", {}, h("button", { class: "linkish", onclick: x.great.open }, "★ ", x.great.title)) : null,
+            fl ? statusChip({ color: fl[1] }, fl[0]) : null, x.note ? h("div", {}, x.note) : null));
+      })))),
+    h("details", { class: "card" }, h("summary", {}, "How this list works"), h("ul", { class: "small" },
+      h("li", {}, "The list follows the standard indexes of New Testament quotations (such as the one printed in the UBS Greek New Testament). Allusions and echoes without an actual quotation are not included, so it is not every connection between the two."),
+      h("li", {}, "The Septuagint match compares the actual Greek words of the New Testament verse with the closest passage in the Greek Septuagint (Brenton's edition, based on Codex Vaticanus). It ignores small words and word endings, and the New Testament verse may include its own introduction ('as it is written'), so treat the percentage as a guide, not a verdict."),
+      h("li", {}, "'Noted differences' are the known places where the New Testament departs from the Hebrew, follows the Greek against the Hebrew, merges passages or credits the wrong book. The ★ entries are explained in depth.")))
+  );
+}
+async function allQuotePanel(x) {
+  const body = h("div", {}, loading());
+  openPanel(`${fmtRef(x.nt)} quoting ${x.ot.map(fmtRef).join(" + ") || "?"}`, body);
+  const nt = pr(x.nt);
+  const ntIl = await interlinear(nt.b, nt.c); const ntK = await chapterOf("kjv", nt.b, nt.c);
+  const verses = (a) => Array.from({ length: a.v2 - a.v1 + 1 }, (_, i) => a.v1 + i);
+  const parts = [h("h3", {}, "New Testament"), verses(nt).map((v) => h("div", { class: "aq-text" }, h("div", { class: "greek", lang: "grc" }, (ntIl?.[String(v)] || []).map((w) => w[0]).join(" ")), h("div", { class: "small" }, `${v} ${ntK?.[v - 1] || ""}`)))];
+  for (const o of x.ot) {
+    const r = pr(o); if (!r) continue;
+    const il = await interlinear(r.b, r.c); const k = await chapterOf("kjv", r.b, r.c);
+    parts.push(h("h3", {}, `Hebrew Bible — ${fmtRef(o)}`), verses(r).map((v) => h("div", { class: "aq-text" }, h("div", { class: "hebrew", lang: "he", dir: "rtl" }, (il?.[String(v)] || []).map((w) => w[0]).join(" ")),
+      h("div", { class: "small muted" }, (il?.[String(v)] || []).map((w) => (w[2] || "").replace(/\//g, " ")).join(" ")), h("div", { class: "small" }, `${v} ${k?.[v - 1] || ""}`))));
+    const per = x.m?.per?.find((p) => p.ot === o);
+    if (per && hasLxx("lxx")) {
+      const L = pr(per.lxxAt); const G = (await lxxBook("lxx", L.b))?.[String(L.c)] || {}; const E = (await lxxBook(lxxE(), L.b))?.[String(L.c)] || {};
+      const band = matchBand(per.score);
+      parts.push(h("h3", {}, `Greek Septuagint — ${fmtRef(per.lxxAt)}`, lxxNote(L.b, r.c) ? h("span", { class: "muted small" }, ` (${lxxNote(L.b, r.c)})`) : null),
+        h("p", {}, statusChip({ color: band[2] }, `${per.score}% — ${band[1]}`)),
+        verses(L).map((v) => h("div", { class: "aq-text" }, h("div", { class: "greek", lang: "grc" }, G[String(v)] || ""), h("div", { class: "small" }, `${v} ${E[String(v)] || ""}`))));
+    }
+  }
+  if (x.flag) parts.push(h("p", {}, statusChip({ color: ntq.flags[x.flag][1] }, ntq.flags[x.flag][0])));
+  if (x.note) parts.push(h("p", {}, h("strong", {}, "Note: "), x.note));
+  if (x.great) parts.push(h("p", {}, h("button", { class: "btn primary", onclick: x.great.open }, "★ Full explanation: ", x.great.title)));
+  parts.push(h("p", {}, h("a", { class: "btn", href: `#/ask?q=${encodeURIComponent(`How does ${fmtRef(x.nt)} quote ${x.ot.map(fmtRef).join(" and ")}? Compare the Hebrew, the Septuagint and the New Testament wording, and the original context.`)}`, onclick: closePanel }, "💬 Ask a question about this quotation")));
+  fill(body, parts);
+}
+
 /** A warning chip if a Bias-watch entry for this verse rates this translation. */
 function flagFor(label, here) {
   const short = (label || "").toUpperCase();
@@ -2976,7 +3053,8 @@ function viewDiscrepancies(_p, q) {
       texts);
   };
   fill(main(), h("h1", {}, "New Testament vs the Hebrew Bible"),
-    h("p", { class: "lead" }, `${all.length} places where the New Testament quotes, retells or interprets the Hebrew Bible differently from what the Hebrew says — side by side, with the reason. Like Matthew reading Isaiah's "young woman" as "virgin" from the Greek translation.`),
+    h("p", { class: "lead" }, `The ${all.length} greatest differences: places where the New Testament quotes, retells or interprets the Hebrew Bible differently from what the Hebrew says — side by side, with the reason. Like Matthew reading Isaiah's "young woman" as "virgin" from the Greek translation.`),
+    h("p", {}, h("a", { class: "btn primary", href: "#/allquotes" }, "See every New Testament quotation of the Hebrew Bible (289) ›")),
     h("details", { class: "card small" }, h("summary", {}, "Why do these differences exist?"),
       h("p", {}, "The New Testament was written in Greek, mostly by and for Greek speakers, so its writers usually quoted the Greek translation (the Septuagint), which differs from the Hebrew in places. They also read scripture with the methods of their day — finding hidden meanings, applying old texts to new events, linking verses by shared words — the same methods found in the Dead Sea Scrolls and later rabbinic writings. Some differences are simple mistakes of memory or fact. Each entry says which explanation historians favour, and gives the traditional Christian reading too.")),
     h("div", { class: "chips" }, h("a", { class: `chip${!kind ? " on" : ""}`, href: qs({ k: "" }) }, `All (${all.length})`),

@@ -40,6 +40,9 @@ jobs:
       - name: Score translations against the Hebrew and Greek
         run: node scripts/accuracy.mjs site/data
 
+      - name: Compare every New Testament quotation with the Septuagint
+        run: node scripts/quotes.mjs site/data
+
       - name: Show build summary
         run: |
           python -c "import json;m=json.load(open('site/data/manifest.json'));print(json.dumps({k:m[k] for k in ('translations','lxx','original','xref','errors')},indent=1,ensure_ascii=False))"

@@ -415,3 +415,4 @@ details.fold > summary::before { content: "▸ "; color: var(--muted); } details
 .ai-answer blockquote.ai-quote { margin: .5rem 0; padding: .5rem .9rem; border-left: 3px solid var(--accent-2, #c8a24a); background: color-mix(in srgb, var(--accent-2, #c8a24a) 8%, transparent); border-radius: 6px; }
 .ai-answer blockquote.ai-quote span[dir="auto"] { unicode-bidi: plaintext; }
 @media (max-width: 1000px) { .tabs .lg { display: none; } .tabs .sm { display: inline; } }
+.aq-text { margin: .4rem 0 .7rem; } .aq-text .greek, .aq-text .hebrew { font-size: 1.1rem; } .aq-text .hebrew { text-align: right; }

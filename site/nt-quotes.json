@@ -1,0 +1,2661 @@
+{
+ "intro": "Every direct quotation of the Hebrew Bible in the New Testament, following the standard indexes of quotations (such as the one in the UBS Greek New Testament). Allusions and echoes without a quotation are not included. For each one the site compares the New Testament's Greek with the Greek Septuagint automatically, and notes known differences from the Hebrew.",
+ "flags": {
+  "composite": [
+   "Several passages combined",
+   "#6a1b9a"
+  ],
+  "attrib": [
+   "Credited to the wrong book",
+   "#c62828"
+  ],
+  "nosource": [
+   "No matching passage",
+   "#c62828"
+  ],
+  "textual": [
+   "Added to the text later",
+   "#78909c"
+  ],
+  "outside": [
+   "Quotes a book outside the Hebrew Bible",
+   "#ef6c00"
+  ]
+ },
+ "items": [
+  {
+   "id": "matt-1-23",
+   "nt": "Matt.1.23",
+   "ot": [
+    "Isa.7.14"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "matt-2-6",
+   "nt": "Matt.2.6",
+   "ot": [
+    "Mic.5.2",
+    "2Sam.5.2"
+   ],
+   "flag": "composite",
+   "note": "Micah's 'by no means least' reverses the Hebrew 'little among the clans'; the last line comes from 2 Samuel 5:2."
+  },
+  {
+   "id": "matt-2-15",
+   "nt": "Matt.2.15",
+   "ot": [
+    "Hos.11.1"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "matt-2-18",
+   "nt": "Matt.2.18",
+   "ot": [
+    "Jer.31.15"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "matt-3-3",
+   "nt": "Matt.3.3",
+   "ot": [
+    "Isa.40.3"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "matt-4-4",
+   "nt": "Matt.4.4",
+   "ot": [
+    "Deut.8.3"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "matt-4-6",
+   "nt": "Matt.4.6",
+   "ot": [
+    "Ps.91.11-12"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "matt-4-7",
+   "nt": "Matt.4.7",
+   "ot": [
+    "Deut.6.16"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "matt-4-10",
+   "nt": "Matt.4.10",
+   "ot": [
+    "Deut.6.13"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "matt-4-15-16",
+   "nt": "Matt.4.15-16",
+   "ot": [
+    "Isa.9.1-2"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "matt-5-21",
+   "nt": "Matt.5.21",
+   "ot": [
+    "Exod.20.13"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "matt-5-27",
+   "nt": "Matt.5.27",
+   "ot": [
+    "Exod.20.14"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "matt-5-31",
+   "nt": "Matt.5.31",
+   "ot": [
+    "Deut.24.1"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "matt-5-33",
+   "nt": "Matt.5.33",
+   "ot": [
+    "Lev.19.12",
+    "Num.30.2"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "matt-5-38",
+   "nt": "Matt.5.38",
+   "ot": [
+    "Exod.21.24"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "matt-5-43",
+   "nt": "Matt.5.43",
+   "ot": [
+    "Lev.19.18"
+   ],
+   "flag": null,
+   "note": "'Hate your enemy' is not in the Hebrew Bible; only 'love your neighbour' is quoted."
+  },
+  {
+   "id": "matt-8-17",
+   "nt": "Matt.8.17",
+   "ot": [
+    "Isa.53.4"
+   ],
+   "flag": null,
+   "note": "Matthew applies the verse to healing illness, closer to the Hebrew 'sicknesses' than the Septuagint's 'sins'."
+  },
+  {
+   "id": "matt-9-13",
+   "nt": "Matt.9.13",
+   "ot": [
+    "Hos.6.6"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "matt-10-35-36",
+   "nt": "Matt.10.35-36",
+   "ot": [
+    "Mic.7.6"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "matt-11-10",
+   "nt": "Matt.11.10",
+   "ot": [
+    "Mal.3.1"
+   ],
+   "flag": null,
+   "note": "The Hebrew 'before me' (God) becomes 'before you'."
+  },
+  {
+   "id": "matt-12-7",
+   "nt": "Matt.12.7",
+   "ot": [
+    "Hos.6.6"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "matt-12-18-21",
+   "nt": "Matt.12.18-21",
+   "ot": [
+    "Isa.42.1-4"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "matt-12-40",
+   "nt": "Matt.12.40",
+   "ot": [
+    "Jonah.1.17"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "matt-13-14-15",
+   "nt": "Matt.13.14-15",
+   "ot": [
+    "Isa.6.9-10"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "matt-13-35",
+   "nt": "Matt.13.35",
+   "ot": [
+    "Ps.78.2"
+   ],
+   "flag": "attrib",
+   "note": "Some early manuscripts say 'the prophet Isaiah'; the words come from a psalm of Asaph."
+  },
+  {
+   "id": "matt-15-4",
+   "nt": "Matt.15.4",
+   "ot": [
+    "Exod.20.12",
+    "Exod.21.17"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "matt-15-8-9",
+   "nt": "Matt.15.8-9",
+   "ot": [
+    "Isa.29.13"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "matt-18-16",
+   "nt": "Matt.18.16",
+   "ot": [
+    "Deut.19.15"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "matt-19-4",
+   "nt": "Matt.19.4",
+   "ot": [
+    "Gen.1.27"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "matt-19-5",
+   "nt": "Matt.19.5",
+   "ot": [
+    "Gen.2.24"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "matt-19-7",
+   "nt": "Matt.19.7",
+   "ot": [
+    "Deut.24.1"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "matt-19-18-19",
+   "nt": "Matt.19.18-19",
+   "ot": [
+    "Exod.20.12-16",
+    "Lev.19.18"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "matt-21-5",
+   "nt": "Matt.21.5",
+   "ot": [
+    "Zech.9.9",
+    "Isa.62.11"
+   ],
+   "flag": "composite",
+   "note": "Matthew has two animals, reading Zechariah's Hebrew parallelism ('a donkey, a colt') as two."
+  },
+  {
+   "id": "matt-21-9",
+   "nt": "Matt.21.9",
+   "ot": [
+    "Ps.118.25-26"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "matt-21-13",
+   "nt": "Matt.21.13",
+   "ot": [
+    "Isa.56.7",
+    "Jer.7.11"
+   ],
+   "flag": "composite",
+   "note": null
+  },
+  {
+   "id": "matt-21-16",
+   "nt": "Matt.21.16",
+   "ot": [
+    "Ps.8.2"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "matt-21-42",
+   "nt": "Matt.21.42",
+   "ot": [
+    "Ps.118.22-23"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "matt-22-24",
+   "nt": "Matt.22.24",
+   "ot": [
+    "Deut.25.5"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "matt-22-32",
+   "nt": "Matt.22.32",
+   "ot": [
+    "Exod.3.6"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "matt-22-37",
+   "nt": "Matt.22.37",
+   "ot": [
+    "Deut.6.5"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "matt-22-39",
+   "nt": "Matt.22.39",
+   "ot": [
+    "Lev.19.18"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "matt-22-44",
+   "nt": "Matt.22.44",
+   "ot": [
+    "Ps.110.1"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "matt-23-39",
+   "nt": "Matt.23.39",
+   "ot": [
+    "Ps.118.26"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "matt-24-15",
+   "nt": "Matt.24.15",
+   "ot": [
+    "Dan.9.27"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "matt-24-29",
+   "nt": "Matt.24.29",
+   "ot": [
+    "Isa.13.10",
+    "Isa.34.4"
+   ],
+   "flag": "composite",
+   "note": null
+  },
+  {
+   "id": "matt-24-30",
+   "nt": "Matt.24.30",
+   "ot": [
+    "Dan.7.13"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "matt-26-31",
+   "nt": "Matt.26.31",
+   "ot": [
+    "Zech.13.7"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "matt-26-64",
+   "nt": "Matt.26.64",
+   "ot": [
+    "Ps.110.1",
+    "Dan.7.13"
+   ],
+   "flag": "composite",
+   "note": null
+  },
+  {
+   "id": "matt-27-9-10",
+   "nt": "Matt.27.9-10",
+   "ot": [
+    "Zech.11.12-13"
+   ],
+   "flag": "attrib",
+   "note": "Matthew says 'Jeremiah the prophet'; the words are from Zechariah, with ideas from Jeremiah 18–19 and 32."
+  },
+  {
+   "id": "matt-27-35",
+   "nt": "Matt.27.35",
+   "ot": [
+    "Ps.22.18"
+   ],
+   "flag": "textual",
+   "note": "The quotation is in the King James Version but not in the earliest manuscripts."
+  },
+  {
+   "id": "matt-27-43",
+   "nt": "Matt.27.43",
+   "ot": [
+    "Ps.22.8"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "matt-27-46",
+   "nt": "Matt.27.46",
+   "ot": [
+    "Ps.22.1"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "mark-1-2",
+   "nt": "Mark.1.2",
+   "ot": [
+    "Mal.3.1"
+   ],
+   "flag": "attrib",
+   "note": "Mark says 'in Isaiah the prophet', but this first line is from Malachi; only verse 3 is from Isaiah."
+  },
+  {
+   "id": "mark-1-3",
+   "nt": "Mark.1.3",
+   "ot": [
+    "Isa.40.3"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "mark-4-12",
+   "nt": "Mark.4.12",
+   "ot": [
+    "Isa.6.9-10"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "mark-7-6-7",
+   "nt": "Mark.7.6-7",
+   "ot": [
+    "Isa.29.13"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "mark-7-10",
+   "nt": "Mark.7.10",
+   "ot": [
+    "Exod.20.12",
+    "Exod.21.17"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "mark-9-48",
+   "nt": "Mark.9.48",
+   "ot": [
+    "Isa.66.24"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "mark-10-4",
+   "nt": "Mark.10.4",
+   "ot": [
+    "Deut.24.1"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "mark-10-6",
+   "nt": "Mark.10.6",
+   "ot": [
+    "Gen.1.27"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "mark-10-7-8",
+   "nt": "Mark.10.7-8",
+   "ot": [
+    "Gen.2.24"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "mark-10-19",
+   "nt": "Mark.10.19",
+   "ot": [
+    "Exod.20.12-16"
+   ],
+   "flag": null,
+   "note": "Mark adds 'do not defraud', which is not one of the Ten Commandments."
+  },
+  {
+   "id": "mark-11-9-10",
+   "nt": "Mark.11.9-10",
+   "ot": [
+    "Ps.118.25-26"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "mark-11-17",
+   "nt": "Mark.11.17",
+   "ot": [
+    "Isa.56.7",
+    "Jer.7.11"
+   ],
+   "flag": "composite",
+   "note": null
+  },
+  {
+   "id": "mark-12-10-11",
+   "nt": "Mark.12.10-11",
+   "ot": [
+    "Ps.118.22-23"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "mark-12-19",
+   "nt": "Mark.12.19",
+   "ot": [
+    "Deut.25.5"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "mark-12-26",
+   "nt": "Mark.12.26",
+   "ot": [
+    "Exod.3.6"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "mark-12-29-30",
+   "nt": "Mark.12.29-30",
+   "ot": [
+    "Deut.6.4-5"
+   ],
+   "flag": null,
+   "note": "Mark adds 'with all your mind' to the Hebrew's heart, soul and might."
+  },
+  {
+   "id": "mark-12-31",
+   "nt": "Mark.12.31",
+   "ot": [
+    "Lev.19.18"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "mark-12-32",
+   "nt": "Mark.12.32",
+   "ot": [
+    "Deut.4.35"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "mark-12-36",
+   "nt": "Mark.12.36",
+   "ot": [
+    "Ps.110.1"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "mark-13-14",
+   "nt": "Mark.13.14",
+   "ot": [
+    "Dan.9.27"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "mark-13-24-25",
+   "nt": "Mark.13.24-25",
+   "ot": [
+    "Isa.13.10",
+    "Isa.34.4"
+   ],
+   "flag": "composite",
+   "note": null
+  },
+  {
+   "id": "mark-13-26",
+   "nt": "Mark.13.26",
+   "ot": [
+    "Dan.7.13"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "mark-14-27",
+   "nt": "Mark.14.27",
+   "ot": [
+    "Zech.13.7"
+   ],
+   "flag": null,
+   "note": "The Hebrew command 'Strike the shepherd' becomes God's own act: 'I will strike'."
+  },
+  {
+   "id": "mark-14-62",
+   "nt": "Mark.14.62",
+   "ot": [
+    "Ps.110.1",
+    "Dan.7.13"
+   ],
+   "flag": "composite",
+   "note": null
+  },
+  {
+   "id": "mark-15-28",
+   "nt": "Mark.15.28",
+   "ot": [
+    "Isa.53.12"
+   ],
+   "flag": "textual",
+   "note": "This verse is in the King James Version but not in the earliest manuscripts."
+  },
+  {
+   "id": "mark-15-34",
+   "nt": "Mark.15.34",
+   "ot": [
+    "Ps.22.1"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "luke-2-23",
+   "nt": "Luke.2.23",
+   "ot": [
+    "Exod.13.2"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "luke-2-24",
+   "nt": "Luke.2.24",
+   "ot": [
+    "Lev.12.8"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "luke-3-4-6",
+   "nt": "Luke.3.4-6",
+   "ot": [
+    "Isa.40.3-5"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "luke-4-4",
+   "nt": "Luke.4.4",
+   "ot": [
+    "Deut.8.3"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "luke-4-8",
+   "nt": "Luke.4.8",
+   "ot": [
+    "Deut.6.13"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "luke-4-10-11",
+   "nt": "Luke.4.10-11",
+   "ot": [
+    "Ps.91.11-12"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "luke-4-12",
+   "nt": "Luke.4.12",
+   "ot": [
+    "Deut.6.16"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "luke-4-18-19",
+   "nt": "Luke.4.18-19",
+   "ot": [
+    "Isa.61.1-2",
+    "Isa.58.6"
+   ],
+   "flag": "composite",
+   "note": "Luke inserts a line from Isaiah 58:6 and stops before 'the day of vengeance of our God'."
+  },
+  {
+   "id": "luke-7-27",
+   "nt": "Luke.7.27",
+   "ot": [
+    "Mal.3.1"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "luke-8-10",
+   "nt": "Luke.8.10",
+   "ot": [
+    "Isa.6.9"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "luke-10-27",
+   "nt": "Luke.10.27",
+   "ot": [
+    "Deut.6.5",
+    "Lev.19.18"
+   ],
+   "flag": "composite",
+   "note": null
+  },
+  {
+   "id": "luke-13-35",
+   "nt": "Luke.13.35",
+   "ot": [
+    "Ps.118.26"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "luke-18-20",
+   "nt": "Luke.18.20",
+   "ot": [
+    "Exod.20.12-16"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "luke-19-38",
+   "nt": "Luke.19.38",
+   "ot": [
+    "Ps.118.26"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "luke-19-46",
+   "nt": "Luke.19.46",
+   "ot": [
+    "Isa.56.7",
+    "Jer.7.11"
+   ],
+   "flag": "composite",
+   "note": null
+  },
+  {
+   "id": "luke-20-17",
+   "nt": "Luke.20.17",
+   "ot": [
+    "Ps.118.22"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "luke-20-28",
+   "nt": "Luke.20.28",
+   "ot": [
+    "Deut.25.5"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "luke-20-37",
+   "nt": "Luke.20.37",
+   "ot": [
+    "Exod.3.6"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "luke-20-42-43",
+   "nt": "Luke.20.42-43",
+   "ot": [
+    "Ps.110.1"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "luke-21-27",
+   "nt": "Luke.21.27",
+   "ot": [
+    "Dan.7.13"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "luke-22-37",
+   "nt": "Luke.22.37",
+   "ot": [
+    "Isa.53.12"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "luke-22-69",
+   "nt": "Luke.22.69",
+   "ot": [
+    "Ps.110.1"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "luke-23-30",
+   "nt": "Luke.23.30",
+   "ot": [
+    "Hos.10.8"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "luke-23-46",
+   "nt": "Luke.23.46",
+   "ot": [
+    "Ps.31.5"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "john-1-23",
+   "nt": "John.1.23",
+   "ot": [
+    "Isa.40.3"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "john-2-17",
+   "nt": "John.2.17",
+   "ot": [
+    "Ps.69.9"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "john-6-31",
+   "nt": "John.6.31",
+   "ot": [
+    "Ps.78.24"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "john-6-45",
+   "nt": "John.6.45",
+   "ot": [
+    "Isa.54.13"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "john-7-38",
+   "nt": "John.7.38",
+   "ot": [
+    "Isa.58.11"
+   ],
+   "flag": "nosource",
+   "note": "'As the scripture has said, out of his belly shall flow rivers of living water' matches no passage; Isaiah 58:11 and Zechariah 14:8 are the closest."
+  },
+  {
+   "id": "john-7-42",
+   "nt": "John.7.42",
+   "ot": [
+    "Mic.5.2",
+    "2Sam.7.12"
+   ],
+   "flag": "composite",
+   "note": null
+  },
+  {
+   "id": "john-8-17",
+   "nt": "John.8.17",
+   "ot": [
+    "Deut.19.15"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "john-10-34",
+   "nt": "John.10.34",
+   "ot": [
+    "Ps.82.6"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "john-12-13",
+   "nt": "John.12.13",
+   "ot": [
+    "Ps.118.25-26"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "john-12-15",
+   "nt": "John.12.15",
+   "ot": [
+    "Zech.9.9"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "john-12-38",
+   "nt": "John.12.38",
+   "ot": [
+    "Isa.53.1"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "john-12-40",
+   "nt": "John.12.40",
+   "ot": [
+    "Isa.6.10"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "john-13-18",
+   "nt": "John.13.18",
+   "ot": [
+    "Ps.41.9"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "john-15-25",
+   "nt": "John.15.25",
+   "ot": [
+    "Ps.35.19",
+    "Ps.69.4"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "john-19-24",
+   "nt": "John.19.24",
+   "ot": [
+    "Ps.22.18"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "john-19-28",
+   "nt": "John.19.28",
+   "ot": [
+    "Ps.69.21"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "john-19-36",
+   "nt": "John.19.36",
+   "ot": [
+    "Exod.12.46",
+    "Num.9.12",
+    "Ps.34.20"
+   ],
+   "flag": null,
+   "note": "In the Torah the rule is about the Passover lamb; Psalm 34 is about God protecting the righteous."
+  },
+  {
+   "id": "john-19-37",
+   "nt": "John.19.37",
+   "ot": [
+    "Zech.12.10"
+   ],
+   "flag": null,
+   "note": "John follows the Hebrew 'they will look on me whom they pierced', not the Septuagint ('because they mocked')."
+  },
+  {
+   "id": "acts-1-20",
+   "nt": "Acts.1.20",
+   "ot": [
+    "Ps.69.25",
+    "Ps.109.8"
+   ],
+   "flag": "composite",
+   "note": null
+  },
+  {
+   "id": "acts-2-17-21",
+   "nt": "Acts.2.17-21",
+   "ot": [
+    "Joel.2.28-32"
+   ],
+   "flag": null,
+   "note": "Peter's version adds 'in the last days' and 'and they shall prophesy'."
+  },
+  {
+   "id": "acts-2-25-28",
+   "nt": "Acts.2.25-28",
+   "ot": [
+    "Ps.16.8-11"
+   ],
+   "flag": null,
+   "note": "The argument depends on the Septuagint's 'corruption'; the Hebrew 'the pit' means the grave."
+  },
+  {
+   "id": "acts-2-31",
+   "nt": "Acts.2.31",
+   "ot": [
+    "Ps.16.10"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "acts-2-34-35",
+   "nt": "Acts.2.34-35",
+   "ot": [
+    "Ps.110.1"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "acts-3-22-23",
+   "nt": "Acts.3.22-23",
+   "ot": [
+    "Deut.18.15",
+    "Deut.18.19",
+    "Lev.23.29"
+   ],
+   "flag": "composite",
+   "note": null
+  },
+  {
+   "id": "acts-3-25",
+   "nt": "Acts.3.25",
+   "ot": [
+    "Gen.22.18",
+    "Gen.12.3"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "acts-4-11",
+   "nt": "Acts.4.11",
+   "ot": [
+    "Ps.118.22"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "acts-4-25-26",
+   "nt": "Acts.4.25-26",
+   "ot": [
+    "Ps.2.1-2"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "acts-7-3",
+   "nt": "Acts.7.3",
+   "ot": [
+    "Gen.12.1"
+   ],
+   "flag": null,
+   "note": "Stephen places the call in Mesopotamia, before Haran; Genesis places it in Haran."
+  },
+  {
+   "id": "acts-7-6-7",
+   "nt": "Acts.7.6-7",
+   "ot": [
+    "Gen.15.13-14",
+    "Exod.3.12"
+   ],
+   "flag": "composite",
+   "note": null
+  },
+  {
+   "id": "acts-7-27-28",
+   "nt": "Acts.7.27-28",
+   "ot": [
+    "Exod.2.14"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "acts-7-32",
+   "nt": "Acts.7.32",
+   "ot": [
+    "Exod.3.6"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "acts-7-33-34",
+   "nt": "Acts.7.33-34",
+   "ot": [
+    "Exod.3.5",
+    "Exod.3.7-8",
+    "Exod.3.10"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "acts-7-35",
+   "nt": "Acts.7.35",
+   "ot": [
+    "Exod.2.14"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "acts-7-37",
+   "nt": "Acts.7.37",
+   "ot": [
+    "Deut.18.15"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "acts-7-40",
+   "nt": "Acts.7.40",
+   "ot": [
+    "Exod.32.1"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "acts-7-42-43",
+   "nt": "Acts.7.42-43",
+   "ot": [
+    "Amos.5.25-27"
+   ],
+   "flag": null,
+   "note": "Follows the Septuagint ('Moloch', 'Rephan') and changes 'beyond Damascus' to 'beyond Babylon'."
+  },
+  {
+   "id": "acts-7-49-50",
+   "nt": "Acts.7.49-50",
+   "ot": [
+    "Isa.66.1-2"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "acts-8-32-33",
+   "nt": "Acts.8.32-33",
+   "ot": [
+    "Isa.53.7-8"
+   ],
+   "flag": null,
+   "note": "Follows the Septuagint, which differs sharply from the Hebrew in verse 8."
+  },
+  {
+   "id": "acts-13-22",
+   "nt": "Acts.13.22",
+   "ot": [
+    "Ps.89.20",
+    "1Sam.13.14"
+   ],
+   "flag": "composite",
+   "note": null
+  },
+  {
+   "id": "acts-13-33",
+   "nt": "Acts.13.33",
+   "ot": [
+    "Ps.2.7"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "acts-13-34",
+   "nt": "Acts.13.34",
+   "ot": [
+    "Isa.55.3"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "acts-13-35",
+   "nt": "Acts.13.35",
+   "ot": [
+    "Ps.16.10"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "acts-13-41",
+   "nt": "Acts.13.41",
+   "ot": [
+    "Hab.1.5"
+   ],
+   "flag": null,
+   "note": "Follows the Septuagint's 'you scoffers'; the Hebrew has 'among the nations'."
+  },
+  {
+   "id": "acts-13-47",
+   "nt": "Acts.13.47",
+   "ot": [
+    "Isa.49.6"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "acts-15-16-17",
+   "nt": "Acts.15.16-17",
+   "ot": [
+    "Amos.9.11-12"
+   ],
+   "flag": null,
+   "note": "The argument needs the Septuagint ('the rest of mankind may seek'); the Hebrew says Israel will 'possess the remnant of Edom'."
+  },
+  {
+   "id": "acts-23-5",
+   "nt": "Acts.23.5",
+   "ot": [
+    "Exod.22.28"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "acts-28-26-27",
+   "nt": "Acts.28.26-27",
+   "ot": [
+    "Isa.6.9-10"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "rom-1-17",
+   "nt": "Rom.1.17",
+   "ot": [
+    "Hab.2.4"
+   ],
+   "flag": null,
+   "note": "The Hebrew is 'the righteous shall live by his faithfulness'; Paul drops 'his'."
+  },
+  {
+   "id": "rom-2-24",
+   "nt": "Rom.2.24",
+   "ot": [
+    "Isa.52.5"
+   ],
+   "flag": null,
+   "note": "In Isaiah the name is blasphemed because of Israel's oppressors; Paul blames Israel itself."
+  },
+  {
+   "id": "rom-3-4",
+   "nt": "Rom.3.4",
+   "ot": [
+    "Ps.51.4"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "rom-3-10-12",
+   "nt": "Rom.3.10-12",
+   "ot": [
+    "Ps.14.1-3",
+    "Ps.53.1-3"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "rom-3-13",
+   "nt": "Rom.3.13",
+   "ot": [
+    "Ps.5.9",
+    "Ps.140.3"
+   ],
+   "flag": "composite",
+   "note": null
+  },
+  {
+   "id": "rom-3-14",
+   "nt": "Rom.3.14",
+   "ot": [
+    "Ps.10.7"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "rom-3-15-17",
+   "nt": "Rom.3.15-17",
+   "ot": [
+    "Isa.59.7-8"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "rom-3-18",
+   "nt": "Rom.3.18",
+   "ot": [
+    "Ps.36.1"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "rom-4-3",
+   "nt": "Rom.4.3",
+   "ot": [
+    "Gen.15.6"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "rom-4-7-8",
+   "nt": "Rom.4.7-8",
+   "ot": [
+    "Ps.32.1-2"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "rom-4-17",
+   "nt": "Rom.4.17",
+   "ot": [
+    "Gen.17.5"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "rom-4-18",
+   "nt": "Rom.4.18",
+   "ot": [
+    "Gen.15.5"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "rom-7-7",
+   "nt": "Rom.7.7",
+   "ot": [
+    "Exod.20.17"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "rom-8-36",
+   "nt": "Rom.8.36",
+   "ot": [
+    "Ps.44.22"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "rom-9-7",
+   "nt": "Rom.9.7",
+   "ot": [
+    "Gen.21.12"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "rom-9-9",
+   "nt": "Rom.9.9",
+   "ot": [
+    "Gen.18.10",
+    "Gen.18.14"
+   ],
+   "flag": "composite",
+   "note": null
+  },
+  {
+   "id": "rom-9-12",
+   "nt": "Rom.9.12",
+   "ot": [
+    "Gen.25.23"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "rom-9-13",
+   "nt": "Rom.9.13",
+   "ot": [
+    "Mal.1.2-3"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "rom-9-15",
+   "nt": "Rom.9.15",
+   "ot": [
+    "Exod.33.19"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "rom-9-17",
+   "nt": "Rom.9.17",
+   "ot": [
+    "Exod.9.16"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "rom-9-25",
+   "nt": "Rom.9.25",
+   "ot": [
+    "Hos.2.23"
+   ],
+   "flag": null,
+   "note": "In Hosea the words are about the northern kingdom of Israel; Paul applies them to Gentiles."
+  },
+  {
+   "id": "rom-9-26",
+   "nt": "Rom.9.26",
+   "ot": [
+    "Hos.1.10"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "rom-9-27-28",
+   "nt": "Rom.9.27-28",
+   "ot": [
+    "Isa.10.22-23"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "rom-9-29",
+   "nt": "Rom.9.29",
+   "ot": [
+    "Isa.1.9"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "rom-9-33",
+   "nt": "Rom.9.33",
+   "ot": [
+    "Isa.28.16",
+    "Isa.8.14"
+   ],
+   "flag": "composite",
+   "note": null
+  },
+  {
+   "id": "rom-10-5",
+   "nt": "Rom.10.5",
+   "ot": [
+    "Lev.18.5"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "rom-10-6-8",
+   "nt": "Rom.10.6-8",
+   "ot": [
+    "Deut.30.12-14"
+   ],
+   "flag": null,
+   "note": "Paul rewrites the passage; in Deuteronomy 'the word is near you' means the commandment, which is not too hard to keep."
+  },
+  {
+   "id": "rom-10-11",
+   "nt": "Rom.10.11",
+   "ot": [
+    "Isa.28.16"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "rom-10-13",
+   "nt": "Rom.10.13",
+   "ot": [
+    "Joel.2.32"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "rom-10-15",
+   "nt": "Rom.10.15",
+   "ot": [
+    "Isa.52.7"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "rom-10-16",
+   "nt": "Rom.10.16",
+   "ot": [
+    "Isa.53.1"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "rom-10-18",
+   "nt": "Rom.10.18",
+   "ot": [
+    "Ps.19.4"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "rom-10-19",
+   "nt": "Rom.10.19",
+   "ot": [
+    "Deut.32.21"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "rom-10-20",
+   "nt": "Rom.10.20",
+   "ot": [
+    "Isa.65.1"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "rom-10-21",
+   "nt": "Rom.10.21",
+   "ot": [
+    "Isa.65.2"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "rom-11-3",
+   "nt": "Rom.11.3",
+   "ot": [
+    "1Kgs.19.10"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "rom-11-4",
+   "nt": "Rom.11.4",
+   "ot": [
+    "1Kgs.19.18"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "rom-11-8",
+   "nt": "Rom.11.8",
+   "ot": [
+    "Deut.29.4",
+    "Isa.29.10"
+   ],
+   "flag": "composite",
+   "note": null
+  },
+  {
+   "id": "rom-11-9-10",
+   "nt": "Rom.11.9-10",
+   "ot": [
+    "Ps.69.22-23"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "rom-11-26-27",
+   "nt": "Rom.11.26-27",
+   "ot": [
+    "Isa.59.20-21",
+    "Isa.27.9"
+   ],
+   "flag": "composite",
+   "note": "The Hebrew says the redeemer comes 'to Zion'; Paul (with the Septuagint's 'for Zion's sake') has him come 'from Zion'."
+  },
+  {
+   "id": "rom-11-34",
+   "nt": "Rom.11.34",
+   "ot": [
+    "Isa.40.13"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "rom-11-35",
+   "nt": "Rom.11.35",
+   "ot": [
+    "Job.41.11"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "rom-12-19",
+   "nt": "Rom.12.19",
+   "ot": [
+    "Deut.32.35"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "rom-12-20",
+   "nt": "Rom.12.20",
+   "ot": [
+    "Prov.25.21-22"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "rom-13-9",
+   "nt": "Rom.13.9",
+   "ot": [
+    "Exod.20.13-17",
+    "Lev.19.18"
+   ],
+   "flag": "composite",
+   "note": null
+  },
+  {
+   "id": "rom-14-11",
+   "nt": "Rom.14.11",
+   "ot": [
+    "Isa.45.23",
+    "Isa.49.18"
+   ],
+   "flag": "composite",
+   "note": null
+  },
+  {
+   "id": "rom-15-3",
+   "nt": "Rom.15.3",
+   "ot": [
+    "Ps.69.9"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "rom-15-9",
+   "nt": "Rom.15.9",
+   "ot": [
+    "Ps.18.49"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "rom-15-10",
+   "nt": "Rom.15.10",
+   "ot": [
+    "Deut.32.43"
+   ],
+   "flag": null,
+   "note": "Follows the Septuagint; the Hebrew reads 'Rejoice, O nations, his people'."
+  },
+  {
+   "id": "rom-15-11",
+   "nt": "Rom.15.11",
+   "ot": [
+    "Ps.117.1"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "rom-15-12",
+   "nt": "Rom.15.12",
+   "ot": [
+    "Isa.11.10"
+   ],
+   "flag": null,
+   "note": "Follows the Septuagint's 'in him the Gentiles will hope'; the Hebrew says the nations will seek him."
+  },
+  {
+   "id": "rom-15-21",
+   "nt": "Rom.15.21",
+   "ot": [
+    "Isa.52.15"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "1cor-1-19",
+   "nt": "1Cor.1.19",
+   "ot": [
+    "Isa.29.14"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "1cor-1-31",
+   "nt": "1Cor.1.31",
+   "ot": [
+    "Jer.9.24"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "1cor-2-9",
+   "nt": "1Cor.2.9",
+   "ot": [
+    "Isa.64.4"
+   ],
+   "flag": "nosource",
+   "note": "No passage matches; Isaiah 64:4 is the nearest. Origen said it came from the lost Apocalypse of Elijah."
+  },
+  {
+   "id": "1cor-2-16",
+   "nt": "1Cor.2.16",
+   "ot": [
+    "Isa.40.13"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "1cor-3-19",
+   "nt": "1Cor.3.19",
+   "ot": [
+    "Job.5.13"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "1cor-3-20",
+   "nt": "1Cor.3.20",
+   "ot": [
+    "Ps.94.11"
+   ],
+   "flag": null,
+   "note": "The psalm says the thoughts 'of man' are futile; Paul writes 'of the wise'."
+  },
+  {
+   "id": "1cor-5-13",
+   "nt": "1Cor.5.13",
+   "ot": [
+    "Deut.17.7"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "1cor-6-16",
+   "nt": "1Cor.6.16",
+   "ot": [
+    "Gen.2.24"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "1cor-9-9",
+   "nt": "1Cor.9.9",
+   "ot": [
+    "Deut.25.4"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "1cor-10-7",
+   "nt": "1Cor.10.7",
+   "ot": [
+    "Exod.32.6"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "1cor-10-26",
+   "nt": "1Cor.10.26",
+   "ot": [
+    "Ps.24.1"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "1cor-14-21",
+   "nt": "1Cor.14.21",
+   "ot": [
+    "Isa.28.11-12"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "1cor-15-27",
+   "nt": "1Cor.15.27",
+   "ot": [
+    "Ps.8.6"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "1cor-15-32",
+   "nt": "1Cor.15.32",
+   "ot": [
+    "Isa.22.13"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "1cor-15-45",
+   "nt": "1Cor.15.45",
+   "ot": [
+    "Gen.2.7"
+   ],
+   "flag": null,
+   "note": "Paul adds 'first' and 'Adam' to Genesis's 'man became a living being'."
+  },
+  {
+   "id": "1cor-15-54",
+   "nt": "1Cor.15.54",
+   "ot": [
+    "Isa.25.8"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "1cor-15-55",
+   "nt": "1Cor.15.55",
+   "ot": [
+    "Hos.13.14"
+   ],
+   "flag": null,
+   "note": "In Hosea God summons death's plagues against Ephraim; Paul turns it into a taunt of death defeated."
+  },
+  {
+   "id": "2cor-4-13",
+   "nt": "2Cor.4.13",
+   "ot": [
+    "Ps.116.10"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "2cor-6-2",
+   "nt": "2Cor.6.2",
+   "ot": [
+    "Isa.49.8"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "2cor-6-16",
+   "nt": "2Cor.6.16",
+   "ot": [
+    "Lev.26.12",
+    "Ezek.37.27"
+   ],
+   "flag": "composite",
+   "note": null
+  },
+  {
+   "id": "2cor-6-17",
+   "nt": "2Cor.6.17",
+   "ot": [
+    "Isa.52.11"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "2cor-6-18",
+   "nt": "2Cor.6.18",
+   "ot": [
+    "2Sam.7.14"
+   ],
+   "flag": "composite",
+   "note": "'Sons' becomes 'sons and daughters'."
+  },
+  {
+   "id": "2cor-8-15",
+   "nt": "2Cor.8.15",
+   "ot": [
+    "Exod.16.18"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "2cor-9-9",
+   "nt": "2Cor.9.9",
+   "ot": [
+    "Ps.112.9"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "2cor-10-17",
+   "nt": "2Cor.10.17",
+   "ot": [
+    "Jer.9.24"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "2cor-13-1",
+   "nt": "2Cor.13.1",
+   "ot": [
+    "Deut.19.15"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "gal-3-6",
+   "nt": "Gal.3.6",
+   "ot": [
+    "Gen.15.6"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "gal-3-8",
+   "nt": "Gal.3.8",
+   "ot": [
+    "Gen.12.3"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "gal-3-10",
+   "nt": "Gal.3.10",
+   "ot": [
+    "Deut.27.26"
+   ],
+   "flag": null,
+   "note": "Paul's 'all things written in the book' follows the Septuagint's added 'all'."
+  },
+  {
+   "id": "gal-3-11",
+   "nt": "Gal.3.11",
+   "ot": [
+    "Hab.2.4"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "gal-3-12",
+   "nt": "Gal.3.12",
+   "ot": [
+    "Lev.18.5"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "gal-3-13",
+   "nt": "Gal.3.13",
+   "ot": [
+    "Deut.21.23"
+   ],
+   "flag": null,
+   "note": "The Torah law is about the body of an executed criminal hung on a tree."
+  },
+  {
+   "id": "gal-3-16",
+   "nt": "Gal.3.16",
+   "ot": [
+    "Gen.12.7"
+   ],
+   "flag": null,
+   "note": "Paul argues from the singular 'seed', which in Hebrew is a collective noun meaning descendants."
+  },
+  {
+   "id": "gal-4-27",
+   "nt": "Gal.4.27",
+   "ot": [
+    "Isa.54.1"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "gal-4-30",
+   "nt": "Gal.4.30",
+   "ot": [
+    "Gen.21.10"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "gal-5-14",
+   "nt": "Gal.5.14",
+   "ot": [
+    "Lev.19.18"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "eph-4-8",
+   "nt": "Eph.4.8",
+   "ot": [
+    "Ps.68.18"
+   ],
+   "flag": null,
+   "note": "The psalm says God 'received gifts among men'; Ephesians says he 'gave gifts to men'."
+  },
+  {
+   "id": "eph-4-26",
+   "nt": "Eph.4.26",
+   "ot": [
+    "Ps.4.4"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "eph-5-31",
+   "nt": "Eph.5.31",
+   "ot": [
+    "Gen.2.24"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "eph-6-2-3",
+   "nt": "Eph.6.2-3",
+   "ot": [
+    "Exod.20.12"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "1tim-5-18",
+   "nt": "1Tim.5.18",
+   "ot": [
+    "Deut.25.4"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "2tim-2-19",
+   "nt": "2Tim.2.19",
+   "ot": [
+    "Num.16.5"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "heb-1-5",
+   "nt": "Heb.1.5",
+   "ot": [
+    "Ps.2.7",
+    "2Sam.7.14"
+   ],
+   "flag": "composite",
+   "note": null
+  },
+  {
+   "id": "heb-1-6",
+   "nt": "Heb.1.6",
+   "ot": [
+    "Deut.32.43"
+   ],
+   "flag": null,
+   "note": "Follows the Septuagint's longer text; the Hebrew (Masoretic) has no such line, though a Dead Sea Scroll has one like it."
+  },
+  {
+   "id": "heb-1-7",
+   "nt": "Heb.1.7",
+   "ot": [
+    "Ps.104.4"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "heb-1-8-9",
+   "nt": "Heb.1.8-9",
+   "ot": [
+    "Ps.45.6-7"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "heb-1-10-12",
+   "nt": "Heb.1.10-12",
+   "ot": [
+    "Ps.102.25-27"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "heb-1-13",
+   "nt": "Heb.1.13",
+   "ot": [
+    "Ps.110.1"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "heb-2-6-8",
+   "nt": "Heb.2.6-8",
+   "ot": [
+    "Ps.8.4-6"
+   ],
+   "flag": null,
+   "note": "Follows the Septuagint's 'lower than the angels'; the Hebrew says 'a little lower than God (elohim)'."
+  },
+  {
+   "id": "heb-2-12",
+   "nt": "Heb.2.12",
+   "ot": [
+    "Ps.22.22"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "heb-2-13",
+   "nt": "Heb.2.13",
+   "ot": [
+    "Isa.8.17-18"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "heb-3-7-11",
+   "nt": "Heb.3.7-11",
+   "ot": [
+    "Ps.95.7-11"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "heb-4-4",
+   "nt": "Heb.4.4",
+   "ot": [
+    "Gen.2.2"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "heb-5-5",
+   "nt": "Heb.5.5",
+   "ot": [
+    "Ps.2.7"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "heb-5-6",
+   "nt": "Heb.5.6",
+   "ot": [
+    "Ps.110.4"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "heb-6-14",
+   "nt": "Heb.6.14",
+   "ot": [
+    "Gen.22.17"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "heb-8-5",
+   "nt": "Heb.8.5",
+   "ot": [
+    "Exod.25.40"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "heb-8-8-12",
+   "nt": "Heb.8.8-12",
+   "ot": [
+    "Jer.31.31-34"
+   ],
+   "flag": null,
+   "note": "Follows the Septuagint ('I disregarded them'); the Hebrew says 'though I was a husband to them'."
+  },
+  {
+   "id": "heb-9-20",
+   "nt": "Heb.9.20",
+   "ot": [
+    "Exod.24.8"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "heb-10-5-7",
+   "nt": "Heb.10.5-7",
+   "ot": [
+    "Ps.40.6-8"
+   ],
+   "flag": null,
+   "note": "Follows the Septuagint's 'a body you prepared for me'; the Hebrew says 'ears you have dug for me'."
+  },
+  {
+   "id": "heb-10-16-17",
+   "nt": "Heb.10.16-17",
+   "ot": [
+    "Jer.31.33-34"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "heb-10-30",
+   "nt": "Heb.10.30",
+   "ot": [
+    "Deut.32.35-36"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "heb-10-37-38",
+   "nt": "Heb.10.37-38",
+   "ot": [
+    "Hab.2.3-4"
+   ],
+   "flag": null,
+   "note": "Follows the Septuagint, which turns Habakkuk's coming vision into a coming person ('he who is coming')."
+  },
+  {
+   "id": "heb-11-18",
+   "nt": "Heb.11.18",
+   "ot": [
+    "Gen.21.12"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "heb-11-21",
+   "nt": "Heb.11.21",
+   "ot": [
+    "Gen.47.31"
+   ],
+   "flag": null,
+   "note": "Follows the Septuagint's 'staff' (mattē); the Hebrew vowels read 'bed' (mittah)."
+  },
+  {
+   "id": "heb-12-5-6",
+   "nt": "Heb.12.5-6",
+   "ot": [
+    "Prov.3.11-12"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "heb-12-20",
+   "nt": "Heb.12.20",
+   "ot": [
+    "Exod.19.12-13"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "heb-12-21",
+   "nt": "Heb.12.21",
+   "ot": [
+    "Deut.9.19"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "heb-12-26",
+   "nt": "Heb.12.26",
+   "ot": [
+    "Hag.2.6"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "heb-13-5",
+   "nt": "Heb.13.5",
+   "ot": [
+    "Deut.31.6"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "heb-13-6",
+   "nt": "Heb.13.6",
+   "ot": [
+    "Ps.118.6"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "jas-2-8",
+   "nt": "Jas.2.8",
+   "ot": [
+    "Lev.19.18"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "jas-2-11",
+   "nt": "Jas.2.11",
+   "ot": [
+    "Exod.20.13-14"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "jas-2-23",
+   "nt": "Jas.2.23",
+   "ot": [
+    "Gen.15.6"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "jas-4-5",
+   "nt": "Jas.4.5",
+   "ot": [],
+   "flag": "nosource",
+   "note": "'The scripture says, He yearns jealously over the spirit' matches no known passage."
+  },
+  {
+   "id": "jas-4-6",
+   "nt": "Jas.4.6",
+   "ot": [
+    "Prov.3.34"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "1pet-1-16",
+   "nt": "1Pet.1.16",
+   "ot": [
+    "Lev.19.2"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "1pet-1-24-25",
+   "nt": "1Pet.1.24-25",
+   "ot": [
+    "Isa.40.6-8"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "1pet-2-6",
+   "nt": "1Pet.2.6",
+   "ot": [
+    "Isa.28.16"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "1pet-2-7",
+   "nt": "1Pet.2.7",
+   "ot": [
+    "Ps.118.22"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "1pet-2-8",
+   "nt": "1Pet.2.8",
+   "ot": [
+    "Isa.8.14"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "1pet-2-22",
+   "nt": "1Pet.2.22",
+   "ot": [
+    "Isa.53.9"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "1pet-3-10-12",
+   "nt": "1Pet.3.10-12",
+   "ot": [
+    "Ps.34.12-16"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "1pet-4-18",
+   "nt": "1Pet.4.18",
+   "ot": [
+    "Prov.11.31"
+   ],
+   "flag": null,
+   "note": "Follows the Septuagint ('if the righteous is scarcely saved'); the Hebrew says the righteous are repaid on earth."
+  },
+  {
+   "id": "1pet-5-5",
+   "nt": "1Pet.5.5",
+   "ot": [
+    "Prov.3.34"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "2pet-2-22",
+   "nt": "2Pet.2.22",
+   "ot": [
+    "Prov.26.11"
+   ],
+   "flag": null,
+   "note": null
+  },
+  {
+   "id": "jude-1-14-15",
+   "nt": "Jude.1.14-15",
+   "ot": [],
+   "flag": "outside",
+   "note": "Quotes 1 Enoch 1:9, a Jewish book outside the Hebrew Bible, as a prophecy of 'Enoch, the seventh from Adam'."
+  },
+  {
+   "id": "rev-2-27",
+   "nt": "Rev.2.27",
+   "ot": [
+    "Ps.2.9"
+   ],
+   "flag": null,
+   "note": "Follows the Septuagint's 'shepherd (rule) them'; the Hebrew vowels read 'break them'."
+  }
+ ]
+}
