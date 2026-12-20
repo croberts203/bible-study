@@ -22,7 +22,7 @@ const DICTS = { es: {
 "A subject, e.g. tempt, see God, divorce, Sabbath, faith, Satan…": "Un tema (en inglés), p. ej. tempt, divorce, Sabbath, faith, Satan…",
 "A timeline of every part of the Hebrew Bible: the date of its story beside the date scholars think it was written.": "Una línea de tiempo de cada parte de la Biblia hebrea: la fecha de su relato junto a la fecha en que los estudiosos creen que se escribió.",
 "Abbreviations:": "Abreviaturas:",
-"About & sources": "Acerca de y fuentes",
+"About & sources": "Información y fuentes",
 "About 1,500 Bibles in over 1,100 languages from the HelloAO Free Use Bible API, loaded as you read. Type a language or a name:": "Unas 1.500 Biblias en más de 1.100 idiomas de la HelloAO Free Use Bible API, cargadas mientras lees. Escribe un idioma o un nombre:",
 "Affirms": "Afirma",
 "All history checks ›": "Todas las comprobaciones históricas ›",
