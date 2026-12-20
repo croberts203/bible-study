@@ -207,6 +207,7 @@ const TOOLS = [
   ["#/ancient", "🗝", "Ancient sources outside the Bible", "josephus tacitus ancient historian extra biblical inscription"],
   ["#/history?tab=claims", "🏛", "The Bible vs the historical record", "history archaeology exodus historical evidence"],
   ["#/history", "⏳", "Timeline", "timeline history date when"],
+  ["#/firsts", "🌱", "Bible firsts: good ideas ahead of their time", "good ideas first firsts sabbath rest slaves poor love neighbour enemies human rights dignity justice peace positive"],
   ["#/setwritten", "🕰", "When it is set vs when it was written", "timeline date written set composed when written author dating"],
   ["#/differences", "⚑", "Text differences between manuscripts", "variant textual difference added verse disputed ending mark"],
   ["#/topic", "🔍", "Look up a topic", "topic subject theme"],
@@ -285,13 +286,13 @@ function setupQuickSuggest() {
 }
 
 // ---------------------------------------------------------------- router
-const routes = { read: viewRead, search: viewSearch, differences: viewDifferences, compare: viewCompare, contradictions: viewContradictions, topic: viewTopic, study: viewStudy, hard: viewHard, history: viewHistory, prophecy: viewProphecy, prophecycheck: viewProphecyCheck, allquotes: viewAllQuotes, setwritten: viewSetWritten, accuracy: viewAccuracy, discrepancies: viewDiscrepancies, ntcontext: viewNtContext, ask: viewAsk, ancient: viewAncient, books: viewBooks, compare2: viewHebCompare, quotes: viewQuotes, authorship: viewAuthorship, manuscripts: viewManuscripts, early: viewEarly, septuagint: viewSeptuagint, nthebrew: viewNtHebrew, translations: viewTranslations, colors: viewColors, full: viewFull, plans: viewPlans,
+const routes = { read: viewRead, search: viewSearch, differences: viewDifferences, compare: viewCompare, contradictions: viewContradictions, topic: viewTopic, study: viewStudy, hard: viewHard, firsts: viewFirsts, history: viewHistory, prophecy: viewProphecy, prophecycheck: viewProphecyCheck, allquotes: viewAllQuotes, setwritten: viewSetWritten, accuracy: viewAccuracy, discrepancies: viewDiscrepancies, ntcontext: viewNtContext, ask: viewAsk, ancient: viewAncient, books: viewBooks, compare2: viewHebCompare, quotes: viewQuotes, authorship: viewAuthorship, manuscripts: viewManuscripts, early: viewEarly, septuagint: viewSeptuagint, nthebrew: viewNtHebrew, translations: viewTranslations, colors: viewColors, full: viewFull, plans: viewPlans,
   saved: viewSaved, settings: viewSettings, about: viewAbout };
 function route() {
   const [path, query] = location.hash.replace(/^#\/?/, "").split("?");
   const parts = path.split("/").filter(Boolean).map(decodeURIComponent);
   const name = routes[parts[0]] ? parts[0] : "read";
-  const tabOf = { compare: "study", differences: "study", contradictions: "study", topic: "study", hard: "hard", history: "study", prophecy: "study", prophecycheck: "ask", allquotes: "discrepancies", setwritten: "study", ntcontext: "study", ask: "ask", ancient: "study", books: "study", quotes: "study", authorship: "study", manuscripts: "study", early: "study", septuagint: "study", nthebrew: "study", translations: "study", colors: "study", full: "read", about: "settings", search: "settings", plans: "settings", saved: "settings", accuracy: "study", discrepancies: "discrepancies" };
+  const tabOf = { compare: "study", differences: "study", contradictions: "study", topic: "study", hard: "hard", firsts: "firsts", history: "study", prophecy: "study", prophecycheck: "ask", allquotes: "discrepancies", setwritten: "study", ntcontext: "study", ask: "ask", ancient: "study", books: "study", quotes: "study", authorship: "study", manuscripts: "study", early: "study", septuagint: "study", nthebrew: "study", translations: "study", colors: "study", full: "read", about: "settings", search: "settings", plans: "settings", saved: "settings", accuracy: "study", discrepancies: "discrepancies" };
   for (const a of document.querySelectorAll("nav a")) a.classList.toggle("active", a.dataset.r === (tabOf[name] || name));
   closePanel();
   stopSpeech();
@@ -1078,6 +1079,39 @@ function hardMatches(query) {
     return terms.every((t) => (t in syn) ? (!syn[t] || x.cat === syn[t] || hay.includes(t)) : hay.includes(t));
   });
 }
+// ---------------------------------------------------------------- Bible firsts (good ideas, the counterpart to Difficult verses)
+let firsts = null;
+async function viewFirsts(_p, q) {
+  if (!firsts) { fill(main(), loading()); firsts = (await getJSON("../bible-firsts.json")) || { items: [], ratings: {} }; }
+  const t = q?.get("t") || "", r = q?.get("r") || "", tq = (q?.get("q") || "").toLowerCase();
+  const items = firsts.items.filter((x) => (!t || x.t === t) && (!r || x.rating === r) && (!tq || JSON.stringify(x).toLowerCase().includes(tq)));
+  const url = (o) => { const p = new URLSearchParams(); const v = { t, r, q: q?.get("q") || "", ...o }; for (const k in v) if (v[k]) p.set(k, v[k]); return "#/firsts" + (p.toString() ? "?" + p : ""); };
+  const box = h("input", { type: "search", class: "study-search", value: q?.get("q") || "", placeholder: "Search — e.g. slaves, Sabbath, poor, peace, workers",
+    onkeydown: (e) => { if (e.key === "Enter") location.hash = url({ q: box.value.trim() }); } });
+  const badge = (k) => { const [l, d, c] = firsts.ratings[k] || [k, "", "#555"]; return h("span", { class: "fr-badge", style: `background:${c}`, title: d }, l); };
+  const refLinks = (refs) => refs.map((x, i) => [i ? " · " : "", refLink(x)]);
+  fill(main(),
+    h("h1", {}, "Bible firsts: good ideas ahead of their time"),
+    h("p", { class: "lead" }, firsts.intro),
+    h("div", { class: "row" }, box, q?.get("q") ? h("a", { class: "btn", href: "#/firsts" }, "Clear") : null),
+    h("div", { class: "chips" },
+      [["", `All (${firsts.items.length})`], ["OT", `Hebrew Bible (${firsts.items.filter((x) => x.t === "OT").length})`], ["NT", `New Testament (${firsts.items.filter((x) => x.t === "NT").length})`]]
+        .map(([k, l]) => h("a", { class: `chip${t === k ? " on" : ""}`, href: url({ t: k }) }, l))),
+    h("div", { class: "chips" }, h("span", { class: "muted small" }, "Was it first? "),
+      Object.entries(firsts.ratings).map(([k, [l, d]]) => h("a", { class: `chip${r === k ? " on" : ""}`, href: url({ r: r === k ? "" : k }), title: d }, `${l} (${firsts.items.filter((x) => x.rating === k).length})`))),
+    items.length ? items.map((x) => h("details", { class: "card fr-item", id: "f-" + x.id },
+      h("summary", {}, h("strong", {}, x.title), " ", badge(x.rating), h("div", { class: "small muted" }, refLinks(x.refs))),
+      h("p", {}, h("strong", {}, "What it says: "), x.says),
+      h("p", {}, h("strong", {}, "What came before: "), x.before),
+      h("p", {}, h("strong", {}, "What was new: "), x.new),
+      h("p", {}, h("strong", {}, "Its legacy: "), x.legacy),
+      h("p", { class: "fr-limits" }, h("strong", {}, "Its limits: "), x.limits),
+      h("p", { class: "small muted" }, "Sources: ", x.scholars.join("; ")),
+      h("p", { class: "small" }, h("a", { href: `#/ask?q=${encodeURIComponent("Was the Bible really first with this idea: " + x.title + " (" + x.refs.map(fmtRef).join(", ") + ")?")}` }, "💬 Ask BibleFacts about this ›"))))
+      : h("p", { class: "muted" }, "Nothing matches."),
+    h("p", { class: "muted small" }, "Ratings compare the Bible with the law codes and writings that survive from Egypt, Mesopotamia, Greece and elsewhere; a new discovery could change them. For the hard side of the same texts, see ", h("a", { href: "#/hard" }, "Difficult Bible verses"), "."));
+}
+
 function viewHard(_p, q) {
   const cat = q.get("cat") || "";
   const stance = q.get("stance") || "";
@@ -1088,6 +1122,7 @@ function viewHard(_p, q) {
     onkeydown: (e) => { if (e.key === "Enter") { const p = new URLSearchParams(); if (box.value.trim()) p.set("q", box.value.trim()); if (cat) p.set("cat", cat); if (stance) p.set("stance", stance); location.hash = "#/hard" + (p.toString() ? "?" + p : ""); } } });
   fill(main(),
     h("h1", {}, "Difficult Bible verses"),
+    h("p", { class: "small" }, "For balance: ", h("a", { href: "#/firsts" }, "Bible firsts — good ideas the Bible put forward before the cultures around it ›")),
     h("div", { class: "row" }, box, tq ? h("a", { class: "btn", href: "#/hard" }, "Clear") : null),
     tq ? h("p", { class: "muted small" }, `${items.length} entr${items.length === 1 ? "y" : "ies"} match “${tq}”`) : null,
     h("p", { class: "lead" }, "Passages describing or commanding sexual violence, mass killing, violence against children, slavery and harsh punishments — and texts later used to justify harm. Each entry says what happens (without graphic detail), how the text itself presents it, and the main ways readers interpret it. These verses are marked in the reader."),

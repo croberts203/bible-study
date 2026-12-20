@@ -1,0 +1,428 @@
+{
+ "intro": "The other side of the ledger: good ideas the Bible put in writing before, or more strongly than, the cultures around it, from the Hebrew Bible and the New Testament. Each one shows the verses, what the older law codes and texts said, what was new, and its limits, rated against the evidence the same way as the rest of this site.",
+ "ratings": {
+  "first": [
+   "Earliest known",
+   "No earlier written example is known",
+   "#2e7d32"
+  ],
+  "early": [
+   "Among the first",
+   "Earlier hints exist; the Bible makes it a rule or a central idea",
+   "#1565c0"
+  ],
+  "built": [
+   "Built on older ideas",
+   "Older cultures had it; the Bible extends or reshapes it",
+   "#6d4c41"
+  ]
+ },
+ "items": [
+  {
+   "id": "rest",
+   "title": "A weekly day off for everyone, slaves and animals included",
+   "rating": "first",
+   "refs": [
+    "Exod.20.8-11",
+    "Exod.23.12",
+    "Deut.5.12-15"
+   ],
+   "says": "Every seventh day no one works: not the householder, his children, his male and female slaves, the foreigner living with him, or his animals. Deuteronomy gives the reason: 'so that your male and female slave may rest as well as you. Remember that you were a slave in Egypt.'",
+   "before": "Babylonian calendars marked the 7th, 14th, 19th, 21st and 28th days of the month as unlucky, when the king avoided certain acts, and the 15th (shapattu) as the full moon. None of these was a rest day for the whole household, and no ancient text before the Bible gives one to slaves.",
+   "new": "A fixed weekly rhythm cut loose from the moon, with rest as a right of the lowest members of the household, including animals.",
+   "legacy": "The seven-day week with a day of rest spread through Judaism and Christianity to most of the world; it underlies the modern weekend.",
+   "limits": "Sabbath-breaking carried the death penalty (Exod 31:14–15; Num 15:32–36).",
+   "scholars": [
+    "Jeffrey Tigay, Deuteronomy (JPS Torah Commentary, 1996)",
+    "William W. Hallo, 'New Moons and Sabbaths', HUCA 48 (1977)"
+   ],
+   "t": "OT"
+  },
+  {
+   "id": "image",
+   "title": "Every human being made in the image of God",
+   "rating": "early",
+   "refs": [
+    "Gen.1.26-28",
+    "Gen.9.6",
+    "Gen.5.1-2"
+   ],
+   "says": "God creates humankind, 'male and female', in his own image (tselem), and later forbids murder because 'in the image of God he made humankind'.",
+   "before": "In Egypt and Assyria the king was called the living image of a god: Tutankhamun's name means 'living image of Amun', and Assyrian letters call the king 'the very image of Bel'. In Mesopotamian myth (Atrahasis, Enuma Elish) humans were made to do the gods' hard labour.",
+   "new": "The royal title is given to every person, man and woman alike. Human worth rests on creation, not rank, and the reason given for punishing murder is that it attacks God's image.",
+   "legacy": "Later Jewish and Christian thinkers drew human dignity and equality from it; it is cited behind modern ideas of human rights.",
+   "limits": "The same texts still allowed slavery and unequal status for women; the equality was in principle more than in law.",
+   "scholars": [
+    "J. Richard Middleton, The Liberating Image (2005)",
+    "Edward Mason Curtis, 'Image of God', Anchor Bible Dictionary (1992)"
+   ],
+   "t": "OT"
+  },
+  {
+   "id": "neighbor",
+   "title": "'Love your neighbour as yourself' — and the foreigner too",
+   "rating": "first",
+   "refs": [
+    "Lev.19.18",
+    "Lev.19.33-34",
+    "Deut.10.18-19",
+    "Exod.22.21",
+    "Exod.23.9"
+   ],
+   "says": "'You shall love your neighbour as yourself' (Lev 19:18). Sixteen verses later the same command covers the immigrant: 'The foreigner who lives with you shall be to you as the native-born; you shall love him as yourself, for you were foreigners in Egypt.'",
+   "before": "Egyptian wisdom texts urge kindness to the poor, and Mesopotamian kings promised protection to the weak. No earlier text commands love for an outsider as for oneself.",
+   "new": "Ethics framed as love, not only as fair dealing, and extended in so many words to foreigners, with the people's own past as slaves as the reason.",
+   "legacy": "Hillel and Jesus both named it as the heart of the Law (Mark 12:31; Babylonian Talmud, Shabbat 31a); it became a basis of Western ethics.",
+   "limits": "In context 'neighbour' first means a fellow Israelite; other laws treat foreigners differently (Deut 15:3; 23:20; Lev 25:44–46).",
+   "scholars": [
+    "Jacob Milgrom, Leviticus 17–22 (Anchor Bible, 2000)",
+    "Hillel, in Babylonian Talmud, Shabbat 31a"
+   ],
+   "t": "OT"
+  },
+  {
+   "id": "fugitive",
+   "title": "Don't send an escaped slave back",
+   "rating": "first",
+   "refs": [
+    "Deut.23.15-16"
+   ],
+   "says": "'You shall not hand over to his master a slave who has escaped to you. Let him live among you wherever he chooses… you shall not oppress him.'",
+   "before": "Ancient law and treaties did the opposite. The Laws of Hammurabi (§15–16) put to death anyone who hid a runaway slave, and Near Eastern treaties regularly required kings to return each other's fugitives.",
+   "new": "The only ancient law known to protect the runaway rather than the owner, and to let him choose where to live.",
+   "legacy": "Quoted by abolitionists against the US Fugitive Slave Act of 1850.",
+   "limits": "Most scholars think it covers slaves fleeing from foreign masters into Israel, not Israel's own slaves.",
+   "scholars": [
+    "Jeffrey Tigay, Deuteronomy (1996)",
+    "Laws of Hammurabi §15–16, trans. Martha Roth, Law Collections from Mesopotamia and Asia Minor (1997)"
+   ],
+   "t": "OT"
+  },
+  {
+   "id": "slaves",
+   "title": "Rights for slaves: freedom for an injured slave",
+   "rating": "early",
+   "refs": [
+    "Exod.21.26-27",
+    "Exod.21.20",
+    "Deut.15.12-15"
+   ],
+   "says": "A master who knocks out his slave's eye or even a tooth must set the slave free. A master who beats a slave to death is to be punished. A Hebrew slave goes free in the seventh year, and Deuteronomy says he must be sent away with gifts from the flock, the threshing floor and the winepress.",
+   "before": "Hammurabi's laws treat injury to a slave as damage to the owner's property, paid to the owner (§199). Hammurabi §117 did free people sold for debt after three years.",
+   "new": "Injury to a slave is a wrong done to the slave, and the slave, not the owner, receives the compensation: freedom.",
+   "legacy": "Later Jewish law expanded these protections; they were cited in 19th-century debates on both sides of slavery.",
+   "limits": "Slavery itself is accepted. A master who beats a slave who survives a day or two goes unpunished, 'for the slave is his money' (Exod 21:21), and foreign slaves could be held for life (Lev 25:44–46). See Difficult Bible verses.",
+   "scholars": [
+    "Raymond Westbrook, A History of Ancient Near Eastern Law (2003)",
+    "Laws of Hammurabi §117, §199"
+   ],
+   "t": "OT"
+  },
+  {
+   "id": "debt",
+   "title": "Debt cancelled by law every seven years",
+   "rating": "built",
+   "refs": [
+    "Deut.15.1-11",
+    "Lev.25.8-17",
+    "Lev.25.23-28"
+   ],
+   "says": "Every seventh year all loans between Israelites are cancelled. Every fiftieth year (the Jubilee) land returns to the family that lost it. Lenders are warned not to refuse a loan because the release year is near.",
+   "before": "Mesopotamian kings issued occasional 'release' edicts (mišarum, andurārum) cancelling debts, such as the edict of Ammi-saduqa of Babylon (c. 1646 BC). They came when a king chose, usually at the start of his reign.",
+   "new": "Release on a fixed calendar, as a law over the king rather than his favour, and a principle that land ultimately belongs to God and cannot be sold for ever.",
+   "legacy": "'Proclaim liberty throughout all the land' (Lev 25:10) is cast on the Liberty Bell; the Jubilee inspired the Jubilee 2000 campaign for debt relief for poor countries.",
+   "limits": "It applied to fellow Israelites, not foreigners (Deut 15:3), and there is little evidence the Jubilee was ever carried out.",
+   "scholars": [
+    "Moshe Weinfeld, Social Justice in Ancient Israel and in the Ancient Near East (1995)",
+    "Michael Hudson, …and Forgive Them Their Debts (2018)"
+   ],
+   "t": "OT"
+  },
+  {
+   "id": "poor",
+   "title": "A legal share of the harvest for the poor",
+   "rating": "early",
+   "refs": [
+    "Lev.19.9-10",
+    "Lev.23.22",
+    "Deut.24.19-22",
+    "Ruth.2.2-3"
+   ],
+   "says": "Farmers must leave the edges of their fields unharvested and leave fallen grain, forgotten sheaves and the last grapes and olives for the poor, the foreigner, the orphan and the widow. Ruth survives by doing exactly this.",
+   "before": "Kings from Urukagina of Lagash (c. 2350 BC) to Hammurabi promised to protect widows and orphans. Those were royal promises, not duties laid on every farmer.",
+   "new": "Welfare as a standing obligation of every landowner, built into farming practice; the poor gather it themselves as a right rather than receiving alms.",
+   "legacy": "Gleaning rights survived in English common law into the 18th century; Jewish law developed it into regular charity (pe'ah).",
+   "limits": "A modest share; it depended on landowners keeping it.",
+   "scholars": [
+    "F. Charles Fensham, 'Widow, Orphan and the Poor in Ancient Near Eastern Legal and Wisdom Literature', JNES 21 (1962)"
+   ],
+   "t": "OT"
+  },
+  {
+   "id": "workers",
+   "title": "Pay workers the same day",
+   "rating": "early",
+   "refs": [
+    "Lev.19.13",
+    "Deut.24.14-15",
+    "Jer.22.13"
+   ],
+   "says": "'You shall not withhold the wages of a poor and needy labourer… you shall pay him his wages on the same day, before the sun goes down, for he is poor and counts on it.' Jeremiah condemns a king who builds his palace 'by unfairness… making his neighbour work for nothing'.",
+   "before": "Hammurabi's laws set rates of hire for labourers and craftsmen (§257–274), protecting the price, not the worker's timely pay.",
+   "new": "The worker's need, not the contract, is the reason for the rule, and it is applied to foreign workers too.",
+   "legacy": "Cited in modern Jewish and Catholic labour teaching.",
+   "limits": "A rule for day labourers; it did not address slavery.",
+   "scholars": [
+    "Moshe Weinfeld, Social Justice in Ancient Israel (1995)"
+   ],
+   "t": "OT"
+  },
+  {
+   "id": "king",
+   "title": "The king is under the law",
+   "rating": "first",
+   "refs": [
+    "Deut.17.14-20",
+    "1Sam.8.10-18",
+    "2Sam.12.1-13",
+    "1Kgs.21.17-24"
+   ],
+   "says": "The king must not pile up horses, wives or gold. He must write out a copy of the law, read it all his life, 'and not think himself above his brothers'. The prophet Nathan accuses King David of adultery and murder to his face, and Elijah condemns Ahab for having Naboth killed to seize his vineyard.",
+   "before": "In Mesopotamia the king gave the law: Hammurabi presents his laws as his own justice, granted by the gods. Prophets at Mari (18th c. BC) sometimes rebuked kings, but over cult matters, not crimes against subjects.",
+   "new": "A written law that limits the king's wealth and power, and stories that hold the greatest king to account for wronging an ordinary man.",
+   "legacy": "Puritan and early American writers cited Deuteronomy 17 against the divine right of kings; it is an ancestor of constitutional government.",
+   "limits": "Most of Israel's kings, by the Bible's own account, ignored it.",
+   "scholars": [
+    "Bernard Levinson, 'The Reconceptualization of Kingship in Deuteronomy', VT 51 (2001)",
+    "Joshua Berman, Created Equal: How the Bible Broke with Ancient Political Thought (2008)"
+   ],
+   "t": "OT"
+  },
+  {
+   "id": "equal",
+   "title": "Same justice for rich and poor",
+   "rating": "built",
+   "refs": [
+    "Lev.19.15",
+    "Deut.1.17",
+    "Deut.16.19-20",
+    "Exod.23.6-8",
+    "Lev.24.22"
+   ],
+   "says": "'Do not favour the poor or defer to the great; judge your neighbour fairly.' Judges must not take bribes, 'for a bribe blinds the eyes of the wise'. 'You shall have one law for the foreigner and the native-born.'",
+   "before": "Egypt's ideal of maat and the tale of the Eloquent Peasant (c. 1900 BC) praised fair judges. But Hammurabi's laws set different penalties by class: injuring a nobleman cost an eye, a commoner a fine of silver (§196–198).",
+   "new": "One law for all free people and for resident foreigners, with no class scale of penalties.",
+   "legacy": "'Justice, justice you shall pursue' (Deut 16:20) became a watchword of Jewish ethics and modern civil rights.",
+   "limits": "Slaves and women still had a lower legal standing.",
+   "scholars": [
+    "Joshua Berman, Created Equal (2008)",
+    "Laws of Hammurabi §196–199"
+   ],
+   "t": "OT"
+  },
+  {
+   "id": "own-sin",
+   "title": "No punishing children for their parents' crimes",
+   "rating": "first",
+   "refs": [
+    "Deut.24.16",
+    "2Kgs.14.5-6",
+    "Ezek.18.1-20",
+    "Jer.31.29-30"
+   ],
+   "says": "'Parents shall not be put to death for their children, nor children for their parents; each shall die for their own sin.' Kings reports that Amaziah obeyed it, and Ezekiel builds a whole chapter on it: 'the son shall not bear the iniquity of the father'.",
+   "before": "Hammurabi §229–230: if a house collapses and kills the owner's son, the builder's son is put to death. §210: if a man kills a pregnant woman, his daughter is killed.",
+   "new": "Criminal guilt is personal; one family member cannot be executed in place of another.",
+   "legacy": "A basic principle of all modern criminal law.",
+   "limits": "Other passages still speak of God punishing children for their parents' sins (Exod 20:5; Josh 7:24–25; 2 Sam 21:1–9).",
+   "scholars": [
+    "Moshe Greenberg, 'Some Postulates of Biblical Criminal Law' (1960)",
+    "Laws of Hammurabi §210, §229–230"
+   ],
+   "t": "OT"
+  },
+  {
+   "id": "lashes",
+   "title": "A limit on punishment, to protect the offender's dignity",
+   "rating": "early",
+   "refs": [
+    "Deut.25.1-3"
+   ],
+   "says": "A guilty man may be given no more than forty lashes, 'lest, if more were given, your brother be degraded in your sight'.",
+   "before": "Middle Assyrian laws (c. 1100 BC) prescribe beatings together with cutting off ears, noses and lips, with no stated concern for the offender.",
+   "new": "Punishment has an upper limit, and the reason given is the convicted man's dignity as a 'brother'.",
+   "legacy": "Jewish courts reduced it to 39 to avoid any excess (2 Cor 11:24); the idea of proportionate, non-degrading punishment runs to the ban on cruel and unusual punishment.",
+   "limits": "Biblical law still has many death penalties.",
+   "scholars": [
+    "Moshe Greenberg, 'Some Postulates of Biblical Criminal Law' (1960)",
+    "Middle Assyrian Laws A, trans. Martha Roth (1997)"
+   ],
+   "t": "OT"
+  },
+  {
+   "id": "animals",
+   "title": "Kindness to animals as a law",
+   "rating": "early",
+   "refs": [
+    "Deut.25.4",
+    "Deut.22.6-7",
+    "Exod.23.4-5",
+    "Exod.23.12",
+    "Prov.12.10"
+   ],
+   "says": "Don't muzzle an ox while it treads the grain. Don't take a mother bird with her young. Help lift your enemy's donkey that has fallen under its load. Animals rest on the Sabbath. 'The righteous care for the needs of their animals.'",
+   "before": "Ancient laws dealt with animals as property: who pays when an ox gores or a hired animal dies (Hammurabi §244–252).",
+   "new": "Duties toward the animal itself, for its sake, even when it belongs to an enemy.",
+   "legacy": "Jewish law developed a general rule against causing animals needless suffering (tza'ar ba'alei chayim).",
+   "limits": "Animal sacrifice was central to worship.",
+   "scholars": [
+    "Jeffrey Tigay, Deuteronomy (1996)"
+   ],
+   "t": "OT"
+  },
+  {
+   "id": "peace",
+   "title": "A vision of world peace and disarmament",
+   "rating": "first",
+   "refs": [
+    "Isa.2.2-4",
+    "Mic.4.1-4",
+    "Isa.11.6-9"
+   ],
+   "says": "'They shall beat their swords into ploughshares and their spears into pruning hooks; nation shall not lift up sword against nation, neither shall they learn war any more.' Micah adds: 'everyone shall sit under their own vine and fig tree, and no one shall make them afraid.'",
+   "before": "Assyrian and Egyptian royal texts celebrate peace as the result of conquest, with enemies crushed under the king's feet.",
+   "new": "Peace among all nations as the goal of history, reached by settling disputes, not by one empire defeating the rest, and with weapons turned into farm tools.",
+   "legacy": "A statue of a man beating a sword into a ploughshare, given by the Soviet Union in 1959, stands at the United Nations in New York.",
+   "limits": "The same books describe God's wars and the defeat of Israel's enemies.",
+   "scholars": [
+    "Hans Wildberger, Isaiah 1–12 (Continental Commentary, 1991)"
+   ],
+   "t": "OT"
+  },
+  {
+   "id": "prophets",
+   "title": "Prophets who condemn their own nation's injustice",
+   "rating": "early",
+   "refs": [
+    "Amos.5.21-24",
+    "Isa.1.16-17",
+    "Mic.6.8",
+    "Jer.7.5-7"
+   ],
+   "says": "Amos has God reject Israel's festivals and offerings: 'let justice roll down like waters, and righteousness like an ever-flowing stream.' Micah sums up what God wants: 'to do justice, to love mercy, and to walk humbly with your God.'",
+   "before": "Prophets in Mari and Assyria delivered oracles to kings, mostly promising victory or demanding offerings. Egyptian texts like the Admonitions of Ipuwer lament social disorder.",
+   "new": "Religion judged by how the poor are treated, with ritual declared worthless without justice; prophets who attack their own nation and its leaders.",
+   "legacy": "Martin Luther King Jr. quoted Amos 5:24 in 'I Have a Dream' and the Letter from Birmingham Jail.",
+   "limits": "The prophets also announce violent judgment on other nations.",
+   "scholars": [
+    "Abraham Joshua Heschel, The Prophets (1962)",
+    "Martti Nissinen, Prophets and Prophecy in the Ancient Near East (2003)"
+   ],
+   "t": "OT"
+  },
+  {
+   "id": "history",
+   "title": "A national history that admits its heroes' failures",
+   "rating": "early",
+   "refs": [
+    "2Sam.11.1-27",
+    "1Kgs.11.1-13",
+    "2Kgs.17.7-23"
+   ],
+   "says": "Israel's history books tell of David's adultery and murder, Solomon's turning to other gods, and the nation's fall as its own fault.",
+   "before": "Royal inscriptions of Egypt, Assyria and Moab record only victories; defeats are left out or turned into triumphs (the Moabite Stone, Ramesses II's accounts of Kadesh).",
+   "new": "A people's own founding history that is openly critical of its kings and itself.",
+   "legacy": "Some historians call it the first real history writing, centuries before Herodotus.",
+   "limits": "It judges kings by religious loyalty, and it was written centuries after many of the events.",
+   "scholars": [
+    "John Van Seters, In Search of History (1983)",
+    "Baruch Halpern, The First Historians (1988)"
+   ],
+   "t": "OT"
+  },
+  {
+   "id": "one-god",
+   "title": "One God who demands justice, not just worship",
+   "rating": "built",
+   "refs": [
+    "Deut.6.4-5",
+    "Isa.45.5-7",
+    "Deut.10.17-18",
+    "Ps.82.1-4"
+   ],
+   "says": "'Hear, O Israel: the LORD is our God, the LORD alone.' This God 'shows no partiality and takes no bribe, executes justice for the orphan and the widow, and loves the foreigner'. Psalm 82 pictures God judging other gods for failing to protect the weak.",
+   "before": "Akhenaten of Egypt (c. 1350 BC) worshipped the Aten alone, but his religion died with him. Mesopotamian gods like Shamash were gods of justice among many others.",
+   "new": "A single God whose main demand is justice for the weak, and a whole people's law tied to that God.",
+   "legacy": "The root of Judaism, Christianity and Islam.",
+   "limits": "Strict monotheism took shape gradually; older texts assume other gods exist (Exod 15:11; Ps 82:1).",
+   "scholars": [
+    "Mark S. Smith, The Origins of Biblical Monotheism (2001)",
+    "Jan Assmann, Of God and Gods (2008)"
+   ],
+   "t": "OT"
+  },
+  {
+   "t": "NT",
+   "id": "enemies",
+   "title": "Love your enemies",
+   "rating": "built",
+   "refs": [
+    "Matt.5.43-48",
+    "Luke.6.27-36",
+    "Rom.12.14-21"
+   ],
+   "says": "'Love your enemies and pray for those who persecute you, so that you may be children of your Father in heaven; for he makes his sun rise on the evil and on the good.' Paul: 'If your enemy is hungry, feed him.'",
+   "before": "The Hebrew Bible already said to help an enemy's fallen donkey and feed a hungry enemy (Exod 23:4–5; Prov 25:21–22, which Paul quotes). The Buddhist Dhammapada (verse 5) teaches that hatred is never ended by hatred, and some Greek thinkers (Socrates in Plato's Crito) taught not to return wrong for wrong.",
+   "new": "Love for enemies made a central, everyday command for ordinary people, grounded in imitating God's goodness to all.",
+   "legacy": "The basis of Christian non-violence from the early church to Tolstoy, Gandhi (who drew on the Sermon on the Mount) and Martin Luther King Jr.",
+   "limits": "Later Christian history often failed it, and the New Testament also speaks of judgment on enemies (2 Thess 1:6–9).",
+   "scholars": [
+    "William Klassen, Love of Enemies (1984)",
+    "John Piper, Love Your Enemies (1979)"
+   ]
+  },
+  {
+   "t": "NT",
+   "id": "one",
+   "title": "Neither Jew nor Greek, slave nor free, male nor female",
+   "rating": "early",
+   "refs": [
+    "Gal.3.26-28",
+    "Col.3.11",
+    "Acts.10.34-35",
+    "Phlm.1.15-17"
+   ],
+   "says": "'There is neither Jew nor Greek, slave nor free, male and female, for you are all one in Christ Jesus.' Paul asks Philemon to take back his runaway slave Onesimus 'no longer as a slave but more than a slave, a beloved brother'.",
+   "before": "Stoic philosophers (Zeno, later Seneca's Letter 47 on slaves) spoke of one human community and the shared humanity of slaves. Few groups put it into practice.",
+   "new": "Mixed congregations where slaves, free people, women, Jews and Gentiles ate at the same table and could hold roles; slaves are known as early church leaders (Pliny's letter to Trajan mentions two slave women called 'ministers', c. AD 112).",
+   "legacy": "Cited by abolitionists and by modern movements for racial and gender equality in the church.",
+   "limits": "The same letters tell slaves to obey their masters (Eph 6:5; Col 3:22) and women to be silent in church (1 Cor 14:34; 1 Tim 2:11–12).",
+   "scholars": [
+    "Wayne Meeks, The First Urban Christians (1983)",
+    "Pliny the Younger, Letters 10.96"
+   ]
+  },
+  {
+   "t": "NT",
+   "id": "sick",
+   "title": "Caring for the sick, poor and strangers as a sacred duty",
+   "rating": "early",
+   "refs": [
+    "Matt.25.31-46",
+    "Luke.10.25-37",
+    "Jas.1.27",
+    "Acts.6.1-6"
+   ],
+   "says": "'I was hungry and you gave me food… I was a stranger and you welcomed me… I was sick and you took care of me… whatever you did for one of the least of these, you did for me.' The Good Samaritan helps a wounded stranger from a hostile people.",
+   "before": "Greek temples of Asclepius treated the sick who could come and pay; the Roman army had hospitals for soldiers. The Hebrew Bible commands care for the poor and foreigner (see above).",
+   "new": "Organised, daily care for anyone in need, strangers and outsiders included, as service done to Christ himself.",
+   "legacy": "Basil of Caesarea founded a great hospital complex around AD 369, often counted the first public hospital. The emperor Julian complained (c. 362) that Christians 'support not only their own poor but ours as well'.",
+   "limits": "Charity at first centred on fellow believers (Gal 6:10).",
+   "scholars": [
+    "Rodney Stark, The Rise of Christianity (1996)",
+    "Gary Ferngren, Medicine and Health Care in Early Christianity (2009)",
+    "Julian, Letter to Arsacius"
+   ]
+  }
+ ]
+}

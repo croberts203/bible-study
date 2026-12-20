@@ -760,7 +760,25 @@ const DICTS = { es: {
 "left or right to change chapter.": "a izquierda o derecha para cambiar de capítulo.",
 "and": "y",
 "are at the top.": "están arriba.",
-"⚙ Display": "⚙ Vista"
+"⚙ Display": "⚙ Vista",
+"Bible Firsts": "Ideas pioneras",
+"Firsts": "Pioneras",
+"Bible firsts: good ideas ahead of their time": "Ideas pioneras de la Biblia: buenas ideas adelantadas a su tiempo",
+"What it says:": "Qué dice:",
+"What came before:": "Qué había antes:",
+"What was new:": "Qué fue nuevo:",
+"Its legacy:": "Su legado:",
+"Its limits:": "Sus límites:",
+"Sources:": "Fuentes:",
+"Was it first?": "¿Fue la primera?",
+"Earliest known": "La más antigua conocida",
+"Among the first": "De las primeras",
+"Built on older ideas": "Basada en ideas anteriores",
+"💬 Ask BibleFacts about this ›": "💬 Preguntar a BibleFacts sobre esto ›",
+"Nothing matches.": "Nada coincide.",
+"For balance:": "Para equilibrar:",
+"Bible firsts — good ideas the Bible put forward before the cultures around it ›": "Ideas pioneras: buenas ideas que la Biblia planteó antes que las culturas de su entorno ›",
+"Search — e.g. slaves, Sabbath, poor, peace, workers": "Buscar (en inglés), p. ej. slaves, Sabbath, poor, peace"
 } };
 let dict = null, pats = [];
 const PATTERNS = { es: [
