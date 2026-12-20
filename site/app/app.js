@@ -2,6 +2,7 @@ import { CONFIG } from "./config.js";
 import { renderHebrew, hebNum, noAccents } from "./hebrew.js";
 import { MODES, speak, stop as stopSpeech, speakable, availability } from "./speech.js";
 import { store } from "./store.js";
+import { setUiLang, uiLangDefault, UI_LANGS } from "./i18n.js";
 import { decode } from "./morph.js";
 import { compareChapter, chapterStats, level, LEVEL_LABEL, compareTexts } from "./compare.js";
 import { rateVerse, LEVEL_SCORE } from "./biastest.js";
@@ -1799,6 +1800,10 @@ function viewSettings() {
       h("a", { class: "card study-card", href: "#/plans" }, h("div", { class: "study-icon" }, "🗓"), h("div", {}, h("strong", {}, "Reading plans"), h("p", { class: "small muted" }, "Read through the Bible on a schedule."))),
       h("a", { class: "card study-card", href: "#/saved" }, h("div", { class: "study-icon" }, "★"), h("div", {}, h("strong", {}, "Saved"), h("p", { class: "small muted" }, "Your bookmarks, highlights, notes and verdicts.")))),
     h("section", {}, h("h2", {}, "About & sources"), h("p", {}, h("a", { href: "#/about" }, `About ${CONFIG.appName}, translations and data sources ›`)), h("p", {}, h("a", { href: "/privacy.html" }, "Privacy and terms ›"), " · ", h("a", { href: "mailto:chris@biblestruth.com" }, "Contact / report a mistake"))),
+    h("section", {}, h("h2", {}, "Interface language"),
+      h("select", { "aria-label": "Interface language", onchange: async (e) => { settings.uiLang = e.target.value; if (settings.uiLang === "es") { await useSpanish(true); } else { if (settings.pcLang === "es") settings.pcLang = "en"; settings.versionsOT = settings.versionsOT.filter((x) => !x.startsWith("ao:")).length ? settings.versionsOT : ["kjv"]; settings.versionsNT = settings.versionsNT.filter((x) => !x.startsWith("ao:")).length ? settings.versionsNT : ["kjv"]; } saveSettings(); location.reload(); } },
+        UI_LANGS.map(([v, l]) => h("option", { value: v, selected: (settings.uiLang || "en") === v }, l))),
+      h("p", { class: "small muted" }, "Study content is in English; Bible text and BibleFacts answers can be in Spanish.")),
     h("section", {}, h("h2", {}, "Audio"), voiceBox),
     h("section", {}, h("h2", {}, "Reading"),
       h("label", { class: "field" }, "Text size ",
@@ -1834,6 +1839,18 @@ function viewAbout() {
 }
 
 // ---------------------------------------------------------------- boot
+// Spanish interface: answer language and (once) a Spanish Bible as the reading text
+async function useSpanish(force) {
+  if (!settings.pcLang) settings.pcLang = "es";
+  if (force || !settings.esBibleSet) {
+    settings.esBibleSet = true;
+    const isDefault = (a) => a.length === 1 && a[0] === "kjv";
+    if (force || (isDefault(settings.versionsOT) && isDefault(settings.versionsNT))) {
+      try { const tr = await translationFor("es"); if (tr) { settings.versionsOT = [tr.id]; settings.versionsNT = [tr.id]; } } catch {}
+    }
+  }
+  try { localStorage.setItem(SKEY, JSON.stringify(settings)); } catch {}
+}
 async function boot() {
   applySettings();
   const [books, man, dif, con, hp, hi] = await Promise.all([getJSON("../books.json"), getJSON(`${D}manifest.json`), getJSON("../differences.json"),
@@ -1871,6 +1888,10 @@ async function boot() {
     if (e.key === "ArrowRight") document.querySelectorAll(".nav-row a")[1]?.click();
   });
   store.onChange(() => { /* panels re-render on demand */ });
+  const qLang = new URLSearchParams(location.search).get("lang");
+  if (!settings.uiLang || qLang) settings.uiLang = uiLangDefault();
+  if (settings.uiLang === "es") await useSpanish(false);
+  setUiLang(settings.uiLang);
   if ([...settings.versionsOT, ...settings.versionsNT].some((x) => x.startsWith("ao:"))) await loadLibrary();
   else loadLibrary();
   route();

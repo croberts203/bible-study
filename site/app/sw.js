@@ -1,9 +1,9 @@
 // Offline support: the app shell is cached on install; Bible data is cached
 // as you read it, so chapters you've opened work without a connection.
-const VERSION = "v39";
+const VERSION = "v40";
 const SHELL = `shell-${VERSION}`;
 const DATA = `data-${VERSION}`;
-const SHELL_FILES = ["./", "index.html", "app.js", "refs.js", "store.js", "morph.js", "compare.js", "hebrew.js", "speech.js", "config.js", "style.css",
+const SHELL_FILES = ["./", "index.html", "app.js", "refs.js", "store.js", "i18n.js", "morph.js", "compare.js", "hebrew.js", "speech.js", "config.js", "style.css",
   "icon.svg", "manifest.webmanifest", "../books.json", "../differences.json", "../contradictions.json", "../hard-passages.json", "../history.json", "../keywords.json",
   "../prophecies.json", "../septuagint.json", "../nt-hebrew.json", "../translations-guide.json",
   "../authorship.json", "../manuscripts.json", "../early-writings.json", "../translation-bias.json", "../book-intros.json", "../ancient-sources.json", "../nt-context.json", "./biastest.js"];
