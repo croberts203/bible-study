@@ -187,7 +187,7 @@ function refLink(ref, label) {
 
 // ---------------------------------------------------------------- tool finder (header search suggestions)
 const TOOLS = [
-  ["#/hard", "⚠", "Difficult Bible verses", "difficult verses passages atrocity atrocities genocide massacre slaughter violence war rape slavery slave killing herem moral hard cruel"],
+  ["#/hard", "⚠", "Difficult Bible verses", "difficult verses passages genocide massacre slaughter violence war rape slavery slave killing herem moral hard cruel"],
   ["#/discrepancies", "⇆", "New Testament vs the Hebrew Bible (85 greatest differences)", "nt new testament hebrew bible old testament differ discrepancy departs misquote"],
   ["#/allquotes", "❝", "Every NT quotation of the Hebrew Bible", "all quotations quotes quoted cites new testament old testament septuagint list every"],
   ["#/septuagint", "Λ", "Hebrew vs the Greek Septuagint", "septuagint lxx greek old testament mistranslation virgin almah"],
