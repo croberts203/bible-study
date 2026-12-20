@@ -2736,9 +2736,9 @@ async function askAI(question, log, input, sendBtn, opts = {}) {
   try {
     const headers = { "content-type": "application/json", "anthropic-version": "2023-06-01" };
     if (!proxy) { headers["x-api-key"] = key; headers["authorization"] = `Bearer ${key}`; headers["anthropic-dangerous-direct-browser-access"] = "true"; }
-    const res = await fetch(proxy || AI_URL, { method: "POST", headers, body: JSON.stringify({ model: settings.aiModel || "claude-sonnet-5-5", max_tokens: 4000, stream: true, system: opts.system || AI_SYSTEM, messages }) });
+    const res = await fetch(proxy || AI_URL, { method: "POST", headers, body: JSON.stringify({ model: settings.aiModel || "claude-sonnet-5-5", max_tokens: 10000, stream: true, system: opts.system || AI_SYSTEM, messages }) });
     if (!res.ok) { const e = await res.text(); throw new Error(`${res.status}: ${e.slice(0, 300)}`); }
-    const reader = res.body.getReader(); const dec = new TextDecoder(); let buf = "", last = 0;
+    const reader = res.body.getReader(); const dec = new TextDecoder(); let buf = "", last = 0, cut = false;
     while (true) {
       const { value, done } = await reader.read(); if (done) break;
       buf += dec.decode(value, { stream: true });
@@ -2746,11 +2746,12 @@ async function askAI(question, log, input, sendBtn, opts = {}) {
       while ((i = buf.indexOf("\n")) >= 0) {
         const line = buf.slice(0, i).trim(); buf = buf.slice(i + 1);
         if (!line.startsWith("data:")) continue;
-        try { const ev = JSON.parse(line.slice(5)); if (ev.type === "content_block_delta" && ev.delta?.text) out += ev.delta.text; if (ev.type === "error") throw new Error(ev.error?.message); } catch (e) { if (e.message && !/JSON/.test(e.message)) throw e; }
+        try { const ev = JSON.parse(line.slice(5)); if (ev.type === "content_block_delta" && ev.delta?.text) out += ev.delta.text; if (ev.type === "message_delta" && ev.delta?.stop_reason === "max_tokens") cut = true; if (ev.type === "error") throw new Error(ev.error?.message); } catch (e) { if (e.message && !/JSON/.test(e.message)) throw e; }
       }
       if (Date.now() - last > 120) { draw(); last = Date.now(); }
     }
     draw();
+    if (cut) bot.append(h("p", { class: "small muted" }, "This answer hit its length limit. ", h("button", { class: "linkish", onclick: () => { input.value = "Please continue where you stopped."; sendBtn.click(); } }, "Continue the answer ›")));
     hist.push({ role: "user", content: `${context}\n\n${qline}` }, { role: "assistant", content: out });
   } catch (e) {
     fill(bot, h("p", { class: "error" }, proxy ? (/^429:/.test(e.message) ? e.message.slice(5).trim() : "BibleFacts is not available right now.") : `The AI request failed: ${e.message}`), h("p", { class: "small" }, proxy ? "BibleFacts couldn't answer just now. Here is what the library has:" : "Check the key in AI settings. Library matches:"), sourcesList(docs));
