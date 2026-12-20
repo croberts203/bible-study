@@ -116,4 +116,14 @@ GROUPS = [
  {"title": "Lady Wisdom", "kind": "parallel", "refs": ["Prov.1", "Prov.8", "Prov.9", "Job.28", "John.1"], "note": "Wisdom present at creation, an influence on John's Logos."},
  {"title": "Proverbs and Egypt's Instruction of Amenemope", "kind": "unit", "refs": ["Prov.22", "Prov.23", "Prov.24"], "note": "Proverbs 22:17–24:22 adapts the Egyptian text."},
  {"title": "No hope after death", "kind": "parallel", "refs": ["Ps.6", "Ps.88", "Ps.115", "Eccl.9", "Job.14", "Isa.38"], "note": "The dead do not praise God — before belief in resurrection (Daniel 12)."},
+
+ # --- Ruth, Esther, Daniel, Ezra–Nehemiah, Chronicles
+ {"title": "Daniel's four kingdoms", "kind": "unit", "refs": ["Dan.2", "Dan.7", "Dan.8", "Dan.11"], "note": "Babylon, Media, Persia and Greece; the final oppressor is Antiochus IV."},
+ {"title": "The abomination of desolation", "kind": "parallel", "refs": ["Dan.8", "Dan.9", "Dan.11", "Dan.12", "Matt.24", "Mark.13"], "note": "Antiochus IV's altar in the temple (167 BC), reapplied by Jesus to a future crisis."},
+ {"title": "The son of man on the clouds", "kind": "parallel", "refs": ["Dan.7", "Mark.14", "Matt.26", "Rev.1"], "note": "In Daniel 7 the figure represents 'the holy ones'; the gospels apply it to Jesus."},
+ {"title": "Mixed marriages and foreigners", "kind": "parallel", "refs": ["Ezra.9", "Ezra.10", "Neh.13", "Ruth.1", "Ruth.4", "Deut.23", "Isa.56", "Mal.2"], "note": "Ezra and Nehemiah expel foreign wives; Ruth and Isaiah 56 welcome foreigners."},
+ {"title": "The list of returnees — given twice", "kind": "doublet", "refs": ["Ezra.2", "Neh.7"], "note": "Nearly identical lists, with differing numbers."},
+ {"title": "The return under Cyrus", "kind": "parallel", "refs": ["Ezra.1", "2Chr.36", "Isa.44", "Isa.45"], "note": "Chronicles ends with the decree that opens Ezra."},
+ {"title": "Chronicles' sources", "kind": "parallel", "refs": ["1Chr.10", "1Chr.11", "1Chr.17", "1Chr.21", "2Chr.1", "2Chr.10", "2Chr.18", "2Chr.32", "2Chr.34", "2Chr.36", "1Sam.31", "2Sam.5", "2Sam.7", "2Sam.24", "1Kgs.3", "1Kgs.12", "1Kgs.22", "2Kgs.18", "2Kgs.22", "2Kgs.25"], "note": "Chronicles rewrites Samuel–Kings, often word for word; each Chronicles chapter names its parallel."},
+ {"title": "Purim", "kind": "unit", "refs": ["Esth.3", "Esth.9"], "note": "The lot (pur) cast by Haman gives the festival its name."},
 ]
