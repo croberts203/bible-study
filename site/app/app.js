@@ -2988,6 +2988,10 @@ function viewDiscrepancies(_p, q) {
 
 // ================================================================ accuracy ranking
 const BIAS_NAME = { kjv: "KJV", jps: "JPS 1917", bsb: "BSB", asv: "ASV", web: "WEB", lsv: "LSV", ylt: "YLT", geneva: "Geneva" };
+const CTX_THEMES = new Set(["christ", "doctrine", "lxx", "names"]);
+const isCtxItem = (x) => x.test && CTX_THEMES.has(x.theme) && book(parseOsis(x.ref)?.b)?.t === "OT";
+const ctxPct = (r) => { const it = r.items.filter(([x]) => isCtxItem(x)); if (it.length < 2) return null;
+  const W = { faithful: 1, other: 0.75, convention: 0.75, slanted: 0.35, departs: 0 }; return [Math.round(it.reduce((a, [, , lv]) => a + (W[lv] ?? 0.5), 0) / it.length * 100), it.length]; };
 function biasRecord(name) {
   const rec = { departs: 0, slanted: 0, faithful: 0, other: 0, total: 0, items: [] };
   for (const x of bias.items) for (const [t, txt, lv] of x.r) if (t === name || t.split(" ")[0] === name) { rec[lv] = (rec[lv] || 0) + 1; rec.total++; rec.items.push([x, txt, lv]); }
@@ -3009,7 +3013,7 @@ async function viewAccuracy(_p, q) {
   fill(main(), h("h1", {}, "How faithful is my translation?"),
     h("p", { class: "lead" }, `Translations are ranked by how they handle the ${bias.items.filter((x) => x.test).length} passages where the meaning is actually at stake — "young woman" or "virgin", "murder" or "kill", "Sheol" or "hell", added verses, changed numbers, women made into men. Each translation's own text is checked automatically.`),
     meaning.length ? h("div", { class: "table-wrap" }, h("table", { class: "xsection acc" },
-      h("thead", {}, h("tr", {}, h("th", {}, "#"), h("th", {}, "Translation"), h("th", {}, "Keeps the original meaning"), h("th", {}, "Verdicts"), h("th", {}, "How literal (OT)"))),
+      h("thead", {}, h("tr", {}, h("th", {}, "#"), h("th", {}, "Translation"), h("th", {}, "Keeps the original meaning"), h("th", {}, "Keeps the Hebrew Bible's own meaning and context"), h("th", {}, "Verdicts"), h("th", {}, "How literal (OT)"))),
       h("tbody", {}, meaning.map((m, i) => {
         const it = tguide.items.find((g) => g.id === m.id); const ap = tguide.approaches[it?.approach];
         const lit = literal("OT").find((x) => x.id === m.id);
@@ -3017,6 +3021,7 @@ async function viewAccuracy(_p, q) {
           h("td", { class: "acc-rank" }, i + 1),
           h("td", {}, h("strong", {}, m.label.replace(/\s*\(.*\)/, "")), ap ? h("div", {}, statusChip(ap)) : null),
           h("td", {}, bar(m.score), h("button", { class: "linkish small", onclick: () => meaningPanel(m) }, `see all ${m.tested} passages ›`)),
+          h("td", {}, m.ctxTested >= 3 ? [bar(m.ctxScore), h("button", { class: "linkish small", onclick: () => meaningPanel(m, true) }, `see ${m.ctxTested} passages ›`)] : h("span", { class: "muted small" }, "too few passages")),
           h("td", { class: "small" }, lv("faithful", m.faithful), " ", lv("other", m.other), " ", lv("slanted", m.slanted), " ", lv("departs", m.departs)),
           h("td", { class: "small" }, lit ? [bar(lit.score, false), h("button", { class: "linkish tiny", onclick: () => literalPanel(lit) }, "by book")] : "—"));
       })))) : h("p", { class: "notice" }, "The ranking is calculated when the site is built and will appear after the next build."),
@@ -3024,23 +3029,25 @@ async function viewAccuracy(_p, q) {
       h("ul", { class: "small" },
         h("li", {}, h("strong", {}, "Keeps the original meaning: "), "for each documented problem passage, the translation's actual wording is checked (e.g. does Isaiah 7:14 say 'virgin' or 'young woman'?). Faithful = 100%, interpretive = 75%, slanted = 35%, departs = 0%, averaged."),
         h("li", {}, h("strong", {}, "Departs "), "means the English says something the Hebrew or Greek does not; ", h("strong", {}, "slanted "), "means a possible reading chosen to fit a doctrine; ", h("strong", {}, "interpretive "), "means a defensible choice that changes the feel."),
+        h("li", {}, h("strong", {}, "Keeps the Hebrew Bible's own meaning and context: "), "scored only on Hebrew Bible passages where a translation can read later ideas back into the text instead of letting it mean what it meant in its own time — Jesus (Isaiah 7:14 'virgin', Psalm 22:16 'pierced', Psalm 2:12 'Kiss the Son', Daniel 9:25 'the Messiah'), later doctrine (Genesis 1:2 'Spirit of God', Sheol as 'hell'), the Septuagint's wording in place of the Hebrew, and 'Lucifer' in Isaiah 14:12. A high score means the translation lets the Hebrew Bible speak in its own setting."),
         h("li", {}, h("strong", {}, "How literal "), "is a secondary measure: how many of the translation's words match a word-for-word gloss of the Hebrew. Spelling, verb forms and common synonyms are ignored. A low figure can simply mean natural English."),
         h("li", {}, "The test passages are the ones scholars most often discuss; they are not a random sample. Tap 'see all passages' to check each verdict yourself."))),
     h("h2", {}, "Popular translations not in the app"),
     h("p", { class: "small" }, "Their full text is copyrighted, so they are rated on the passages where their wording has been checked by hand:"),
     h("div", { class: "table-wrap" }, h("table", { class: "xsection" },
-      h("thead", {}, h("tr", {}, h("th", {}, "Translation"), h("th", {}, "Keeps the original meaning"), h("th", {}, "Verdicts"))),
+      h("thead", {}, h("tr", {}, h("th", {}, "Translation"), h("th", {}, "Keeps the original meaning"), h("th", {}, "Keeps the Hebrew Bible's own meaning and context"), h("th", {}, "Verdicts"))),
       h("tbody", {}, outside.map(([n, r, pct]) => h("tr", {},
         h("td", {}, h("strong", {}, n), h("div", { class: "muted tiny" }, bias.translations[n] || "")),
         h("td", {}, bar(pct), h("button", { class: "linkish small", onclick: () => recordPanel(n, r) }, `see ${r.total} passages ›`)),
+        h("td", {}, (() => { const c = ctxPct(r); return c ? [bar(c[0]), h("div", { class: "muted tiny" }, `${c[1]} passages`)] : h("span", { class: "muted small" }, "too few passages"); })()),
         h("td", { class: "small" }, lv("faithful", r.faithful), " ", lv("other", r.other), " ", lv("slanted", r.slanted), " ", lv("departs", r.departs))))))),
     h("p", { class: "muted small" }, "Figures based on few checked passages are less reliable."),
     h("p", {}, h("a", { href: "#/translations" }, "Which translation should I read? ›"), " · ", h("a", { href: "#/compare2" }, "Compare any verse ›")));
 }
-async function meaningPanel(m) {
+async function meaningPanel(m, ctxOnly = false) {
   const body = h("div", {}, loading());
-  openPanel(`${m.label.replace(/\s*\(.*\)/, "")}: meaning check`, h("p", { class: "small" }, "Each documented problem passage, with this translation's own wording and the verdict."), body);
-  const rows = await Promise.all(m.rated.map(async ([id, lv]) => {
+  openPanel(`${m.label.replace(/\s*\(.*\)/, "")}: ${ctxOnly ? "Hebrew Bible context check" : "meaning check"}`, h("p", { class: "small" }, ctxOnly ? "Hebrew Bible passages where a translation can read later ideas back into the text, with this translation's own wording and the verdict." : "Each documented problem passage, with this translation's own wording and the verdict."), body);
+  const rows = await Promise.all(m.rated.filter(([id]) => !ctxOnly || isCtxItem(bias.items.find((b) => b.id === id) || {})).map(async ([id, lv]) => {
     const x = bias.items.find((b) => b.id === id); if (!x) return null;
     const p = parseOsis(x.ref); const ch = await chapterOf(m.id, p.b, p.c);
     return [x, lv, ch?.[p.v - 1] || "(verse not present)"];

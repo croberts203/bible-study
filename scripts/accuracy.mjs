@@ -51,6 +51,9 @@ for (const t of english) {
       missingPerVerse: Math.round((missing / n) * 100) / 100, books: perBook });
   }
 }
+const CONTEXT_THEMES = new Set(["christ", "doctrine", "lxx", "names"]);
+const NT_BOOKS = new Set("Matt Mark Luke John Acts Rom 1Cor 2Cor Gal Eph Phil Col 1Thess 2Thess 1Tim 2Tim Titus Phlm Heb Jas 1Pet 2Pet 1John 2John 3John Jude Rev".split(" "));
+const CONTEXT_IDS = new Set((bias?.items || []).filter((x) => x.test && CONTEXT_THEMES.has(x.theme) && !NT_BOOKS.has(x.ref.split(".")[0])).map((x) => x.id));
 // Meaning check: every documented problem passage, rated in every translation's own text.
 for (const t of english) {
   const rated = [];
@@ -66,8 +69,13 @@ for (const t of english) {
   if (!rated.length) continue;
   const score = Math.round((rated.reduce((a, [, lv]) => a + LEVEL_SCORE[lv], 0) / rated.length) * 1000) / 10;
   const count = (lv) => rated.filter((r) => r[1] === lv).length;
-  result.meaning.push({ id: t.id, label: t.label, tested: rated.length, score, departs: count("departs"), slanted: count("slanted"), faithful: count("faithful"), other: count("other"), rated });
+  // Hebrew-context check: only Hebrew Bible passages where a translation can read later ideas back into the text
+  // (Jesus, later doctrine, the Septuagint's wording, 'Lucifer') instead of keeping the passage's own meaning and setting.
+  const ctx = rated.filter(([id]) => CONTEXT_IDS.has(id));
+  const ctxScore = ctx.length ? Math.round((ctx.reduce((a, [, lv]) => a + LEVEL_SCORE[lv], 0) / ctx.length) * 1000) / 10 : null;
+  result.meaning.push({ id: t.id, label: t.label, tested: rated.length, score, departs: count("departs"), slanted: count("slanted"), faithful: count("faithful"), other: count("other"), rated,
+    ctxTested: ctx.length, ctxScore });
 }
 writeFileSync(join(out, "accuracy.json"), JSON.stringify(result));
-console.log(result.meaning.map((x) => `MEANING ${x.id}: ${x.score}% — ${x.faithful} faithful, ${x.other} other, ${x.slanted} slanted, ${x.departs} departs (of ${x.tested})`).join("\n"));
+console.log(result.meaning.map((x) => `MEANING ${x.id}: ${x.score}% (Hebrew context ${x.ctxScore}% of ${x.ctxTested}) — ${x.faithful} faithful, ${x.other} other, ${x.slanted} slanted, ${x.departs} departs (of ${x.tested})`).join("\n"));
 console.log(result.translations.map((x) => `${x.testament} ${x.id}: ${x.score}% (${x.verses} verses)`).join("\n"));
