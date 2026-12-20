@@ -7,7 +7,7 @@ const DICTS = { es: {
 "Study": "Estudio",
 "NT vs Hebrew": "NT vs hebreo",
 "NT/Hebrew": "NT/hebreo",
-"Difficult Bible Verses": "Versículos difíciles",
+"Difficult Passages": "Pasajes difíciles",
 "Difficult": "Difíciles",
 "Compare": "Comparar",
 "Ask a question": "Preguntar",
@@ -62,7 +62,7 @@ const DICTS = { es: {
 "Copyrighted translations (NIV, ESV, NASB, NRSVue…) can't be included in full:": "Las traducciones con derechos de autor (NIV, ESV, NASB, NRSVue…) no pueden incluirse completas:",
 "Cross references": "Referencias cruzadas",
 "Curated list of key differences ›": "Lista seleccionada de diferencias clave ›",
-"Difficult Bible verses": "Versículos difíciles de la Biblia",
+"Difficult passages": "Pasajes difíciles",
 "Each with the full original setting — who, what, when and why.": "Cada una con su contexto original completo: quién, qué, cuándo y por qué.",
 "Early Christian writings & Dead Sea Scrolls": "Escritos cristianos primitivos y Rollos del Mar Muerto",
 "Early Christian writings & the Dead Sea Scrolls": "Escritos cristianos primitivos y los Rollos del Mar Muerto",
@@ -187,7 +187,7 @@ const DICTS = { es: {
 "Scores by translation family": "Puntuaciones por familia de traducciones",
 "Script": "Escritura",
 "Search": "Buscar",
-"Search difficult verses — e.g. Midian, children, Jericho, slavery, Judges 19": "Busca versículos difíciles (en inglés), p. ej. Midian, Jericho, slavery, Judges 19",
+"Search difficult passages — e.g. Midian, children, Jericho, slavery, Judges 19": "Busca pasajes difíciles (en inglés), p. ej. Midian, Jericho, slavery, Judges 19",
 "Searching the library…": "Buscando en la biblioteca…",
 "Search… (e.g. Isaiah, Psalm 110, virgin, Septuagint)": "Buscar… (p. ej. Isaiah, Psalm 110, virgin, Septuagint)",
 "Search… (e.g. virgin, Jonah, Moses, Paul)": "Buscar… (p. ej. virgin, Jonah, Moses, Paul)",
@@ -282,7 +282,7 @@ const DICTS = { es: {
 "▶ Watch the 7-minute video tour": "▶ Ver el video de 7 minutos (en inglés)",
 "▶ Watch the video tour": "▶ Ver el video (en inglés)",
 "⚙ Display & notes ▾": "⚙ Vista y notas ▾",
-"⚠ Difficult Bible verses": "⚠ Versículos difíciles",
+"⚠ Difficult passages": "⚠ Pasajes difíciles",
 "⚠ This chapter contains:": "⚠ Este capítulo contiene:",
 "✎ Explanations & commentary": "✎ Explicaciones y comentario",
 "✝ How the New Testament uses it —": "✝ Cómo lo usa el Nuevo Testamento —",
@@ -529,7 +529,7 @@ const DICTS = { es: {
 "Only in LXX": "Solo en la LXX",
 "Show:": "Mostrar:",
 "Translation": "Traducción",
-"Open Difficult Bible verses ›": "Abrir Versículos difíciles ›",
+"Open Difficult passages ›": "Abrir Pasajes difíciles ›",
 "Reset progress for this plan?": "¿Reiniciar el progreso de este plan?",
 "Reset": "Reiniciar",
 "Start this plan today": "Empezar este plan hoy",
@@ -784,8 +784,10 @@ const DICTS = { es: {
 "Good ideas the Bible introduced": "Buenas ideas que introdujo la Biblia",
 "Ideas ahead of their time — and where the Bible itself disagrees": "Ideas adelantadas a su tiempo, y dónde la propia Biblia discrepa",
 "⚖ Where the Bible pulls the other way": "⚖ Dónde la Biblia tira en sentido contrario",
-"All difficult Bible verses ›": "Todos los versículos difíciles ›",
-"Good ideas the Bible introduced — and where these difficult verses pull against them ›": "Buenas ideas que introdujo la Biblia, y dónde estos versículos difíciles van en contra ›"
+"All difficult passages ›": "Todos los pasajes difíciles ›",
+"Good ideas the Bible introduced — and where these difficult verses pull against them ›": "Buenas ideas que introdujo la Biblia, y dónde estos pasajes difíciles van en contra ›",
+"Morally difficult passages, including violence it describes or commands.": "Pasajes moralmente difíciles, incluida la violencia que describen u ordenan.",
+"Ideas ahead of their time, and where the Bible itself disagrees": "Ideas adelantadas a su tiempo, y dónde la propia Biblia discrepa"
 } };
 let dict = null, pats = [];
 const PATTERNS = { es: [
