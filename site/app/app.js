@@ -193,6 +193,7 @@ const TOOLS = [
   ["#/accuracy", "🏆", "Translation accuracy ranking", "accuracy ranking best translation faithful kjv niv esv nrsv"],
   ["#/translations", "📚", "Which translation should I read?", "translation version guide literal paraphrase recommend"],
   ["#/prophecy", "🔮", "Prophecies in their original context", "prophecy prophecies messiah failed fulfilled isaiah daniel"],
+  ["#/prophecycheck", "🧪", "Test a prophecy claim (AI)", "prophecy claim fulfilled test check came true prove proof predicted"],
   ["#/prophecy?status=failed", "✗", "Failed prophecies", "failed prophecy unfulfilled tyre"],
   ["#/ntcontext", "⤴", "Hebrew Bible passages used out of context", "context misread quoted out of context matthew"],
   ["#/quotes", "⛓", "Quotation chains", "quotation quote chain cites"],
@@ -282,13 +283,13 @@ function setupQuickSuggest() {
 }
 
 // ---------------------------------------------------------------- router
-const routes = { read: viewRead, search: viewSearch, differences: viewDifferences, compare: viewCompare, contradictions: viewContradictions, topic: viewTopic, study: viewStudy, hard: viewHard, history: viewHistory, prophecy: viewProphecy, accuracy: viewAccuracy, discrepancies: viewDiscrepancies, ntcontext: viewNtContext, ask: viewAsk, ancient: viewAncient, books: viewBooks, compare2: viewHebCompare, quotes: viewQuotes, authorship: viewAuthorship, manuscripts: viewManuscripts, early: viewEarly, septuagint: viewSeptuagint, nthebrew: viewNtHebrew, translations: viewTranslations, colors: viewColors, full: viewFull, plans: viewPlans,
+const routes = { read: viewRead, search: viewSearch, differences: viewDifferences, compare: viewCompare, contradictions: viewContradictions, topic: viewTopic, study: viewStudy, hard: viewHard, history: viewHistory, prophecy: viewProphecy, prophecycheck: viewProphecyCheck, accuracy: viewAccuracy, discrepancies: viewDiscrepancies, ntcontext: viewNtContext, ask: viewAsk, ancient: viewAncient, books: viewBooks, compare2: viewHebCompare, quotes: viewQuotes, authorship: viewAuthorship, manuscripts: viewManuscripts, early: viewEarly, septuagint: viewSeptuagint, nthebrew: viewNtHebrew, translations: viewTranslations, colors: viewColors, full: viewFull, plans: viewPlans,
   saved: viewSaved, settings: viewSettings, about: viewAbout };
 function route() {
   const [path, query] = location.hash.replace(/^#\/?/, "").split("?");
   const parts = path.split("/").filter(Boolean).map(decodeURIComponent);
   const name = routes[parts[0]] ? parts[0] : "read";
-  const tabOf = { compare: "study", differences: "study", contradictions: "study", topic: "study", hard: "hard", history: "study", prophecy: "study", ntcontext: "study", ask: "ask", ancient: "study", books: "study", quotes: "study", authorship: "study", manuscripts: "study", early: "study", septuagint: "study", nthebrew: "study", translations: "study", colors: "study", full: "read", about: "settings", search: "settings", plans: "settings", saved: "settings", accuracy: "study", discrepancies: "discrepancies" };
+  const tabOf = { compare: "study", differences: "study", contradictions: "study", topic: "study", hard: "hard", history: "study", prophecy: "study", prophecycheck: "ask", ntcontext: "study", ask: "ask", ancient: "study", books: "study", quotes: "study", authorship: "study", manuscripts: "study", early: "study", septuagint: "study", nthebrew: "study", translations: "study", colors: "study", full: "read", about: "settings", search: "settings", plans: "settings", saved: "settings", accuracy: "study", discrepancies: "discrepancies" };
   for (const a of document.querySelectorAll("nav a")) a.classList.toggle("active", a.dataset.r === (tabOf[name] || name));
   closePanel();
   stopSpeech();
@@ -1147,6 +1148,7 @@ function viewStudy(_p, q) {
     { title: "Prophecy and the New Testament", sub: "What the prophets meant in their own time, and how the New Testament used them.", items: [
       ["#/discrepancies", "⇆", "New Testament vs Hebrew Bible", "Every place the New Testament quotes, retells or interprets the Hebrew Bible differently — side by side, with the reason."],
       ["#/prophecy", "🔮", "Prophecies in context", `${proph.items.length} prophecies: who said it, when and why, what actually happened, and which came true, failed or were reinterpreted.`],
+      ["#/prophecycheck", "🧪", "Test a prophecy claim (AI)", "Think a prophecy came true? BibleFacts checks your claim against the Hebrew, the verses around it and the history, in your language."],
       ["#/ntcontext", "⤴", "Hebrew Bible passages used out of context", `${n(ntctx.items.length + reapplied)} places where a New Testament writer reads a passage differently from its original meaning — and whether it was a misunderstanding or a known Jewish method.`],
       ["#/quotes", "⛓", "Quotation chains", "Hebrew → Greek Septuagint → New Testament: which text the New Testament followed."],
       ["#/nthebrew", "✡✝", "Teachings that differ", "God, the Law, the Messiah, Satan and the afterlife in the Hebrew Bible vs the New Testament."]] },
@@ -1999,6 +2001,7 @@ function viewProphecy(_p, q) {
   const qs = (o) => "#/prophecy?" + new URLSearchParams(Object.entries({ status: st, cat, ...o }).filter(([, v]) => v)).toString();
   fill(main(),
     h("h1", {}, "Prophecies in context"),
+    h("p", {}, h("a", { class: "btn primary", href: "#/prophecycheck" }, "🧪 Test a prophecy claim with BibleFacts")),
     h("p", { class: "lead" }, "Each prophecy is shown in its original setting: who spoke it, to whom, when, what crisis it addressed, and why — with the whole passage to read and links to the history. Then what actually happened, how believers read it, and how critical and Jewish scholars read it. The color is the verdict on the plain reading; open an entry for both sides."),
     h("div", { class: "chips" }, h("a", { class: `chip${!st ? " on" : ""}`, href: qs({ status: "" }) }, `All (${proph.items.length})`),
       legendChips(proph.statuses, (k) => qs({ status: k }), st)),
@@ -2664,16 +2667,17 @@ function askSearch(q, refs, k = 8) {
   }).filter(([s]) => s > 0.5).sort((a, z) => z[0] - a[0]);
   return scored.slice(0, k).map(([, d]) => d);
 }
-async function askContext(refs) {
+async function askContext(refs, { pad = 0, extra = null, max = 3 } = {}) {
   const parts = [];
-  for (const r of refs.slice(0, 3)) {
-    const b = book(r.b); const v1 = r.v || 1, v2 = r.v ? (r.v2 || r.v) : Math.min(v1 + 7, 200);
+  for (const r of refs.slice(0, max)) {
+    const b = book(r.b); const v1 = r.v ? Math.max(1, r.v - pad) : 1, v2 = r.v ? (r.v2 || r.v) + pad : Math.min(v1 + 7, 200);
     const ref = `${r.b}.${r.c}.${v1}${v2 !== v1 ? "-" + v2 : ""}`;
     const il = await interlinear(r.b, r.c);
     const kjv = await chapterOf("kjv", r.b, r.c);
     for (let v = v1; v <= v2; v++) {
       if (!kjv?.[v - 1]) break;
-      parts.push(`${b.name} ${r.c}:${v} — KJV: ${kjv[v - 1]}${il?.[String(v)] ? ` | ${b.t === "OT" ? "Hebrew" : "Greek"} word-by-word: ${il[String(v)].map((w) => `${w[0]} (${(w[2] || "").replace(/\//g, " ")})`).join(" ")}` : ""}`);
+      const xt = extra ? (await chapterOf(extra.id, r.b, r.c).catch(() => null))?.[v - 1] : null;
+      parts.push(`${b.name} ${r.c}:${v} — KJV: ${kjv[v - 1]}${xt ? ` | ${extra.label}: ${xt}` : ""}${il?.[String(v)] ? ` | ${b.t === "OT" ? "Hebrew" : "Greek"} word-by-word: ${il[String(v)].map((w) => `${w[0]} (${(w[2] || "").replace(/\//g, " ")})`).join(" ")}` : ""}`);
     }
     if (b.t === "OT" && hasLxx(lxxE())) { const lc = lxxChapters(r.b, r.c)[0]; const L = (await lxxBook(lxxE(), r.b))?.[String(lc)]; if (L) parts.push(`Septuagint (Brenton English) ${b.name} ${lc}: ${Object.entries(L).filter(([k]) => +k >= v1 && +k <= v2).map(([k, t]) => `${k} ${t}`).join(" ")}`); }
     void ref;
@@ -2707,9 +2711,9 @@ function sourcesList(docs) {
   return docs.length ? h("div", { class: "ai-sources" }, h("div", { class: "muted small" }, "From the app's library:"),
     docs.map((d, i) => h("button", { class: "chip", onclick: d.open, title: d.text.slice(0, 200) }, `${i + 1}. `, h("span", { class: "tag" }, d.kind), " ", d.title))) : null;
 }
-async function askAI(question, log, input, sendBtn) {
+async function askAI(question, log, input, sendBtn, opts = {}) {
   const refs = refsIn(question);
-  const docs = askSearch(question, refs);
+  const docs = askSearch(question, refs, opts.k || 8);
   const me = h("div", { class: "msg me" }, question);
   const bot = h("div", { class: "msg bot" }, h("p", { class: "muted" }, "Searching the library…"));
   log.append(me, bot); bot.scrollIntoView({ block: "end" });
@@ -2722,16 +2726,18 @@ async function askAI(question, log, input, sendBtn) {
     return;
   }
   input.disabled = sendBtn.disabled = true;
-  const verses = await askContext(refs);
+  const verses = await askContext(refs, opts.ctx || {});
   const context = `LIBRARY ENTRIES:\n${docs.map((d, i) => `[${i + 1}] ${d.kind}: ${d.title}\n${d.text.slice(0, 1400)}`).join("\n\n") || "(none matched)"}\n\nVERSE TEXTS:\n${verses || "(no verse named)"}`;
-  const messages = [...askHistory.slice(-8), { role: "user", content: `${context}\n\nQUESTION: ${question}` }];
+  const qline = opts.wrap ? opts.wrap(question) : `QUESTION: ${question}`;
+  const hist = opts.history || askHistory;
+  const messages = [...hist.slice(-8), { role: "user", content: `${context}\n\n${qline}` }];
   let out = "";
   const draw = () => fill(bot, mdLite(out || "…", docs), sourcesList(docs));
   draw();
   try {
     const headers = { "content-type": "application/json", "anthropic-version": "2023-06-01" };
     if (!proxy) { headers["x-api-key"] = key; headers["authorization"] = `Bearer ${key}`; headers["anthropic-dangerous-direct-browser-access"] = "true"; }
-    const res = await fetch(proxy || AI_URL, { method: "POST", headers, body: JSON.stringify({ model: settings.aiModel || "claude-sonnet-5-5", max_tokens: 4000, stream: true, system: AI_SYSTEM, messages }) });
+    const res = await fetch(proxy || AI_URL, { method: "POST", headers, body: JSON.stringify({ model: settings.aiModel || "claude-sonnet-5-5", max_tokens: 4000, stream: true, system: opts.system || AI_SYSTEM, messages }) });
     if (!res.ok) { const e = await res.text(); throw new Error(`${res.status}: ${e.slice(0, 300)}`); }
     const reader = res.body.getReader(); const dec = new TextDecoder(); let buf = "", last = 0;
     while (true) {
@@ -2746,7 +2752,7 @@ async function askAI(question, log, input, sendBtn) {
       if (Date.now() - last > 120) { draw(); last = Date.now(); }
     }
     draw();
-    askHistory.push({ role: "user", content: `${context}\n\nQUESTION: ${question}` }, { role: "assistant", content: out });
+    hist.push({ role: "user", content: `${context}\n\n${qline}` }, { role: "assistant", content: out });
   } catch (e) {
     fill(bot, h("p", { class: "error" }, proxy ? (/^429:/.test(e.message) ? e.message.slice(5).trim() : "BibleFacts is not available right now.") : `The AI request failed: ${e.message}`), h("p", { class: "small" }, proxy ? "BibleFacts couldn't answer just now. Here is what the library has:" : "Check the key in AI settings. Library matches:"), sourcesList(docs));
   } finally { input.disabled = sendBtn.disabled = false; input.focus(); }
@@ -2772,6 +2778,7 @@ function viewAsk(_p, q) {
       h("div", { class: "row" }, keyIn, h("button", { class: "btn", onclick: saveKey }, "Save"), status),
       h("label", { class: "small" }, remember, " Remember on this device (otherwise forgotten when the tab closes)"),
       h("div", { class: "row small" }, "Model: ", model)),
+    h("p", {}, h("a", { class: "btn", href: "#/prophecycheck" }, "🧪 Think a prophecy came true? Test the claim")),
     h("div", { class: "chips" }, examples.map((e) => h("button", { class: "chip", onclick: () => { input.value = e; send(); } }, e))),
     log,
     h("div", { class: "chat-input" }, input, micButton((t, fin) => { input.value = t; if (fin) send(); }, { live: true }), sendBtn),
@@ -2779,6 +2786,68 @@ function viewAsk(_p, q) {
   const ref = q?.get("ref");
   if (ref) { input.value = `Explain ${fmtRef(ref)}: its context, history, original wording, and any translation or textual issues.`; send(); }
   else if (q?.get("q")) { input.value = q.get("q"); send(); }
+}
+
+// ---------------------------------------------------------------- Test a prophecy claim
+const PC_SYSTEM = AI_SYSTEM + `
+
+TASK: PROPHECY CHECK. The reader proposes that a prophecy in the Hebrew Bible (or the New Testament) came true, usually in a named event or person. Test the claim honestly and carefully.
+- Do not assume the claim is right or wrong. Where the text and the historical record support it, say so plainly. Where they do not, show exactly where and why, point by point.
+- Read the passage in its own setting first: use the surrounding verses given, who is speaking, to whom, when, and what crisis it addressed. Say what it most likely meant to its first hearers.
+- Work from the original language: quote the key Hebrew (or Greek) words in Hebrew/Greek script with a transliteration and a literal gloss, and note where the Septuagint or common English translations change the sense.
+- Quote the passage in the reader's language using the translation provided for that language when there is one; otherwise translate the key line yourself and say so.
+- Give the history: what actually happened, with dates and the ancient sources or archaeology that show it, and whether the text was written before or after the events (with the scholarly dating and how sure it is).
+- Give both readings fairly: how Jewish and Christian tradition read it, and what critical historians conclude. Say where the New Testament reads the passage in a new way.
+- Cite the library entries as [1], [2]. Never invent a source.
+Format, using these headings:
+**Verdict:** one of — Supported by the text and history / Partly supported / Not supported as written / Only as a new reading of the text / Written after the event — followed by one sentence why.
+### The passage in its own words
+### What was happening at the time
+### What your claim needs vs. what the text says
+### What actually happened
+### How it is read
+### Bottom line`;
+const PC_LANGS = ["en", "es", "pt", "fr", "de", "it", "ru", "uk", "pl", "ro", "nl", "sv", "ko", "zh", "vi", "tl", "id", "hi", "ar", "he", "sw", "ja"];
+const PC_ISO3 = { en: "eng", es: "spa", pt: "por", fr: "fra", de: "deu", it: "ita", ru: "rus", uk: "ukr", pl: "pol", ro: "ron", nl: "nld", sv: "swe", ko: "kor", zh: "zho", vi: "vie", tl: "tgl", id: "ind", hi: "hin", ar: "arb", he: "heb", sw: "swh", ja: "jpn" };
+let pcHistory = [];
+async function translationFor(lang) {
+  if (lang === "en") return null;
+  const local = manifest.translations.find((t) => (t.lang || "").slice(0, 2) === lang && !t.original);
+  if (local) return { id: local.id, label: local.label };
+  const lib = await loadLibrary();
+  const r = lib.find((t) => t.lang === PC_ISO3[lang] || t.lang === lang);
+  return r ? { id: r.id, label: r.label } : null;
+}
+function viewProphecyCheck(_p, q) {
+  const dn = (() => { try { return new Intl.DisplayNames([navigator.language || "en"], { type: "language" }); } catch { return null; } })();
+  const guess = (navigator.language || "en").slice(0, 2).toLowerCase();
+  let lang = settings.pcLang || (PC_LANGS.includes(guess) ? guess : "en");
+  const langSel = h("select", { "aria-label": "Answer language", onchange: (e) => { lang = e.target.value; settings.pcLang = lang; saveSettings(); } },
+    PC_LANGS.map((l) => h("option", { value: l, selected: l === lang }, (dn?.of(l) || l) + (l !== "en" ? ` (${new Intl.DisplayNames([l], { type: "language" }).of(l)})` : ""))));
+  const log = h("div", { class: "chat-log" });
+  const input = h("textarea", { rows: 3, placeholder: "Name the prophecy and what you think fulfilled it — e.g. 'Ezekiel 26: Tyre was destroyed by Nebuchadnezzar and never rebuilt'",
+    onkeydown: (e) => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); send(); } } });
+  const sendBtn = h("button", { class: "btn primary", onclick: () => send() }, "Test it");
+  const send = async () => {
+    const t = input.value.trim(); if (!t) return;
+    if (!refsIn(t).length) { fill(note, "Tip: include the verse (e.g. Isaiah 7:14) so BibleFacts can quote the Hebrew and the verses around it."); }
+    else fill(note);
+    input.value = "";
+    const tr = await translationFor(lang);
+    const langName = new Intl.DisplayNames(["en"], { type: "language" }).of(lang);
+    askAI(t, log, input, sendBtn, { system: PC_SYSTEM, history: pcHistory, k: 10, ctx: { pad: 4, extra: tr, max: 4 },
+      wrap: (claim) => `PROPHECY CLAIM TO TEST: ${claim}\n\nWrite the whole answer in ${langName}${tr ? `, quoting the passage from the ${tr.label} given above` : ""}. Keep Hebrew and Greek words in their own script with a transliteration.` });
+  };
+  const note = h("p", { class: "small muted" });
+  const examples = ["Isaiah 7:14 was fulfilled by the virgin birth of Jesus", "Ezekiel 26: Tyre was destroyed and never rebuilt", "Daniel 9:24–27 predicted the year Jesus would die", "Micah 5:2 predicted Jesus would be born in Bethlehem", "Isaiah 44:28 named Cyrus before he was born", "Psalm 22:16 predicted the crucifixion", "Jeremiah 25:11: the exile lasted exactly 70 years", "Isaiah 53 describes Jesus' death"];
+  fill(main(), h("h1", {}, "Test a prophecy claim ", h("span", { class: "muted small" }, "with BibleFacts AI")),
+    h("p", { class: "lead" }, "Think a prophecy came true? Name it and what you think fulfilled it. BibleFacts checks your claim against the original Hebrew or Greek, the verses around it, what was happening when it was written, and what historians and archaeologists have found, then gives an honest verdict, whether it supports your claim or not, with links to the sources."),
+    h("div", { class: "chips" }, examples.map((e) => h("button", { class: "chip", onclick: () => { input.value = e; send(); } }, e))),
+    log,
+    h("div", { class: "chat-input" }, input, micButton((t, fin) => { input.value = t; if (fin) send(); }, { live: true }), sendBtn),
+    h("div", { class: "row small" }, "Answer in: ", langSel, h("a", { class: "btn", href: "#/prophecy" }, "Browse all prophecies")), note,
+    h("p", { class: "muted tiny" }, "Answers are AI-generated and can be wrong. Check them against the linked entries, the original-language text and the scholarship cited."));
+  if (q?.get("q")) { input.value = q.get("q"); send(); }
 }
 
 /** A warning chip if a Bias-watch entry for this verse rates this translation. */
