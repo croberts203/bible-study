@@ -2363,8 +2363,20 @@ function earliestBox(b, c, v) {
   return h("section", { class: "verse-auth" },
     h("div", { class: "muted small" }, "Earliest surviving copy"),
     first ? h("p", {}, "📜 ", h("button", { class: "linkish", onclick: () => msPanel(first, bookLevel.includes(first) ? b : null) }, `${first.name} (${first.catalog})`), ` — ${first.date}; ${first.location}`) : null,
+    first?.img ? h("button", { class: "doc-thumb", onclick: () => msPanel(first, bookLevel.includes(first) ? b : null), title: `See ${first.name}` }, h("img", { src: commonsURL(first.img.file, 480), alt: `Photo: ${first.name}`, loading: "lazy", onerror: (e) => e.target.parentElement.remove() }), h("span", { class: "tiny muted" }, "Photo · tap for details and credit")) : null,
     older.map((m) => h("p", { class: "small" }, "Older copies of this book exist but may not preserve this verse: ", h("button", { class: "linkish", onclick: () => msPanel(m, b) }, m.name), ` — ${m.byBook?.[b] || m.date}`)),
     exact.length > 1 ? h("p", { class: "small muted" }, "Also in: ", exact.slice(1, 5).map((m, i) => [i ? ", " : "", h("button", { class: "linkish", onclick: () => msPanel(m) }, `${m.catalog.split(" (")[0]} (${m.date.replace(/\s*\(.*\)/, "")})`)])) : null);
+}
+// ---------------------------------------------------------------- pictures of manuscripts and documents (Wikimedia Commons, free licences)
+const commonsURL = (file, w) => `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(file)}?width=${w}`;
+function docFigure(img, alt, opts = {}) {
+  if (!img?.file) return null;
+  const page = `https://commons.wikimedia.org/wiki/File:${encodeURIComponent(img.file.replace(/ /g, "_"))}`;
+  const credit = [img.by ? `Photo: ${img.by}` : null, img.lic, "via Wikimedia Commons"].filter(Boolean).join(" · ");
+  return h("figure", { class: `doc-fig${opts.small ? " sm" : ""}` },
+    h("a", { href: page, target: "_blank", rel: "noopener", title: "Open the full-size picture on Wikimedia Commons" },
+      h("img", { src: commonsURL(img.file, opts.small ? 480 : 1000), alt: `Photo: ${alt}`, loading: "lazy", onerror: (e) => e.target.closest("figure")?.remove() })),
+    h("figcaption", { class: "tiny muted" }, opts.caption ? [opts.caption, " · "] : null, credit, " · ", h("a", { href: page, target: "_blank", rel: "noopener" }, "full size ›")));
 }
 function msStrip(bk, c) {
   if (!mss.items.length) return null;
@@ -2377,6 +2389,7 @@ function msStrip(bk, c) {
 function msPanel(m, forBook) {
   const f = m.found || {};
   openPanel(m.name,
+    docFigure(m.img, m.name),
     h("table", { class: "readings" },
       h("tr", {}, h("th", {}, "Catalogue"), h("td", {}, m.catalog)),
       h("tr", {}, h("th", {}, "Date"), h("td", {}, m.date)),
@@ -2417,7 +2430,7 @@ function viewEarly(_p, q) {
     h("p", { class: "lead" }, "Writings from the first centuries that are not in the Bible, in date order: what they say, what they show about the New Testament, and their oldest surviving manuscript — where it is and how it was found."),
     h("div", { class: "chips" }, h("a", { class: `chip${!cat ? " on" : ""}`, href: "#/early" }, "All"),
       Object.entries(early.categories).map(([k, l]) => h("a", { class: `chip${cat === k ? " on" : ""}`, href: `#/early?cat=${k}` }, l))),
-    (!cat || cat === "dss") && D.summary ? h("section", { class: "card ctx-card" }, h("h2", {}, "The Dead Sea Scrolls"), h("p", {}, D.summary),
+    (!cat || cat === "dss") && D.summary ? h("section", { class: "card ctx-card" }, h("h2", {}, "The Dead Sea Scrolls"), docFigure(D.img, "The Great Isaiah Scroll (1QIsa-a)", { caption: "The Great Isaiah Scroll (Isaiah 53), Cave 1" }), h("p", {}, D.summary),
       h("ol", { class: "timeline" }, (D.timeline || []).map(([d, t]) => h("li", {}, h("div", { class: "tl-dates" }, d), h("div", { class: "tl-body" }, t)))),
       h("p", { class: "small" }, D.debate), h("h4", {}, "Historians"), h("ul", { class: "small" }, (D.scholars || []).map((x) => h("li", {}, x))),
       h("ul", { class: "ext-list" }, (D.links || []).map(([l, u]) => h("li", {}, extLink(u, l)))),
@@ -2436,6 +2449,7 @@ function viewEarly(_p, q) {
 function earlyPanel(x) {
   const m = x.ms || {};
   openPanel(x.title,
+    docFigure(x.img, x.title),
     h("p", {}, h("strong", {}, x.date), " · ", x.place, h("div", { class: "muted small" }, x.author)),
     h("p", {}, x.about),
     x.nt ? [h("h3", {}, "What it shows about the Bible"), h("p", {}, x.nt)] : null,
@@ -2632,6 +2646,7 @@ const textChip = (st) => statusChip(anc.textStatus[st], anc.textStatus[st]?.labe
 function ancientPanel(x) {
   const r = anc.relations[x.rel] || {};
   openPanel(x.title,
+    docFigure(x.img, x.source || x.title),
     h("p", {}, statusChip(r), " ", textChip(x.text?.status)),
     h("table", { class: "readings" },
       h("tr", {}, h("th", {}, "Source"), h("td", {}, x.source, x.cite ? h("span", { class: "muted small" }, ` (${x.cite})`) : null)),

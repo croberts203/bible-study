@@ -72,7 +72,11 @@
     "Wikipedia: Qumran",
     "https://en.wikipedia.org/wiki/Qumran"
    ]
-  ]
+  ],
+  "img": {
+   "file": "Great Isaiah Scroll Ch53.jpg",
+   "lic": "Public domain"
+  }
  },
  "items": [
   {
@@ -129,7 +133,11 @@
    "links": [
     "https://en.wikipedia.org/wiki/Didache"
    ],
-   "textNote": "Composite: the 'Two Ways' section existed separately; the work was edited in stages."
+   "textNote": "Composite: the 'Two Ways' section existed separately; the work was edited in stages.",
+   "img": {
+    "file": "Didache.png",
+    "lic": "Public domain"
+   }
   },
   {
    "id": "ignatius",
@@ -299,7 +307,11 @@
    "links": [
     "https://en.wikipedia.org/wiki/Gospel_of_Thomas"
    ],
-   "textNote": "Dating ranges from c. 60 to 140; the Coptic and Greek versions differ in wording and order, showing the text changed in transmission."
+   "textNote": "Dating ranges from c. 60 to 140; the Coptic and Greek versions differ in wording and order, showing the text changed in transmission.",
+   "img": {
+    "file": "El Evangelio de Tomás-Gospel of Thomas- Codex II Manuscritos de Nag Hammadi-The Nag Hammadi manuscripts.png",
+    "lic": "Public domain"
+   }
   },
   {
    "id": "nag-hammadi",
@@ -328,7 +340,11 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/Nag_Hammadi_library"
-   ]
+   ],
+   "img": {
+    "file": "El Evangelio de Tomás-Gospel of Thomas- Codex II Manuscritos de Nag Hammadi-The Nag Hammadi manuscripts.png",
+    "lic": "Public domain"
+   }
   },
   {
    "id": "peter",
@@ -357,7 +373,11 @@
    "links": [
     "https://en.wikipedia.org/wiki/Gospel_of_Peter"
    ],
-   "textNote": "Identification of the Akhmim text with the Gospel of Peter that Serapion banned is assumed from its first-person 'I, Simon Peter'; some early papyrus fragments once linked to it are disputed."
+   "textNote": "Identification of the Akhmim text with the Gospel of Peter that Serapion banned is assumed from its first-person 'I, Simon Peter'; some early papyrus fragments once linked to it are disputed.",
+   "img": {
+    "file": "Das Fragment von Akhmim in Griechisch.jpg",
+    "lic": "Public domain"
+   }
   },
   {
    "id": "egerton",
@@ -384,7 +404,11 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/Egerton_Gospel"
-   ]
+   ],
+   "img": {
+    "file": "London, British Library Ms Egerton Papyrus 2 fol. 1r.jpg",
+    "lic": "Public domain"
+   }
   },
   {
    "id": "james-infancy",
@@ -465,7 +489,11 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/Gospel_of_Judas"
-   ]
+   ],
+   "img": {
+    "file": "Codex Tchacos p33.jpg",
+    "lic": "Public domain"
+   }
   },
   {
    "id": "paul-thecla",
@@ -578,7 +606,11 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/Diatessaron"
-   ]
+   ],
+   "img": {
+    "file": "Ephrem's Commentary on the Diatessaron.jpg",
+    "lic": "Public domain"
+   }
   },
   {
    "id": "irenaeus",
@@ -606,7 +638,11 @@
    "links": [
     "https://en.wikipedia.org/wiki/Against_Heresies_(Irenaeus)"
    ],
-   "textNote": "Mostly survives in a Latin translation; the Greek original is lost except in quotations."
+   "textNote": "Mostly survives in a Latin translation; the Greek original is lost except in quotations.",
+   "img": {
+    "file": "Cambridge, Ms Papyrus Oxyrhynchus 405 high res color composite.jpg",
+    "lic": "Public domain"
+   }
   },
   {
    "id": "muratorian",
@@ -634,7 +670,11 @@
    "links": [
     "https://en.wikipedia.org/wiki/Muratorian_fragment"
    ],
-   "textNote": "Its date is disputed: most scholars accept the late 2nd century; Albert Sundberg and Geoffrey Hahneman argued for the 4th century. The Latin is very corrupt."
+   "textNote": "Its date is disputed: most scholars accept the late 2nd century; Albert Sundberg and Geoffrey Hahneman argued for the 4th century. The Latin is very corrupt.",
+   "img": {
+    "file": "Canon Muratori.png",
+    "lic": "Public domain"
+   }
   },
   {
    "id": "eusebius",
@@ -718,7 +758,11 @@
    "links": [
     "https://en.wikipedia.org/wiki/Josephus_on_Jesus"
    ],
-   "textNote": "The Testimonium Flavianum (Antiquities 18.63–64) is the best-known case of Christian alteration: as it stands it says Jesus 'was the Christ' and rose on the third day. Origen (c. 248) states twice that Josephus did not believe Jesus was the Messiah, and no writer quotes the passage before Eusebius (c. 324). A 10th-century Arabic paraphrase by Agapius, published by Shlomo Pines (Hebrew University, 1971), has a more cautious version. Most historians think Josephus wrote a shorter, neutral mention that a Christian copyist expanded; some think the whole passage is added. The Old Slavonic Jewish War contains further additions about Jesus."
+   "textNote": "The Testimonium Flavianum (Antiquities 18.63–64) is the best-known case of Christian alteration: as it stands it says Jesus 'was the Christ' and rose on the third day. Origen (c. 248) states twice that Josephus did not believe Jesus was the Messiah, and no writer quotes the passage before Eusebius (c. 324). A 10th-century Arabic paraphrase by Agapius, published by Shlomo Pines (Hebrew University, 1971), has a more cautious version. Most historians think Josephus wrote a shorter, neutral mention that a Christian copyist expanded; some think the whole passage is added. The Old Slavonic Jewish War contains further additions about Jesus.",
+   "img": {
+    "file": "Flavius Josephus, Antiquitates Iudaicae, Florence, Plut. 66.5.jpg",
+    "lic": "Public domain"
+   }
   },
   {
    "id": "tacitus",
@@ -746,7 +790,11 @@
    "links": [
     "https://en.wikipedia.org/wiki/Tacitus_on_Jesus"
    ],
-   "textNote": "One 11th-century manuscript; 'Chrestianos' corrected to 'Christianos'. Accepted as genuine by nearly all historians; Richard Carrier (2014) argued for an interpolation."
+   "textNote": "One 11th-century manuscript; 'Chrestianos' corrected to 'Christianos'. Accepted as genuine by nearly all historians; Richard Carrier (2014) argued for an interpolation.",
+   "img": {
+    "file": "Tacitus, Annales XI-XVI, editio princeps, ca. 1471-72, incipit.jpg",
+    "lic": "Public domain"
+   }
   },
   {
    "id": "pliny",
@@ -774,7 +822,11 @@
    "links": [
     "https://en.wikipedia.org/wiki/Pliny_the_Younger_on_Christians"
    ],
-   "textNote": "Generally accepted as genuine (once doubted in the 19th century); the letter survives through a lost 6th-century manuscript known from early printed editions."
+   "textNote": "Generally accepted as genuine (once doubted in the 19th century); the letter survives through a lost 6th-century manuscript known from early printed editions.",
+   "img": {
+    "file": "Pliny, Letters, Vat. lat. 1777.jpg",
+    "lic": "Public domain"
+   }
   },
   {
    "id": "1QS",
@@ -830,7 +882,11 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/Dead_Sea_Scrolls"
-   ]
+   ],
+   "img": {
+    "file": "The War Scroll - Dead Sea Scroll.jpg",
+    "lic": "CC0"
+   }
   },
   {
    "id": "CD",
@@ -858,7 +914,11 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/Dead_Sea_Scrolls"
-   ]
+   ],
+   "img": {
+    "file": "The Damascus Document Scroll.jpg",
+    "lic": "CC0"
+   }
   },
   {
    "id": "4QMMT",
@@ -886,7 +946,11 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/Dead_Sea_Scrolls"
-   ]
+   ],
+   "img": {
+    "file": "4Q396.png",
+    "lic": "Public domain"
+   }
   },
   {
    "id": "4Q521",
@@ -970,7 +1034,11 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/Dead_Sea_Scrolls"
-   ]
+   ],
+   "img": {
+    "file": "Temple Scroll.png",
+    "lic": "Public domain"
+   }
   },
   {
    "id": "3Q15",
@@ -998,7 +1066,11 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/Dead_Sea_Scrolls"
-   ]
+   ],
+   "img": {
+    "file": "Part of Qumran Copper Scroll.jpg",
+    "lic": "Public domain"
+   }
   },
   {
    "id": "1QpHab",
@@ -1026,7 +1098,11 @@
    ],
    "links": [
     "https://en.wikipedia.org/wiki/Dead_Sea_Scrolls"
-   ]
+   ],
+   "img": {
+    "file": "Habakkuk Pesher.png",
+    "lic": "Public domain"
+   }
   },
   {
    "id": "james-ossuary",
@@ -1055,7 +1131,12 @@
    "links": [
     "https://en.wikipedia.org/wiki/James_Ossuary"
    ],
-   "textNote": "The Israel Antiquities Authority declared the words 'brother of Jesus' a modern forgery in 2003. The owner, collector Oded Golan, was acquitted of forgery in 2012, but the judge stressed this did not prove the inscription authentic. Most specialists regard at least the last part as suspect; no provenance is known."
+   "textNote": "The Israel Antiquities Authority declared the words 'brother of Jesus' a modern forgery in 2003. The owner, collector Oded Golan, was acquitted of forgery in 2012, but the judge stressed this did not prove the inscription authentic. Most specialists regard at least the last part as suspect; no provenance is known.",
+   "img": {
+    "file": "JamesOssuary-1-.jpg",
+    "lic": "CC BY (attribution)",
+    "by": "Paradiso"
+   }
   },
   {
    "id": "jesus-wife",
@@ -1084,7 +1165,11 @@
    "links": [
     "https://en.wikipedia.org/wiki/Gospel_of_Jesus%27s_Wife"
    ],
-   "textNote": "Shown to be a modern forgery: its text copied a typographical error from an online edition of the Gospel of Thomas, and in 2016 journalist Ariel Sabar traced its owner, Walter Fritz, who had no reliable provenance. King accepted that it was probably a forgery."
+   "textNote": "Shown to be a modern forgery: its text copied a typographical error from an online edition of the Gospel of Thomas, and in 2016 journalist Ariel Sabar traced its owner, Walter Fritz, who had no reliable provenance. King accepted that it was probably a forgery.",
+   "img": {
+    "file": "Gospel of Jesus' Wife.jpg",
+    "lic": "Public domain"
+   }
   },
   {
    "id": "secret-mark",
@@ -1113,7 +1198,11 @@
    "links": [
     "https://en.wikipedia.org/wiki/Secret_Gospel_of_Mark"
    ],
-   "textNote": "The manuscript was later moved and has disappeared; only photographs survive. Stephen Carlson (The Gospel Hoax, Baylor University Press, 2005) and Peter Jeffery (Princeton) argued Smith forged it; others (Scott Brown, Allan Pantuck) defend it. Scholarship remains divided."
+   "textNote": "The manuscript was later moved and has disappeared; only photographs survive. Stephen Carlson (The Gospel Hoax, Baylor University Press, 2005) and Peter Jeffery (Princeton) argued Smith forged it; others (Scott Brown, Allan Pantuck) defend it. Scholarship remains divided.",
+   "img": {
+    "file": "Letter of Clement to Theodore.jpg",
+    "lic": "Public domain"
+   }
   },
   {
    "id": "motb-dss",

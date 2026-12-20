@@ -64,7 +64,11 @@
      "url": "https://search.worldcat.org/search?q=Pritchard%20Ancient%20Near%20Eastern%20Texts%20Relating%20to%20the%20Old%20Testament",
      "kind": "scholarship"
     }
-   ]
+   ],
+   "img": {
+    "file": "British Museum Flood Tablet.jpg",
+    "lic": "CC0"
+   }
   },
   {
    "id": "merneptah",
@@ -111,7 +115,12 @@
      "url": "https://search.worldcat.org/search?q=Grabbe%20Ancient%20Israel%20What%20Do%20We%20Know%20and%20How%20Do%20We%20Know%20It",
      "kind": "scholarship"
     }
-   ]
+   ],
+   "img": {
+    "file": "Merneptah Steli (cropped).jpg",
+    "lic": "CC BY-SA 4.0",
+    "by": "𐰇𐱅𐰚𐰤"
+   }
   },
   {
    "id": "deir-alla",
@@ -147,7 +156,12 @@
      "url": "https://search.worldcat.org/search?q=Hallo%20Younger%20The%20Context%20of%20Scripture",
      "kind": "scholarship"
     }
-   ]
+   ],
+   "img": {
+    "file": "Deir 'Alla Inscription.png",
+    "lic": "CC BY-SA 4.0",
+    "by": "Disdero"
+   }
   },
   {
    "id": "shishak",
@@ -190,7 +204,12 @@
      "url": "https://search.worldcat.org/search?q=Grabbe%20Ancient%20Israel%20What%20Do%20We%20Know%20and%20How%20Do%20We%20Know%20It",
      "kind": "scholarship"
     }
-   ]
+   ],
+   "img": {
+    "file": "Karnak Tempel 19.jpg",
+    "lic": "CC BY 3.0",
+    "by": "Olaf Tausch"
+   }
   },
   {
    "id": "mesha",
@@ -237,7 +256,12 @@
      "url": "https://search.worldcat.org/search?q=Pritchard%20Ancient%20Near%20Eastern%20Texts%20Relating%20to%20the%20Old%20Testament",
      "kind": "scholarship"
     }
-   ]
+   ],
+   "img": {
+    "file": "P1120870 Louvre stèle de Mésha AO5066 rwk.JPG",
+    "lic": "CC BY 3.0",
+    "by": "Rama"
+   }
   },
   {
    "id": "kurkh",
@@ -285,7 +309,11 @@
      "url": "https://search.worldcat.org/search?q=Grabbe%20Ancient%20Israel%20What%20Do%20We%20Know%20and%20How%20Do%20We%20Know%20It",
      "kind": "scholarship"
     }
-   ]
+   ],
+   "img": {
+    "file": "Karkar.jpg",
+    "lic": "Public domain"
+   }
   },
   {
    "id": "tel-dan",
@@ -326,7 +354,12 @@
      "url": "https://search.worldcat.org/search?q=Hallo%20Younger%20The%20Context%20of%20Scripture",
      "kind": "scholarship"
     }
-   ]
+   ],
+   "img": {
+    "file": "JRSLM 300116 Tel Dan Stele 01.jpg",
+    "lic": "CC BY-SA 4.0",
+    "by": "Oren Rozen"
+   }
   },
   {
    "id": "black-obelisk",
@@ -372,7 +405,12 @@
      "url": "https://search.worldcat.org/search?q=Grabbe%20Ancient%20Israel%20What%20Do%20We%20Know%20and%20How%20Do%20We%20Know%20It",
      "kind": "scholarship"
     }
-   ]
+   ],
+   "img": {
+    "file": "The Black Obelisk of Shalmaneser III, 9th century BC, from Nimrud, Iraq. The British Museum.jpg",
+    "lic": "CC BY-SA 4.0",
+    "by": "Osama Shukir Muhammed Amin"
+   }
   },
   {
    "id": "tp3",
@@ -487,6 +525,11 @@
     "status": "propaganda",
     "transmission": "Several original clay prisms written in Sennacherib's reign.",
     "note": "Royal propaganda: deportation figures (200,150 people) are widely thought exaggerated, and the account passes over why Jerusalem was not taken."
+   },
+   "img": {
+    "file": "Taylor Prism-1.jpg",
+    "lic": "Public domain",
+    "by": "David Castor"
    }
   },
   {
@@ -530,7 +573,12 @@
      "url": "https://search.worldcat.org/search?q=Hallo%20Younger%20The%20Context%20of%20Scripture",
      "kind": "scholarship"
     }
-   ]
+   ],
+   "img": {
+    "file": "Lachish inscription.jpeg",
+    "lic": "CC BY-SA 3.0",
+    "by": "Oncenawhile"
+   }
   },
   {
    "id": "siloam",
@@ -574,7 +622,11 @@
      "url": "https://search.worldcat.org/search?q=Pritchard%20Ancient%20Near%20Eastern%20Texts%20Relating%20to%20the%20Old%20Testament",
      "kind": "scholarship"
     }
-   ]
+   ],
+   "img": {
+    "file": "Siloam Inscription 2.jpg",
+    "lic": "Public domain"
+   }
   },
   {
    "id": "esarhaddon-chron",
@@ -684,6 +736,11 @@
     "status": "authentic",
     "transmission": "Original Babylonian tablet (BM 21946).",
     "note": ""
+   },
+   "img": {
+    "file": "The cuneiform inscription highlights the conquest of Jerusalem and the surrender of Jehoiakim, king of Judah, in 597 BCE. From Babylon, Iraq.jpg",
+    "lic": "CC BY-SA 4.0",
+    "by": "Osama Shukir Muhammed Amin"
    }
   },
   {
@@ -731,7 +788,12 @@
      "url": "https://search.worldcat.org/search?q=Pritchard%20Ancient%20Near%20Eastern%20Texts%20Relating%20to%20the%20Old%20Testament",
      "kind": "scholarship"
     }
-   ]
+   ],
+   "img": {
+    "file": "Steen met inscriptie in het Lahish schrift, Bestanddeelnr 255-6141.jpg",
+    "lic": "CC0",
+    "by": "Willem van de Poll"
+   }
   },
   {
    "id": "jehoiachin-tablets",
@@ -773,7 +835,12 @@
      "url": "https://search.worldcat.org/search?q=Grabbe%20Ancient%20Israel%20What%20Do%20We%20Know%20and%20How%20Do%20We%20Know%20It",
      "kind": "scholarship"
     }
-   ]
+   ],
+   "img": {
+    "file": "Jehoiachin Ration Tablet.JPG",
+    "lic": "CC BY-SA 4.0",
+    "by": "Scallaham"
+   }
   },
   {
    "id": "nabonidus",
@@ -809,6 +876,11 @@
     "status": "reconstructed",
     "transmission": "Babylonian tablet with large gaps (BM 35382).",
     "note": "Written after Cyrus' conquest and favourable to him; damaged lines are restored."
+   },
+   "img": {
+    "file": "Nabonidus's faults and absences were recorded alongside events of his reign. By the autumn of 539 BCE, Babylon had surrendered to the army of king Cyrus to become part of the growing Achaemenid Empire. From Babylon, Iraq, 530-400 BCE.jpg",
+    "lic": "CC BY-SA 4.0",
+    "by": "Osama Shukir Muhammed Amin"
    }
   },
   {
@@ -852,7 +924,12 @@
      "url": "https://search.worldcat.org/search?q=Hallo%20Younger%20The%20Context%20of%20Scripture",
      "kind": "scholarship"
     }
-   ]
+   ],
+   "img": {
+    "file": "Cyrus Cylinder front.jpg",
+    "lic": "CC BY-SA 3.0",
+    "by": "Prioryman"
+   }
   },
   {
    "id": "elephantine",
@@ -896,7 +973,12 @@
      "url": "https://search.worldcat.org/search?q=Hallo%20Younger%20The%20Context%20of%20Scripture",
      "kind": "scholarship"
     }
-   ]
+   ],
+   "img": {
+    "file": "Papyrus narrating the story of the wise chancellor Ahiqar. Aramaic script. 5th century BCE. From Elephantine, Egypt. Neues Museum.jpg",
+    "lic": "CC BY-SA 4.0",
+    "by": "Osama Shukir Muhammed Amin"
+   }
   },
   {
    "id": "antiochus-death",
@@ -979,7 +1061,11 @@
      "url": "https://search.worldcat.org/search?q=Richardson%20Herod%20King%20of%20the%20Jews%20and%20Friend%20of%20the%20Romans",
      "kind": "scholarship"
     }
-   ]
+   ],
+   "img": {
+    "file": "Flavius Josephus, Antiquitates Iudaicae, Florence, Plut. 66.5.jpg",
+    "lic": "Public domain"
+   }
   },
   {
    "id": "quirinius",
@@ -1064,7 +1150,11 @@
      "url": "https://search.worldcat.org/search?q=Taylor%20The%20Immerser%20John%20the%20Baptist",
      "kind": "scholarship"
     }
-   ]
+   ],
+   "img": {
+    "file": "Flavius Josephus, Antiquitates Iudaicae, Florence, Plut. 66.5.jpg",
+    "lic": "Public domain"
+   }
   },
   {
    "id": "pilate",
@@ -1110,7 +1200,12 @@
      "url": "https://search.worldcat.org/search?q=Bond%20Pontius%20Pilate%20in%20History%20and%20Interpretation",
      "kind": "scholarship"
     }
-   ]
+   ],
+   "img": {
+    "file": "Pontius Pilate Inscription.JPG",
+    "lic": "CC0",
+    "by": "BRBurton"
+   }
   },
   {
    "id": "caiaphas",
@@ -1153,7 +1248,12 @@
      "url": "https://search.worldcat.org/search?q=Bond%20Caiaphas%20Friend%20of%20Rome",
      "kind": "scholarship"
     }
-   ]
+   ],
+   "img": {
+    "file": "Ossuary of the high priest Joseph Caiaphas P1180839.JPG",
+    "lic": "CC BY-SA 3.0",
+    "by": "deror_avi"
+   }
   },
   {
    "id": "tacitus",
@@ -1200,7 +1300,11 @@
      "url": "https://search.worldcat.org/search?q=Van%20Voorst%20Jesus%20Outside%20the%20New%20Testament",
      "kind": "scholarship"
     }
-   ]
+   ],
+   "img": {
+    "file": "Tacitus, Annales XI-XVI, editio princeps, ca. 1471-72, incipit.jpg",
+    "lic": "Public domain"
+   }
   },
   {
    "id": "theudas",
@@ -1241,7 +1345,11 @@
      "url": "https://search.worldcat.org/search?q=Pervo%20Acts%20Hermeneia",
      "kind": "scholarship"
     }
-   ]
+   ],
+   "img": {
+    "file": "Flavius Josephus, Antiquitates Iudaicae, Florence, Plut. 66.5.jpg",
+    "lic": "Public domain"
+   }
   },
   {
    "id": "famine",
@@ -1274,6 +1382,10 @@
     "status": "transmission",
     "transmission": "Josephus: as above; Suetonius: manuscripts from the 9th century.",
     "note": ""
+   },
+   "img": {
+    "file": "Flavius Josephus, Antiquitates Iudaicae, Florence, Plut. 66.5.jpg",
+    "lic": "Public domain"
    }
   },
   {
@@ -1316,7 +1428,11 @@
      "url": "https://search.worldcat.org/search?q=Schwartz%20Agrippa%20I%20Last%20King%20of%20Judaea",
      "kind": "scholarship"
     }
-   ]
+   ],
+   "img": {
+    "file": "Flavius Josephus, Antiquitates Iudaicae, Florence, Plut. 66.5.jpg",
+    "lic": "Public domain"
+   }
   },
   {
    "id": "claudius-expulsion",
@@ -1357,7 +1473,11 @@
      "url": "https://search.worldcat.org/search?q=Rutgers%20Roman%20Policy%20towards%20the%20Jews%20Expulsions",
      "kind": "scholarship"
     }
-   ]
+   ],
+   "img": {
+    "file": "Suetonius, De vita Caesarum, Berlin, Ms. lat. fol. 28.jpg",
+    "lic": "Public domain"
+   }
   },
   {
    "id": "gallio",
@@ -1393,7 +1513,12 @@
      "url": "https://search.worldcat.org/search?q=Campbell%20Framing%20Paul",
      "kind": "scholarship"
     }
-   ]
+   ],
+   "img": {
+    "file": "Delphes Gallion.jpg",
+    "lic": "CC BY-SA 4.0",
+    "by": "Gérard"
+   }
   },
   {
    "id": "egyptian",
@@ -1466,7 +1591,11 @@
      "url": "https://search.worldcat.org/search?q=Painter%20Just%20James%20Brother%20of%20Jesus",
      "kind": "scholarship"
     }
-   ]
+   ],
+   "img": {
+    "file": "Flavius Josephus, Antiquitates Iudaicae, Florence, Plut. 66.5.jpg",
+    "lic": "Public domain"
+   }
   },
   {
    "id": "temple-70",
@@ -1511,7 +1640,12 @@
      "url": "https://search.worldcat.org/search?q=Goodman%20Rome%20and%20Jerusalem%20Clash%20of%20Ancient%20Civilizations",
      "kind": "scholarship"
     }
-   ]
+   ],
+   "img": {
+    "file": "Arch Titus, Forum Romanum, Rome, Italy.jpg",
+    "lic": "CC0",
+    "by": "Jebulon"
+   }
   },
   {
    "id": "aretas",
