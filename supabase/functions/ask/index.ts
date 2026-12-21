@@ -19,6 +19,33 @@ async function underDailyCap(): Promise<boolean> {
   } catch { return true; }
 }
 
+// Fallback when the Anthropic key is missing or rejected: the same open-weight service Fish Tails uses
+// (OpenAI-compatible, secret FISHTAILS_API_KEY), answered in Anthropic's format so the page needs no change.
+const textOf = (c: unknown): string => typeof c === "string" ? c : Array.isArray(c) ? c.map((b: any) => b?.text ?? "").join("\n") : "";
+async function fallback(body: any, cors: Record<string, string>, label: string): Promise<Response> {
+  const fk = Deno.env.get("FISHTAILS_API_KEY") ?? Deno.env.get("FISHTALES_API_KEY") ?? "";
+  if (!fk) return new Response(`${label} is not available right now.`, { status: 503, headers: cors });
+  const base = (Deno.env.get("FISHTAILS_BASE_URL") ?? "https://api.groq.com/openai/v1").replace(/\/$/, "");
+  const model = Deno.env.get("FISHTAILS_MODEL") ?? "openai/gpt-oss-120b";
+  const sys = textOf(body.system);
+  const msgs = (Array.isArray(body.messages) ? body.messages : []).map((m: any) => ({ role: m.role === "assistant" ? "assistant" : "user", content: textOf(m.content) }));
+  try {
+    const g = await fetch(`${base}/chat/completions`, { method: "POST",
+      headers: { Authorization: `Bearer ${fk}`, "content-type": "application/json" },
+      body: JSON.stringify({ model, temperature: 0.3, max_tokens: Math.min(Number(body.max_tokens) || 4000, 8000),
+        messages: [...(sys ? [{ role: "system", content: sys }] : []), ...msgs] }),
+      signal: AbortSignal.timeout(60000) });
+    if (!g.ok) { console.error("fallback", g.status, (await g.text()).slice(0, 300)); return new Response(`${label} is not available right now.`, { status: 503, headers: cors }); }
+    const d = await g.json();
+    const text = String(d?.choices?.[0]?.message?.content ?? "").replace(/<think>[\s\S]*?<\/think>/g, "").trim();
+    const cut = d?.choices?.[0]?.finish_reason === "length";
+    if (body.stream === false) return new Response(JSON.stringify({ type: "message", role: "assistant", content: [{ type: "text", text }], stop_reason: cut ? "max_tokens" : "end_turn" }), { headers: { ...cors, "content-type": "application/json" } });
+    const ev = (o: unknown) => `data: ${JSON.stringify(o)}\n\n`;
+    return new Response(ev({ type: "content_block_delta", index: 0, delta: { type: "text_delta", text } }) + ev({ type: "message_delta", delta: { stop_reason: cut ? "max_tokens" : "end_turn" } }) + ev({ type: "message_stop" }),
+      { headers: { ...cors, "content-type": "text/event-stream" } });
+  } catch (e) { console.error(e); return new Response(`${label} is not available right now.`, { status: 503, headers: cors }); }
+}
+
 Deno.serve(async (req) => {
   const origin = req.headers.get("origin") ?? "";
   const cors = { "access-control-allow-origin": ALLOWED_ORIGINS.includes(origin) ? origin : ALLOWED_ORIGINS[0],
@@ -34,9 +61,12 @@ Deno.serve(async (req) => {
   body.max_tokens = Math.min(body.max_tokens ?? MAX_TOKENS, MAX_TOKENS);
   body.model = MODEL;
   const key = Deno.env.get("ANTHROPIC_API_KEY");
-  if (!key) return new Response("The site's AI key has not been set up yet.", { status: 503, headers: cors });
-  const r = await fetch("https://api.anthropic.com/v1/messages", { method: "POST",
-    headers: { "content-type": "application/json", "anthropic-version": "2023-06-01", "x-api-key": key },
-    body: JSON.stringify(body) });
-  return new Response(r.body, { status: r.status, headers: { ...cors, "content-type": r.headers.get("content-type") ?? "text/event-stream" } });
+  if (key) {
+    const r = await fetch("https://api.anthropic.com/v1/messages", { method: "POST",
+      headers: { "content-type": "application/json", "anthropic-version": "2023-06-01", "x-api-key": key },
+      body: JSON.stringify(body) });
+    if (r.ok) return new Response(r.body, { status: r.status, headers: { ...cors, "content-type": r.headers.get("content-type") ?? "text/event-stream" } });
+    console.error("anthropic", r.status, (await r.text()).slice(0, 300));
+  }
+  return fallback(body, cors, "BibleFacts");
 });
