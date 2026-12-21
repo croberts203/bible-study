@@ -75,7 +75,7 @@
         <h1>Read the Bible in the languages it was written in.</h1>
         <p class="lede">Hebrew, the Greek New Testament and the Septuagint sit beside English or any of 30+ translations, verse by verse. Tap any word for its meaning and grammar, follow cross references, and see exactly where the ancient texts don't agree, where passages appear to contradict each other, and the morally difficult passages, including violence the text describes or commands.</p>
         <div class="actions">
-          <a class="cta" href="app/">Start reading — it's free</a>
+          <a class="cta" id="start" href="app/">Start reading — it's free</a>
           <a class="cta ghost" href="app/#/differences">See where the texts differ</a>
           <a class="cta ghost" href="tour.html">▶ Watch the 9-minute tour</a>
         </div>
@@ -119,6 +119,18 @@
       <p>© <span id="y"></span> Bible Sources · <a href="privacy.html">Privacy and terms</a> · <a href="tour.html">Video tour</a> · <a href="mailto:chris@biblestruth.com">Contact</a></p>
     </footer>
   </div>
-  <script>document.getElementById("y").textContent = new Date().getFullYear();</script>
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+    // returning visitors: pick up where they left off
+    try {
+      const last = localStorage.getItem("bible-study:last");
+      if (last && /^[1-3]?[A-Za-z]+\.\d+$/.test(last)) {
+        const [b, c] = last.split(".");
+        const a = document.getElementById("start");
+        a.textContent = "Continue where you left off";
+        a.href = "app/#/read/" + b + "/" + c;
+      }
+    } catch (e) {}
+  </script>
 </body>
 </html>

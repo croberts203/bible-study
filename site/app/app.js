@@ -343,6 +343,50 @@ function route() {
   window.scrollTo(0, 0);
 }
 let navCount = 0;
+
+// ---------------------------------------------------------------- small comforts
+// On phones, long page introductions fold to three lines with "More"; a "Top" button
+// appears on long pages; the search box gets a placeholder that fits.
+function friendlyExtras() {
+  const small = matchMedia("(max-width: 760px)");
+  const q = $("#quick input");
+  const setPh = () => { if (q) q.placeholder = small.matches ? "Search or ask…" : "Search, ask, or go to John 3:16"; };
+  setPh(); small.addEventListener?.("change", setPh);
+  const fold = () => {
+    if (!small.matches) return;
+    const m = $("main");
+    if (!m) return;
+    [...m.children].slice(0, 7).forEach((el) => {
+      if (el.tagName !== "P" || !(el.className === "" || el.className === "lead") || el.dataset.fold || el.textContent.length < 240) return;
+      el.dataset.fold = "1"; el.classList.add("clamp");
+      const b = h("button", { class: "linkish small more-btn", "aria-expanded": "false", onclick: () => {
+        const open = el.classList.toggle("clamp") === false;
+        b.textContent = open ? "Less ▴" : "More ▾"; b.setAttribute("aria-expanded", String(open));
+      } }, "More ▾");
+      el.after(b);
+    });
+  };
+  // wide tables become stacked cards on phones: give each cell its column's name
+  const label = () => {
+    for (const t of document.querySelectorAll("main table.xsection:not([data-lab])")) {
+      const heads = [...(t.tHead?.rows[0]?.cells || t.rows[0]?.querySelectorAll("th") || [])].map((c) => c.textContent.trim());
+      if (!heads.length) continue;
+      t.dataset.lab = "1";
+      for (const row of t.tBodies[0]?.rows || []) [...row.cells].forEach((c, i) => { if (i && heads[i]) c.dataset.label = heads[i]; });
+    }
+  };
+  let pend = false;
+  new MutationObserver(() => { if (pend) return; pend = true; requestAnimationFrame(() => { pend = false; fold(); label(); }); })
+    .observe($("main"), { childList: true, subtree: true });
+  fold(); label();
+  const top = h("button", { class: "to-top", "aria-label": "Back to top", title: "Back to top", onclick: () => window.scrollTo({ top: 0, behavior: "smooth" }) }, "↑");
+  document.body.append(top);
+  let tick = false;
+  addEventListener("scroll", () => {
+    if (tick) return; tick = true;
+    requestAnimationFrame(() => { top.classList.toggle("show", scrollY > 1400 && !document.body.classList.contains("panel-open")); tick = false; });
+  }, { passive: true });
+}
 window.addEventListener("hashchange", route);
 
 // ---------------------------------------------------------------- reader
@@ -1965,6 +2009,7 @@ async function boot() {
   });
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape") closePanel();
+    if (e.key === "/" && !e.target.matches("input,textarea,select")) { e.preventDefault(); $("#quick input")?.focus(); return; }
     if (e.target.matches("input,textarea,select") || !location.hash.match(/^#\/read|^$|^#?$/)) return;
     if (e.key === "ArrowLeft") $(".nav-row a")?.click();
     if (e.key === "ArrowRight") document.querySelectorAll(".nav-row a")[1]?.click();
@@ -1978,6 +2023,7 @@ async function boot() {
   else loadLibrary();
   route();
   store.init();
+  friendlyExtras();
   try {
     if (!localStorage.getItem("bible-study:welcomed")) {
       localStorage.setItem("bible-study:welcomed", "1");
