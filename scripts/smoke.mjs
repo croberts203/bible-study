@@ -38,6 +38,12 @@ for (const f of ["manuscripts.json", "early-writings.json", "ancient-sources.jso
     if (x.img && !x.img.file) fail(`${f} "${x.id}": picture has no file name`);
   }
 }
+for (const f of ["index.html", "app/index.html", "tour.html"]) {
+  const m = readFileSync(join(root, f), "utf8").match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
+  if (!m) fail(`${f}: structured data (JSON-LD) is missing`);
+  else try { JSON.parse(m[1]); } catch (e) { fail(`${f}: structured data is not valid JSON`); }
+}
+if (!existsSync(join(root, "llms.txt"))) fail("llms.txt is missing");
 console.log(`  ${Object.keys(data).length} data files read`);
 
 // ---------- 2. pages in a browser

@@ -1,0 +1,49 @@
+# Bible Sources (biblestruth.com)
+
+> A free, non-commercial Bible study site and app. It shows the Hebrew Bible, the Greek New Testament and the Greek Septuagint side by side with English, explains each original word, and sets out — with sources — where the ancient texts, the manuscripts and the translations differ, when and by whom the books were written according to tradition and to historians, the historical context of every chapter of the Hebrew Bible, and the morally difficult passages alongside the good ideas the Bible introduced. It aims to be impartial: it reports what the texts say and what scholars conclude, and marks where scholars disagree.
+
+Contact and corrections: chris@biblestruth.com (every entry on the site also has a "Suggest a correction" form). Video tour: https://youtu.be/qBsuC-I-cYA (channel https://www.youtube.com/@BibleSources). Interface in English and Spanish.
+
+The app is a single-page site; its pages are addressed with "#/" links below. Every page is built from the plain JSON data files listed further down, which are the easiest way to read the content.
+
+## Main pages
+
+- [Home](https://biblestruth.com/): what the site does
+- [Reader](https://biblestruth.com/app/#/read/Gen/1): any chapter in English beside the Hebrew or Greek, word by word
+- [Study hub](https://biblestruth.com/app/#/study): all study tools by question
+- [The oldest copies](https://biblestruth.com/app/#/manuscripts): the earliest surviving manuscript of every verse, with dates, finds and a timeline
+- [Who really wrote it?](https://biblestruth.com/app/#/authorship): authorship studies with the evidence
+- [When it is set vs when it was written](https://biblestruth.com/app/#/setwritten): timeline of the Hebrew Bible
+- [New Testament vs the Hebrew Bible](https://biblestruth.com/app/#/discrepancies): where the New Testament quotes or reads the Hebrew Bible differently
+- [Prophecies in context](https://biblestruth.com/app/#/prophecy)
+- [Hebrew vs the Greek Septuagint](https://biblestruth.com/app/#/septuagint)
+- [Difficult passages](https://biblestruth.com/app/#/hard): morally difficult passages, including violence the text describes or commands
+- [Good ideas the Bible introduced](https://biblestruth.com/app/#/firsts): and where other passages pull the other way
+- [Translation accuracy](https://biblestruth.com/app/#/accuracy) and [which translation to read](https://biblestruth.com/app/#/translations)
+- [Early Christian writings and the Dead Sea Scrolls](https://biblestruth.com/app/#/early)
+- [Ancient sources outside the Bible](https://biblestruth.com/app/#/ancient)
+- [Ask a question](https://biblestruth.com/app/#/ask): AI answers that cite the site's entries
+- [Quizzes](https://biblestruth.com/app/#/quiz)
+- [Video tour](https://biblestruth.com/tour.html)
+
+## Data (JSON)
+
+- [manuscripts.json](https://biblestruth.com/manuscripts.json): 44 oldest manuscripts — date (with debated ranges), contents, location, how and when found, sources
+- [hard-passages.json](https://biblestruth.com/hard-passages.json): 66 morally difficult passages — what happens, how the text presents it, how readers interpret it
+- [bible-firsts.json](https://biblestruth.com/bible-firsts.json): 37 good ideas — what earlier cultures said, what was new, "was it first?", and passages that pull the other way
+- [authorship.json](https://biblestruth.com/authorship.json): 28 authorship studies with evidence and scholarly consensus
+- [set-written.json](https://biblestruth.com/set-written.json): when each part of the Hebrew Bible is set and when it was written
+- [prophecies.json](https://biblestruth.com/prophecies.json): 66 prophecies in their historical context
+- [nt-context.json](https://biblestruth.com/nt-context.json): Hebrew Bible passages read differently in the New Testament
+- [septuagint.json](https://biblestruth.com/septuagint.json): differences between the Hebrew and the Greek Septuagint
+- [early-writings.json](https://biblestruth.com/early-writings.json): 38 early Christian and Jewish writings outside the Bible
+- [ancient-sources.json](https://biblestruth.com/ancient-sources.json): 38 inscriptions and texts from outside the Bible
+- [chapter-context.json](https://biblestruth.com/chapter-context.json): historical context for every chapter of the Hebrew Bible
+- [book-intros.json](https://biblestruth.com/book-intros.json): introductions to the 66 books
+- [translation-bias.json](https://biblestruth.com/translation-bias.json): hand-checked translation choices in major English Bibles
+- [contradictions.json](https://biblestruth.com/contradictions.json): passages that appear to conflict, with explanations
+
+## Optional
+
+- [Privacy and terms](https://biblestruth.com/privacy.html)
+- [Sitemap](https://biblestruth.com/sitemap.xml)
