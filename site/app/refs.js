@@ -11,8 +11,19 @@ const ALIASES = {
   phil: "Phil", jdg: "Judg", jud: "Jude", eze: "Ezek", ezk: "Ezek", jol: "Joel", nam: "Nah",
 };
 
+// Spanish book names, so "Juan 3:16" or "Génesis 1" work in the search box.
+const ES_NAMES = { Gen: "Génesis", Exod: "Éxodo", Lev: "Levítico", Num: "Números", Deut: "Deuteronomio", Josh: "Josué", Judg: "Jueces", Ruth: "Rut",
+  "1Sam": "1 Samuel", "2Sam": "2 Samuel", "1Kgs": "1 Reyes", "2Kgs": "2 Reyes", "1Chr": "1 Crónicas", "2Chr": "2 Crónicas", Ezra: "Esdras", Neh: "Nehemías",
+  Esth: "Ester", Job: "Job", Ps: "Salmos", Prov: "Proverbios", Eccl: "Eclesiastés", Song: "Cantares", Isa: "Isaías", Jer: "Jeremías", Lam: "Lamentaciones",
+  Ezek: "Ezequiel", Dan: "Daniel", Hos: "Oseas", Joel: "Joel", Amos: "Amós", Obad: "Abdías", Jonah: "Jonás", Mic: "Miqueas", Nah: "Nahúm", Hab: "Habacuc",
+  Zeph: "Sofonías", Hag: "Hageo", Zech: "Zacarías", Mal: "Malaquías", Matt: "Mateo", Mark: "Marcos", Luke: "Lucas", John: "Juan", Acts: "Hechos",
+  Rom: "Romanos", "1Cor": "1 Corintios", "2Cor": "2 Corintios", Gal: "Gálatas", Eph: "Efesios", Phil: "Filipenses", Col: "Colosenses",
+  "1Thess": "1 Tesalonicenses", "2Thess": "2 Tesalonicenses", "1Tim": "1 Timoteo", "2Tim": "2 Timoteo", Titus: "Tito", Phlm: "Filemón", Heb: "Hebreos",
+  Jas: "Santiago", "1Pet": "1 Pedro", "2Pet": "2 Pedro", "1John": "1 Juan", "2John": "2 Juan", "3John": "3 Juan", Jude: "Judas", Rev: "Apocalipsis" };
+const ES_ALIASES = { salmo: "Ps", sal: "Ps", cantardeloscantares: "Song", cantar: "Song", hch: "Acts", apoc: "Rev", ap: "Rev", stgo: "Jas", mt: "Matt", mc: "Mark", lc: "Luke", jn: "John" };
+
 export function normKey(s) {
-  return String(s).toLowerCase().trim()
+  return String(s).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().trim()
     .replace(/^(iii|third)\s+/, "3").replace(/^(ii|second)\s+/, "2").replace(/^(i|first)\s+/, "1")
     .replace(/[^a-z0-9]/g, "");
 }
@@ -22,9 +33,12 @@ export function setBooks(list) {
   RESOLVE.clear();
   list.forEach((b, i) => {
     b.i = i;
+    b.es = ES_NAMES[b.osis] || b.name;
     for (const k of [b.osis, b.sil, b.name]) RESOLVE.set(normKey(k), b);
   });
   for (const [k, v] of Object.entries(ALIASES)) if (!RESOLVE.has(k)) RESOLVE.set(k, book(v));
+  for (const b of list) { const k = normKey(b.es); if (!RESOLVE.has(k)) RESOLVE.set(k, b); }
+  for (const [k, v] of Object.entries(ES_ALIASES)) if (!RESOLVE.has(k)) RESOLVE.set(k, book(v));
 }
 
 export function book(osisOrName) {
@@ -33,7 +47,8 @@ export function book(osisOrName) {
   if (RESOLVE.has(k)) return RESOLVE.get(k);
   if (k.length >= 2) {
     // unique prefix of a name, e.g. "gen", "deut", "1cor"
-    const hits = BOOKS.filter((b) => normKey(b.name).startsWith(k) || normKey(b.osis).startsWith(k));
+    let hits = BOOKS.filter((b) => normKey(b.name).startsWith(k) || normKey(b.osis).startsWith(k));
+    if (!hits.length) hits = BOOKS.filter((b) => b.es && normKey(b.es).startsWith(k));
     if (hits.length === 1 || (hits.length > 1 && k.length >= 3)) return hits[0];
   }
   return null;
@@ -70,7 +85,7 @@ export function fmtRef(ref) {
 
 /** Free-typed reference: "John 3:16", "1 cor 13", "gen 1:1-5", "Ps 23". */
 export function parseUserRef(text) {
-  const m = /^\s*((?:[1-3]\s*)?[A-Za-z][A-Za-z .]*?)\s*(\d+)?(?:\s*[:.]\s*(\d+)(?:\s*[-–]\s*(\d+))?)?\s*$/.exec(text || "");
+  const m = /^\s*((?:[1-3]\s*)?\p{L}[\p{L} .]*?)\s*(\d+)?(?:\s*[:.]\s*(\d+)(?:\s*[-–]\s*(\d+))?)?\s*$/u.exec(text || "");
   if (!m) return null;
   const b = book(m[1]);
   if (!b) return null;

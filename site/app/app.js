@@ -255,12 +255,45 @@ const TOOLS = [
   ["#/plans", "🗓", "Reading plans", "reading plan schedule daily"],
   ["#/saved", "★", "Saved bookmarks, highlights and notes", "saved bookmark highlight note"],
 ];
+// Spanish search words for each tool, so the search box finds them in Spanish too
+const TOOLS_ES = {
+  "#/hard": "pasajes dificiles violencia genocidio masacre guerra violacion esclavitud esclavos matanza moral cruel",
+  "#/discrepancies": "nuevo testamento biblia hebrea diferencias discrepancias cita mal citado",
+  "#/allquotes": "todas citas citado nuevo testamento antiguo testamento septuaginta",
+  "#/septuagint": "septuaginta griego antiguo testamento traduccion virgen almah",
+  "#/compare2": "comparar traduccion palabra por palabra interlineal sesgo",
+  "#/accuracy": "precision fidelidad clasificacion mejor traduccion",
+  "#/translations": "traduccion cual leer version recomendada",
+  "#/prophecy": "profecia profecias profeta cumplida cumplimiento mesias",
+  "#/prophecy?status=failed": "profecias fallidas incumplidas falsa",
+  "#/ntcontext": "contexto fuera de contexto nuevo testamento",
+  "#/quotes": "citas cadena",
+  "#/nthebrew": "ensenanzas doctrina ley mesias satanas infierno mas alla diferencias",
+  "#/contradictions": "contradiccion contradicciones conflicto",
+  "#/authorship": "autor autoria quien escribio escritor moises pablo daniel isaias",
+  "#/books": "libros introduccion fecha escrito",
+  "#/manuscripts": "manuscritos papiro codice copias antiguas rollo",
+  "#/early": "rollos mar muerto qumran escritos cristianos primitivos apocrifos evangelios",
+  "#/ancient": "josefo tacito fuentes antiguas inscripcion arqueologia",
+  "#/history?tab=claims": "historia arqueologia pruebas historicas",
+  "#/history": "linea de tiempo historia fecha cuando",
+  "#/firsts": "buenas ideas primero sabado descanso esclavos pobres amor projimo enemigos derechos dignidad justicia",
+  "#/setwritten": "cuando se escribio fecha linea de tiempo ambientado",
+  "#/quiz": "cuestionario prueba juego preguntas",
+  "#/differences": "variantes diferencias manuscritos texto",
+  "#/topic": "tema asunto",
+  "#/ask": "preguntar pregunta ia inteligencia artificial",
+  "#/plans": "plan de lectura diario",
+  "#/saved": "guardado marcadores resaltados notas",
+};
+const foldAcc = (s) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
 function toolMatches(q, n = 5) {
-  const STOP = new Set("the a an of in on to and or is are was were do does did who what when where why how bible about for with from it this that me tell show really".split(" "));
-  const words = q.toLowerCase().split(/[^a-z0-9]+/).filter((w) => w.length > 2 && !STOP.has(w));
+  const STOP = new Set(("the a an of in on to and or is are was were do does did who what when where why how bible about for with from it this that me tell show really " +
+    "el la los las un una unos unas de del en y o que es son fue quien como por para con sobre biblia dime muestra").split(" "));
+  const words = foldAcc(q).split(/[^a-z0-9]+/).filter((w) => w.length > 2 && !STOP.has(w));
   if (!words.length) return [];
   const need = Math.max(1, Math.ceil(words.length / 2));
-  return TOOLS.map((t) => { const keys = (t[2] + " " + t[3]).toLowerCase().split(/[^a-z0-9]+/);
+  return TOOLS.map((t) => { const keys = foldAcc(t[2] + " " + t[3] + " " + (TOOLS_ES[t[0]] || "")).split(/[^a-z0-9]+/);
     const score = words.reduce((a, w) => a + (keys.some((k) => k.length > 2 && (k.startsWith(w) || w.startsWith(k))) ? 1 : 0), 0); return [score, t]; })
     .filter(([sc]) => sc >= need).sort((a, b) => b[0] - a[0]).map(([, t]) => t).slice(0, n);
 }
