@@ -44,6 +44,11 @@ for (const f of ["index.html", "app/index.html", "tour.html"]) {
   else try { JSON.parse(m[1]); } catch (e) { fail(`${f}: structured data is not valid JSON`); }
 }
 if (!existsSync(join(root, "llms.txt"))) fail("llms.txt is missing");
+if (!existsSync(join(root, "e", "index.html"))) fail("entry pages were not built (site/e/index.html missing)");
+else for (const k of ["hard", "firsts", "manuscripts", "prophecy", "authorship"]) {
+  const n = existsSync(join(root, "e", k)) ? readdirSync(join(root, "e", k)).length : 0;
+  if (n < 10) fail(`entry pages for ${k}: only ${n} built`);
+}
 console.log(`  ${Object.keys(data).length} data files read`);
 
 // ---------- 2. pages in a browser
@@ -51,7 +56,7 @@ const routes = ["/", "/tour.html", "/privacy.html",
   "/app/#/read/Gen/1", "/app/#/read/Isa/7", "/app/#/read/John/3", "/app/#/study", "/app/#/discrepancies", "/app/#/allquotes",
   "/app/#/hard", "/app/#/firsts", "/app/#/compare2/Isa/7/14", "/app/#/ask", "/app/#/settings", "/app/#/accuracy",
   "/app/#/authorship", "/app/#/manuscripts", "/app/#/early", "/app/#/ancient", "/app/#/prophecy", "/app/#/septuagint",
-  "/app/#/setwritten", "/app/#/history", "/app/#/quiz", "/app/#/quiz/mixed", "/app/?lang=es#/study"];
+  "/app/#/setwritten", "/app/#/history", "/app/#/quiz", "/app/#/quiz/mixed", "/e/", "/e/manuscripts/P4.html", "/app/#/hard?open=lot-daughters", "/app/?lang=es#/study"];
 
 const types = { ".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".json": "application/json", ".svg": "image/svg+xml",
   ".webmanifest": "application/manifest+json", ".vtt": "text/vtt", ".jpg": "image/jpeg", ".png": "image/png", ".txt": "text/plain", ".xml": "application/xml" };

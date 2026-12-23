@@ -173,12 +173,31 @@ function openPanel(title, ...content) {
   fill(p, 
     h("div", { class: "panel-head" }, h("h2", {}, title),
       h("button", { class: "icon", "aria-label": "Close", onclick: closePanel }, "✕")),
-    h("div", { class: "panel-body" }, ...content, /^Welcome/.test(title) ? null : correctionBox(title)),
+    h("div", { class: "panel-body" }, ...content, /^Welcome/.test(title) ? null : entryShare(title), /^Welcome/.test(title) ? null : correctionBox(title)),
   );
   p.classList.add("open");
   document.body.classList.add("panel-open");
   p.querySelector(".panel-body").scrollTop = 0;
 }
+// ---------------------------------------------------------------- "Share this entry"
+// Each entry has its own page at /e/<kind>/<id>.html (built at deploy) with a proper title and preview picture.
+function entryFor(title) {
+  const L = [["hard", () => hard], ["prophecy", () => proph], ["authorship", () => auth], ["manuscripts", () => mss], ["early", () => early],
+    ["ancient", () => anc], ["ntcontext", () => ntctx], ["septuagint", () => lxxd], ["contradictions", () => contra], ["firsts", () => firsts]];
+  for (const [k, g] of L) { const x = g()?.items?.find((y) => y.title === title || y.name === title); if (x) return { kind: k, id: x.id.replace(/[^A-Za-z0-9_.-]/g, "-"), title }; }
+  return null;
+}
+function entryShare(title, item) {
+  const e = item || entryFor(title);
+  if (!e) return null;
+  const url = `${location.origin}/e/${e.kind}/${e.id}.html`;
+  const msg = h("span", { class: "small muted" });
+  return h("p", { class: "small entry-share" }, h("button", { class: "linkish small", onclick: async () => {
+    if (navigator.share) { try { await navigator.share({ title: e.title, url }); return; } catch { return; } }
+    try { await navigator.clipboard.writeText(url); msg.textContent = " Link copied."; } catch { msg.textContent = " " + url; }
+  } }, "🔗 Share this entry"), msg);
+}
+
 // ---------------------------------------------------------------- "Suggest a correction"
 // A small form at the foot of every detail panel and Good Ideas card. Suggestions go to the
 // corrections table (Supabase function "suggest"), already tagged with the page and entry.
@@ -373,8 +392,21 @@ function route() {
   const crumb = $("#crumb");
   if (crumb) fill(crumb, parent && parent !== name && parent !== "read" && name !== "search" ? h("a", { class: "crumb", href: "#/" + parent,
     onclick: (e) => { if (navCount > 1) { e.preventDefault(); history.back(); } } }, "‹ Back") : null);
-  routes[name](parts.slice(1), new URLSearchParams(query || ""));
+  const qp = new URLSearchParams(query || "");
+  const done = routes[name](parts.slice(1), qp);
   window.scrollTo(0, 0);
+  if (qp.get("open")) Promise.resolve(done).then(() => openEntry(name, qp.get("open")));
+}
+// Open one entry from a link such as #/hard?open=lot-daughters (used by the entry pages and shared links)
+function openEntry(name, id) {
+  if (name === "firsts") {
+    setTimeout(() => { const el = document.getElementById("f-" + id); if (el) { el.open = true; el.scrollIntoView({ block: "start" }); } }, 60);
+    return;
+  }
+  const M = { hard: [() => hard, hardPanel], prophecy: [() => proph, prophecyPanel], authorship: [() => auth, authPanel], manuscripts: [() => mss, msPanel],
+    early: [() => early, earlyPanel], ancient: [() => anc, ancientPanel], ntcontext: [() => ntctx, ntctxPanel], septuagint: [() => lxxd, lxxPanel], contradictions: [() => contra, contraPanel] };
+  const m = M[name], x = m?.[0]()?.items?.find((y) => y.id === id);
+  if (x) m[1](x);
 }
 let navCount = 0;
 
@@ -1232,7 +1264,7 @@ async function viewFirsts(_p, q) {
           x.againstNote ? h("li", {}, x.againstNote[0], " ", h("span", { class: "muted small" }, refLinks(x.againstNote[1]))) : null),
         h("p", { class: "small" }, h("a", { href: "#/hard" }, "All difficult passages ›"))) : null,
       h("p", { class: "small muted" }, "Sources: ", x.scholars.join("; ")),
-      h("p", { class: "small" }, h("a", { href: `#/ask?q=${encodeURIComponent("Was the Bible really first with this idea: " + x.title + " (" + x.refs.map(fmtRef).join(", ") + ")?")}` }, "💬 Ask BibleFacts about this ›")), pollBox("firsts", x.id), correctionBox(x.title, x.id)))
+      h("p", { class: "small" }, h("a", { href: `#/ask?q=${encodeURIComponent("Was the Bible really first with this idea: " + x.title + " (" + x.refs.map(fmtRef).join(", ") + ")?")}` }, "💬 Ask BibleFacts about this ›")), pollBox("firsts", x.id), entryShare(x.title, { kind: "firsts", id: x.id, title: x.title }), correctionBox(x.title, x.id)))
       : h("p", { class: "muted" }, "Nothing matches."),
     h("p", { class: "muted small" }, "Ratings compare the Bible with the law codes and writings that survive from Egypt, Mesopotamia, Greece and elsewhere; a new discovery could change them. For the hard side of the same texts, see ", h("a", { href: "#/hard" }, "Difficult passages"), "."));
 }

@@ -8,6 +8,7 @@ The app is a single-page site; its pages are addressed with "#/" links below. Ev
 
 ## Main pages
 
+- [Every entry, one page each](https://biblestruth.com/e/): plain pages for all difficult passages, good ideas, manuscripts, prophecies, authorship studies, early writings, ancient sources, Septuagint differences and apparent contradictions
 - [Home](https://biblestruth.com/): what the site does
 - [Reader](https://biblestruth.com/app/#/read/Gen/1): any chapter in English beside the Hebrew or Greek, word by word
 - [Study hub](https://biblestruth.com/app/#/study): all study tools by question
