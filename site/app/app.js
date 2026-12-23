@@ -247,6 +247,7 @@ const TOOLS = [
   ["#/history", "⏳", "Timeline", "timeline history date when"],
   ["#/firsts", "🌱", "Good ideas the Bible introduced (and where it disagrees)", "good ideas first firsts sabbath rest slaves poor love neighbour enemies human rights dignity justice peace positive"],
   ["#/setwritten", "🕰", "When it is set vs when it was written", "timeline date written set composed when written author dating"],
+  ["#/quiz", "🎯", "Quizzes: test yourself", "quiz test game questions trivia score manuscripts first written"],
   ["#/differences", "⚑", "Text differences between manuscripts", "variant textual difference added verse disputed ending mark"],
   ["#/topic", "🔍", "Look up a topic", "topic subject theme"],
   ["#/ask", "💬", "Ask a question (BibleFacts AI)", "ask question ai biblefacts chat help prophecy claim fulfilled came true predicted test"],
@@ -324,13 +325,13 @@ function setupQuickSuggest() {
 }
 
 // ---------------------------------------------------------------- router
-const routes = { read: viewRead, search: viewSearch, differences: viewDifferences, compare: viewCompare, contradictions: viewContradictions, topic: viewTopic, study: viewStudy, hard: viewHard, firsts: viewFirsts, history: viewHistory, prophecy: viewProphecy, prophecycheck: viewProphecyCheck, allquotes: viewAllQuotes, setwritten: viewSetWritten, accuracy: viewAccuracy, discrepancies: viewDiscrepancies, ntcontext: viewNtContext, ask: viewAsk, ancient: viewAncient, books: viewBooks, compare2: viewHebCompare, quotes: viewQuotes, authorship: viewAuthorship, manuscripts: viewManuscripts, early: viewEarly, septuagint: viewSeptuagint, nthebrew: viewNtHebrew, translations: viewTranslations, colors: viewColors, full: viewFull, plans: viewPlans,
+const routes = { read: viewRead, search: viewSearch, differences: viewDifferences, compare: viewCompare, contradictions: viewContradictions, topic: viewTopic, study: viewStudy, hard: viewHard, firsts: viewFirsts, history: viewHistory, prophecy: viewProphecy, prophecycheck: viewProphecyCheck, allquotes: viewAllQuotes, setwritten: viewSetWritten, accuracy: viewAccuracy, discrepancies: viewDiscrepancies, ntcontext: viewNtContext, ask: viewAsk, ancient: viewAncient, books: viewBooks, compare2: viewHebCompare, quotes: viewQuotes, authorship: viewAuthorship, manuscripts: viewManuscripts, quiz: viewQuiz, early: viewEarly, septuagint: viewSeptuagint, nthebrew: viewNtHebrew, translations: viewTranslations, colors: viewColors, full: viewFull, plans: viewPlans,
   saved: viewSaved, settings: viewSettings, about: viewAbout };
 function route() {
   const [path, query] = location.hash.replace(/^#\/?/, "").split("?");
   const parts = path.split("/").filter(Boolean).map(decodeURIComponent);
   const name = routes[parts[0]] ? parts[0] : "read";
-  const tabOf = { compare: "study", differences: "study", contradictions: "study", topic: "study", hard: "hard", firsts: "firsts", history: "study", prophecy: "study", prophecycheck: "ask", allquotes: "discrepancies", setwritten: "study", ntcontext: "study", ask: "ask", ancient: "study", books: "study", quotes: "study", authorship: "study", manuscripts: "study", early: "study", septuagint: "study", nthebrew: "study", translations: "study", colors: "study", full: "read", about: "settings", search: "settings", plans: "settings", saved: "settings", accuracy: "study", discrepancies: "discrepancies" };
+  const tabOf = { compare: "study", differences: "study", contradictions: "study", topic: "study", hard: "hard", firsts: "firsts", history: "study", prophecy: "study", prophecycheck: "ask", allquotes: "discrepancies", setwritten: "study", ntcontext: "study", ask: "ask", ancient: "study", books: "study", quotes: "study", authorship: "study", manuscripts: "study", early: "study", septuagint: "study", nthebrew: "study", translations: "study", colors: "study", full: "read", about: "settings", search: "settings", plans: "settings", saved: "settings", accuracy: "study", discrepancies: "discrepancies", quiz: "study" };
   for (const a of document.querySelectorAll("nav a")) a.classList.toggle("active", a.dataset.r === (tabOf[name] || name));
   closePanel();
   stopSpeech();
@@ -1176,6 +1177,7 @@ async function viewFirsts(_p, q) {
     h("h1", {}, "Good ideas the Bible introduced"),
     h("p", { class: "small muted" }, "Ideas ahead of their time — and where the Bible itself disagrees"),
     h("p", { class: "lead" }, firsts.intro),
+    h("p", {}, h("a", { class: "btn", href: "#/quiz/firsts" }, "🎯 Quiz: was the Bible first?"), " ", h("span", { class: "small muted" }, "Open any idea to say whether you agree.")),
     h("div", { class: "row" }, box, q?.get("q") ? h("a", { class: "btn", href: "#/firsts" }, "Clear") : null),
     h("div", { class: "chips" },
       [["", `All (${firsts.items.length})`], ["OT", `Hebrew Bible (${firsts.items.filter((x) => x.t === "OT").length})`], ["NT", `New Testament (${firsts.items.filter((x) => x.t === "NT").length})`]]
@@ -1197,7 +1199,7 @@ async function viewFirsts(_p, q) {
           x.againstNote ? h("li", {}, x.againstNote[0], " ", h("span", { class: "muted small" }, refLinks(x.againstNote[1]))) : null),
         h("p", { class: "small" }, h("a", { href: "#/hard" }, "All difficult passages ›"))) : null,
       h("p", { class: "small muted" }, "Sources: ", x.scholars.join("; ")),
-      h("p", { class: "small" }, h("a", { href: `#/ask?q=${encodeURIComponent("Was the Bible really first with this idea: " + x.title + " (" + x.refs.map(fmtRef).join(", ") + ")?")}` }, "💬 Ask BibleFacts about this ›")), correctionBox(x.title, x.id)))
+      h("p", { class: "small" }, h("a", { href: `#/ask?q=${encodeURIComponent("Was the Bible really first with this idea: " + x.title + " (" + x.refs.map(fmtRef).join(", ") + ")?")}` }, "💬 Ask BibleFacts about this ›")), pollBox("firsts", x.id), correctionBox(x.title, x.id)))
       : h("p", { class: "muted" }, "Nothing matches."),
     h("p", { class: "muted small" }, "Ratings compare the Bible with the law codes and writings that survive from Egypt, Mesopotamia, Greece and elsewhere; a new discovery could change them. For the hard side of the same texts, see ", h("a", { href: "#/hard" }, "Difficult passages"), "."));
 }
@@ -1251,6 +1253,7 @@ async function hardPanel(x) {
     x.refs.map((r, i) => h("div", { class: "con-passage" }, h("h4", {}, refLink(r), h("span", { class: "muted small" }, ` · ${ver.toUpperCase()}`)),
       h("p", { class: "verse-quote" }, texts[i] || h("em", { class: "muted" }, "Text not loaded.")), passageLinks(r))),
     x.views?.length ? [h("h3", {}, "How readers interpret it"), h("ul", {}, x.views.map((v) => h("li", {}, v)))] : null,
+    pollBox("hard", x.id),
     refsBlock(x.sources),
     await crossRefSection(x.refs, hard.items.filter((y) => y !== x && (y.cat === x.cat || y.stance === x.stance && y.cat !== "law")), hardPanel),
     learnMore(x.title, x.refs, x.wiki, "morality"),
@@ -1285,7 +1288,8 @@ function viewStudy(_p, q) {
     { title: "Who wrote it, and when?", sub: "What historians have concluded, and the oldest copies that survive.", items: [
       ["#/books", "📘", "Introductions to the 66 books", "When each book was written, by whom according to tradition and to historians, and why."],
       ["#/authorship", "✍", "Who really wrote it?", `${auth.items.length} studies — the sources of Genesis, the three Isaiahs, Daniel's date, the disputed and forged letters of Paul — with the evidence.`],
-      ["#/manuscripts", "📜", "The oldest copies", "The earliest surviving manuscript of every verse: where it is now and how it was found."],
+      ["#/manuscripts", "📜", "The oldest copies", "The earliest surviving manuscript of every verse — with a timeline you can drag through the centuries."],
+      ["#/quiz", "🎯", "Quizzes: test yourself", "Which copy is older? Was the Bible first? Which was written first? Every answer explains why."],
       ["#/early", "🏺", "Early Christian writings & the Dead Sea Scrolls", `${early.items.length} writings outside the Bible, plus modern forgeries to be aware of.`]] },
     { title: "History and archaeology", sub: "What outside evidence says about the people and events.", items: [
       ["#/ancient", "🗝", "Ancient sources outside the Bible", `${anc.items.length} inscriptions, chronicles and historians that confirm, add to or contradict the biblical account.`],
@@ -2449,7 +2453,7 @@ function earliestBox(b, c, v) {
     first ? h("p", {}, "📜 ", h("button", { class: "linkish", onclick: () => msPanel(first, bookLevel.includes(first) ? b : null) }, `${first.name} (${first.catalog})`), ` — ${first.date}; ${first.location}`) : null,
     first?.img ? h("button", { class: "doc-thumb", onclick: () => msPanel(first, bookLevel.includes(first) ? b : null), title: `See ${first.name}` }, h("img", { src: commonsURL(first.img.file, 480), alt: `Photo: ${first.name}`, loading: "lazy", onerror: (e) => e.target.parentElement.remove() }), h("span", { class: "tiny muted" }, "Photo · tap for details and credit")) : null,
     older.map((m) => h("p", { class: "small" }, "Older copies of this book exist but may not preserve this verse: ", h("button", { class: "linkish", onclick: () => msPanel(m, b) }, m.name), ` — ${m.byBook?.[b] || m.date}`)),
-    exact.length > 1 ? h("p", { class: "small muted" }, "Also in: ", exact.slice(1, 5).map((m, i) => [i ? ", " : "", h("button", { class: "linkish", onclick: () => msPanel(m) }, `${m.catalog.split(" (")[0]} (${m.date.replace(/\s*\(.*\)/, "")})`)])) : null);
+    exact.length > 1 ? h("p", { class: "small muted" }, "Also in: ", exact.slice(1, 5).map((m, i) => [i ? ", " : "", h("button", { class: "linkish", onclick: () => msPanel(m) }, `${m.catalog.split(" (")[0]} (${m.short || m.date.replace(/\s*\(.*\)/, "")})`)])) : null);
 }
 // ---------------------------------------------------------------- pictures of manuscripts and documents (Wikimedia Commons, free licences)
 const commonsURL = (file, w) => `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(file)}?width=${w}`;
@@ -2468,7 +2472,7 @@ function msStrip(bk, c) {
     return Array.from({ length: 200 }, (_, i) => i + 1).some((v) => msCovers(r, bk.osis, c, v)) || (p && p.b === bk.osis && p.c === c); }) || (m.books || []).includes(bk.osis))
     .sort((a, z) => a.y - z.y).slice(0, 5);
   return list.length ? h("div", { class: "history-strip" }, h("span", { class: "hs-label" }, "Oldest copies:"),
-    list.map((m) => h("button", { class: "chip", onclick: () => msPanel(m, (m.books || []).includes(bk.osis) ? bk.osis : null) }, "📜 ", `${m.name.replace(/ \(.*\)$/, "")} · ${m.date.replace(/\s*\(.*\)/, "")}`))) : null;
+    list.map((m) => h("button", { class: "chip", onclick: () => msPanel(m, (m.books || []).includes(bk.osis) ? bk.osis : null) }, "📜 ", `${m.name.replace(/ \(.*\)$/, "")} · ${m.short || m.date.replace(/\s*\(.*\)/, "")}`))) : null;
 }
 function msPanel(m, forBook) {
   const f = m.found || {};
@@ -2497,7 +2501,9 @@ function viewManuscripts() {
   const list = [...mss.items].sort((a, z) => a.y - z.y);
   fill(main(), h("h1", {}, "The oldest copies"),
     h("p", { class: "lead" }, mss.intro || ""),
-    h("p", {}, "In the reader, tap any verse number to see the earliest copy of that verse; each chapter also lists its oldest copies."),
+    h("p", {}, "In the reader, tap any verse number to see the earliest copy of that verse; each chapter also lists its oldest copies. ",
+      h("a", { href: "#/quiz/mss" }, "🎯 Quiz: which copy is older? ›")),
+    msTimeline(list),
     h("div", { class: "table-wrap" }, h("table", { class: "xsection" },
       h("thead", {}, h("tr", {}, h("th", {}, "Manuscript"), h("th", {}, "Date"), h("th", {}, "Contains"), h("th", {}, "Held at"), h("th", {}, "Found"))),
       h("tbody", {}, list.map((m) => h("tr", {},
@@ -3112,6 +3118,7 @@ async function viewSetWritten() {
   const marks = [[-1208, "Merneptah Stele: 'Israel'"], [-722, "Fall of Samaria"], [-587, "Fall of Jerusalem"], [-539, "Cyrus takes Babylon"], [-332, "Alexander"], [-167, "Antiochus IV"]];
   fill(main(), h("h1", {}, "When it is set vs when it was written"),
     h("p", { class: "lead" }, d.intro),
+    h("p", {}, h("a", { href: "#/quiz/written" }, "🎯 Quiz: which was written first? ›")),
     h("div", { class: "sw-legend small" }, h("span", { class: "sw-key set" }), " Story set ", h("span", { class: "sw-key trad" }), " Set by tradition only ", h("span", { class: "sw-key wr" }), " Written (scholarly estimate)"),
     h("div", { class: "sw-chart" },
       h("div", { class: "sw-row sw-axis" }, h("div", { class: "sw-label" }), h("div", { class: "sw-track" },
@@ -3247,7 +3254,7 @@ function chapterInfo(bk, c) {
     ps.length ? pill("⏳", ps[0].name, ps[0].dates.replace(/^Traditional:\s*/, ""), () => periodPanel(ps[0])) : null,
     ancHere.length || arts.length ? pill("🗝", "Outside evidence", `${ancHere.length + arts.length} source${ancHere.length + arts.length > 1 ? "s" : ""}`, () => listPanel("Evidence outside the Bible for this chapter",
       [...ancHere.map((a) => [`${a.title} — ${anc.relations[a.rel]?.label}`, () => ancientPanel(a)]), ...arts.map((a) => [`🏺 ${a.name} (${a.date})`, () => artifactPanel(a)])])) : null,
-    oldest ? pill("📜", "Oldest copy", `${oldest.name.replace(/ \(.*\)$/, "")} · ${oldest.date.replace(/\s*\(.*\)/, "")}`, () => msPanel(oldest, (oldest.books || []).includes(bk.osis) ? bk.osis : null)) : null);
+    oldest ? pill("📜", "Oldest copy", `${oldest.name.replace(/ \(.*\)$/, "")} · ${oldest.short || oldest.date.replace(/\s*\(.*\)/, "")}`, () => msPanel(oldest, (oldest.books || []).includes(bk.osis) ? bk.osis : null)) : null);
 }
 
 // ================================================================ one tab for every NT ↔ Hebrew Bible discrepancy
@@ -3467,3 +3474,217 @@ function meaningChips(here, txt, ch, v) {
   const out = here.filter((x) => x.test).map((x) => { const lv = rateVerse(x.test, txt, [ch?.[v - 2], ch?.[v]]); return lv && h("button", { class: "mchip", onclick: () => biasPanel(x), title: x.title }, levelChip(lv)); }).filter(Boolean);
   return out.length ? h("div", { class: "mchips" }, out) : null;
 }
+
+// ================================================================ interactive: reader polls
+const POLL_URL = "https://rkxzfzzjzrnkiyopbdke.supabase.co/functions/v1/poll";
+const POLLS = {
+  hard: { q: "Do you agree with how the text presents it?", opts: ["Yes", "For its time, but not today", "No", "Not sure"] },
+  firsts: { q: "Do you agree this idea was new or ahead of its time?", opts: ["Yes, clearly", "Partly", "No, it was already around", "Not sure"] },
+};
+function voterId() {
+  try {
+    let v = localStorage.getItem("bible-study:voter");
+    if (!v) { v = (crypto.randomUUID?.() || Math.random().toString(36).slice(2) + Date.now().toString(36)).replace(/[^A-Za-z0-9-]/g, ""); localStorage.setItem("bible-study:voter", v); }
+    return v;
+  } catch { return null; }
+}
+const myVotes = () => { try { return JSON.parse(localStorage.getItem("bible-study:votes") || "{}"); } catch { return {}; } };
+function pollBox(poll, item) {
+  const P = POLLS[poll], key = poll + ":" + item;
+  const wrap = h("div", { class: "poll" });
+  const status = h("p", { class: "small muted poll-note" }, "Anonymous. Everyone's answers appear after you choose.");
+  const bars = h("div", { class: "poll-bars" });
+  const show = (res, mine) => {
+    if (!res || !res.total) { fill(bars); return; }
+    fill(bars, P.opts.map((o, i) => {
+      const pct = Math.round(100 * (res.counts[i] || 0) / res.total);
+      return h("div", { class: `poll-bar${i === mine ? " mine" : ""}` },
+        h("span", { class: "poll-lbl" }, o, i === mine ? " ✓" : ""), h("span", { class: "poll-track" }, h("span", { style: `width:${pct}%` })), h("b", {}, pct + "%"));
+    }), h("p", { class: "small muted" }, `${res.total} ${res.total === 1 ? "reader has" : "readers have"} answered.`));
+  };
+  const vote = async (i) => {
+    const voter = voterId();
+    if (!voter) { status.textContent = "Your browser is blocking storage, so voting isn't available here."; return; }
+    btns.forEach((b, j) => b.classList.toggle("on", j === i));
+    status.textContent = "Saving…";
+    try {
+      const r = await fetch(POLL_URL, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ poll, item, choice: i, voter }) });
+      const j = await r.json();
+      if (!r.ok) throw new Error(j.error || "error");
+      const mv = myVotes(); mv[key] = i; try { localStorage.setItem("bible-study:votes", JSON.stringify(mv)); } catch {}
+      status.textContent = "Thanks — you can change your answer at any time.";
+      show(j, i);
+    } catch (e) { status.textContent = "Couldn't save your answer right now. Please try again later."; }
+  };
+  const btns = P.opts.map((o, i) => h("button", { class: "chip", onclick: () => vote(i) }, o));
+  const mine = myVotes()[key];
+  if (mine !== undefined) {
+    btns[mine]?.classList.add("on");
+    status.textContent = "Your answer is saved — you can change it.";
+    fetch(`${POLL_URL}?poll=${poll}&item=${encodeURIComponent(item)}`).then((r) => r.json()).then((j) => show(j, mine)).catch(() => {});
+  }
+  wrap.append(h("h4", {}, "🗳 ", P.q), h("div", { class: "chips" }, btns), bars, status);
+  return wrap;
+}
+
+// ================================================================ interactive: manuscript timeline
+function msBooks(m) {
+  const out = new Set(m.books || []);
+  const idx = (o) => BOOKS.findIndex((b) => b.osis === o);
+  for (const r of m.contents || []) {
+    const [a, z] = r.split("-");
+    const ba = a.split(".")[0], bz = z && /^[1-3]?[A-Za-z]+\./.test(z) ? z.split(".")[0] : ba;
+    const i = idx(ba), j = idx(bz);
+    if (i < 0) continue;
+    for (let k = i; k <= (j >= i ? j : i); k++) out.add(BOOKS[k].osis);
+  }
+  return out;
+}
+function msTimeline(list) {
+  const SEG = [[-650, -300, 0, 0.1], [-300, 500, 0.1, 0.86], [500, 1050, 0.86, 1]];
+  const fx = (y) => { for (const [a, b, p, q] of SEG) if (y <= b) return p + (Math.max(y, a) - a) / (b - a) * (q - p); return 1; };
+  const fy = (t) => { for (const [a, b, p, q] of SEG) if (t <= q) return Math.round(a + (t - p) / (q - p) * (b - a)); return 1050; };
+  const yr = (y) => (y < 0 ? `${-y} BC` : `AD ${y}`);
+  const narrow = matchMedia("(max-width: 760px)").matches;
+  const W = narrow ? 520 : 1000, L = 6, BAR = narrow ? 8 : 7, GAP = 3, FS = narrow ? 15 : 12;
+  const band = (m) => { const bs = msBooks(m); let ot = false, nt = false; for (const o of bs) { const b = BOOKS.find((x) => x.osis === o); if (b?.t === "NT") nt = true; else if (b) ot = true; } return ot && nt ? "both" : nt ? "NT" : "OT"; };
+  const BANDS = [["OT", "Old Testament"], ["NT", "New Testament"], ["both", "Whole Bibles"]];
+  const svgNS = "http://www.w3.org/2000/svg";
+  const S = (tag, attrs, ...kids) => { const el = document.createElementNS(svgNS, tag); for (const [k, v] of Object.entries(attrs || {})) if (k.startsWith("on")) el.addEventListener(k.slice(2), v); else el.setAttribute(k, v); for (const c of kids.flat(Infinity)) if (c != null) el.append(c); return el; };
+  let y0 = 18; const groups = [];
+  for (const [k, label] of BANDS) {
+    const items = list.filter((m) => band(m) === k).sort((a, z) => a.range[0] - z.range[0]);
+    const lanes = [];
+    const placed = items.map((m) => {
+      const x1 = fx(m.range[0]) * (W - 2 * L) + L, x2 = Math.max(fx(m.range[1]) * (W - 2 * L) + L, x1 + 6);
+      let lane = lanes.findIndex((end) => end + 3 < x1); if (lane < 0) { lane = lanes.length; lanes.push(0); } lanes[lane] = x2;
+      return { m, x1, x2, lane };
+    });
+    const top = y0 + 16;
+    groups.push(S("text", { x: L, y: y0 + 10, class: "tl-band", "font-size": FS }, label),
+      ...placed.map(({ m, x1, x2, lane }) => S("rect", { x: x1, y: top + lane * (BAR + GAP), width: x2 - x1, height: BAR, rx: 3,
+        class: `tl-bar tl-${k}${m.debated ? " tl-deb" : ""}`, tabindex: 0, role: "button", "aria-label": `${m.name}, ${m.date}`, onclick: () => msPanel(m),
+        onkeydown: (e) => { if (e.key === "Enter") msPanel(m); } }, S("title", {}, `${m.name} — ${m.date}`))));
+    y0 = top + lanes.length * (BAR + GAP) + 10;
+  }
+  const H = y0 + 22;
+  const ticks = narrow ? [-600, -300, 1, 200, 400, 1000] : [-600, -300, -100, 1, 100, 200, 300, 400, 500, 1000];
+  const axis = ticks.map((t) => { const x = fx(t) * (W - 2 * L) + L; return [S("line", { x1: x, x2: x, y1: 12, y2: H - 18, class: "tl-grid" }), S("text", { x: Math.min(Math.max(x, 22), W - 22), y: H - 4, class: "tl-tick", "text-anchor": "middle", "font-size": FS - 1 }, t < 0 ? `${-t} BC` : t === 1 ? "AD 1" : `${t}`)]; });
+  const cursor = S("line", { x1: 0, x2: 0, y1: 6, y2: H - 18, class: "tl-cursor" });
+  const svg = S("svg", { viewBox: `0 0 ${W} ${H}`, class: "tl-svg", role: "img", "aria-label": "Timeline of the oldest manuscripts" }, axis, groups, cursor);
+  const out = h("div", { class: "tl-out" });
+  const label = h("b", { class: "tl-year" });
+  const slider = h("input", { type: "range", min: 0, max: 1000, step: 1, class: "tl-slider", "aria-label": "Year" });
+  const ot = BOOKS.filter((b) => b.t === "OT"), nt = BOOKS.filter((b) => b.t === "NT");
+  const set = (y) => {
+    label.textContent = yr(y);
+    const x = fx(y) * (W - 2 * L) + L; cursor.setAttribute("x1", x); cursor.setAttribute("x2", x);
+    const sure = new Set(), maybe = new Set(); let nSure = 0, nMaybe = 0;
+    for (const m of list) {
+      if (m.range[1] <= y) { nSure++; msBooks(m).forEach((b) => sure.add(b)); }
+      else if (m.range[0] <= y) { nMaybe++; msBooks(m).forEach((b) => maybe.add(b)); }
+    }
+    const grid = (bs) => h("div", { class: "tl-grid66" }, bs.map((b) => h("a", { href: `#/read/${b.osis}/1`, title: b.name,
+      class: `tl-bk ${sure.has(b.osis) ? "sure" : maybe.has(b.osis) ? "maybe" : ""}` }, b.sil.slice(0, 3))));
+    const cnt = (bs) => `${bs.filter((b) => sure.has(b.osis)).length}` + (bs.some((b) => maybe.has(b.osis) && !sure.has(b.osis)) ? ` (+${bs.filter((b) => maybe.has(b.osis) && !sure.has(b.osis)).length} possibly)` : "");
+    fill(out,
+      h("p", {}, `By ${yr(y)}: `, h("b", {}, `${nSure}`), ` of these manuscripts certainly existed`, nMaybe ? [", and ", h("b", {}, `${nMaybe}`), " more possibly (their dates are uncertain)"] : "", "."),
+      h("p", { class: "small" }, h("b", {}, "Old Testament books with a surviving copy: "), cnt(ot), " of 39"), grid(ot),
+      h("p", { class: "small" }, h("b", {}, "New Testament books: "), cnt(nt), " of 27"), grid(nt),
+      h("p", { class: "small muted" }, h("span", { class: "tl-bk sure key" }, ""), " surely copied by then · ", h("span", { class: "tl-bk maybe key" }, ""), " possibly, if the earliest date estimate is right · tap a book to read it"));
+  };
+  slider.addEventListener("input", () => set(fy(slider.value / 1000)));
+  const jump = (y) => { slider.value = Math.round(fx(y) * 1000); set(y); };
+  const start = 200; slider.value = Math.round(fx(start) * 1000);
+  const wrap = h("section", { class: "card tl-card" },
+    h("h2", {}, "Drag through time"),
+    h("p", { class: "small muted" }, "Each bar is a manuscript, spanning the range of dates scholars give it. Pale dashed bars have debated dates. Tap a bar for details; drag the slider to see which books survive in a copy by that year."),
+    h("div", { class: "tl-scroll" }, svg),
+    h("div", { class: "tl-ctl" }, slider, label),
+    h("div", { class: "chips" }, [[-100, "100 BC"], [68, "AD 68 (Qumran)"], [200, "AD 200"], [300, "AD 300"], [400, "AD 400"], [1008, "AD 1008"]].map(([y, l]) => h("button", { class: "chip", onclick: () => jump(y) }, l))),
+    out);
+  set(start);
+  return wrap;
+}
+
+// ================================================================ interactive: quizzes
+const QUIZZES = {
+  mss: ["📜", "Which copy is older?", "The oldest manuscripts of the Bible"],
+  firsts: ["🌱", "Was it first?", "Good ideas the Bible introduced — and what came before"],
+  written: ["🕰", "Which was written first?", "When the parts of the Hebrew Bible were written"],
+  mixed: ["🎯", "Mixed", "A bit of everything"],
+};
+const shuffle = (a) => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+async function quizQuestions(set) {
+  const qs = [];
+  if (set === "mss" || set === "mixed") {
+    const L = mss.items.filter((m) => m.range);
+    for (let t = 0; t < 200 && qs.length < (set === "mixed" ? 3 : 8); t++) {
+      const [a, b] = shuffle(L);
+      if (!(a.range[1] < b.range[0] || b.range[1] < a.range[0]) || Math.abs(a.y - b.y) < 40) continue;
+      if (qs.some((q) => q.ids.includes(a.id) && q.ids.includes(b.id))) continue;
+      const older = a.range[1] < b.range[0] ? a : b;
+      qs.push({ ids: [a.id, b.id], q: "Which of these copies is older?", opts: [a.name, b.name], ans: [a, b].indexOf(older),
+        why: `${a.name}: ${a.short || a.date}. ${b.name}: ${b.short || b.date}.`, open: () => msPanel(older), openLabel: older.name });
+    }
+  }
+  if (set === "firsts" || set === "mixed") {
+    if (!firsts) firsts = (await getJSON("../bible-firsts.json")) || { items: [], ratings: {} };
+    const keys = Object.keys(firsts.ratings);
+    for (const x of shuffle(firsts.items).slice(0, set === "mixed" ? 3 : 8))
+      qs.push({ q: `“${x.title}” — was the Bible first?`, opts: keys.map((k) => firsts.ratings[k][0]), ans: keys.indexOf(x.rating),
+        why: x.first, open: () => { location.hash = `#/firsts?q=${encodeURIComponent(x.title.split(" ").slice(0, 3).join(" "))}`; }, openLabel: "the full entry" });
+  }
+  if (set === "written" || set === "mixed") {
+    const sw = (await getJSON("../set-written.json"))?.items || [];
+    for (let t = 0; t < 300 && qs.filter((q) => q.sw).length < (set === "mixed" ? 2 : 8); t++) {
+      const [a, b] = shuffle(sw);
+      if (!(a.w[1] < b.w[0] || b.w[1] < a.w[0])) continue;
+      if (qs.some((q) => q.sw && q.ids.includes(a.label) && q.ids.includes(b.label))) continue;
+      const first = a.w[1] < b.w[0] ? a : b;
+      const d = (x) => `${x.label}: written c. ${-x.w[0]}${x.w[0] === x.w[1] ? "" : "–" + -x.w[1]} BC${x.wNote ? " (" + x.wNote + ")" : ""}`;
+      qs.push({ sw: true, ids: [a.label, b.label], q: "Which was written first, according to most historians?", opts: [a.label, b.label], ans: [a, b].indexOf(first),
+        why: `${d(a)}. ${d(b)}. These are scholarly estimates, and some are debated.`, open: () => { location.hash = "#/setwritten"; }, openLabel: "the timeline" });
+    }
+  }
+  return shuffle(qs);
+}
+async function viewQuiz(p) {
+  const set = QUIZZES[p[0]] ? p[0] : null;
+  if (!set) {
+    fill(main(), h("h1", {}, "Quizzes"), h("p", { class: "lead" }, "Test yourself — every answer explains why and links to the full entry."),
+      h("div", { class: "study-grid" }, Object.entries(QUIZZES).map(([k, [ic, t, d]]) => h("a", { class: "card study-card", href: `#/quiz/${k}` }, h("div", { class: "study-icon" }, ic), h("div", {}, h("strong", {}, t), h("p", { class: "small muted" }, d))))));
+    return;
+  }
+  fill(main(), loading());
+  const qs = await quizQuestions(set);
+  let i = 0, score = 0;
+  const [ic, title] = QUIZZES[set];
+  const box = h("div", { class: "quiz" });
+  const render = () => {
+    if (i >= qs.length) {
+      const url = `${location.origin}${location.pathname}#/quiz/${set}`;
+      const text = `I scored ${score}/${qs.length} on the Bible Sources quiz “${title}”. Try it:`;
+      fill(box, h("div", { class: "card quiz-end" }, h("h2", {}, `${score} / ${qs.length}`),
+        h("p", {}, score === qs.length ? "Perfect score!" : score >= qs.length * 0.7 ? "Very good." : "Each answer links to its entry if you'd like to learn more."),
+        h("div", { class: "row" }, h("button", { class: "btn primary", onclick: () => viewQuiz([set]) }, "New questions"),
+          h("button", { class: "btn", onclick: async () => { if (navigator.share) { try { await navigator.share({ title: "Bible Sources quiz", text, url }); } catch {} } else { await navigator.clipboard?.writeText(`${text} ${url}`); alertless("Link copied"); } } }, "Share my score"),
+          h("a", { class: "btn", href: "#/quiz" }, "Other quizzes"))));
+      return;
+    }
+    const q = qs[i];
+    const why = h("div", { class: "quiz-why" });
+    const btns = q.opts.map((o, k) => h("button", { class: "quiz-opt", onclick: () => {
+      if (btns.some((b) => b.disabled)) return;
+      btns.forEach((b, j) => { b.disabled = true; if (j === q.ans) b.classList.add("right"); else if (j === k) b.classList.add("wrong"); });
+      if (k === q.ans) score++;
+      fill(why, h("p", {}, h("b", {}, k === q.ans ? "✓ Right. " : "✗ Not quite. "), q.why),
+        h("div", { class: "row" }, h("button", { class: "btn primary", onclick: () => { i++; render(); window.scrollTo(0, 0); } }, i + 1 < qs.length ? "Next question ›" : "See my score"),
+          q.open ? h("button", { class: "linkish", onclick: q.open }, `Open ${q.openLabel} ›`) : null));
+    } }, o));
+    fill(box, h("p", { class: "small muted" }, `Question ${i + 1} of ${qs.length} · score ${score}`), h("h2", { class: "quiz-q" }, q.q), h("div", { class: "quiz-opts" }, btns), why);
+  };
+  fill(main(), h("h1", {}, ic, " ", title), box);
+  render();
+}
+function alertless(msg) { const t = h("div", { class: "toast" }, msg); document.body.append(t); setTimeout(() => t.remove(), 2000); }
