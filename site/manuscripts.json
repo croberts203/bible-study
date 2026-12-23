@@ -1,5 +1,5 @@
 {
- "intro": "The earliest surviving copy of each verse. For many verses the oldest copy is a fragment; when the oldest copy of a book doesn't preserve the verse, the app says so and gives the oldest copy known to contain it. Dates of early papyri are estimated from handwriting and are approximate. For exact verse contents of New Testament manuscripts, see the official register kept by the Institute for New Testament Textual Research (INTF), Münster.",
+ "intro": "The earliest surviving copy of each verse. For many verses the oldest copy is a fragment; when the oldest copy of a book doesn't preserve the verse, the app says so and gives the oldest copy known to contain it. Dates of early papyri are mostly estimated from handwriting alone, which can only give a range — often a century or more. Several famous papyri (𝔓4, 𝔓66, 𝔓75 and others) are now argued to be later than the dates usually quoted; each entry notes where the date is debated. For exact verse contents of New Testament manuscripts, see the official register kept by the Institute for New Testament Textual Research (INTF), Münster.",
  "items": [
   {
    "id": "ketef-hinnom",
@@ -805,8 +805,8 @@
    "catalog": "𝔓66 (P. Bodmer II)",
    "kind": "Papyrus codex",
    "lang": "Greek",
-   "date": "c. AD 200",
-   "y": 200,
+   "date": "Debated: traditionally c. 200; handwriting allows mid-2nd to mid-4th century (Nongbri argues early–mid 4th)",
+   "y": 280,
    "contents": [
     "John.1.1-6.11",
     "John.6.35-14.26",
@@ -820,7 +820,7 @@
     "where": "Upper Egypt, near Dishna (part of the 'Bodmer Papyri' find)",
     "when": "Found c. 1952; published 1956",
     "who": "Bought by the Swiss collector Martin Bodmer",
-    "context": "The Bodmer papyri apparently came from a monastery library of the Pachomian monks, buried in a jar. P66 is a nearly complete copy of John; it lacks the story of the woman taken in adultery (7:53–8:11)."
+    "context": "P66 is a nearly complete copy of John; it lacks the story of the woman taken in adultery (7:53–8:11). It belongs to the 'Bodmer papyri', bought from dealers after a find near Dishna; whether they came from a Pachomian monastery library (James Robinson) or another collection is disputed. Its date of c. 200 rests on comparisons with other papyri that are themselves dated only by handwriting; Brent Nongbri (2014) finds its closest securely dated parallels, and its book format, in the 4th century."
    },
    "note": "Contents listed by the main surviving passages; see the INTF Liste for exact verses.",
    "links": [
@@ -845,13 +845,18 @@
      "kind": "scholarship"
     },
     {
-     "label": "Brent Nongbri, God's Library: The Archaeology of the Earliest Christian Manuscripts (Yale University Press, 2018) — on how these papyri are dated",
-     "url": "https://search.worldcat.org/search?q=Nongbri%20God%27s%20Library",
+     "label": "Philip W. Comfort & David P. Barrett, The Text of the Earliest New Testament Greek Manuscripts (2001)",
+     "url": "https://search.worldcat.org/search?q=Comfort%20Barrett%20Text%20of%20the%20Earliest%20New%20Testament%20Greek%20Manuscripts",
      "kind": "scholarship"
     },
     {
-     "label": "Philip W. Comfort & David P. Barrett, The Text of the Earliest New Testament Greek Manuscripts (2001)",
-     "url": "https://search.worldcat.org/search?q=Comfort%20Barrett%20Text%20of%20the%20Earliest%20New%20Testament%20Greek%20Manuscripts",
+     "label": "Brent Nongbri, 'The Limits of Palaeographic Dating of Literary Papyri: Some Observations on the Date and Provenance of P.Bodmer II (P66)', Museum Helveticum 71 (2014) — free PDF",
+     "url": "https://brentnongbri.com/wp-content/uploads/2026/12/nongbri-pbodmer-2-mh-2014.pdf",
+     "kind": "scholarship"
+    },
+    {
+     "label": "Brent Nongbri, God's Library: The Archaeology of the Earliest Christian Manuscripts (Yale University Press, 2018), ch. 8, 'Fabricating a Second-Century Codex of the Four Gospels' (pp. 247–268)",
+     "url": "https://search.worldcat.org/search?q=Nongbri%20God%27s%20Library",
      "kind": "scholarship"
     }
    ],
@@ -866,8 +871,8 @@
    "catalog": "𝔓75 (P. Bodmer XIV–XV)",
    "kind": "Papyrus codex",
    "lang": "Greek",
-   "date": "c. AD 200–250 (some c. 175–225)",
-   "y": 215,
+   "date": "Debated: traditionally c. 175–225; late 2nd to 4th century possible (Nongbri: 4th century as likely or more)",
+   "y": 280,
    "contents": [
     "Luke.3.18-18.18",
     "Luke.22.4-24.53",
@@ -881,7 +886,7 @@
     "where": "Upper Egypt (Bodmer find)",
     "when": "Found c. 1952; published 1961",
     "who": "Bodmer; sold in 2006 and donated to the Vatican",
-    "context": "The oldest copy of Luke; its text is very close to Codex Vaticanus, showing that Vaticanus' text existed a century earlier."
+    "context": "The oldest substantial copy of Luke. Its text agrees with Codex Vaticanus (4th century) about 90% of the time or more in Luke and John. That agreement was long taken as proof that Vaticanus' kind of text already existed around 200; if 𝔓75 itself is 4th-century, as Brent Nongbri (2016) argues from its closest dated handwriting parallels, its book format and the other Bodmer books found with it, it no longer shows that."
    },
    "note": "Contents listed by the main surviving passages; see the INTF Liste for exact verses.",
    "links": [
@@ -905,13 +910,23 @@
      "kind": "scholarship"
     },
     {
-     "label": "Brent Nongbri, God's Library: The Archaeology of the Earliest Christian Manuscripts (Yale University Press, 2018) — on how these papyri are dated",
-     "url": "https://search.worldcat.org/search?q=Nongbri%20God%27s%20Library",
+     "label": "Philip W. Comfort & David P. Barrett, The Text of the Earliest New Testament Greek Manuscripts (2001)",
+     "url": "https://search.worldcat.org/search?q=Comfort%20Barrett%20Text%20of%20the%20Earliest%20New%20Testament%20Greek%20Manuscripts",
      "kind": "scholarship"
     },
     {
-     "label": "Philip W. Comfort & David P. Barrett, The Text of the Earliest New Testament Greek Manuscripts (2001)",
-     "url": "https://search.worldcat.org/search?q=Comfort%20Barrett%20Text%20of%20the%20Earliest%20New%20Testament%20Greek%20Manuscripts",
+     "label": "Brent Nongbri, 'Reconsidering the Place of Papyrus Bodmer XIV–XV (P75) in the Textual Criticism of the New Testament', Journal of Biblical Literature 135 (2016) — free PDF",
+     "url": "https://brentnongbri.com/wp-content/uploads/2020/01/nongbri-pbodmer-xiv-xv-jbl-2016-offprint.pdf",
+     "kind": "scholarship"
+    },
+    {
+     "label": "Novum Testamentum 68.4 — article on the date of 𝔓75 (recommended by Brent Nongbri)",
+     "url": "https://brill.com/view/journals/nt/68/4/article-p518_7.xml",
+     "kind": "scholarship"
+    },
+    {
+     "label": "Brent Nongbri, God's Library: The Archaeology of the Earliest Christian Manuscripts (Yale University Press, 2018), ch. 8, 'Fabricating a Second-Century Codex of the Four Gospels' (pp. 247–268)",
+     "url": "https://search.worldcat.org/search?q=Nongbri%20God%27s%20Library",
      "kind": "scholarship"
     }
    ],
@@ -926,7 +941,7 @@
    "catalog": "𝔓64 + 𝔓67 (Magdalen Gr. 17; P. Barc. 1)",
    "kind": "Papyrus codex",
    "lang": "Greek",
-   "date": "c. AD 200",
+   "date": "Usually c. AD 200 (by handwriting; debated)",
    "y": 200,
    "contents": [
     "Matt.3.9",
@@ -945,7 +960,7 @@
     "where": "Luxor, Egypt (bought by a chaplain)",
     "when": "1901",
     "who": "Rev. Charles Huleatt gave the Oxford fragments to Magdalen College",
-    "context": "In 1994 Carsten Thiede claimed a 1st-century date, which papyrologists rejected; the standard date is c. 200."
+    "context": "In 1994 Carsten Thiede claimed a 1st-century date, which papyrologists rejected. It is often said to come from the same book as 𝔓4, making a 2nd-century four-Gospel codex; Brent Nongbri (God's Library, 2018) shows that the evidence for that link and for the early date is weak."
    },
    "note": "Contents listed by the main surviving passages; see the INTF Liste for exact verses.",
    "links": [
@@ -969,13 +984,13 @@
      "kind": "scholarship"
     },
     {
-     "label": "Brent Nongbri, God's Library: The Archaeology of the Earliest Christian Manuscripts (Yale University Press, 2018) — on how these papyri are dated",
-     "url": "https://search.worldcat.org/search?q=Nongbri%20God%27s%20Library",
+     "label": "Philip W. Comfort & David P. Barrett, The Text of the Earliest New Testament Greek Manuscripts (2001)",
+     "url": "https://search.worldcat.org/search?q=Comfort%20Barrett%20Text%20of%20the%20Earliest%20New%20Testament%20Greek%20Manuscripts",
      "kind": "scholarship"
     },
     {
-     "label": "Philip W. Comfort & David P. Barrett, The Text of the Earliest New Testament Greek Manuscripts (2001)",
-     "url": "https://search.worldcat.org/search?q=Comfort%20Barrett%20Text%20of%20the%20Earliest%20New%20Testament%20Greek%20Manuscripts",
+     "label": "Brent Nongbri, God's Library: The Archaeology of the Earliest Christian Manuscripts (Yale University Press, 2018), ch. 8, 'Fabricating a Second-Century Codex of the Four Gospels' (pp. 247–268)",
+     "url": "https://search.worldcat.org/search?q=Nongbri%20God%27s%20Library",
      "kind": "scholarship"
     }
    ],
@@ -990,8 +1005,8 @@
    "catalog": "𝔓4 (Paris, BnF Suppl. Gr. 1120)",
    "kind": "Papyrus codex",
    "lang": "Greek",
-   "date": "c. AD 200",
-   "y": 200,
+   "date": "Debated: late 2nd to 4th century (often given as c. 200)",
+   "y": 260,
    "contents": [
     "Luke.1.58-1.59",
     "Luke.1.62-2.1",
@@ -1005,10 +1020,10 @@
    "books": [],
    "location": "Bibliothèque nationale de France, Paris",
    "found": {
-    "where": "Coptos (Qift), Egypt — used as binding in a codex of Philo",
-    "when": "1889",
-    "who": "Found by Vincent Scheil",
-    "context": "Many scholars think it came from the same book as 𝔓64/67, a four-Gospel codex."
+    "where": "Unknown — it came to light with a codex of Philo that was long said to have been found walled up in a house at Coptos (Qift), Egypt",
+    "when": "Published by Jean-Vincent Scheil in the 1890s",
+    "who": "Acquired by Jean-Vincent Scheil, a French scholar then working in Egypt",
+    "context": "The usual story — that these leaves of Luke were stuffed into the binding of a late-3rd-century Philo codex hidden in a wall, so they must be older still — does not hold up. Brent Nongbri's archival research (God's Library, 2018) found that Scheil reported the Luke leaves lying loose between pages of the Philo codex, not inside its binding, and that the codex most likely came through the antiquities market, so where it was found is unknown. Without that context the date rests on handwriting alone, and the range of possible dates extends into the 4th century. The popular claim that 𝔓4 and 𝔓64/67 are parts of one 2nd-century four-Gospel book is therefore not secure."
    },
    "note": "Contents listed by the main surviving passages; see the INTF Liste for exact verses.",
    "links": [
@@ -1032,13 +1047,18 @@
      "kind": "scholarship"
     },
     {
-     "label": "Brent Nongbri, God's Library: The Archaeology of the Earliest Christian Manuscripts (Yale University Press, 2018) — on how these papyri are dated",
+     "label": "Philip W. Comfort & David P. Barrett, The Text of the Earliest New Testament Greek Manuscripts (2001)",
+     "url": "https://search.worldcat.org/search?q=Comfort%20Barrett%20Text%20of%20the%20Earliest%20New%20Testament%20Greek%20Manuscripts",
+     "kind": "scholarship"
+    },
+    {
+     "label": "Brent Nongbri, God's Library: The Archaeology of the Earliest Christian Manuscripts (Yale University Press, 2018), ch. 8, 'Fabricating a Second-Century Codex of the Four Gospels' (pp. 247–268)",
      "url": "https://search.worldcat.org/search?q=Nongbri%20God%27s%20Library",
      "kind": "scholarship"
     },
     {
-     "label": "Philip W. Comfort & David P. Barrett, The Text of the Earliest New Testament Greek Manuscripts (2001)",
-     "url": "https://search.worldcat.org/search?q=Comfort%20Barrett%20Text%20of%20the%20Earliest%20New%20Testament%20Greek%20Manuscripts",
+     "label": "Brent Nongbri's open-access papyrological articles",
+     "url": "https://brentnongbri.com/open-access-articles/",
      "kind": "scholarship"
     }
    ],

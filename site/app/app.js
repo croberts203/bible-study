@@ -2477,6 +2477,8 @@ function msPanel(m, forBook) {
     h("table", { class: "readings" },
       h("tr", {}, h("th", {}, "Catalogue"), h("td", {}, m.catalog)),
       h("tr", {}, h("th", {}, "Date"), h("td", {}, m.date)),
+      /^Papyrus codex/.test(m.kind) && m.y > 0 ? h("tr", {}, h("th", {}, "How it's dated"), h("td", { class: "small" },
+        "By handwriting alone — no dated colophon or securely dated find. Such estimates give a range, often a century or more, and several early papyri have been argued to be later than usually quoted (see Brent Nongbri's work in the sources).")) : null,
       h("tr", {}, h("th", {}, "Material & language"), h("td", {}, `${m.kind} · ${m.lang}`)),
       h("tr", {}, h("th", {}, "Held at"), h("td", {}, m.location)),
       forBook && m.byBook?.[forBook] ? h("tr", {}, h("th", {}, `${book(forBook)?.name} copies`), h("td", {}, m.byBook[forBook])) : null,
