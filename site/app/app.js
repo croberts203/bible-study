@@ -1457,13 +1457,15 @@ function periodPanel(p) {
     books.length ? [h("h3", {}, "Books set in or written in this period"), h("p", {}, books.map((b, i) => [i ? ", " : "", h("a", { href: `#/read/${b.osis}/1`, onclick: closePanel }, b.name)]))] : null,
     (() => { const arts = history.artifacts.filter((a) => a.refs.some((r) => periodsFor(parseOsis(r).b, parseOsis(r).c).includes(p)));
       return arts.length ? [h("h3", {}, "Archaeology"), h("ul", {}, arts.map((a) => h("li", {}, h("button", { class: "linkish", onclick: () => artifactPanel(a) }, a.name), ` (${a.date})`)))] : null; })(),
+    readingBlock(ctxRefs.periods[p.id], `${p.name} ancient Israel history`),
     h("p", {}, h("a", { href: "#/history", onclick: closePanel }, "Full timeline ›")));
 }
 function artifactPanel(a) {
   openPanel(a.name,
     h("p", {}, h("strong", {}, a.date), " · ", h("span", { class: "muted" }, a.where)),
     h("p", {}, a.what),
-    h("h3", {}, "Related passages"), h("ul", {}, a.refs.map((r) => h("li", {}, refLink(r)))));
+    h("h3", {}, "Related passages"), h("ul", {}, a.refs.map((r) => h("li", {}, refLink(r)))),
+    readingBlock(ctxRefs.artifacts[a.id], `${a.name} archaeology Bible`));
 }
 function claimsSection(filter) {
   const groups = history.claimGroups || {};
@@ -2095,6 +2097,7 @@ async function boot() {
   const [au, ms, ew] = await Promise.all(["../authorship.json", "../manuscripts.json", "../early-writings.json"].map(getJSON));
   if (au) auth = au; if (ms) mss = ms; if (ew) early = ew;
   canons = (await getJSON("../canons.json")) || canons;
+  ctxRefs = (await getJSON("../ctx-refs.json")) || ctxRefs;
   bias = (await getJSON("../translation-bias.json")) || bias;
   intros = (await getJSON("../book-intros.json")) || {};
   anc = (await getJSON("../ancient-sources.json")) || anc;
@@ -3323,6 +3326,13 @@ function ctxRefLink(r, bk, c) {
   const label = fmtRef(v ? r : `${b}.${ch}`);
   return here ? h("strong", {}, label) : h("a", { href: `#/read/${b}/${ch}${v ? "/" + v : ""}`, onclick: closePanel }, label);
 }
+function readingBlock(list, scholarQ) {
+  if (!list?.length && !scholarQ) return null;
+  return [h("h3", {}, "References and further reading"),
+    h("ul", { class: "refs" }, (list || []).map((x) => h("li", {}, h("a", { href: x.u, target: "_blank", rel: "noopener" }, x.t), h("span", { class: "muted small" }, " · Wikipedia"))),
+      scholarQ ? h("li", {}, h("a", { href: "https://scholar.google.com/scholar?q=" + encodeURIComponent(scholarQ), target: "_blank", rel: "noopener" }, "Scholarly articles on this"), h("span", { class: "muted small" }, " · Google Scholar")) : null),
+    list?.length ? h("p", { class: "muted tiny" }, "Wikipedia is a starting point: each article's own references lead to the primary sources and the scholarship.") : null];
+}
 function chapterCtxPanel(bk, c) {
   const x = ctxFor(bk.osis, c); if (!x) return;
   const s = x.sec; const gs = groupsFor(bk.osis, c);
@@ -3340,6 +3350,7 @@ function chapterCtxPanel(bk, c) {
       h("div", { class: "small" }, g.refs.map((r, i) => [i ? " · " : "", ctxRefLink(r, bk, c)])),
       g.note ? h("div", { class: "small muted" }, g.note) : null))] : null,
     ev.length ? [h("h3", {}, "Evidence outside the Bible"), h("ul", {}, ev.map((a) => h("li", {}, h("button", { class: "linkish", onclick: () => ancientPanel(a) }, a.title))))] : null,
+    s ? readingBlock(ctxRefs.sections[`${bk.osis}:${s.ch[0]}`], `${s.title} ${bk.name} historical context`) : null,
     h("p", {}, h("a", { class: "btn", href: `#/ask?q=${encodeURIComponent(`What was happening historically when ${bk.name} ${c} was written, and what was it set against?`)}`, onclick: closePanel }, "💬 Ask a question about this chapter's history")),
     h("p", { class: "muted tiny" }, "Dates and authorship follow mainstream historical scholarship; where scholars disagree, the text says so. Traditional views are given in the book introduction."));
 }
@@ -3795,6 +3806,7 @@ async function viewQuiz(p) {
 function alertless(msg) { const t = h("div", { class: "toast" }, msg); document.body.append(t); setTimeout(() => t.remove(), 2000); }
 
 // ================================================================ church traditions and canons
+let ctxRefs = { sections: {}, periods: {}, artifacts: {} };
 let canons = { books: [], churches: [], statuses: {}, sources: {}, psalmTable: [] };
 const tradition = () => canons.churches.find((x) => x.id === settings.tradition) || null;
 const tradBooks = () => { const t = tradition(); return t ? canons.books.filter((b) => b.en && t.status[b.id] && t.status[b.id] !== "-") : []; };
