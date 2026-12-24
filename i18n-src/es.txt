@@ -1,0 +1,918 @@
+0|Bible Sources
+1|Leer
+2|Estudio
+3|NT vs hebreo
+4|NT/hebreo
+5|Pasajes difíciles
+6|Difíciles
+7|Comparar
+8|Preguntar
+9|Preguntar
+10|Más
+11|Busca, pregunta o ve a Juan 3:16
+12|(Diccionario bíblico de Easton, 1897)
+13|(cronología tradicional)
+14|Clave de colores ›
+15|Las 85 mayores diferencias entre el Nuevo Testamento y la Biblia hebrea
+16|Un recorrido narrado de 9 minutos por todas las funciones (en inglés).
+17|Un tema (en inglés), p. ej. tempt, divorce, Sabbath, faith, Satan…
+18|Una línea de tiempo de cada parte de la Biblia hebrea: la fecha de su relato junto a la fecha en que los estudiosos creen que se escribió.
+19|Abreviaturas:
+20|Información y fuentes
+21|Unas 1.500 Biblias en más de 1.100 idiomas de la HelloAO Free Use Bible API, cargadas mientras lees. Escribe un idioma o un nombre:
+22|Afirma
+23|Todas las comprobaciones históricas ›
+24|También en:
+25|Fuentes antiguas fuera de la Biblia
+26|El arameo en la Biblia
+27|Arameo, no hebreo.
+28|Arqueología
+29|La arqueología y la Biblia
+30|Preguntar (IA)
+31|Preguntar (BibleFacts IA)
+32|Pregunta lo que quieras, o nombra una profecía que creas que se cumplió, p. ej. 'Ezequiel 26: Tiro fue destruida y nunca reconstruida'
+33|Pregunta lo que quieras o pon a prueba una profecía que creas cumplida. BibleFacts revisa el hebreo, los versículos de alrededor y la historia, y responde en tu idioma.
+34|Audio
+35|Lecturas de fondo
+36|Copia de seguridad
+37|Creyentes
+38|Vigilancia de sesgos
+39|BibleFacts IA
+40|Rollos bíblicos y la copia más antigua de cada versículo ›
+41|Los enlaces de libros abren una búsqueda en el catálogo de bibliotecas (WorldCat) para encontrar un ejemplar cerca de ti.
+42|Los enlaces de libros abren el catálogo de bibliotecas (WorldCat) para encontrar un ejemplar.
+43|Libros ambientados o escritos en este periodo
+44|Por capítulo
+45|Capítulos que van juntos
+46|Comprobando voces…
+47|Elegido de la biblioteca:
+48|Borrar
+49|La sincronización en la nube aún no está activa. Tus notas y resaltados se guardan en este navegador; usa Guardado → Descargar copia para moverlos.
+50|Clave de colores
+51|Explicaciones habituales
+52|Comparar un versículo en hebreo/griego e inglés
+53|Comparar cualquier versículo ›
+54|Comparar lado a lado
+55|Contacto / informar de un error
+56|Contradicciones
+57|Las traducciones con derechos de autor (NIV, ESV, NASB, NRSVue…) no pueden incluirse completas:
+58|Referencias cruzadas
+59|Lista seleccionada de diferencias clave ›
+60|Pasajes difíciles
+61|Cada una con su contexto original completo: quién, qué, cuándo y por qué.
+62|Escritos cristianos primitivos y Rollos del Mar Muerto
+63|Escritos cristianos primitivos y los Rollos del Mar Muerto
+64|Envíame un enlace
+65|Todas las citas de la Biblia hebrea en el NT
+66|Todas las citas de la Biblia hebrea en el Nuevo Testamento
+67|Cada lugar donde el Nuevo Testamento cita, vuelve a contar o interpreta la Biblia hebrea de otra manera, lado a lado y con el motivo.
+68|Cada cadena de citas: hebreo → Septuaginta → Nuevo Testamento ›
+69|Cada tema muestra la lectura tradicional y lo que concluyen los historiadores, con las fuentes para que puedas comprobarlo.
+70|Todas las traducciones de esta app
+71|Cada traducción clasificada según conserve el sentido original en los pasajes donde más importa.
+72|Cada traducción valorada de literal a paráfrasis, con recomendaciones.
+73|Pruebas fuera de la Biblia
+74|Notas explicativas
+75|Explicaciones de:
+76|Buscar
+77|Busca una herramienta… (p. ej. profecía, Pablo, Septuaginta)
+78|Encontrados automáticamente (versículos que afirman o niegan y comparten palabras clave). Son pistas que comprobar, no conclusiones.
+79|Entrada completa de la Septuaginta ›
+80|Explicación completa
+81|Introducción completa ›
+82|Línea de tiempo completa ›
+83|Lecturas adicionales
+84|Génesis 1 en hebreo
+85|Génesis 1:1 como se habría visto en cada época. En el lector, el menú de escritura hebrea cambia todo el texto.
+86|Dios, la Ley, el Mesías, Satanás y el más allá en la Biblia hebrea frente al Nuevo Testamento.
+87|Va con:
+88|Texto griego:
+89|Pasajes de la Biblia hebrea usados fuera de contexto
+90|Biblia hebrea vs Septuaginta
+91|Palabras hebreas y griegas para este tema
+92|Escritura hebrea:
+93|Texto hebreo vs griego
+94|El hebreo vs la Septuaginta griega
+95|Hebreo → Septuaginta griega → Nuevo Testamento: qué texto siguió el Nuevo Testamento.
+96|Hebreo → Septuaginta → Nuevo Testamento
+97|Resaltado: los versículos que usa la profecía o la cita.
+98|Historiadores
+99|Historiadores y lectores judíos
+100|Contexto histórico ›
+101|Periodo histórico
+102|Historia
+103|Historia y ubicación
+104|Historia de la Septuaginta
+105|Historia fuera de la Biblia
+106|Historia:
+107|¿Qué tan fiel es mi traducción?
+108|Cómo se relaciona con la Biblia
+109|Cómo se encontró
+110|Cómo lo interpretan los lectores
+111|Cómo nos llegó el texto hebreo
+112|Cómo la Septuaginta se convirtió en el Antiguo Testamento cristiano, y por qué los judíos la reemplazaron
+113|Cómo trató la Septuaginta este versículo ›
+114|Cómo funciona la clasificación
+115|Cómo lo presenta el texto:
+116|Cómo funciona esta lista
+117|Cómo usar esta app
+118|Introducción a este capítulo
+119|Introducciones a los 66 libros
+120|Introducciones a los libros
+121|Juan 1 en griego
+122|Más información
+123|Licencia
+124|Los enlaces abren sitios externos. Esta app no revisa ni respalda los resultados de búsqueda.
+125|Cargando…
+126|Buscar un tema
+127|Pruebas de manuscritos
+128|Más: citas del hebreo, la Septuaginta y el Nuevo Testamento ›
+129|Niega
+130|Nuevo Testamento
+131|Nuevo Testamento vs Biblia hebrea
+132|Nuevo Testamento vs Biblia hebrea ›
+133|El Nuevo Testamento vs la Biblia hebrea
+134|El Nuevo Testamento vs la Biblia hebrea (85 mayores diferencias)
+135|Siguiente ›
+136|Aún no hay contradicciones seleccionadas sobre este tema; mira los resultados automáticos abajo.
+137|Sin entrada en el diccionario.
+138|No se encontraron diferencias en este nivel.
+139|Sin resultados.
+140|Ninguno.
+141|No disponible.
+142|Nota
+143|Notas
+144|Nada en la biblioteca coincide. Prueba un versículo (p. ej. 'Isaías 7:14') o una palabra de tema.
+145|Nada coincide con estos filtros.
+146|Nada todavía.
+147|Nada todavía. Toca ☆ Guardar respuesta bajo cualquier respuesta de BibleFacts.
+148|Copias más antiguas:
+149|Manuscrito más antiguo
+150|Solo en la Septuaginta
+151|Otras opiniones
+152|Pruebas externas
+153|Pasajes que supuestamente la cumplen
+154|Periodos, contexto de cada libro y cómo se puso por escrito el texto hebreo.
+155|Elige una pregunta abajo. Todo aquí también está enlazado desde las notas de colores junto a los versículos mientras lees.
+156|Traducciones populares que no están en la app
+157|Textos primarios
+158|Privacidad y condiciones ›
+159|Profecías en contexto
+160|Profecías en su contexto original
+161|Profecías en este libro
+162|Profecías que el Nuevo Testamento aplica a Jesús
+163|Cadenas de citas
+164|Lee la Biblia en español (o en más de 30 idiomas) junto al hebreo y el griego originales.
+165|Leer la fuente
+166|Lee toda la Biblia con un plan.
+167|Lectura
+168|Planes de lectura
+169|Recomendaciones
+170|Entradas relacionadas
+171|Pasajes relacionados
+172|Herramientas relacionadas:
+173|Restaurar desde archivo
+174|Guardar
+175|Guardar nota
+176|Guardado
+177|Marcadores, resaltados y notas guardados
+178|Revisa cualquier libro versículo a versículo ›
+179|Revisa cualquier libro: hebreo vs Septuaginta, versículo a versículo ›
+180|Estudiosos
+181|Erudición
+182|Puntuaciones por familia de traducciones
+183|Escritura
+184|Buscar
+185|Busca pasajes difíciles (en inglés), p. ej. Midian, Jericho, slavery, Judges 19
+186|Buscando en la biblioteca…
+187|Buscar… (p. ej. Isaiah, Psalm 110, virgin, Septuagint)
+188|Buscar… (p. ej. virgin, Jonah, Moses, Paul)
+189|Ver todas las citas de la Biblia hebrea en el Nuevo Testamento (289) ›
+190|Mostrar
+191|Mostrar todo
+192|Mostrar más
+193|Mostrar personas, lugares y sucesos bajo cada versículo
+194|Diferencias menores de redacción:
+195|Fuente:
+196|Velocidad
+197|Notas de estudio (letras de colores)
+198|Herramientas de estudio
+199|Sincronizar entre dispositivos
+200|Enseñanzas que difieren
+201|Enseñanzas que difieren ›
+202|Diferencias de texto entre manuscritos
+203|Texto no disponible.
+204|Tamaño del texto
+205|Textos y datos
+206|Textos lado a lado, con tu veredicto ›
+207|Diferencias textuales
+208|La Biblia y el registro histórico
+209|Los Rollos del Mar Muerto
+210|El versículo hebreo en contexto
+211|El texto de la Septuaginta no está disponible.
+212|Los pasajes bíblicos
+213|El texto bíblico
+214|El manuscrito más antiguo que se conserva de cada versículo: dónde está y cómo se encontró.
+215|Las copias más antiguas
+216|Los manuscritos más antiguos
+217|No se pudo conectar con la biblioteca en línea.
+218|El original vs las Biblias en inglés
+219|Los textos
+220|El versículo en contexto
+221|Tema visual
+222|Línea de tiempo
+223|Línea de tiempo con fechas académicas ›
+224|Consejo: toca cualquier palabra hebrea o griega en el lector para buscar todos los lugares donde aparece.
+225|Tema: buscar contradicciones
+226|Clasificación de fidelidad de las traducciones
+227|Traducciones:
+228|Prueba:
+229|Líneas verticales:
+230|Traducciones conocidas que no se pueden incluir
+231|Qué dice
+232|Qué muestra sobre la Biblia
+233|Qué imprimen las traducciones
+234|Lo que dice toda la Biblia sobre un tema, y dónde discrepa.
+235|Qué hace el autor con el texto
+236|Cuándo se escribió cada libro, por quién según la tradición y según los historiadores, y por qué.
+237|Cuándo ocurre vs cuándo se escribió
+238|Dónde encaja cada parte de la Biblia en el tiempo, qué ha encontrado la arqueología y cómo nos llegó el texto hebreo.
+239|Dónde la Septuaginta griega cambió el texto hebreo ›
+240|Dónde difieren las citas del hebreo, la Septuaginta y el Nuevo Testamento ›
+241|Dónde el Nuevo Testamento lee la Biblia hebrea fuera de contexto
+242|Dónde lo usa el Nuevo Testamento
+243|Dónde la Septuaginta se aparta del hebreo
+244|Dónde difieren los textos
+245|¿Qué traducción es la mejor?
+246|¿Qué traducción debo leer?
+247|¿Qué traducción debo leer? ›
+248|¿Quién lo escribió realmente?
+249|¿Quién lo escribió realmente? (autoría)
+250|Quién lo escribió: las pruebas
+251|Quién lo escribió:
+252|Por qué
+253|¿Por qué existen estas diferencias?
+254|Por qué no coinciden
+255|Palabras, una referencia (Juan 3:16) o Strong (H7225, G26)
+256|Palabras, frases, palabras hebreas y griegas o números Strong.
+257|Tus marcadores, resaltados, notas y veredictos.
+258|Tu nota sobre este versículo…
+259|Tu razonamiento…
+260|Tus ideas…
+261|Tu veredicto
+262|por libro
+263|contexto de cada versículo
+264|notas de profecía, historia, traducción y texto
+265|toca uno para ver su historia
+266|muy pocos pasajes
+267|p. ej. Spanish, Swahili, Young's Literal, Hebrew…
+268|‹ Todos los planes
+269|‹ Historia
+270|‹ Anterior
+271|‹ Volver
+272|① El hebreo —
+273|② La Septuaginta
+274|③ El Nuevo Testamento —
+275|■ Detener
+276|▶ Leer en voz alta
+277|▶ Ver el video de 9 minutos (en inglés)
+278|▶ Ver el video (en inglés)
+279|⚙ Vista y notas ▾
+280|⚠ Pasajes difíciles
+281|⚠ Este capítulo contiene:
+282|✎ Explicaciones y comentario
+283|✝ Cómo lo usa el Nuevo Testamento —
+284|✝ Nuevo Testamento
+285|✡ Biblia hebrea
+286|🎨 ¿Qué significan los colores?
+287|💬 O simplemente haz una pregunta
+288|💬 ¿Crees que una profecía se cumplió? Pregunta
+289|📜 En su contexto original —
+290|🗝 Fuentes antiguas fuera de la Biblia
+291|Video (en inglés)
+292|Traducciones
+293|Vista y notas
+294|Bienvenido a Bible Sources
+295|Volver
+296|☆ Guardar respuesta
+297|★ Guardado
+298|⧉ Copiar
+299|↗ Compartir
+300|✉ Correo
+301|Preguntar de nuevo
+302|Quitar
+303|Responder en:
+304|Las respuestas de BibleFacts las genera una IA y pueden contener errores. Contrástalas con las entradas enlazadas, el texto en el idioma original y los estudios citados.
+305|BibleFacts no está disponible ahora.
+306|Continuar la respuesta ›
+307|Esta respuesta llegó a su límite de longitud.
+308|Descargar copia
+309|Guardado.
+310|Copiado.
+311|Época del relato
+312|Fechado solo por la tradición
+313|Escrito (estimación académica)
+314|Idioma de la interfaz
+315|Idioma
+316|Esto es lo que tiene la biblioteca de la app sobre esto.
+317|Las palabras resaltadas aparecen solo en uno de los dos versículos. Revisa el contexto: muchos conflictos aparentes desaparecen en contexto; otros no.
+318|En el lector, toca el número de un versículo para ver su copia más antigua; cada capítulo también enumera sus copias más antiguas.
+319|Además de las Biblias en otros idiomas, y unas 1.500 más de la biblioteca en línea (Leer → Traducciones).
+320|Inicia sesión con tu correo para tener tus notas en todos tus dispositivos. Te enviaremos un enlace de acceso.
+321|Toca una letra en el texto, o una nota abajo, para ver la explicación completa. En este capítulo:
+322|El texto en el idioma original de este capítulo no está disponible.
+323|Se usan los mismos colores en todas partes: la franja a la izquierda del versículo, las letras de las notas y las etiquetas de las páginas de estudio.
+324|El texto original palabra por palabra no está disponible para este versículo.
+325|Su texto completo tiene derechos de autor, así que se valoran en los pasajes cuya redacción se ha revisado a mano:
+326|Tienen derechos de autor; el enlace 'Comparar traducciones' de cualquier versículo las abre en BibleGateway.
+327|La etiqueta de color de cada traducción es la comprobación de sentido para este versículo:
+328|Existen copias más antiguas de este libro, pero puede que no conserven este versículo:
+329|Este libro no está disponible en ambos textos.
+330|Toca una palabra hebrea o griega
+331|Toca el número de un versículo
+332|Las letras pequeñas del texto
+333|Desliza
+334|El contenido de estudio está en inglés; el texto bíblico y las respuestas de BibleFacts pueden estar en español.
+335|Dominio público
+336|Licencia abierta
+337|Inglés
+338|Hebreo
+339|Griego
+340|Latín
+341|Árabe
+342|Chino
+343|Checo
+344|Neerlandés
+345|Francés
+346|Alemán
+347|Húngaro
+348|Italiano
+349|Polaco
+350|Portugués
+351|Rumano
+352|Ruso
+353|Sueco
+354|Ucraniano
+355|Vietnamita
+356|Cerrar
+357|Profecías fallidas
+358|La Biblia vs el registro histórico
+359|Video (9 minutos, en inglés)
+360|Hablar en vez de escribir
+361|Micrófono bloqueado: permítelo en la configuración del sitio de tu navegador (el icono a la izquierda de la barra de direcciones).
+362|Septuaginta (griego)
+363|Septuaginta (inglés), alineada
+364|Septuaginta (inglés)
+365|Septuaginta
+366|Wikipedia la escriben y editan voluntarios y puede contener errores. Verifica los datos importantes con las fuentes primarias y los estudios universitarios enlazados aquí.
+367|Comparar traducciones
+368|Comentarios (BibleHub)
+369|Interlineal
+370|Artículos académicos (Google Scholar)
+371|Explicación cristiana
+372|Cómo lo explican los autores cristianos
+373|Opiniones escépticas y críticas
+374|Arqueología y pruebas históricas
+375|Explicación
+376|Idioma original
+377|Arameo
+378|Diferencia textual
+379|Contradicción
+380|Pasaje difícil
+381|Comprobación histórica
+382|Profecía
+383|Septuaginta vs hebreo
+384|Sesgo de traducción
+385|Fuente antigua fuera de la Biblia
+386|El Nuevo Testamento lee la Biblia hebrea fuera de contexto
+387|Este pasaje está en arameo
+388|Cumplimiento afirmado
+389|Fuera de su contexto original
+390|Usado fuera de contexto en el Nuevo Testamento
+391|Este comentario no tiene nota sobre este versículo; prueba otro.
+392|Este comentario no está disponible para este capítulo.
+393|No está aquí en la Septuaginta
+394|No está aquí en el hebreo
+395|Hebreo ↔ Septuaginta:
+396|Desactivar
+397|Herramientas del versículo
+398|Libro
+399|Antiguo Testamento
+400|Capítulo
+401|Todas las demás traducciones: biblioteca en línea
+402|Buscar en todas las traducciones
+403|Masorético, con acentos (1008 d. C.)
+404|Solo vocales (Biblias modernas)
+405|Consonantes (Rollos del Mar Muerto)
+406|Paleohebreo (Primer Templo)
+407|Texto hebreo
+408|Texto griego
+409|Inglés bajo cada palabra
+410|Comparar con el original
+411|Resaltar dónde la traducción difiere del
+412|Notas junto a los versículos
+413|Marcar pasajes difíciles
+414|Septuaginta (Antiguo Testamento griego)
+415|Septuaginta en griego
+416|Septuaginta en inglés
+417|Resaltar diferencias hebreo ↔ Septuaginta
+418|Edición griega
+419|Edición inglesa
+420|Capítulo anterior
+421|Capítulo siguiente
+422|El hebreo
+423|El griego
+424|¿Quién escribió esto?
+425|Resaltar:
+426|Copiar
+427|Las referencias cruzadas no están disponibles.
+428|Comparar redacción
+429|Referencia no reconocida
+430|El capítulo no existe
+431|Enlace débil
+432|La Septuaginta difiere aquí
+433|No está en la Septuaginta
+434|Moderno
+435|Bíblico
+436|Antiguo
+437|En su contexto antiguo:
+438|Transliteración
+439|Traducción aquí
+440|Gramática
+441|Aparece en
+442|No se cargó ninguna entrada del léxico.
+443|El NT sigue la Septuaginta
+444|El NT sigue el hebreo
+445|El NT no coincide con ninguno
+446|Libro completo
+447|Sin resolver
+448|Pasaje
+449|Hebreo (TM)
+450|Septuaginta (LXX)
+451|Guardar veredicto
+452|Acciones de Dios
+453|Violencia sexual
+454|Matanzas
+455|Niños
+456|Esclavitud
+457|Leyes duras
+458|Mujeres
+459|Usado para justificar daño
+460|El texto lo condena
+461|El texto lo ordena o aprueba
+462|Narrado sin juicio
+463|Está mal, sea cual sea la intención del texto
+464|Justificado en su contexto
+465|Hipérbole o imagen, no literal
+466|Qué ocurre
+467|Cómo lo presenta el texto
+468|Texto no cargado.
+469|¿Qué dice el original?
+470|El hebreo y el griego detrás de tu Biblia, y cómo los tratan las traducciones.
+471|Comparar cualquier versículo
+472|Revisar un libro entero: hebreo vs Septuaginta
+473|Cada versículo del Antiguo Testamento comparado automáticamente, las mayores diferencias primero.
+474|Escuchar en hebreo o griego
+475|Capítulos enteros leídos en voz alta en el idioma original.
+476|La profecía y el Nuevo Testamento
+477|Lo que querían decir los profetas en su tiempo, y cómo los usó el Nuevo Testamento.
+478|¿Quién lo escribió y cuándo?
+479|Lo que han concluido los historiadores, y las copias más antiguas que se conservan.
+480|Historia y arqueología
+481|Lo que dicen las pruebas externas sobre las personas y los sucesos.
+482|Preguntas difíciles
+483|Problemas por los que suelen preguntar los lectores, con las explicaciones de todas las partes.
+484|Pasajes moralmente difíciles
+485|Diferencias de texto
+486|Mostrar la guía 'cómo usar esta app'
+487|Ocultar
+488|Abre cualquier capítulo. Una barra de color junto a un versículo indica que hay una nota: toca la letra pequeña para leerla.
+489|Mira la copia más antigua de ese versículo, quién lo escribió, y botones para compararlo con el hebreo o el griego o preguntar sobre él.
+490|La pestaña Comparar pone el idioma original junto a cada traducción inglesa y resalta dónde difieren.
+491|Preguntar a BibleFacts
+492|Escribe cualquier pregunta en español; las respuestas enlazan a las pruebas en la app.
+493|La Biblia dice
+494|Valoración
+495|Pronunciación
+496|Volver a la vista paralela
+497|Masorético
+498|Solo vocales
+499|Consonantes
+500|Paleohebreo
+501|Leer desde aquí
+502|Tema
+503|Traducción en la que buscar
+504|Posible contradicción
+505|Relatos del Antiguo Testamento
+506|Evangelios
+507|Hechos
+508|Enseñanzas
+509|Pregunta
+510|Pasaje A
+511|Pasaje B
+512|Error de copista
+513|Ambos exactos: se pueden armonizar
+514|Sucesos o recuentos distintos
+515|Contradicción real
+516|Fuentes distintas combinadas
+517|Énfasis teológico, no una afirmación de hechos
+518|Libro:
+519|Diferencias mayores y versículos que faltan
+520|Todas las diferencias
+521|Mayores
+522|Menores
+523|Falta en la LXX
+524|Solo en la LXX
+525|Mostrar:
+526|Traducción
+527|Abrir Pasajes difíciles ›
+528|¿Reiniciar el progreso de este plan?
+529|Reiniciar
+530|Empezar este plan hoy
+531|Marcadores
+532|Resaltados
+533|No se pudo leer ese archivo.
+534|Correo
+535|Este navegador no puede leer texto en voz alta.
+536|Cerrar sesión
+537|Enviando…
+538|Revisa tu correo para el enlace de acceso.
+539|Lugar
+540|Artículo de Wikipedia
+541|Buscar en Wikipedia
+542|Todos los versículos que los nombran
+543|Buscar este suceso en Wikipedia
+544|Lectura de fondo (verificar):
+545|Todos los temas
+546|Contexto original
+547|Veredicto
+548|Qué pasó
+549|Cumplida tal como está escrita
+550|Cumplida en sentido simbólico o más profundo
+551|Escrita después del suceso
+552|Condicional: anulada
+553|No cumplida
+554|Aún por venir
+555|No es en absoluto una predicción de este suceso
+556|Sin decidir
+557|La profecía:
+558|Qué pasó:
+559|Cuándo
+560|Qué estaba pasando
+561|Por qué se dijo
+562|Qué significaba entonces
+563|El hebreo dice
+564|El griego dice
+565|Usado en el Nuevo Testamento
+566|Causa
+567|Hebreo (masorético)
+568|Griego (Septuaginta)
+569|Efecto
+570|Profecías que el Nuevo Testamento lee de una forma nueva
+571|Citas redactadas distinto del hebreo
+572|Biblia hebrea
+573|Por qué difieren
+574|Leer en esta
+575|No hay una traducción perfecta: cuanto más literal, más cerca de las palabras hebreas y griegas; cuanto más libre, más fácil de leer pero más decide el traductor por ti. El color muestra dónde se sitúa cada una.
+576|Enfoque
+577|Año
+578|Traducida de
+579|Franjas de versículos y notas
+580|Cuando un versículo tiene varias notas, la franja muestra la primera en este orden.
+581|Veredictos de profecías
+582|Historia bajo cada versículo
+583|Quién lo escribió (etiquetas de versículo)
+584|La pequeña etiqueta junto al número del versículo muestra la fuente o el autor que asignan los historiadores.
+585|Valoraciones de sesgo de traducción
+586|Resaltado hebreo ↔ Septuaginta
+587|Solo en el hebreo
+588|Pablo
+589|¿Pablo?
+590|Copia más antigua conservada
+591|Catálogo
+592|Fecha
+593|Material e idioma
+594|Conservado en
+595|Contiene
+596|Dónde
+597|Por quién
+598|La historia
+599|Registro oficial de manuscritos (INTF, Münster)
+600|Manuscrito
+601|Hallado
+602|Escritos de los primeros siglos que no están en la Biblia, por orden de fecha: qué dicen, qué muestran sobre el Nuevo Testamento y su manuscrito más antiguo conservado: dónde está y cómo se encontró.
+603|Escrito
+604|Fecha y lugar
+605|Qué es
+606|Abrir en el lector
+607|El original dice
+608|Qué imprimen las Biblias en inglés
+609|Comparar este versículo ›
+610|Hebreo (texto masorético, palabra por palabra)
+611|Griego (palabra por palabra)
+612|Literalmente:
+613|Septuaginta (el Antiguo Testamento griego que citaron los autores del Nuevo Testamento)
+614|Traducción inglesa
+615|Texto
+616|Original
+617|Literalmente
+618|Comparar todas las traducciones inglesas de este versículo ›
+619|Sigue la Septuaginta
+620|Sigue el hebreo
+621|No coincide con ninguno
+622|Detalle distinto
+623|Cita
+624|Por qué difiere el griego
+625|Escrito:
+626|Tradición:
+627|Historiadores:
+628|Cuándo se escribió
+629|Autor tradicional
+630|Qué concluyen los historiadores
+631|Contexto histórico y contenido
+632|Por qué se escribió
+633|Biblia hebrea / Antiguo Testamento
+634|Escrito
+635|La tradición dice
+636|Los historiadores concluyen
+637|Fuente
+638|Tipo
+639|Cómo nos llegó este texto
+640|Ambos testamentos
+641|Pasaje bíblico
+642|Fuente externa
+643|Relación
+644|Fiabilidad del texto
+645|NT vs Biblia hebrea
+646|Comprobación de traducción
+647|Autoría
+648|Fuente antigua
+649|Escrito antiguo
+650|Introducción al libro
+651|De la biblioteca de la app:
+652|Guardado en Más › Guardado.
+653|No se pudo copiar.
+654|Enlace copiado: vuelve a hacer esta pregunta.
+655|BibleFacts no pudo responder ahora. Esto es lo que tiene la biblioteca:
+656|Idioma de la respuesta
+657|Eliminado.
+658|Isaías 7:14 se cumplió con el nacimiento virginal de Jesús
+659|Ezequiel 26: Tiro fue destruida y nunca reconstruida
+660|Daniel 9:24–27 predijo el año en que moriría Jesús
+661|Miqueas 5:2 predijo que Jesús nacería en Belén
+662|Isaías 44:28 nombró a Ciro antes de que naciera
+663|El Salmo 22:16 predijo la crucifixión
+664|Isaías 53 describe la muerte de Jesús
+665|¿Quién escribió 2 Pedro y cómo lo saben los historiadores?
+666|¿Es auténtico el pasaje de Josefo sobre Jesús?
+667|¿Dónde cita el Nuevo Testamento la Septuaginta en vez del hebreo?
+668|Misma redacción que la Septuaginta griega
+669|Cercana a la Septuaginta, con cambios
+670|Redacción propia: difiere de la Septuaginta
+671|Todos los libros del Nuevo Testamento
+672|Cita
+673|Redacción griega vs la Septuaginta
+674|Diferencias señaladas
+675|Nota:
+676|Estela de Merneptah: 'Israel'
+677|Caída de Samaria
+678|Caída de Jerusalén
+679|Ciro toma Babilonia
+680|Alejandro
+681|Antíoco IV
+682|Las fechas de redacción son los rangos que acepta la mayoría de los estudiosos críticos; muchos libros crecieron por etapas, así que la barra cubre el periodo principal de composición. Abre el 🏛 Contexto histórico de cualquier capítulo para ver los detalles.
+683|Cargar todas las traducciones inglesas de la biblioteca en línea
+684|¿Malentendido o método?
+685|Comparar el hebreo, la Septuaginta y el inglés ›
+686|Fuente en la Biblia hebrea: contexto original
+687|Qué hace el autor
+688|Van juntos
+689|La misma historia contada más de una vez
+690|Contado de nuevo en otro lugar
+691|Contexto:
+692|Cuándo se escribió:
+693|Qué estaba pasando:
+694|Capítulos de esta sección:
+695|Las fechas y la autoría siguen la erudición histórica mayoritaria; donde los estudiosos discrepan, el texto lo dice. Las opiniones tradicionales están en la introducción del libro.
+696|Contexto histórico
+697|Quién lo escribió
+698|Pruebas fuera de la Biblia para este capítulo
+699|Copia más antigua
+700|Citado del griego, no del hebreo
+701|Usado fuera de su contexto original
+702|Profecía con un significado nuevo
+703|La enseñanza difiere
+704|Los hechos o nombres difieren
+705|'Escritura' citada que no se encuentra
+706|Septuaginta griega:
+707|Por qué difieren:
+708|Mostrar ambos pasajes
+709|Hebreo palabra por palabra
+710|Familia King James
+711|Familia Revised Version
+712|Familia Revised Standard Version
+713|Familia NASB
+714|Familia NIV
+715|Familia World English Bible
+716|Familia Berean
+717|Familia Young's Literal
+718|Católica
+719|Otras traducciones
+720|Traducciones independientes
+721|Traducciones judías de la Biblia hebrea
+722|Traducciones usadas en la Iglesia católica
+723|Traducciones palabra por palabra
+724|Traducción y versión
+725|Conserva el sentido original
+726|Conserva el sentido y contexto propios de la Biblia hebrea
+727|Basada en
+728|Su texto completo, comprobado automáticamente
+729|Traducción con derechos de autor: ver la nota bajo la tabla
+730|Pasajes revisados a mano (texto con derechos de autor)
+731|Veredictos
+732|Qué tan literal (AT)
+733|Conserva el sentido original:
+734|Se aparta
+735|Conserva el sentido y contexto propios de la Biblia hebrea:
+736|Qué tan literal
+737|Los pasajes de prueba son los que más discuten los estudiosos; no son una muestra aleatoria. Toca 'ver todos los pasajes' para comprobar cada veredicto tú mismo.
+738|Cada traducción con sus versiones anteriores y posteriores. Las que tienen su texto completo en la app se comprueban automáticamente; las que tienen derechos de autor se valoran con pasajes revisados a mano.
+739|Comprobación de contexto de la Biblia hebrea
+740|Pasajes de la Biblia hebrea donde una traducción puede leer ideas posteriores en el texto, con la redacción de esta traducción y el veredicto.
+741|Cada pasaje problemático documentado, con la redacción de esta traducción y el veredicto.
+742|Proporción de palabras de la traducción que coinciden con una glosa palabra por palabra del hebreo. Más alto = más cerca de la redacción hebrea, no necesariamente mejor.
+743|Lee la Biblia junto al hebreo, el Nuevo Testamento griego y la Septuaginta, con glosas palabra por palabra, gramática, un léxico y referencias cruzadas, y descubre dónde difieren los textos antiguos.
+744|Bienvenido a
+745|Escuchar
+746|todo en hebreo
+747|Hebreo vs Septuaginta
+748|Profecías
+749|Manuscritos
+750|Preguntar sobre este versículo
+751|Marcador
+752|para ver qué significa, su gramática y todos los demás lugares donde aparece.
+753|para ver referencias cruzadas, notas, resaltados y el versículo en hebreo.
+754|son notas: palabras clave, historia, arqueología y diferencias textuales.
+755|a izquierda o derecha para cambiar de capítulo.
+756|y
+757|están arriba.
+758|⚙ Vista
+759|Ideas pioneras
+760|Pioneras
+761|Ideas pioneras de la Biblia: buenas ideas adelantadas a su tiempo
+762|Qué dice:
+763|Qué había antes:
+764|Qué fue nuevo:
+765|Su legado:
+766|Sus límites:
+767|Fuentes:
+768|¿Fue la primera?
+769|La más antigua conocida
+770|De las primeras
+771|Basada en ideas anteriores
+772|💬 Preguntar a BibleFacts sobre esto ›
+773|Nada coincide.
+774|Para equilibrar:
+775|Ideas pioneras: buenas ideas que la Biblia planteó antes que las culturas de su entorno ›
+776|Buscar (en inglés), p. ej. slaves, Sabbath, poor, peace
+777|Buenas ideas que introdujo la Biblia
+778|Buenas ideas
+779|Buenas ideas que introdujo la Biblia
+780|Ideas adelantadas a su tiempo, y dónde la propia Biblia discrepa
+781|⚖ Dónde la Biblia tira en sentido contrario
+782|Todos los pasajes difíciles ›
+783|Buenas ideas que introdujo la Biblia, y dónde estos pasajes difíciles van en contra ›
+784|Pasajes moralmente difíciles, incluida la violencia que describen u ordenan.
+785|Ideas adelantadas a su tiempo, y dónde la propia Biblia discrepa
+786|✎ Sugerir una corrección
+787|Sugerir una corrección
+788| — sobre: 
+789|¿Qué habría que corregir o añadir? Una fuente ayuda.
+790|Su nombre o correo (opcional, si desea respuesta)
+791|Enviar sugerencia
+792|Cancelar
+793|Escriba unas palabras sobre lo que debería cambiar.
+794|✓ Gracias: su sugerencia se envió y será revisada.
+795|También puede enviarla por correo:
+796|Más ▾
+797|Menos ▴
+798|Volver arriba
+799|Buscar o preguntar…
+800|Cómo se fecha
+801|Solo por la escritura: sin colofón fechado ni hallazgo fechado con seguridad. Estas estimaciones dan un margen, a menudo de un siglo o más, y se ha argumentado que varios papiros antiguos son más tardíos de lo que suele decirse (véase la obra de Brent Nongbri en las fuentes).
+802|¿Está de acuerdo con cómo lo presenta el texto?
+803|Sí
+804|Para su época, pero no hoy
+805|No
+806|No estoy seguro
+807|¿Está de acuerdo en que esta idea era nueva o adelantada a su tiempo?
+808|Sí, claramente
+809|En parte
+810|No, ya existía
+811|Anónimo. Las respuestas de todos aparecen después de elegir.
+812|Guardando…
+813|Gracias: puede cambiar su respuesta cuando quiera.
+814|Su respuesta está guardada; puede cambiarla.
+815|No se pudo guardar su respuesta ahora. Inténtelo más tarde.
+816|Recorra el tiempo
+817|Cada barra es un manuscrito y abarca el margen de fechas que le dan los especialistas. Las barras pálidas discontinuas tienen fechas discutidas. Toque una barra para ver detalles; mueva el control para ver qué libros sobreviven en una copia hasta ese año.
+818|Biblias completas
+819|Libros del Antiguo Testamento con una copia conservada: 
+820|Libros del Nuevo Testamento: 
+821| copiado con seguridad para entonces · 
+822| posiblemente, si la fecha más temprana es correcta · toque un libro para leerlo
+823|Cuestionarios
+824|Cuestionarios: póngase a prueba
+825|Póngase a prueba: cada respuesta explica por qué y enlaza a la entrada completa.
+826|¿Qué copia es más antigua?
+827|¿Cuál de estas copias es más antigua?
+828|¿Qué se escribió primero?
+829|¿Qué se escribió primero, según la mayoría de los historiadores?
+830|Variado
+831|Un poco de todo
+832|Los manuscritos más antiguos de la Biblia
+833|Buenas ideas que introdujo la Biblia, y lo que hubo antes
+834|Cuándo se escribieron las partes de la Biblia hebrea
+835|Siguiente pregunta ›
+836|Ver mi puntuación
+837|Nuevas preguntas
+838|Compartir mi puntuación
+839|Otros cuestionarios
+840|¡Puntuación perfecta!
+841|Muy bien.
+842|Cada respuesta enlaza a su entrada si quiere saber más.
+843|✓ Correcto. 
+844|✗ No exactamente. 
+845|Enlace copiado
+846|🎯 Cuestionario: ¿qué copia es más antigua? ›
+847|🎯 Cuestionario: ¿fue la Biblia la primera?
+848|🎯 Cuestionario: ¿qué se escribió primero? ›
+849|Abra cualquier idea para decir si está de acuerdo.
+850|toca cualquier palabra para ver su significado
+851|palabra por palabra
+852|Resaltar dónde la traducción difiere del hebreo
+853|muy pocos pasajes en esta traducción
+854|Pregunta sobre cualquier versículo, libro o tema, o nombra una profecía que creas que se cumplió y qué la cumplió. BibleFacts revisa el hebreo o el griego original, los versículos de alrededor, lo que pasaba cuando se escribió y lo que han encontrado los historiadores, y responde en tu idioma con enlaces numerados a sus fuentes. Las afirmaciones de profecía reciben un veredicto honesto, apoye o no la afirmación.
+855|Génesis
+856|Éxodo
+857|Levítico
+858|Números
+859|Deuteronomio
+860|Josué
+861|Jueces
+862|Rut
+863|1 Reyes
+864|2 Reyes
+865|1 Crónicas
+866|2 Crónicas
+867|Esdras
+868|Nehemías
+869|Ester
+870|Salmos
+871|Proverbios
+872|Eclesiastés
+873|Cantares
+874|Isaías
+875|Jeremías
+876|Lamentaciones
+877|Ezequiel
+878|Oseas
+879|Amós
+880|Abdías
+881|Jonás
+882|Miqueas
+883|Nahúm
+884|Habacuc
+885|Sofonías
+886|Hageo
+887|Zacarías
+888|Malaquías
+889|Mateo
+890|Marcos
+891|Lucas
+892|Juan
+893|Romanos
+894|1 Corintios
+895|2 Corintios
+896|Gálatas
+897|Efesios
+898|Filipenses
+899|Colosenses
+900|1 Tesalonicenses
+901|2 Tesalonicenses
+902|1 Timoteo
+903|2 Timoteo
+904|Tito
+905|Filemón
+906|Hebreos
+907|Santiago
+908|1 Pedro
+909|2 Pedro
+910|1 Juan
+911|2 Juan
+912|3 Juan
+913|Judas
+914|Apocalipsis
+915|Salmo
+916|🔗 Compartir esta entrada
+917| Enlace copiado.

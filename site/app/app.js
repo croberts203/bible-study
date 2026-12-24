@@ -2,7 +2,8 @@ import { CONFIG } from "./config.js";
 import { renderHebrew, hebNum, noAccents } from "./hebrew.js";
 import { MODES, speak, stop as stopSpeech, speakable, availability } from "./speech.js";
 import { store } from "./store.js";
-import { setUiLang, uiLangDefault, UI_LANGS } from "./i18n.js";
+import { setUiLang, uiLangDefault, initUiLangs } from "./i18n.js";
+let UI_LANGS = [["en", "English"]];
 import { decode } from "./morph.js";
 import { compareChapter, chapterStats, level, LEVEL_LABEL, compareTexts } from "./compare.js";
 import { rateVerse, LEVEL_SCORE } from "./biastest.js";
@@ -2005,7 +2006,7 @@ function viewSettings() {
       h("p", { class: "small muted" }, "Shows your church's extra books in the reader's book menu and its Psalm numbering. ", h("a", { href: "#/canon" }, "Compare every church's Bible ›")),
       tradSelect()),
     h("section", {}, h("h2", {}, "Interface language"),
-      h("select", { "aria-label": "Interface language", onchange: async (e) => { settings.uiLang = e.target.value; if (settings.uiLang === "es") { await useSpanish(true); } else { if (settings.pcLang === "es") settings.pcLang = "en"; settings.versionsOT = settings.versionsOT.filter((x) => !x.startsWith("ao:")).length ? settings.versionsOT : ["kjv"]; settings.versionsNT = settings.versionsNT.filter((x) => !x.startsWith("ao:")).length ? settings.versionsNT : ["kjv"]; } saveSettings(); location.reload(); } },
+      h("select", { "aria-label": "Interface language", onchange: async (e) => { const prev = settings.uiLang; settings.uiLang = e.target.value; if (settings.uiLang !== "en") { await useUiBible(settings.uiLang, true); } else { if (settings.pcLang === prev) settings.pcLang = "en"; settings.versionsOT = settings.versionsOT.filter((x) => !x.startsWith("ao:")).length ? settings.versionsOT : ["kjv"]; settings.versionsNT = settings.versionsNT.filter((x) => !x.startsWith("ao:")).length ? settings.versionsNT : ["kjv"]; } saveSettings(); location.reload(); } },
         UI_LANGS.map(([v, l]) => h("option", { value: v, selected: (settings.uiLang || "en") === v }, l))),
       h("p", { class: "small muted" }, "Study content is in English; Bible text and BibleFacts answers can be in Spanish.")),
     h("section", {}, h("h2", {}, "Audio"), voiceBox),
@@ -2044,13 +2045,14 @@ function viewAbout() {
 
 // ---------------------------------------------------------------- boot
 // Spanish interface: answer language and (once) a Spanish Bible as the reading text
-async function useSpanish(force) {
-  if (!settings.pcLang) settings.pcLang = "es";
-  if (force || !settings.esBibleSet) {
-    settings.esBibleSet = true;
+async function useUiBible(lang, force) {
+  if (PC_LANGS.includes(lang) && (force || !settings.pcLang)) settings.pcLang = lang;
+  const flag = lang === "es" ? "esBibleSet" : "bibleSet_" + lang;
+  if (force || !settings[flag]) {
+    settings[flag] = true;
     const isDefault = (a) => a.length === 1 && a[0] === "kjv";
     if (force || (isDefault(settings.versionsOT) && isDefault(settings.versionsNT))) {
-      try { const tr = await translationFor("es"); if (tr) { settings.versionsOT = [tr.id]; settings.versionsNT = [tr.id]; } } catch {}
+      try { const tr = await translationFor(lang); if (tr) { settings.versionsOT = [tr.id]; settings.versionsNT = [tr.id]; } } catch {}
     }
   }
   try { localStorage.setItem(SKEY, JSON.stringify(settings)); } catch {}
@@ -2095,9 +2097,10 @@ async function boot() {
   });
   store.onChange(() => { /* panels re-render on demand */ });
   const qLang = new URLSearchParams(location.search).get("lang");
+  UI_LANGS = await initUiLangs();
   if (!settings.uiLang || qLang) settings.uiLang = uiLangDefault();
-  if (settings.uiLang === "es") await useSpanish(false);
-  setUiLang(settings.uiLang);
+  if (settings.uiLang !== "en") await useUiBible(settings.uiLang, false);
+  await setUiLang(settings.uiLang);
   if ([...settings.versionsOT, ...settings.versionsNT].some((x) => x.startsWith("ao:"))) await loadLibrary();
   else loadLibrary();
   route();
@@ -3094,8 +3097,8 @@ WHEN THE QUESTION CLAIMS OR ASKS WHETHER A PROPHECY CAME TRUE (for example "Isai
 ### How it is read
 ### Bottom line
 For all other questions, answer directly in the clearest shape for the question, without that format.`;
-const PC_LANGS = ["en", "es", "pt", "fr", "de", "it", "ru", "uk", "pl", "ro", "nl", "sv", "ko", "zh", "vi", "tl", "id", "hi", "ar", "he", "sw", "ja"];
-const PC_ISO3 = { en: "eng", es: "spa", pt: "por", fr: "fra", de: "deu", it: "ita", ru: "rus", uk: "ukr", pl: "pol", ro: "ron", nl: "nld", sv: "swe", ko: "kor", zh: "zho", vi: "vie", tl: "tgl", id: "ind", hi: "hin", ar: "arb", he: "heb", sw: "swh", ja: "jpn" };
+const PC_LANGS = ["en", "es", "pt", "fr", "de", "it", "ru", "uk", "be", "sr", "bg", "el", "ka", "pl", "ro", "nl", "sv", "ko", "zh", "vi", "tl", "id", "hi", "ar", "he", "sw", "ja"];
+const PC_ISO3 = { en: "eng", es: "spa", pt: "por", fr: "fra", de: "deu", it: "ita", ru: "rus", uk: "ukr", be: "bel", sr: "srp", bg: "bul", el: "ell", ka: "kat", pl: "pol", ro: "ron", nl: "nld", sv: "swe", ko: "kor", zh: "zho", vi: "vie", tl: "tgl", id: "ind", hi: "hin", ar: "arb", he: "heb", sw: "swh", ja: "jpn" };
 async function translationFor(lang) {
   if (lang === "en") return null;
   const local = manifest.translations.find((t) => (t.lang || "").slice(0, 2) === lang && !t.original);

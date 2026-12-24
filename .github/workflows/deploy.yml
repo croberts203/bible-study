@@ -48,6 +48,8 @@ jobs:
           python -c "import json;m=json.load(open('site/data/manifest.json'));print(json.dumps({k:m[k] for k in ('translations','lxx','original','xref','errors')},indent=1,ensure_ascii=False))"
           du -sh site/data
 
+      - name: Build the interface languages
+        run: python3 scripts/build_i18n.py
       - name: Build a page for every entry (for search engines and link previews)
         run: python3 scripts/build_pages.py
 

@@ -1,0 +1,150 @@
+{
+ "es": [
+  [
+   "^About (.+?),? translations and data sources ›$",
+   "Acerca de $1, traducciones y fuentes de datos ›"
+  ],
+  [
+   "^About Bible Sources$",
+   "Acerca de Bible Sources"
+  ],
+  [
+   "^About (.+)$",
+   "Acerca de {t1}"
+  ],
+  [
+   "^written (.+)$",
+   "escrito $1"
+  ],
+  [
+   "^Welcome to (.+)$",
+   "Bienvenido a $1"
+  ],
+  [
+   "^The (\\d+) greatest differences",
+   "Las $1 mayores diferencias"
+  ],
+  [
+   "^(\\d+) passages?$",
+   "$1 pasajes"
+  ],
+  [
+   "^(\\d+) passages? ›$",
+   "$1 pasajes ›"
+  ],
+  [
+   "^Go to (.+)$",
+   "Ir a {b1}"
+  ],
+  [
+   "^Search the Bible text for (.+)$",
+   "Buscar en el texto bíblico: $1"
+  ],
+  [
+   "^Ask a question: (.+)$",
+   "Preguntar: $1"
+  ],
+  [
+   "^((?:[1-3] )?[A-Z][a-z]+(?: of [A-Z][a-z]+)?) (\\d+(?::\\d+(?:[–-]\\d+)?)?)$",
+   "{b1} $2"
+  ],
+  [
+   "^see all (\\d+) passages ›$",
+   "ver los $1 pasajes ›"
+  ],
+  [
+   "^see (\\d+) passages ›$",
+   "ver $1 pasajes ›"
+  ],
+  [
+   "^only (\\d+) passages? checked$",
+   "solo $1 pasaje(s) revisado(s)"
+  ],
+  [
+   "^Set (.+) \\(tradition\\)$",
+   "Ambientado $1 (tradición)"
+  ],
+  [
+   "^Also in the (.+) Bible$",
+   "También en la Biblia: {t1}"
+  ],
+  [
+   "^Psalm (\\d+) in the Greek and Slavonic numbering used by the (.+) Church$",
+   "Salmo $1 en la numeración griega y eslava de: {t2}"
+  ]
+ ],
+ "ru": [
+  [
+   "^About (.+?),? translations and data sources ›$",
+   "О сайте $1, переводы и источники данных ›"
+  ],
+  [
+   "^About Bible Sources$",
+   "О сайте Bible Sources"
+  ],
+  [
+   "^About (.+)$",
+   "О книге: {t1}"
+  ],
+  [
+   "^written (.+)$",
+   "написано $1"
+  ],
+  [
+   "^Welcome to (.+)$",
+   "Добро пожаловать в $1"
+  ],
+  [
+   "^The (\\d+) greatest differences",
+   "$1 главных различий"
+  ],
+  [
+   "^(\\d+) passages?$",
+   "мест: $1"
+  ],
+  [
+   "^(\\d+) passages? ›$",
+   "мест: $1 ›"
+  ],
+  [
+   "^Go to (.+)$",
+   "Перейти: {b1}"
+  ],
+  [
+   "^Search the Bible text for (.+)$",
+   "Искать в тексте Библии: $1"
+  ],
+  [
+   "^Ask a question: (.+)$",
+   "Спросить: $1"
+  ],
+  [
+   "^((?:[1-3] )?[A-Z][a-z]+(?: of [A-Z][a-z]+)?) (\\d+(?::\\d+(?:[–-]\\d+)?)?)$",
+   "{b1} $2"
+  ],
+  [
+   "^see all (\\d+) passages ›$",
+   "все места ($1) ›"
+  ],
+  [
+   "^see (\\d+) passages ›$",
+   "места ($1) ›"
+  ],
+  [
+   "^only (\\d+) passages? checked$",
+   "проверено мест: $1"
+  ],
+  [
+   "^Set (.+) \\(tradition\\)$",
+   "Время действия: $1 (по преданию)"
+  ],
+  [
+   "^Also in the (.+) Bible$",
+   "Также в Библии: {t1}"
+  ],
+  [
+   "^Psalm (\\d+) in the Greek and Slavonic numbering used by the (.+) Church$",
+   "Псалом $1 по греческой и славянской нумерации ({t2})"
+  ]
+ ]
+}
