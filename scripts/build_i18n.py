@@ -36,6 +36,12 @@ for code in codes:
             d[k] = tr
     for k, v in extras.items():
         if code in v: d[k] = v[code]
+    ex = os.path.join(SRC, f"{code}.extras")   # "index|translation", index into extras.json order
+    if os.path.exists(ex):
+        ek = list(extras)
+        for line in open(ex, encoding="utf-8"):
+            i, _, tr = line.rstrip("\n").partition("|")
+            if i.isdigit() and int(i) < len(ek): d[ek[int(i)]] = tr
     missing = [k for k in keys if k not in d]
     if missing:
         print(f"{code}: {len(missing)} keys untranslated, e.g. {missing[:3]}")

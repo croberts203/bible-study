@@ -146,5 +146,449 @@
    "^Psalm (\\d+) in the Greek and Slavonic numbering used by the (.+) Church$",
    "Псалом $1 по греческой и славянской нумерации ({t2})"
   ]
+ ],
+ "uk": [
+  [
+   "^About (.+?),? translations and data sources ›$",
+   "Про сайт $1, переклади та джерела даних ›"
+  ],
+  [
+   "^About Bible Sources$",
+   "Про сайт Bible Sources"
+  ],
+  [
+   "^About (.+)$",
+   "Про книгу: {t1}"
+  ],
+  [
+   "^written (.+)$",
+   "написано $1"
+  ],
+  [
+   "^Welcome to (.+)$",
+   "Ласкаво просимо до $1"
+  ],
+  [
+   "^The (\\d+) greatest differences",
+   "$1 найбільших відмінностей"
+  ],
+  [
+   "^(\\d+) passages?$",
+   "місць: $1"
+  ],
+  [
+   "^(\\d+) passages? ›$",
+   "місць: $1 ›"
+  ],
+  [
+   "^Go to (.+)$",
+   "Перейти: {b1}"
+  ],
+  [
+   "^Search the Bible text for (.+)$",
+   "Шукати в тексті Біблії: $1"
+  ],
+  [
+   "^Ask a question: (.+)$",
+   "Запитати: $1"
+  ],
+  [
+   "^((?:[1-3] )?[A-Z][a-z]+(?: of [A-Z][a-z]+)?) (\\d+(?::\\d+(?:[–-]\\d+)?)?)$",
+   "{b1} $2"
+  ],
+  [
+   "^see all (\\d+) passages ›$",
+   "усі місця ($1) ›"
+  ],
+  [
+   "^see (\\d+) passages ›$",
+   "місця ($1) ›"
+  ],
+  [
+   "^only (\\d+) passages? checked$",
+   "перевірено місць: $1"
+  ],
+  [
+   "^Set (.+) \\(tradition\\)$",
+   "Час подій: $1 (за переданням)"
+  ],
+  [
+   "^Also in the (.+) Bible$",
+   "Також у Біблії: {t1}"
+  ],
+  [
+   "^Psalm (\\d+) in the Greek and Slavonic numbering used by the (.+) Church$",
+   "Псалом $1 за грецькою і слов'янською нумерацією ({t2})"
+  ]
+ ],
+ "ro": [
+  [
+   "^About (.+?),? translations and data sources ›$",
+   "Despre $1, traduceri și surse de date ›"
+  ],
+  [
+   "^About Bible Sources$",
+   "Despre Bible Sources"
+  ],
+  [
+   "^About (.+)$",
+   "Despre cartea: {t1}"
+  ],
+  [
+   "^written (.+)$",
+   "scris $1"
+  ],
+  [
+   "^Welcome to (.+)$",
+   "Bine ai venit la $1"
+  ],
+  [
+   "^The (\\d+) greatest differences",
+   "Cele $1 mari diferențe"
+  ],
+  [
+   "^(\\d+) passages?$",
+   "$1 pasaje"
+  ],
+  [
+   "^(\\d+) passages? ›$",
+   "$1 pasaje ›"
+  ],
+  [
+   "^Go to (.+)$",
+   "Mergi la {b1}"
+  ],
+  [
+   "^Search the Bible text for (.+)$",
+   "Caută în textul Bibliei: $1"
+  ],
+  [
+   "^Ask a question: (.+)$",
+   "Întreabă: $1"
+  ],
+  [
+   "^((?:[1-3] )?[A-Z][a-z]+(?: of [A-Z][a-z]+)?) (\\d+(?::\\d+(?:[–-]\\d+)?)?)$",
+   "{b1} $2"
+  ],
+  [
+   "^see all (\\d+) passages ›$",
+   "vezi toate cele $1 pasaje ›"
+  ],
+  [
+   "^see (\\d+) passages ›$",
+   "vezi $1 pasaje ›"
+  ],
+  [
+   "^only (\\d+) passages? checked$",
+   "doar $1 pasaje verificate"
+  ],
+  [
+   "^Set (.+) \\(tradition\\)$",
+   "Se petrece $1 (tradiție)"
+  ],
+  [
+   "^Also in the (.+) Bible$",
+   "Și în Biblia: {t1}"
+  ],
+  [
+   "^Psalm (\\d+) in the Greek and Slavonic numbering used by the (.+) Church$",
+   "Psalmul $1 în numerotarea greacă și slavonă ({t2})"
+  ]
+ ],
+ "sr": [
+  [
+   "^About (.+?),? translations and data sources ›$",
+   "О сајту $1, преводи и извори података ›"
+  ],
+  [
+   "^About Bible Sources$",
+   "О сајту Bible Sources"
+  ],
+  [
+   "^About (.+)$",
+   "О књизи: {t1}"
+  ],
+  [
+   "^written (.+)$",
+   "написано $1"
+  ],
+  [
+   "^Welcome to (.+)$",
+   "Добро дошли у $1"
+  ],
+  [
+   "^The (\\d+) greatest differences",
+   "$1 највећих разлика"
+  ],
+  [
+   "^(\\d+) passages?$",
+   "места: $1"
+  ],
+  [
+   "^(\\d+) passages? ›$",
+   "места: $1 ›"
+  ],
+  [
+   "^Go to (.+)$",
+   "Иди на: {b1}"
+  ],
+  [
+   "^Search the Bible text for (.+)$",
+   "Претражи текст Библије: $1"
+  ],
+  [
+   "^Ask a question: (.+)$",
+   "Питај: $1"
+  ],
+  [
+   "^((?:[1-3] )?[A-Z][a-z]+(?: of [A-Z][a-z]+)?) (\\d+(?::\\d+(?:[–-]\\d+)?)?)$",
+   "{b1} $2"
+  ],
+  [
+   "^see all (\\d+) passages ›$",
+   "сва места ($1) ›"
+  ],
+  [
+   "^see (\\d+) passages ›$",
+   "места ($1) ›"
+  ],
+  [
+   "^only (\\d+) passages? checked$",
+   "проверено места: $1"
+  ],
+  [
+   "^Set (.+) \\(tradition\\)$",
+   "Време радње: $1 (предање)"
+  ],
+  [
+   "^Also in the (.+) Bible$",
+   "Такође у Библији: {t1}"
+  ],
+  [
+   "^Psalm (\\d+) in the Greek and Slavonic numbering used by the (.+) Church$",
+   "Псалам $1 по грчком и словенском нумерисању ({t2})"
+  ]
+ ],
+ "bg": [
+  [
+   "^About (.+?),? translations and data sources ›$",
+   "За сайта $1, преводи и източници на данни ›"
+  ],
+  [
+   "^About Bible Sources$",
+   "За сайта Bible Sources"
+  ],
+  [
+   "^About (.+)$",
+   "За книгата: {t1}"
+  ],
+  [
+   "^written (.+)$",
+   "написано $1"
+  ],
+  [
+   "^Welcome to (.+)$",
+   "Добре дошли в $1"
+  ],
+  [
+   "^The (\\d+) greatest differences",
+   "$1-те най-големи разлики"
+  ],
+  [
+   "^(\\d+) passages?$",
+   "места: $1"
+  ],
+  [
+   "^(\\d+) passages? ›$",
+   "места: $1 ›"
+  ],
+  [
+   "^Go to (.+)$",
+   "Отиди на: {b1}"
+  ],
+  [
+   "^Search the Bible text for (.+)$",
+   "Търси в текста на Библията: $1"
+  ],
+  [
+   "^Ask a question: (.+)$",
+   "Попитай: $1"
+  ],
+  [
+   "^((?:[1-3] )?[A-Z][a-z]+(?: of [A-Z][a-z]+)?) (\\d+(?::\\d+(?:[–-]\\d+)?)?)$",
+   "{b1} $2"
+  ],
+  [
+   "^see all (\\d+) passages ›$",
+   "всички места ($1) ›"
+  ],
+  [
+   "^see (\\d+) passages ›$",
+   "места ($1) ›"
+  ],
+  [
+   "^only (\\d+) passages? checked$",
+   "проверени места: $1"
+  ],
+  [
+   "^Set (.+) \\(tradition\\)$",
+   "Време на действието: $1 (предание)"
+  ],
+  [
+   "^Also in the (.+) Bible$",
+   "Също в Библията: {t1}"
+  ],
+  [
+   "^Psalm (\\d+) in the Greek and Slavonic numbering used by the (.+) Church$",
+   "Псалом $1 по гръцкото и славянското номериране ({t2})"
+  ]
+ ],
+ "el": [
+  [
+   "^About (.+?),? translations and data sources ›$",
+   "Σχετικά με το $1, μεταφράσεις και πηγές δεδομένων ›"
+  ],
+  [
+   "^About Bible Sources$",
+   "Σχετικά με το Bible Sources"
+  ],
+  [
+   "^About (.+)$",
+   "Σχετικά με το βιβλίο: {t1}"
+  ],
+  [
+   "^written (.+)$",
+   "γράφτηκε $1"
+  ],
+  [
+   "^Welcome to (.+)$",
+   "Καλώς ήρθατε στο $1"
+  ],
+  [
+   "^The (\\d+) greatest differences",
+   "Οι $1 μεγαλύτερες διαφορές"
+  ],
+  [
+   "^(\\d+) passages?$",
+   "χωρία: $1"
+  ],
+  [
+   "^(\\d+) passages? ›$",
+   "χωρία: $1 ›"
+  ],
+  [
+   "^Go to (.+)$",
+   "Μετάβαση: {b1}"
+  ],
+  [
+   "^Search the Bible text for (.+)$",
+   "Αναζήτηση στο κείμενο της Βίβλου: $1"
+  ],
+  [
+   "^Ask a question: (.+)$",
+   "Ερώτηση: $1"
+  ],
+  [
+   "^((?:[1-3] )?[A-Z][a-z]+(?: of [A-Z][a-z]+)?) (\\d+(?::\\d+(?:[–-]\\d+)?)?)$",
+   "{b1} $2"
+  ],
+  [
+   "^see all (\\d+) passages ›$",
+   "όλα τα χωρία ($1) ›"
+  ],
+  [
+   "^see (\\d+) passages ›$",
+   "χωρία ($1) ›"
+  ],
+  [
+   "^only (\\d+) passages? checked$",
+   "ελεγμένα χωρία: $1"
+  ],
+  [
+   "^Set (.+) \\(tradition\\)$",
+   "Εποχή αφήγησης: $1 (παράδοση)"
+  ],
+  [
+   "^Also in the (.+) Bible$",
+   "Επίσης στη Βίβλο: {t1}"
+  ],
+  [
+   "^Psalm (\\d+) in the Greek and Slavonic numbering used by the (.+) Church$",
+   "Ψαλμός $1 στην ελληνική και σλαβονική αρίθμηση ({t2})"
+  ]
+ ],
+ "ka": [
+  [
+   "^About (.+?),? translations and data sources ›$",
+   "$1-ის შესახებ, თარგმანები და მონაცემთა წყაროები ›"
+  ],
+  [
+   "^About Bible Sources$",
+   "Bible Sources-ის შესახებ"
+  ],
+  [
+   "^About (.+)$",
+   "წიგნის შესახებ: {t1}"
+  ],
+  [
+   "^written (.+)$",
+   "დაიწერა $1"
+  ],
+  [
+   "^Welcome to (.+)$",
+   "მოგესალმებით $1-ში"
+  ],
+  [
+   "^The (\\d+) greatest differences",
+   "$1 უდიდესი განსხვავება"
+  ],
+  [
+   "^(\\d+) passages?$",
+   "ადგილები: $1"
+  ],
+  [
+   "^(\\d+) passages? ›$",
+   "ადგილები: $1 ›"
+  ],
+  [
+   "^Go to (.+)$",
+   "გადასვლა: {b1}"
+  ],
+  [
+   "^Search the Bible text for (.+)$",
+   "ძიება ბიბლიის ტექსტში: $1"
+  ],
+  [
+   "^Ask a question: (.+)$",
+   "კითხვა: $1"
+  ],
+  [
+   "^((?:[1-3] )?[A-Z][a-z]+(?: of [A-Z][a-z]+)?) (\\d+(?::\\d+(?:[–-]\\d+)?)?)$",
+   "{b1} $2"
+  ],
+  [
+   "^see all (\\d+) passages ›$",
+   "ყველა ადგილი ($1) ›"
+  ],
+  [
+   "^see (\\d+) passages ›$",
+   "ადგილები ($1) ›"
+  ],
+  [
+   "^only (\\d+) passages? checked$",
+   "შემოწმებული ადგილები: $1"
+  ],
+  [
+   "^Set (.+) \\(tradition\\)$",
+   "მოქმედების დრო: $1 (გადმოცემა)"
+  ],
+  [
+   "^Also in the (.+) Bible$",
+   "ასევე ბიბლიაში: {t1}"
+  ],
+  [
+   "^Psalm (\\d+) in the Greek and Slavonic numbering used by the (.+) Church$",
+   "ფსალმუნი $1 ბერძნული და სლავური ნუმერაციით ({t2})"
+  ]
  ]
 }

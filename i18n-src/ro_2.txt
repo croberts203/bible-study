@@ -1,0 +1,455 @@
+463|Greșit, orice ar fi vrut să spună textul
+464|Justificat în contextul său
+465|Hiperbolă sau imagine, nu literal
+466|Ce se întâmplă
+467|Cum îl prezintă textul
+468|Textul nu s-a încărcat.
+469|Ce spune originalul?
+470|Textul ebraic și grecesc din spatele traducerii tale și cum îl redau traducerile.
+471|Compară orice verset
+472|Verifică o carte întreagă: ebraică și Septuaginta
+473|Fiecare verset din Vechiul Testament comparat automat, cu diferențele cele mai mari primele.
+474|Ascultă în ebraică sau greacă
+475|Capitole întregi citite cu voce tare în limba originală.
+476|Profeții și Noul Testament
+477|Ce au vrut să spună profeții în vremea lor și cum i-a folosit Noul Testament.
+478|Cine a scris-o și când?
+479|Concluziile istoricilor și cele mai vechi copii păstrate.
+480|Istorie și arheologie
+481|Ce spun dovezile externe despre oameni și evenimente.
+482|Întrebări dificile
+483|Probleme despre care cititorii întreabă des, cu explicațiile tuturor părților.
+484|Pasaje dificile din punct de vedere moral
+485|Diferențe textuale
+486|Arată ghidul „Cum se folosește aplicația”
+487|Ascunde
+488|Deschide orice capitol. O dungă colorată lângă un verset înseamnă că există o notă: atinge litera mică pentru a o citi.
+489|Vezi cea mai veche copie a acestui verset, cine l-a scris și butoane pentru a-l compara cu textul ebraic sau grecesc ori pentru a întreba despre el.
+490|Fila Compară pune limba originală lângă fiecare traducere în engleză și evidențiază diferențele.
+491|Întreabă BibleFacts
+492|Pune orice întrebare în cuvinte simple; răspunsurile trimit la dovezile din aplicație.
+493|Biblia spune
+494|Evaluare
+495|Pronunție
+496|Înapoi la vederea paralelă
+497|Masoretic
+498|Doar vocale
+499|Consoane
+500|Paleo-ebraică
+501|Citește de aici
+502|Subiect
+503|Traducerea în care se caută
+504|Posibilă contradicție
+505|Relatări din Vechiul Testament
+506|Evangheliile
+507|Faptele Apostolilor
+508|Învățătură
+509|Întrebare
+510|Pasajul A
+511|Pasajul B
+512|Greșeală de copist
+513|Ambele adevărate — se pot armoniza
+514|Evenimente sau numărători diferite
+515|Contradicție reală
+516|Surse diferite îmbinate
+517|Accent teologic, nu afirmație despre fapte
+518|Carte:
+519|Diferențe majore și versete lipsă
+520|Toate diferențele
+521|Majore
+522|Minore
+523|Lipsă în LXX
+524|Doar în LXX
+525|Arată:
+526|Traducere
+527|Deschide Pasaje dificile ›
+528|Resetezi progresul la acest plan?
+529|Resetează
+530|Începe acest plan azi
+531|Semne de carte
+532|Evidențieri
+533|Fișierul nu a putut fi citit.
+534|E-mail
+535|Acest browser nu poate citi cu voce tare.
+536|Deconectează-te
+537|Se trimite…
+538|Verifică e-mailul pentru linkul de autentificare.
+539|Loc
+540|Articol Wikipedia
+541|Caută pe Wikipedia
+542|Toate versetele care îi pomenesc
+543|Caută acest eveniment pe Wikipedia
+544|Lecturi de context (verifică):
+545|Toate subiectele
+546|Contextul original
+547|Verdict
+548|Ce s-a întâmplat
+549|Împlinită așa cum a fost scrisă
+550|Împlinită în sens simbolic / mai profund
+551|Scrisă după eveniment
+552|Condiționată — anulată
+553|Neîmplinită
+554|Încă în viitor
+555|Nu este deloc o predicție a acestui eveniment
+556|Nedecis
+557|Profeția:
+558|Ce s-a întâmplat:
+559|Când
+560|Ce se întâmpla
+561|De ce a fost spusă
+562|Ce însemna atunci
+563|Textul ebraic spune
+564|Textul grecesc spune
+565|Folosit în Noul Testament
+566|Motiv
+567|Ebraic (masoretic)
+568|Grecesc (Septuaginta)
+569|Consecință
+570|Profeții pe care Noul Testament le citește într-un mod nou
+571|Citate formulate altfel decât în ebraică
+572|Biblia ebraică
+573|De ce diferă
+574|Citește în această traducere
+575|Nicio traducere nu este perfectă: cu cât e mai literală, cu atât e mai aproape de cuvintele ebraice și grecești; cu cât e mai liberă, cu atât e mai ușor de citit, dar cu atât traducătorul a decis mai mult în locul tău. Culoarea arată unde se află fiecare.
+576|Abordare
+577|An
+578|Tradus din
+579|Dungi la versete și note de subsol
+580|Dacă un verset are mai multe note, dunga o arată pe prima în această ordine.
+581|Verdicte asupra profețiilor
+582|Istorie sub fiecare verset
+583|Cine a scris (etichete la versete)
+584|O etichetă mică lângă numărul versetului arată sursa sau autorul după istorici.
+585|Scoruri de părtinire ale traducerilor
+586|Evidențierea diferențelor dintre ebraică și Septuaginta
+587|Doar în textul ebraic
+588|Pavel
+589|Pavel?
+590|Cea mai veche copie păstrată
+591|Cotă
+592|Dată
+593|Material și limbă
+594|Păstrat la
+595|Conține
+596|Unde
+597|De cine
+598|Povestea descoperirii
+599|Registrul oficial al manuscriselor (INTF, Münster)
+600|Manuscris
+601|Găsit
+602|Scrieri din primele secole care nu au intrat în Biblie, în ordinea datelor: despre ce sunt, ce arată despre Noul Testament și unde se află cel mai vechi manuscris păstrat și cum a fost găsit.
+603|Text
+604|Data și locul
+605|Ce este
+606|Deschide în cititor
+607|Originalul spune
+608|Ce tipăresc traducerile
+609|Compară acest verset ›
+610|Ebraic (text masoretic, cuvânt cu cuvânt)
+611|Grecesc (cuvânt cu cuvânt)
+612|Literal:
+613|Septuaginta (Vechiul Testament grecesc citat de autorii Noului Testament)
+614|Traducere
+615|Text
+616|Original
+617|Literal
+618|Compară toate traducerile în engleză ale acestui verset ›
+619|Urmează Septuaginta
+620|Urmează textul ebraic
+621|Nu se potrivește cu niciunul
+622|Alt detaliu
+623|Citat
+624|De ce diferă textul grecesc
+625|Scris:
+626|Tradiția:
+627|Istoricii:
+628|Când a fost scris
+629|Autorul după tradiție
+630|Concluziile istoricilor
+631|Contextul istoric și conținutul
+632|De ce a fost scris
+633|Biblia ebraică / Vechiul Testament
+634|Scris
+635|Tradiția spune
+636|Istoricii cred
+637|Sursă
+638|Tip
+639|Cum a ajuns la noi acest text
+640|Ambele Testamente
+641|Pasaj biblic
+642|Sursă externă
+643|Relație
+644|Fiabilitatea textului
+645|NT și Biblia ebraică
+646|Verificarea traducerii
+647|Autorie
+648|Sursă antică
+649|Scriere timpurie
+650|Introducerea cărții
+651|Din biblioteca aplicației:
+652|Salvat la Mai mult › Salvate.
+653|Nu s-a putut copia.
+654|Link copiat — pune din nou această întrebare.
+655|BibleFacts nu a putut răspunde acum. Iată ce are biblioteca:
+656|Limba răspunsului
+657|Eliminat.
+658|Isaia 7:14 s-a împlinit în nașterea lui Isus din Fecioară
+659|Ezechiel 26: Tirul a fost distrus și niciodată reconstruit
+660|Daniel 9:24–27 a prezis anul morții lui Isus
+661|Mica 5:2 a prezis nașterea lui Isus la Betleem
+662|Isaia 44:28 l-a numit pe Cirus înainte de nașterea lui
+663|Psalmul 22:16 a prezis răstignirea
+664|Isaia 53 descrie moartea lui Isus
+665|Cine a scris 2 Petru și de unde știu istoricii?
+666|Este autentic pasajul lui Iosif Flavius despre Isus?
+667|Unde citează Noul Testament Septuaginta în loc de textul ebraic?
+668|Aceleași cuvinte ca în Septuaginta greacă
+669|Apropiat de Septuaginta, cu modificări
+670|Formulare proprie — diferă de Septuaginta
+671|Toate cărțile Noului Testament
+672|Citează
+673|Textul grecesc și Septuaginta
+674|Diferențe marcate
+675|Notă:
+676|Stela lui Merneptah: „Israel”
+677|Căderea Samariei
+678|Căderea Ierusalimului
+679|Cirus cucerește Babilonul
+680|Alexandru
+681|Antioh al IV-lea
+682|Datele scrierii sunt intervalele acceptate de majoritatea cercetătorilor critici; multe cărți s-au format în etape, așa că bara acoperă perioada principală de compunere. Detalii în „🏛 Context istoric” al oricărui capitol.
+683|Încarcă toate traducerile în engleză din biblioteca online
+684|Neînțelegere sau metodă?
+685|Compară ebraica, Septuaginta și traducerea ›
+686|Sursa din Biblia ebraică — contextul original
+687|Ce face autorul
+688|Merg împreună
+689|Aceeași poveste spusă de mai multe ori
+690|Repovestit în altă parte
+691|Contextul:
+692|Când a fost scris:
+693|Ce se întâmpla:
+694|Capitolele acestei secțiuni:
+695|Datele și autoria urmează curentul principal al cercetării istorice; unde cercetătorii nu sunt de acord, se spune. Opiniile tradiționale sunt în introducerea cărții.
+696|Context istoric
+697|Cine a scris
+698|Dovezi din afara Bibliei pentru acest capitol
+699|Cea mai veche copie
+700|Citat după greacă, nu după ebraică
+701|Folosit în afara contextului original
+702|Profeție reinterpretată
+703|Învățătura diferă
+704|Faptele sau numele diferă
+705|„Scriptura” citată nu a fost găsită
+706|Septuaginta greacă:
+707|De ce diferă:
+708|Arată ambele pasaje
+709|Textul ebraic cuvânt cu cuvânt
+710|Familia King James
+711|Familia Revised Version
+712|Familia Revised Standard Version
+713|Familia NASB
+714|Familia NIV
+715|Familia World English Bible
+716|Familia Berean
+717|Familia Young (literală)
+718|Catolice
+719|Alte traduceri
+720|Traduceri independente
+721|Traduceri evreiești ale Bibliei ebraice
+722|Traduceri folosite în Biserica Catolică
+723|Traduceri literale
+724|Traducere și revizuire
+725|Păstrează sensul original
+726|Păstrează sensul și contextul propriu al Bibliei ebraice
+727|Bazată pe
+728|Text complet, verificat automat
+729|Traducere protejată de drepturi de autor — vezi nota de sub tabel
+730|Pasaje verificate manual (text protejat de drepturi de autor)
+731|Verdicte
+732|Cât de literală (VT)
+733|Păstrează sensul original:
+734|Se abate
+735|Păstrează sensul și contextul propriu al Bibliei ebraice:
+736|Cât de literală
+737|Pasajele de test sunt cele mai discutate de cercetători; nu sunt un eșantion aleatoriu. Atinge „toate pasajele” ca să verifici singur fiecare verdict.
+738|Fiecare traducere cu revizuirile ei mai vechi și mai noi. Traducerile al căror text complet este în aplicație sunt verificate automat; cele protejate de drepturi de autor sunt evaluate pe pasaje verificate manual.
+739|Verificarea contextului Bibliei ebraice
+740|Pasaje din Biblia ebraică în care o traducere poate introduce idei ulterioare, cu formularea acestei traduceri și verdictul.
+741|Fiecare pasaj problematic documentat, cu formularea acestei traduceri și verdictul.
+742|Proporția cuvintelor traducerii care se potrivesc cu traducerea cuvânt cu cuvânt a textului ebraic. Mai mare înseamnă mai aproape de cuvintele ebraice, nu neapărat mai bună.
+743|Citește Biblia alături de textul ebraic, Noul Testament grecesc și Septuaginta, cu interliniar, gramatică, dicționar și trimiteri — și vezi unde diferă textele antice.
+744|Bine ai venit la
+745|Ascultă
+746|tot textul ebraic
+747|Ebraica și Septuaginta
+748|Profeții
+749|Manuscrise
+750|Întreabă despre acest verset
+751|Semn de carte
+752|pentru sens, gramatică și toate celelalte locuri unde apare.
+753|pentru trimiteri, note, evidențieri și versetul în ebraică.
+754|sunt note de subsol: cuvinte cheie, istorie, arheologie și diferențe de text.
+755|la stânga sau la dreapta pentru a schimba capitolul.
+756|și
+757|sunt sus.
+758|⚙ Afișare
+759|Premierele Bibliei
+760|Premiere
+761|Premierele Bibliei: idei bune înaintea vremii lor
+762|Ce spune:
+763|Ce a fost înainte:
+764|Ce era nou:
+765|Moștenire:
+766|Limite:
+767|Surse:
+768|A fost primul?
+769|Cel mai vechi cunoscut
+770|Printre primele
+771|Se bazează pe idei mai vechi
+772|💬 Întreabă BibleFacts despre asta ›
+773|Nimic găsit.
+774|Pentru echilibru:
+775|Premierele Bibliei — idei bune pe care Biblia le-a propus înaintea culturilor din jur ›
+776|Caută — de ex.: sclavi, Sabat, săraci, pace, muncitori
+777|Idei bune ale Bibliei
+778|Idei bune
+779|Idei bune introduse de Biblie
+780|Idei înaintea vremii lor — și unde Biblia însăși le contrazice
+781|⚖ Unde Biblia trage în cealaltă parte
+782|Toate pasajele dificile ›
+783|Idei bune introduse de Biblie — și unde aceste versete dificile le contrazic ›
+784|Pasaje dificile din punct de vedere moral, inclusiv violența pe care textul o descrie sau o poruncește.
+785|Idei înaintea vremii lor și unde Biblia însăși le contrazice
+786|✎ Sugerează o corectură
+787|Sugerează o corectură
+788| — despre:
+789|Ce trebuie corectat sau adăugat? O sursă ajută.
+790|Numele sau e-mailul tău (opțional, dacă vrei un răspuns)
+791|Trimite sugestia
+792|Anulează
+793|Te rog scrie câteva cuvinte despre ce trebuie schimbat.
+794|✓ Mulțumim — sugestia ta a fost trimisă și va fi analizată.
+795|O poți trimite și pe e-mail:
+796|Mai mult ▾
+797|Mai puțin ▴
+798|Sus
+799|Caută sau întreabă…
+800|Cum este datat
+801|Doar după scris — fără o însemnare datată sau o descoperire datată sigur. Astfel de estimări dau un interval, adesea de un secol sau mai mult, iar pentru unele papirusuri timpurii s-a argumentat o dată mai târzie decât cea dată de obicei (vezi lucrările lui Brent Nongbri din surse).
+802|Ești de acord cu felul în care îl prezintă textul?
+803|Da
+804|Pentru vremea lui da, azi nu
+805|Nu
+806|Nu sunt sigur
+807|Ești de acord că această idee a fost nouă sau înaintea vremii ei?
+808|Da, clar
+809|În parte
+810|Nu, exista deja
+811|Anonim. Răspunsurile tuturor apar după ce alegi.
+812|Se salvează…
+813|Mulțumim — îți poți schimba răspunsul oricând.
+814|Răspunsul tău e salvat — îl poți schimba.
+815|Răspunsul nu a putut fi salvat. Încearcă mai târziu.
+816|Călătorie în timp
+817|Fiecare bară este un manuscris, întinsă pe intervalul de date pe care i-l dau cercetătorii. Barele punctate palide sunt date disputate. Atinge o bară pentru detalii; trage cursorul ca să vezi ce cărți supraviețuiseră în copii până în acel an.
+818|Biblii complete
+819|Cărți din Vechiul Testament cu o copie păstrată:
+820|Cărți din Noul Testament:
+821| sigur copiate până atunci ·
+822| posibil, dacă cea mai timpurie dată estimată e corectă · atinge o carte ca s-o citești
+823|Teste
+824|Teste: verifică-te
+825|Verifică-te — fiecare răspuns explică de ce și duce la articolul complet.
+826|Care copie e mai veche?
+827|Care dintre aceste copii e mai veche?
+828|Ce a fost scris mai întâi?
+829|Ce a fost scris mai întâi, după majoritatea istoricilor?
+830|Amestecat
+831|Câte puțin din toate
+832|Cele mai vechi manuscrise ale Bibliei
+833|Idei bune introduse de Biblie — și ce a fost înainte
+834|Când au fost scrise părțile Bibliei ebraice
+835|Întrebarea următoare ›
+836|Scorul meu
+837|Întrebări noi
+838|Distribuie scorul
+839|Alte teste
+840|Scor perfect!
+841|Foarte bine.
+842|Fiecare răspuns duce la articol, dacă vrei să afli mai mult.
+843|✓ Corect.
+844|✗ Nu chiar.
+845|Link copiat
+846|🎯 Test: care copie e mai veche? ›
+847|🎯 Test: a fost Biblia prima?
+848|🎯 Test: ce a fost scris mai întâi? ›
+849|Deschide orice idee ca să spui dacă ești de acord.
+850|atinge orice cuvânt pentru sensul lui
+851|cuvânt cu cuvânt
+852|Evidențiază unde traducerea diferă de textul ebraic
+853|prea puține pasaje în această traducere
+854|Întreabă despre orice verset, carte sau subiect — sau numește o profeție despre care crezi că s-a împlinit și ce a împlinit-o. BibleFacts verifică originalul ebraic sau grecesc, versetele din jur, contextul vremii în care a fost scris și datele istoricilor și răspunde în limba ta cu trimiteri numerotate la surse. Profețiile primesc un verdict onest — fie că susține afirmația, fie că nu.
+855|Geneza
+856|Exodul
+857|Leviticul
+858|Numeri
+859|Deuteronomul
+860|Iosua
+861|Judecători
+862|Rut
+863|1 Împărați
+864|2 Împărați
+865|1 Cronici
+866|2 Cronici
+867|Ezra
+868|Neemia
+869|Estera
+870|Psalmii
+871|Proverbe
+872|Eclesiastul
+873|Cântarea Cântărilor
+874|Isaia
+875|Ieremia
+876|Plângerile lui Ieremia
+877|Ezechiel
+878|Osea
+879|Amos
+880|Obadia
+881|Iona
+882|Mica
+883|Naum
+884|Habacuc
+885|Țefania
+886|Hagai
+887|Zaharia
+888|Maleahi
+889|Matei
+890|Marcu
+891|Luca
+892|Ioan
+893|Romani
+894|1 Corinteni
+895|2 Corinteni
+896|Galateni
+897|Efeseni
+898|Filipeni
+899|Coloseni
+900|1 Tesaloniceni
+901|2 Tesaloniceni
+902|1 Timotei
+903|2 Timotei
+904|Tit
+905|Filimon
+906|Evrei
+907|Iacov
+908|1 Petru
+909|2 Petru
+910|1 Ioan
+911|2 Ioan
+912|3 Ioan
+913|Iuda
+914|Apocalipsa
+915|Psalmul
+916|🔗 Distribuie articolul
+917| Link copiat.

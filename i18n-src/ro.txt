@@ -1,0 +1,463 @@
+0|Bible Sources
+1|Citește
+2|Studiu
+3|NT și textul ebraic
+4|NT/ebr.
+5|Pasaje dificile
+6|Dificile
+7|Compară
+8|Pune o întrebare
+9|Întreabă
+10|Mai mult
+11|Caută, întreabă sau mergi la Ioan 3:16
+12|(Dicționarul biblic Easton, 1897)
+13|(cronologia tradițională)
+14|Legenda culorilor ›
+15|Cele 85 de mari diferențe dintre Noul Testament și Biblia ebraică
+16|Un tur narat de 9 minute prin toate funcțiile.
+17|Un subiect, de ex.: ispită, a-L vedea pe Dumnezeu, divorț, Sabat, credință, Satana…
+18|O cronologie a fiecărei părți a Bibliei ebraice: data relatării alături de data la care cercetătorii cred că a fost scrisă.
+19|Abrevieri:
+20|Despre site și surse
+21|Aproximativ 1.500 de Biblii în peste 1.100 de limbi din API-ul gratuit HelloAO, încărcate pe măsură ce citești. Scrie o limbă sau un nume:
+22|Afirmă
+23|Toate verificările istorice ›
+24|Și în:
+25|Surse antice din afara Bibliei
+26|Aramaica în Biblie
+27|Aramaică, nu ebraică.
+28|Arheologie
+29|Arheologia și Biblia
+30|Pune o întrebare (IA)
+31|Pune o întrebare (IA BibleFacts)
+32|Întreabă orice — sau numește o profeție despre care crezi că s-a împlinit, de ex.: „Ezechiel 26: Tirul a fost distrus și niciodată reconstruit”
+33|Întreabă orice sau verifică o profeție despre care crezi că s-a împlinit. BibleFacts verifică textul ebraic, versetele din jur și istoria și răspunde în limba ta.
+34|Audio
+35|Lecturi de context
+36|Copie de rezervă
+37|Credincioși
+38|Verificarea părtinirii
+39|IA BibleFacts
+40|Sulurile biblice și cea mai veche copie a fiecărui verset ›
+41|Linkurile spre cărți deschid o căutare în catalogul bibliotecilor (WorldCat), ca să găsești un exemplar aproape de tine.
+42|Linkurile spre cărți deschid catalogul bibliotecilor (WorldCat), ca să găsești un exemplar.
+43|Cărți care se petrec sau au fost scrise în această perioadă
+44|Pe capitole
+45|Capitole care merg împreună
+46|Se verifică vocile…
+47|Ales din bibliotecă:
+48|Șterge
+49|Sincronizarea în cloud nu este încă activă. Notițele și evidențierile tale se salvează în acest browser — folosește Salvate → Descarcă copia de rezervă ca să le muți.
+50|Legenda culorilor
+51|Explicații obișnuite
+52|Compară un verset în ebraică/greacă și în traducere
+53|Compară orice verset ›
+54|Compară alăturat
+55|Contact / raportează o greșeală
+56|Contradicții
+57|Traducerile protejate de drepturi de autor (NIV, ESV, NASB, NRSVue…) nu pot fi incluse integral:
+58|Trimiteri
+59|Selecție a diferențelor principale ›
+60|Pasaje dificile
+61|Fiecare cu contextul original complet — cine, ce, când și de ce.
+62|Scrieri creștine timpurii și Manuscrisele de la Marea Moartă
+63|Scrieri creștine timpurii și Manuscrisele de la Marea Moartă
+64|Trimite-mi un link pe e-mail
+65|Toate citatele din Biblia ebraică în NT
+66|Toate citatele din Biblia ebraică în Noul Testament
+67|Toate locurile în care Noul Testament citează, repovestește sau interpretează altfel Biblia ebraică — alăturat, cu motivul.
+68|Toate lanțurile de citate: ebraică → Septuaginta → Noul Testament ›
+69|Fiecare subiect arată atât lectura tradițională, cât și concluziile istoricilor, cu sursele ca să poți verifica.
+70|Toate traducerile din aplicație
+71|Toate traducerile clasate după cât de bine păstrează sensul original în pasajele cele mai importante.
+72|Toate traducerile evaluate de la cuvânt cu cuvânt la parafrază, cu recomandări.
+73|Dovezi din afara Bibliei
+74|Note explicative
+75|Explicații din:
+76|Găsește
+77|Găsește un instrument… (de ex.: profeție, Pavel, Septuaginta)
+78|Găsite automat (versete care afirmă și care neagă, cu cuvinte cheie comune). Sunt piste de verificat, nu concluzii.
+79|Articolul complet despre Septuaginta ›
+80|Explicația completă
+81|Introducerea completă ›
+82|Cronologia completă ›
+83|Lecturi suplimentare
+84|Geneza 1 în ebraică
+85|Geneza 1:1 așa cum ar fi arătat în fiecare epocă. În cititor, meniul „Scriere ebraică” schimbă tot textul.
+86|Dumnezeu, Legea, Mesia, Satana și viața de apoi în Biblia ebraică și în Noul Testament.
+87|Merge cu:
+88|Textul grecesc:
+89|Pasaje din Biblia ebraică folosite în afara contextului
+90|Biblia ebraică și Septuaginta
+91|Cuvinte ebraice și grecești pentru acest subiect
+92|Scriere ebraică:
+93|Textul ebraic și cel grecesc
+94|Textul ebraic și Septuaginta greacă
+95|Ebraică → Septuaginta greacă → Noul Testament: ce text a urmat Noul Testament.
+96|Ebraică → Septuaginta → Noul Testament
+97|Evidențiat: versetele pe care le folosește profeția sau citatul.
+98|Istorici
+99|Istorici și cititori evrei
+100|Context istoric ›
+101|Perioada istorică
+102|Istorie
+103|Istorie și loc
+104|Istoria Septuagintei
+105|Istoria din afara Bibliei
+106|Istorie:
+107|Cât de fidelă este traducerea mea?
+108|Cum se leagă de Biblie
+109|Cum a fost găsit
+110|Cum îl interpretează cititorii
+111|Cum a ajuns la noi textul ebraic
+112|Cum a devenit Septuaginta Vechiul Testament creștin — și de ce evreii au înlocuit-o
+113|Cum a redat Septuaginta acest verset ›
+114|Cum funcționează clasamentul
+115|Cum îl prezintă textul:
+116|Cum funcționează această listă
+117|Cum se folosește aplicația
+118|Introducere la acest capitol
+119|Introduceri la cele 66 de cărți
+120|Introduceri la cărți
+121|Ioan 1 în greacă
+122|Află mai mult
+123|Licență
+124|Linkurile deschid site-uri externe. Rezultatele căutării nu sunt verificate sau aprobate de aplicație.
+125|Se încarcă…
+126|Caută un subiect
+127|Dovezi din manuscrise
+128|Mai mult: citate din ebraică, Septuaginta și Noul Testament ›
+129|Neagă
+130|Noul Testament
+131|Noul Testament și Biblia ebraică
+132|Noul Testament și Biblia ebraică ›
+133|Noul Testament și Biblia ebraică
+134|Noul Testament și Biblia ebraică (cele 85 de mari diferențe)
+135|Următorul ›
+136|Încă nu există contradicții selectate pe acest subiect; vezi rezultatele automate de mai jos.
+137|Nicio intrare în dicționar.
+138|Nu s-au găsit diferențe la acest nivel.
+139|Niciun rezultat.
+140|Nimic menționat.
+141|Indisponibil.
+142|Notă
+143|Note
+144|Nimic din bibliotecă nu corespunde. Încearcă un verset (de ex. „Isaia 7:14”) sau un cuvânt-temă, ori adaugă o cheie IA pentru un răspuns complet.
+145|Nimic nu corespunde acestor filtre.
+146|Nimic încă.
+147|Nimic încă. Atinge „☆ Salvează răspunsul” sub orice răspuns BibleFacts.
+148|Cele mai vechi copii:
+149|Cel mai vechi manuscris
+150|Doar în Septuaginta
+151|Alte opinii
+152|Dovezi externe
+153|Pasaje considerate împlinire
+154|Perioade, contextul fiecărei cărți și cum a fost pus în scris textul ebraic.
+155|Alege o întrebare de mai jos. Totul de aici este legat și din notele colorate de lângă versete, în timp ce citești.
+156|Traduceri populare care nu sunt în aplicație
+157|Texte primare
+158|Confidențialitate și condiții ›
+159|Profeții în context
+160|Profeții în contextul lor original
+161|Profeții din această carte
+162|Profeții pe care Noul Testament le aplică lui Isus
+163|Lanțuri de citate
+164|Citește Biblia în română (sau în alte 30+ de limbi) alături de originalul ebraic și grecesc.
+165|Citește sursa
+166|Citește toată Biblia după un plan.
+167|Lectură
+168|Planuri de lectură
+169|Recomandări
+170|Articole înrudite
+171|Pasaje înrudite
+172|Instrumente înrudite:
+173|Restaurează din fișier
+174|Salvează
+175|Salvează nota
+176|Salvate
+177|Semne de carte, evidențieri și note salvate
+178|Verifică orice carte verset cu verset ›
+179|Verifică orice carte: ebraică și Septuaginta, verset cu verset ›
+180|Cercetători
+181|Lucrări științifice
+182|Scoruri pe familii de traduceri
+183|Scriere
+184|Caută
+185|Caută pasaje dificile — de ex.: Madian, copii, Ierihon, sclavie, Judecători 19
+186|Se caută în bibliotecă…
+187|Caută… (de ex.: Isaia, Psalmul 110, fecioară, Septuaginta)
+188|Caută… (de ex.: fecioară, Iona, Moise, Pavel)
+189|Vezi toate citatele din Biblia ebraică în Noul Testament (289) ›
+190|Arată
+191|Arată tot
+192|Arată mai mult
+193|Arată persoane, locuri și evenimente sub fiecare verset
+194|Diferențe mai mici de formulare:
+195|Sursa:
+196|Viteză
+197|Note de studiu (litere colorate)
+198|Instrumente de studiu
+199|Sincronizare între dispozitive
+200|Învățături care diferă
+201|Învățături care diferă ›
+202|Diferențe de text între manuscrise
+203|Textul nu este disponibil.
+204|Mărimea textului
+205|Texte și date
+206|Texte alăturate, cu verdictul tău ›
+207|Diferențe textuale
+208|Biblia și datele istorice
+209|Manuscrisele de la Marea Moartă
+210|Versetul ebraic în context
+211|Textul Septuagintei nu este disponibil.
+212|Pasajele biblice
+213|Textul biblic
+214|Cel mai vechi manuscris păstrat al fiecărui verset: unde se află acum și cum a fost găsit.
+215|Cele mai vechi copii
+216|Cele mai vechi manuscrise
+217|Nu s-a putut accesa biblioteca online.
+218|Originalul și traducerile
+219|Textele
+220|Versetul în context
+221|Temă
+222|Cronologie
+223|Cronologie cu date științifice ›
+224|Sfat: atinge orice cuvânt ebraic sau grecesc în cititor ca să cauți toate locurile unde apare.
+225|Subiect: găsește contradicții
+226|Clasamentul fidelității traducerilor
+227|Traduceri:
+228|Încearcă:
+229|Linii verticale:
+230|Traduceri cunoscute care nu pot fi incluse
+231|Ce spune
+232|Ce arată despre Biblie
+233|Ce tipăresc traducerile
+234|Ce spune toată Biblia despre un subiect și unde nu este de acord.
+235|Ce face autorul cu textul
+236|Când a fost scrisă fiecare carte, de cine — după tradiție și după istorici — și de ce.
+237|Când se petrece și când a fost scris
+238|Unde se încadrează în timp fiecare parte a Bibliei, ce a găsit arheologia și cum a ajuns la noi textul ebraic însuși.
+239|Unde Septuaginta greacă a schimbat textul ebraic ›
+240|Unde diferă citatele din ebraică, Septuaginta și Noul Testament ›
+241|Unde Noul Testament citește Biblia ebraică în afara contextului
+242|Unde îl folosește Noul Testament
+243|Unde Septuaginta se îndepărtează de textul ebraic
+244|Unde diferă textele
+245|Care traducere este cea mai bună?
+246|Ce traducere să citesc?
+247|Ce traducere să citesc? ›
+248|Cine a scris-o de fapt?
+249|Cine a scris-o de fapt? (autorie)
+250|Cine a scris-o — dovezile
+251|Cine a scris-o:
+252|De ce
+253|De ce există aceste diferențe?
+254|De ce nu se potrivesc
+255|Cuvinte, o trimitere (Ioan 3:16) sau Strong (H7225, G26)
+256|Cuvinte, expresii, cuvinte ebraice și grecești sau numere Strong.
+257|Semnele de carte, evidențierile, notele și verdictele tale.
+258|Nota ta la acest verset…
+259|Argumentele tale…
+260|Gândurile tale…
+261|Verdictul tău
+262|pe cărți
+263|contextul fiecărui verset
+264|note de profeție, istorie, traducere și text
+265|atinge unul pentru istoria lui
+266|prea puține pasaje
+267|de ex.: română, rusă, sârbă, greacă…
+268|‹ Toate planurile
+269|‹ Istorie
+270|‹ Anterior
+271|‹ Înapoi
+272|① Textul ebraic —
+273|② Septuaginta
+274|③ Noul Testament —
+275|■ Stop
+276|▶ Citește cu voce tare
+277|▶ Vezi turul video de 9 minute
+278|▶ Vezi turul video
+279|⚙ Afișare și note ▾
+280|⚠ Pasaje dificile
+281|⚠ Acest capitol conține:
+282|✎ Explicații și comentarii
+283|✝ Cum îl folosește Noul Testament —
+284|✝ Noul Testament
+285|✡ Biblia ebraică
+286|🎨 Ce înseamnă culorile?
+287|💬 Sau pune pur și simplu o întrebare
+288|💬 Crezi că o profeție s-a împlinit? Pune o întrebare
+289|📜 În contextul original —
+290|🗝 Surse antice din afara Bibliei
+291|Tur video
+292|Traduceri
+293|Afișare și note
+294|Bine ai venit la Bible Sources
+295|Înapoi
+296|☆ Salvează răspunsul
+297|★ Salvat
+298|⧉ Copiază
+299|↗ Distribuie
+300|✉ E-mail
+301|Întreabă din nou
+302|Elimină
+303|Răspunde în:
+304|Răspunsurile BibleFacts sunt generate de IA și pot conține greșeli. Verifică-le cu articolele legate, textul în limba originală și lucrările citate.
+305|BibleFacts nu este disponibil acum.
+306|Continuă răspunsul ›
+307|Acest răspuns a atins limita de lungime.
+308|Descarcă copia de rezervă
+309|Salvat.
+310|Copiat.
+311|Când se petrece
+312|Datat doar după tradiție
+313|Scris (estimarea cercetătorilor)
+314|Limba interfeței
+315|Limba
+316|Iată ce are biblioteca aplicației despre asta. Adaugă o cheie IA (în setările de mai sus) pentru un răspuns scris care să adune totul.
+317|Cuvintele evidențiate apar doar într-unul dintre cele două versete. Verifică contextul: multe contradicții aparente dispar în context, unele nu.
+318|În cititor, atinge numărul oricărui verset ca să vezi cea mai veche copie a lui; fiecare capitol enumeră și cele mai vechi copii ale sale.
+319|Plus Bibliile în alte limbi și încă aproximativ 1.500 din biblioteca online (Citește → Traduceri).
+320|Autentifică-te cu e-mailul ca să-ți păstrezi notele pe toate dispozitivele. Îți vom trimite un link de autentificare.
+321|Atinge o literă din text sau o notă de mai jos pentru explicația completă. În acest capitol:
+322|Textul în limba originală pentru acest capitol nu este disponibil.
+323|Aceleași culori sunt folosite peste tot: dunga din stânga versetului, literele notelor și etichetele de pe paginile de studiu.
+324|Textul original cuvânt cu cuvânt nu este disponibil pentru acest verset.
+325|Textul lor complet este protejat de drepturi de autor, așa că sunt evaluate pe pasajele a căror formulare a fost verificată manual:
+326|Sunt protejate de drepturi de autor; linkul „Compară traducerile” de la orice verset le deschide pe BibleGateway.
+327|Eticheta colorată a fiecărei traduceri este verificarea sensului pentru acest verset:
+328|Există copii mai vechi ale acestei cărți, dar s-ar putea să nu păstreze acest verset:
+329|Această carte nu este disponibilă în ambele texte.
+330|Atinge un cuvânt ebraic sau grecesc
+331|Atinge numărul unui verset
+332|Literele mici din text
+333|Glisează
+334|Materialele de studiu sunt în engleză; textul Bibliei și răspunsurile BibleFacts pot fi în română.
+335|Domeniu public
+336|Licență deschisă
+337|Engleză
+338|Ebraică
+339|Greacă
+340|Latină
+341|Arabă
+342|Chineză
+343|Cehă
+344|Neerlandeză
+345|Franceză
+346|Germană
+347|Maghiară
+348|Italiană
+349|Poloneză
+350|Portugheză
+351|Română
+352|Rusă
+353|Suedeză
+354|Ucraineană
+355|Vietnameză
+356|Închide
+357|Profeții neîmplinite
+358|Biblia și datele istorice
+359|Tur video (9 minute)
+360|Vorbește în loc să scrii
+361|Microfon blocat — permite-l în setările site-ului din browser (pictograma din stânga barei de adrese).
+362|Septuaginta (greacă)
+363|Septuaginta (engleză) — aliniată
+364|Septuaginta (engleză)
+365|Septuaginta
+366|Wikipedia este scrisă și editată de voluntari și poate conține erori. Verifică faptele importante cu sursele primare și lucrările universitare legate aici.
+367|Compară traducerile
+368|Comentarii (BibleHub)
+369|Interliniar
+370|Articole științifice (Google Scholar)
+371|Explicația creștină
+372|Cum o explică autorii creștini
+373|Opinii sceptice și critice
+374|Arheologie și dovezi istorice
+375|Explicație
+376|Limba originală
+377|Aramaică
+378|Diferență de text
+379|Contradicție
+380|Pasaj dificil
+381|Verificare istorică
+382|Profeție
+383|Septuaginta și textul ebraic
+384|Părtinire în traducere
+385|Sursă antică din afara Bibliei
+386|Noul Testament citește Biblia ebraică în afara contextului
+387|Acest pasaj este în aramaică
+388|Împlinire afirmată
+389|În afara contextului original
+390|Folosit în afara contextului în Noul Testament
+391|Acest comentariu nu are notă la acest verset — încearcă altul.
+392|Acest comentariu nu este disponibil pentru acest capitol.
+393|Nu este aici în Septuaginta
+394|Nu este aici în textul ebraic
+395|Ebraică ↔ Septuaginta:
+396|Dezactivează
+397|Instrumentele versetului
+398|Carte
+399|Vechiul Testament
+400|Capitol
+401|Toate celelalte traduceri — biblioteca online
+402|Caută în toate traducerile
+403|Masoretic, cu accente (1008 d.Hr.)
+404|Doar vocale (Biblii moderne)
+405|Consoane (Manuscrisele de la Marea Moartă)
+406|Paleo-ebraică (Primul Templu)
+407|Textul ebraic
+408|Textul grecesc
+409|Traducere sub fiecare cuvânt
+410|Comparație cu originalul
+411|Evidențiază unde traducerea diferă de
+412|Note lângă versete
+413|Marchează pasajele dificile
+414|Septuaginta (Vechiul Testament grecesc)
+415|Septuaginta în greacă
+416|Septuaginta în engleză
+417|Evidențiază diferențele dintre ebraică și Septuaginta
+418|Ediția greacă
+419|Ediția engleză
+420|Capitolul anterior
+421|Capitolul următor
+422|Textul ebraic
+423|Textul grecesc
+424|Cine a scris-o?
+425|Evidențiere:
+426|Copiază
+427|Trimiterile nu sunt disponibile.
+428|Compară formulările
+429|Trimitere nerecunoscută
+430|Nu există acest capitol
+431|Legătură slabă
+432|Aici Septuaginta diferă
+433|Nu este în Septuaginta
+434|Modern
+435|Biblic
+436|Antic
+437|În lumea antică:
+438|Transliterare
+439|Sensul aici
+440|Gramatică
+441|Apare în
+442|Intrarea din dicționar nu s-a încărcat.
+443|NT urmează Septuaginta
+444|NT urmează textul ebraic
+445|NT nu se potrivește cu niciunul
+446|Toată cartea
+447|Nedecis
+448|Pasaj
+449|Ebraic (masoretic)
+450|Septuaginta (LXX)
+451|Salvează verdictul
+452|Acțiuni ale lui Dumnezeu
+453|Violență sexuală
+454|Ucideri în masă
+455|Copii
+456|Sclavie
+457|Legi aspre
+458|Femei
+459|Folosit pentru a justifica răul
+460|Textul condamnă
+461|Textul poruncește sau aprobă
+462|Relatat fără judecată
