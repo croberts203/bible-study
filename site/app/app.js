@@ -3915,8 +3915,8 @@ async function viewDc(p) {
 const worldcat = (b, who) => "https://search.worldcat.org/search?q=" + encodeURIComponent(`${b.title} ${b.authors || who}`);
 function bookItem(b, who) {
   return h("li", { class: "mr-book" },
-    h("a", { href: worldcat(b, who), target: "_blank", rel: "noopener" }, h("cite", {}, b.title)),
-    h("span", { class: "muted small" }, ` — ${b.authors ? b.authors + ", " : ""}${b.publisher}, ${b.year}`),
+    h("a", { href: b.url || worldcat(b, who), target: "_blank", rel: "noopener" }, h("cite", {}, b.title)),
+    h("span", { class: "muted small" }, ` — ${b.authors ? b.authors + ", " : ""}${b.publisher}${b.year ? ", " + b.year : ""}`),
     b.note ? h("div", { class: "small" }, b.note) : null);
 }
 async function viewMustRead() {
@@ -3926,6 +3926,10 @@ async function viewMustRead() {
   const f = d.featured;
   fill(main(), h("h1", {}, "Must read"),
     h("p", { class: "lead" }, d.intro),
+    h("input", { type: "search", class: "study-search", placeholder: "Find an author or book…", oninput: (e) => { const v = e.target.value.toLowerCase();
+      document.querySelectorAll(".mr-author").forEach((c) => (c.style.display = c.textContent.toLowerCase().includes(v) ? "" : "none"));
+      document.querySelectorAll(".mr-group").forEach((g) => (g.style.display = [...g.querySelectorAll(".mr-author")].some((c) => c.style.display !== "none") ? "" : "none")); } }),
+    h("p", { class: "small muted" }, `${d.groups.reduce((n, g) => n + g.authors.length, 1)} authors · `, d.groups.map((g, i) => [i ? " · " : "", h("a", { href: "#", onclick: (e) => { e.preventDefault(); document.getElementById("mrg" + i)?.scrollIntoView({ behavior: "smooth" }); } }, g.title)])),
     h("section", { class: "card mr-featured", id: f.id },
       h("p", { class: "mr-tag" }, "★ Featured historian"),
       h("h2", {}, f.name), h("p", { class: "muted small" }, f.role),
@@ -3933,7 +3937,7 @@ async function viewMustRead() {
       h("h3", {}, "Books"), h("ul", { class: "mr-books" }, f.books.map((b) => bookItem(b, f.name))),
       h("p", { class: "row" }, f.site ? h("a", { class: "btn", href: f.site, target: "_blank", rel: "noopener" }, "His website and blog ›") : null,
         (f.seeAlso || []).map(([href, label]) => h("a", { class: "btn", href }, label)))),
-    d.groups.map((g) => h("section", {}, h("h2", {}, g.title),
+    d.groups.map((g, i) => h("section", { class: "mr-group", id: "mrg" + i }, h("h2", {}, g.title),
       h("div", { class: "mr-grid" }, g.authors.map((a) => h("div", { class: "card mr-author" },
         h("strong", {}, a.name), a.role ? h("p", { class: "muted small" }, a.role) : null,
         h("ul", { class: "mr-books" }, a.books.map((b) => bookItem(b, a.name))),

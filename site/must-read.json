@@ -1,15 +1,11 @@
 {
- "intro": "The historians and scholars we keep coming back to — the books behind much of this site. Book links open a library catalogue search (WorldCat) so you can borrow a copy near you.",
+ "intro": "Every historian and scholar this site draws on — the books behind it, grouped by subject. Book links open a library catalogue search (WorldCat) so you can borrow a copy near you.",
  "featured": {
   "id": "nongbri",
   "name": "Brent Nongbri",
   "role": "Professor of History of Religions at MF Norwegian School of Theology, Religion and Society, Oslo",
   "why": "Nongbri treats the oldest Christian books as archaeological objects: where they were really found, how they were bought and sold, and how much their famous early dates depend on handwriting alone. His work is behind this site's dating notes on Papyrus 4, 64, 66 and 75.",
   "site": "https://brentnongbri.com/",
-  "blog": {
-   "label": "Variant Readings — his blog on papyri and manuscripts",
-   "url": "https://brentnongbri.com/"
-  },
   "seeAlso": [
    [
     "#/manuscripts",
@@ -35,6 +31,20 @@
     "publisher": "Yale University Press",
     "year": 2013,
     "note": "How the idea of 'religion' as a separate part of life is modern — and what that means for reading ancient texts."
+   },
+   {
+    "title": "The Limits of Palaeographic Dating of Literary Papyri: Some Observations on the Date and Provenance of P.Bodmer II (P66)",
+    "publisher": "Museum Helveticum 71",
+    "year": 2014,
+    "note": "Article — free PDF from the author.",
+    "url": "https://brentnongbri.com/wp-content/uploads/2026/12/nongbri-pbodmer-2-mh-2014.pdf"
+   },
+   {
+    "title": "Reconsidering the Place of Papyrus Bodmer XIV–XV (P75) in the Textual Criticism of the New Testament",
+    "publisher": "Journal of Biblical Literature 135",
+    "year": 2016,
+    "note": "Article — free PDF from the author.",
+    "url": "https://brentnongbri.com/wp-content/uploads/2020/01/nongbri-pbodmer-xiv-xv-jbl-2016-offprint.pdf"
    }
   ]
  },
@@ -44,25 +54,88 @@
    "authors": [
     {
      "name": "Emanuel Tov",
-     "role": "Hebrew University of Jerusalem; editor-in-chief of the Dead Sea Scrolls publication",
+     "role": "Hebrew University of Jerusalem",
      "books": [
       {
        "title": "Textual Criticism of the Hebrew Bible",
        "publisher": "Fortress Press",
-       "year": 1992,
-       "note": "The standard guide to how the Hebrew text came down to us (several revised editions)."
+       "year": 2012,
+       "note": "Third edition. The standard guide to how the Hebrew text came down to us — and how numbers and words were miscopied."
+      },
+      {
+       "title": "The Text-Critical Use of the Septuagint in Biblical Research",
+       "publisher": "Eisenbrauns",
+       "year": 2015,
+       "note": "Third edition. How the Greek translation helps recover older Hebrew readings."
+      },
+      {
+       "title": "The Greek Minor Prophets Scroll from Naḥal Ḥever (8ḤevXIIgr)",
+       "publisher": "Clarendon Press",
+       "year": 1990,
+       "note": "Discoveries in the Judaean Desert VIII — the official edition of the scroll."
       }
      ]
     },
     {
-     "name": "Bruce M. Metzger and Bart D. Ehrman",
-     "role": "Princeton Theological Seminary; University of North Carolina",
+     "name": "Ernst Würthwein",
+     "role": "University of Marburg",
+     "books": [
+      {
+       "title": "The Text of the Old Testament",
+       "publisher": "Eerdmans",
+       "year": 2014,
+       "note": "Third edition, revised by Alexander Fischer. Introduction to the Hebrew manuscripts and versions."
+      }
+     ]
+    },
+    {
+     "name": "Bruce M. Metzger",
+     "role": "Princeton Theological Seminary",
      "books": [
       {
        "title": "The Text of the New Testament: Its Transmission, Corruption, and Restoration",
        "publisher": "Oxford University Press",
        "year": 2005,
-       "note": "Fourth edition of the classic handbook."
+       "note": "Fourth edition, with Bart D. Ehrman. The classic handbook.",
+       "authors": "Bruce M. Metzger and Bart D. Ehrman"
+      },
+      {
+       "title": "The Bible in Translation: Ancient and English Versions",
+       "publisher": "Baker Academic",
+       "year": 2001,
+       "note": "A short history of Bible translation."
+      }
+     ]
+    },
+    {
+     "name": "Kurt Aland and Barbara Aland",
+     "role": "Institute for New Testament Textual Research, Münster",
+     "books": [
+      {
+       "title": "The Text of the New Testament",
+       "publisher": "Eerdmans",
+       "year": 1989,
+       "note": "Second edition. Introduction to the critical editions and the manuscripts, by the editors of the Nestle-Aland text.",
+       "authors": "Kurt Aland and Barbara Aland"
+      },
+      {
+       "title": "Synopsis of the Four Gospels",
+       "publisher": "German Bible Society",
+       "year": null,
+       "note": "The four Gospels printed side by side.",
+       "authors": "Kurt Aland (ed.)"
+      }
+     ]
+    },
+    {
+     "name": "Philip W. Comfort and David P. Barrett",
+     "books": [
+      {
+       "title": "The Text of the Earliest New Testament Greek Manuscripts",
+       "publisher": "Tyndale House",
+       "year": 2001,
+       "note": "Transcriptions of the early papyri; its early dates are challenged by Nongbri.",
+       "authors": "Philip W. Comfort and David P. Barrett"
       }
      ]
     },
@@ -75,12 +148,18 @@
        "publisher": "Eerdmans",
        "year": 2006,
        "note": "What the physical features of early manuscripts reveal."
+      },
+      {
+       "title": "Lord Jesus Christ: Devotion to Jesus in Earliest Christianity",
+       "publisher": "Eerdmans",
+       "year": 2003,
+       "note": "How early Christians came to worship Jesus."
       }
      ]
     },
     {
      "name": "Roger S. Bagnall",
-     "role": "Papyrologist, New York University",
+     "role": "New York University",
      "books": [
       {
        "title": "Early Christian Books in Egypt",
@@ -91,15 +170,98 @@
      ]
     },
     {
+     "name": "D. C. Parker",
+     "role": "University of Birmingham",
+     "books": [
+      {
+       "title": "Codex Sinaiticus: The Story of the World's Oldest Bible",
+       "publisher": "British Library",
+       "year": 2010,
+       "note": "The great 4th-century Bible and how it was found."
+      }
+     ]
+    },
+    {
+     "name": "C. H. Roberts",
+     "role": "University of Oxford",
+     "books": [
+      {
+       "title": "An Unpublished Fragment of the Fourth Gospel in the John Rylands Library",
+       "publisher": "Manchester University Press",
+       "year": 1935,
+       "note": "The first publication of Papyrus 52."
+      }
+     ]
+    },
+    {
+     "name": "W. Andrew Smith",
+     "books": [
+      {
+       "title": "A Study of the Gospels in Codex Alexandrinus",
+       "publisher": "Brill",
+       "year": 2014,
+       "note": "The 5th-century Codex Alexandrinus."
+      }
+     ]
+    },
+    {
+     "name": "Hayim Tawil and Bernard Schneider",
+     "books": [
+      {
+       "title": "Crown of Aleppo: The Mystery of the Oldest Hebrew Bible Codex",
+       "publisher": "Jewish Publication Society",
+       "year": 2010,
+       "note": "History of the Aleppo Codex.",
+       "authors": "Hayim Tawil and Bernard Schneider"
+      }
+     ]
+    },
+    {
+     "name": "Matti Friedman",
+     "role": "Journalist",
+     "books": [
+      {
+       "title": "The Aleppo Codex",
+       "publisher": "Algonquin Books",
+       "year": 2012,
+       "note": "The story of how much of the codex went missing."
+      }
+     ]
+    },
+    {
+     "name": "David Noel Freedman",
+     "role": "University of Michigan; UC San Diego",
+     "books": [
+      {
+       "title": "The Leningrad Codex: A Facsimile Edition",
+       "publisher": "Eerdmans",
+       "year": 1998,
+       "note": "Photographs of the oldest complete Hebrew Bible.",
+       "authors": "David Noel Freedman et al. (eds.)"
+      }
+     ]
+    },
+    {
      "name": "Bart D. Ehrman",
      "role": "University of North Carolina at Chapel Hill",
-     "site": "https://ehrmanblog.org/",
      "books": [
       {
        "title": "Misquoting Jesus: The Story Behind Who Changed the Bible and Why",
        "publisher": "HarperSanFrancisco",
        "year": 2005,
-       "note": "Popular introduction to New Testament textual changes."
+       "note": "Popular introduction to how the New Testament text changed."
+      },
+      {
+       "title": "Jesus, Interrupted",
+       "publisher": "HarperOne",
+       "year": 2009,
+       "note": "Popular summary of the differences between the Gospels."
+      },
+      {
+       "title": "How Jesus Became God",
+       "publisher": "HarperOne",
+       "year": 2014,
+       "note": "How belief in Jesus' divinity developed."
       }
      ]
     }
@@ -110,19 +272,24 @@
    "authors": [
     {
      "name": "Timothy Michael Law",
-     "role": "Biblical scholar",
      "books": [
       {
        "title": "When God Spoke Greek: The Septuagint and the Making of the Christian Bible",
        "publisher": "Oxford University Press",
        "year": 2013,
        "note": "Readable history of the Greek Bible the New Testament writers used."
+      },
+      {
+       "title": "The Oxford Handbook of the Septuagint",
+       "publisher": "Oxford University Press",
+       "year": 2021,
+       "note": "Reference work, edited with Alison G. Salvesen.",
+       "authors": "Alison G. Salvesen and Timothy Michael Law (eds.)"
       }
      ]
     },
     {
      "name": "Jennifer M. Dines",
-     "role": "Biblical scholar",
      "books": [
       {
        "title": "The Septuagint",
@@ -131,33 +298,324 @@
        "note": "Compact introduction."
       }
      ]
+    },
+    {
+     "name": "Albert Pietersma and Benjamin G. Wright (eds.)",
+     "books": [
+      {
+       "title": "A New English Translation of the Septuagint (NETS)",
+       "publisher": "Oxford University Press",
+       "year": 2007,
+       "note": "English translation of the Greek Old Testament — free PDFs of each book.",
+       "url": "https://ccat.sas.upenn.edu/nets/edition/",
+       "authors": "Albert Pietersma and Benjamin G. Wright (eds.)"
+      }
+     ]
     }
    ]
   },
   {
-   "title": "Archaeology and the history of ancient Israel",
+   "title": "Archaeology, inscriptions and the ancient Near East",
    "authors": [
     {
      "name": "Israel Finkelstein and Neil Asher Silberman",
-     "role": "Tel Aviv University; archaeologist and historian",
+     "role": "Tel Aviv University",
      "books": [
       {
        "title": "The Bible Unearthed: Archaeology's New Vision of Ancient Israel and the Origin of Its Sacred Texts",
        "publisher": "Free Press",
        "year": 2001,
-       "note": "The critical archaeological view."
+       "note": "The critical archaeological view.",
+       "authors": "Israel Finkelstein and Neil Asher Silberman"
       }
      ]
     },
     {
      "name": "Kenneth A. Kitchen",
-     "role": "Egyptologist, University of Liverpool",
+     "role": "University of Liverpool",
      "books": [
       {
        "title": "On the Reliability of the Old Testament",
        "publisher": "Eerdmans",
        "year": 2003,
        "note": "A conservative case from ancient Near Eastern evidence — read alongside Finkelstein."
+      },
+      {
+       "title": "The Third Intermediate Period in Egypt (1100–650 BC)",
+       "publisher": "Aris & Phillips",
+       "year": 1996,
+       "note": "Third edition; the chronology behind Shishak's campaign."
+      }
+     ]
+    },
+    {
+     "name": "Lester L. Grabbe",
+     "role": "University of Hull",
+     "books": [
+      {
+       "title": "Ancient Israel: What Do We Know and How Do We Know It?",
+       "publisher": "T&T Clark",
+       "year": 2017,
+       "note": "Second edition; a careful survey of the evidence."
+      }
+     ]
+    },
+    {
+     "name": "William W. Hallo and K. Lawson Younger (eds.)",
+     "books": [
+      {
+       "title": "The Context of Scripture",
+       "publisher": "Brill",
+       "year": 1997,
+       "note": "Four volumes (1997–2017) of translated inscriptions and texts.",
+       "authors": "William W. Hallo and K. Lawson Younger (eds.)"
+      }
+     ]
+    },
+    {
+     "name": "James B. Pritchard (ed.)",
+     "role": "University of Pennsylvania",
+     "books": [
+      {
+       "title": "Ancient Near Eastern Texts Relating to the Old Testament",
+       "publisher": "Princeton University Press",
+       "year": 1969,
+       "note": "Third edition; the classic collection of translations."
+      }
+     ]
+    },
+    {
+     "name": "Martha T. Roth",
+     "role": "University of Chicago",
+     "books": [
+      {
+       "title": "Law Collections from Mesopotamia and Asia Minor",
+       "publisher": "Scholars Press",
+       "year": 1997,
+       "note": "Hammurabi and other law codes to compare with the Bible."
+      }
+     ]
+    },
+    {
+     "name": "Raymond Westbrook (ed.)",
+     "role": "Johns Hopkins University",
+     "books": [
+      {
+       "title": "A History of Ancient Near Eastern Law",
+       "publisher": "Brill",
+       "year": 2003,
+       "note": "Reference work on ancient law."
+      }
+     ]
+    },
+    {
+     "name": "Andrew George",
+     "role": "SOAS, University of London",
+     "books": [
+      {
+       "title": "The Babylonian Gilgamesh Epic",
+       "publisher": "Oxford University Press",
+       "year": 2003,
+       "note": "Critical edition of Gilgamesh, including the flood story."
+      }
+     ]
+    },
+    {
+     "name": "W. G. Lambert and A. R. Millard",
+     "books": [
+      {
+       "title": "Atra-ḫasīs: The Babylonian Story of the Flood",
+       "publisher": "Clarendon Press",
+       "year": 1969,
+       "note": "The Babylonian flood story.",
+       "authors": "W. G. Lambert and A. R. Millard"
+      }
+     ]
+    },
+    {
+     "name": "J. Hoftijzer and G. van der Kooij",
+     "books": [
+      {
+       "title": "Aramaic Texts from Deir ʿAlla",
+       "publisher": "Brill",
+       "year": 1976,
+       "note": "The Balaam inscription.",
+       "authors": "J. Hoftijzer and G. van der Kooij"
+      }
+     ]
+    },
+    {
+     "name": "Andrew Dearman (ed.)",
+     "books": [
+      {
+       "title": "Studies in the Mesha Inscription and Moab",
+       "publisher": "Scholars Press",
+       "year": 1989,
+       "note": "The Mesha Stele."
+      }
+     ]
+    },
+    {
+     "name": "Avraham Biran and Joseph Naveh",
+     "books": [
+      {
+       "title": "An Aramaic Stele Fragment from Tel Dan",
+       "publisher": "Israel Exploration Journal 43",
+       "year": 1993,
+       "note": "Article — first publication of the 'House of David' inscription.",
+       "authors": "Avraham Biran and Joseph Naveh"
+      }
+     ]
+    },
+    {
+     "name": "George Athas",
+     "books": [
+      {
+       "title": "The Tel Dan Inscription: A Reappraisal and a New Interpretation",
+       "publisher": "Sheffield Academic Press",
+       "year": 2003
+      }
+     ]
+    },
+    {
+     "name": "Hayim Tadmor and Shigeo Yamada",
+     "books": [
+      {
+       "title": "The Royal Inscriptions of Tiglath-pileser III",
+       "publisher": "Eisenbrauns",
+       "year": 2011,
+       "note": "RINAP 1.",
+       "authors": "Hayim Tadmor and Shigeo Yamada"
+      }
+     ]
+    },
+    {
+     "name": "David Ussishkin",
+     "role": "Tel Aviv University",
+     "books": [
+      {
+       "title": "The Conquest of Lachish by Sennacherib",
+       "publisher": "Tel Aviv University",
+       "year": 1982,
+       "note": "The Lachish reliefs and the excavated city."
+      }
+     ]
+    },
+    {
+     "name": "Ronny Reich and Eli Shukron",
+     "books": [
+      {
+       "title": "The Date of the Siloam Tunnel Reconsidered",
+       "publisher": "Tel Aviv 38",
+       "year": 2011,
+       "note": "Article.",
+       "authors": "Ronny Reich and Eli Shukron"
+      }
+     ]
+    },
+    {
+     "name": "A. Kirk Grayson",
+     "role": "University of Toronto",
+     "books": [
+      {
+       "title": "Assyrian and Babylonian Chronicles",
+       "publisher": "Eisenbrauns",
+       "year": 2000,
+       "note": "First published 1975."
+      }
+     ]
+    },
+    {
+     "name": "Harry Torczyner",
+     "books": [
+      {
+       "title": "Lachish I: The Lachish Letters",
+       "publisher": "Oxford University Press",
+       "year": 1938
+      }
+     ]
+    },
+    {
+     "name": "Ernst F. Weidner",
+     "books": [
+      {
+       "title": "Jojachin, König von Juda, in babylonischen Keilschrifttexten",
+       "publisher": "Mélanges syriens offerts à René Dussaud II",
+       "year": 1939,
+       "note": "Article — the Jehoiachin ration tablets."
+      }
+     ]
+    },
+    {
+     "name": "Irving Finkel (ed.)",
+     "role": "British Museum",
+     "books": [
+      {
+       "title": "The Cyrus Cylinder: The Great Persian Edict from Babylon",
+       "publisher": "I.B. Tauris",
+       "year": 2013
+      }
+     ]
+    },
+    {
+     "name": "Bezalel Porten",
+     "role": "Hebrew University of Jerusalem",
+     "books": [
+      {
+       "title": "The Elephantine Papyri in English",
+       "publisher": "Brill",
+       "year": 1996
+      }
+     ]
+    },
+    {
+     "name": "A. E. Cowley",
+     "books": [
+      {
+       "title": "Aramaic Papyri of the Fifth Century B.C.",
+       "publisher": "Oxford University Press",
+       "year": 1923
+      }
+     ]
+    },
+    {
+     "name": "Gabriel Barkay et al.",
+     "books": [
+      {
+       "title": "The Amulets from Ketef Hinnom: A New Edition and Evaluation",
+       "publisher": "BASOR 334",
+       "year": 2004,
+       "note": "Article — the oldest biblical text, the priestly blessing on silver amulets.",
+       "authors": "Gabriel Barkay et al."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Hebrew Bible: history, beliefs and difficult texts",
+   "authors": [
+    {
+     "name": "John J. Collins",
+     "role": "Yale Divinity School",
+     "books": [
+      {
+       "title": "Introduction to the Hebrew Bible",
+       "publisher": "Fortress Press",
+       "year": 2004,
+       "note": "Mainstream scholarly introduction, book by book (later editions)."
+      },
+      {
+       "title": "Daniel",
+       "publisher": "Fortress Press",
+       "year": 1993,
+       "note": "Hermeneia commentary."
+      },
+      {
+       "title": "The Scepter and the Star",
+       "publisher": "Eerdmans",
+       "year": 2010,
+       "note": "Second edition; messiahs in the Dead Sea Scrolls and early Judaism."
       }
      ]
     },
@@ -169,19 +627,157 @@
        "title": "The Early History of God: Yahweh and the Other Deities in Ancient Israel",
        "publisher": "Eerdmans",
        "year": 2002,
-       "note": "Second edition; how Israel's belief in one God developed."
+       "note": "Second edition; how belief in one God developed."
       }
      ]
     },
     {
-     "name": "John J. Collins",
-     "role": "Yale Divinity School",
+     "name": "John Barton",
+     "role": "University of Oxford",
      "books": [
       {
-       "title": "Introduction to the Hebrew Bible",
+       "title": "A History of the Bible: The Book and Its Faiths",
+       "publisher": "Viking",
+       "year": 2019
+      }
+     ]
+    },
+    {
+     "name": "Sara Japhet",
+     "role": "Hebrew University of Jerusalem",
+     "books": [
+      {
+       "title": "I & II Chronicles: A Commentary",
+       "publisher": "Westminster John Knox",
+       "year": 1993,
+       "note": "How Chronicles reworks Samuel–Kings."
+      }
+     ]
+    },
+    {
+     "name": "Jon D. Levenson",
+     "role": "Harvard University",
+     "books": [
+      {
+       "title": "The Death and Resurrection of the Beloved Son",
+       "publisher": "Yale University Press",
+       "year": 1993
+      },
+      {
+       "title": "Resurrection and the Restoration of Israel",
+       "publisher": "Yale University Press",
+       "year": 2006
+      }
+     ]
+    },
+    {
+     "name": "Francesca Stavrakopoulou",
+     "role": "University of Exeter",
+     "books": [
+      {
+       "title": "King Manasseh and Child Sacrifice",
+       "publisher": "de Gruyter",
+       "year": 2004
+      }
+     ]
+    },
+    {
+     "name": "Susan Niditch",
+     "role": "Amherst College",
+     "books": [
+      {
+       "title": "War in the Hebrew Bible: A Study in the Ethics of Violence",
+       "publisher": "Oxford University Press",
+       "year": 1993
+      }
+     ]
+    },
+    {
+     "name": "Phyllis Trible",
+     "role": "Union Theological Seminary",
+     "books": [
+      {
+       "title": "Texts of Terror: Literary-Feminist Readings of Biblical Narratives",
        "publisher": "Fortress Press",
-       "year": 2004,
-       "note": "Mainstream scholarly introduction, book by book (later editions)."
+       "year": 1984
+      }
+     ]
+    },
+    {
+     "name": "Susanne Scholz",
+     "role": "Southern Methodist University",
+     "books": [
+      {
+       "title": "Sacred Witness: Rape in the Hebrew Bible",
+       "publisher": "Fortress Press",
+       "year": 2010
+      }
+     ]
+    },
+    {
+     "name": "Thomas Römer",
+     "role": "Collège de France",
+     "books": [
+      {
+       "title": "Dark God: Cruelty, Sex, and Violence in the Old Testament",
+       "publisher": "Paulist Press",
+       "year": 2013
+      }
+     ]
+    },
+    {
+     "name": "Carol Meyers",
+     "role": "Duke University",
+     "books": [
+      {
+       "title": "Rediscovering Eve: Ancient Israelite Women in Context",
+       "publisher": "Oxford University Press",
+       "year": 2013
+      }
+     ]
+    },
+    {
+     "name": "Hector Avalos",
+     "role": "Iowa State University",
+     "books": [
+      {
+       "title": "Fighting Words: The Origins of Religious Violence",
+       "publisher": "Prometheus Books",
+       "year": 2005
+      }
+     ]
+    },
+    {
+     "name": "Gregory C. Chirichigno",
+     "books": [
+      {
+       "title": "Debt-Slavery in Israel and the Ancient Near East",
+       "publisher": "Sheffield Academic Press",
+       "year": 1993
+      }
+     ]
+    },
+    {
+     "name": "Alan F. Segal",
+     "role": "Barnard College",
+     "books": [
+      {
+       "title": "Life After Death: A History of the Afterlife in Western Religion",
+       "publisher": "Doubleday",
+       "year": 2004
+      }
+     ]
+    },
+    {
+     "name": "Michael E. Stone",
+     "role": "Hebrew University of Jerusalem",
+     "books": [
+      {
+       "title": "Armenian Canon Lists",
+       "publisher": "Harvard Theological Review",
+       "year": 1973,
+       "note": "Articles (1973–2001) on the Armenian Bible's books.",
+       "url": "https://www.bombaxo.com/?p=2120"
       }
      ]
     }
@@ -199,6 +795,19 @@
        "publisher": "Penguin",
        "year": 1993,
        "note": "Jesus as a Jew of his time."
+      },
+      {
+       "title": "Paul and Palestinian Judaism",
+       "publisher": "Fortress Press",
+       "year": 1977,
+       "note": "The book that changed how scholars read Paul."
+      },
+      {
+       "title": "Studying the Synoptic Gospels",
+       "publisher": "SCM Press",
+       "year": 1989,
+       "note": "With Margaret Davies.",
+       "authors": "E. P. Sanders and Margaret Davies"
       }
      ]
     },
@@ -215,6 +824,26 @@
      ]
     },
     {
+     "name": "Amy-Jill Levine and Marc Zvi Brettler",
+     "role": "Vanderbilt University; Duke University",
+     "books": [
+      {
+       "title": "The Jewish Annotated New Testament",
+       "publisher": "Oxford University Press",
+       "year": 2017,
+       "note": "Second edition; Jewish scholars annotate the New Testament.",
+       "authors": "Amy-Jill Levine and Marc Zvi Brettler (eds.)"
+      },
+      {
+       "title": "The Bible With and Without Jesus",
+       "publisher": "HarperOne",
+       "year": 2020,
+       "note": "How Jews and Christians read the same passages differently.",
+       "authors": "Amy-Jill Levine and Marc Zvi Brettler"
+      }
+     ]
+    },
+    {
      "name": "Raymond E. Brown",
      "role": "Union Theological Seminary",
      "books": [
@@ -223,6 +852,24 @@
        "publisher": "Doubleday",
        "year": 1997,
        "note": "Balanced, detailed, from a Catholic scholar."
+      },
+      {
+       "title": "The Birth of the Messiah",
+       "publisher": "Doubleday",
+       "year": 1993,
+       "note": "Updated edition; includes the census of Quirinius."
+      }
+     ]
+    },
+    {
+     "name": "John P. Meier",
+     "role": "University of Notre Dame",
+     "books": [
+      {
+       "title": "A Marginal Jew: Rethinking the Historical Jesus, vol. 1",
+       "publisher": "Doubleday",
+       "year": 1991,
+       "note": "Josephus and Tacitus on Jesus."
       }
      ]
     },
@@ -237,12 +884,242 @@
        "note": "The case for eyewitness sources behind the Gospels."
       }
      ]
+    },
+    {
+     "name": "Richard B. Hays",
+     "role": "Duke Divinity School",
+     "books": [
+      {
+       "title": "Echoes of Scripture in the Gospels",
+       "publisher": "Baylor University Press",
+       "year": 2016
+      }
+     ]
+    },
+    {
+     "name": "Steve Moyise",
+     "role": "University of Chichester",
+     "books": [
+      {
+       "title": "The Old Testament in the New: An Introduction",
+       "publisher": "Bloomsbury",
+       "year": 2015,
+       "note": "Second edition."
+      }
+     ]
+    },
+    {
+     "name": "Matthew V. Novenson",
+     "role": "University of Edinburgh",
+     "books": [
+      {
+       "title": "The Grammar of Messianism",
+       "publisher": "Oxford University Press",
+       "year": 2017
+      }
+     ]
+    },
+    {
+     "name": "Robert E. Van Voorst",
+     "role": "Western Theological Seminary",
+     "books": [
+      {
+       "title": "Jesus Outside the New Testament",
+       "publisher": "Eerdmans",
+       "year": 2000
+      }
+     ]
+    },
+    {
+     "name": "Joan E. Taylor",
+     "role": "King's College London",
+     "books": [
+      {
+       "title": "The Immerser: John the Baptist within Second Temple Judaism",
+       "publisher": "Eerdmans",
+       "year": 1997
+      }
+     ]
+    },
+    {
+     "name": "Helen K. Bond",
+     "role": "University of Edinburgh",
+     "books": [
+      {
+       "title": "Pontius Pilate in History and Interpretation",
+       "publisher": "Cambridge University Press",
+       "year": 1998
+      },
+      {
+       "title": "Caiaphas: Friend of Rome and Judge of Jesus?",
+       "publisher": "Westminster John Knox",
+       "year": 2004
+      }
+     ]
+    },
+    {
+     "name": "Richard I. Pervo",
+     "books": [
+      {
+       "title": "Acts",
+       "publisher": "Fortress Press",
+       "year": 2009,
+       "note": "Hermeneia commentary."
+      },
+      {
+       "title": "Dating Acts: Between the Evangelists and the Apologists",
+       "publisher": "Polebridge Press",
+       "year": 2006
+      }
+     ]
+    },
+    {
+     "name": "Douglas A. Campbell",
+     "role": "Duke Divinity School",
+     "books": [
+      {
+       "title": "Framing Paul: An Epistolary Biography",
+       "publisher": "Eerdmans",
+       "year": 2014
+      },
+      {
+       "title": "An Anchor for Pauline Chronology: Paul's Flight from the Ethnarch of King Aretas",
+       "publisher": "Journal of Biblical Literature 121",
+       "year": 2002,
+       "note": "Article."
+      }
+     ]
+    },
+    {
+     "name": "Jerome Murphy-O'Connor",
+     "role": "École Biblique, Jerusalem",
+     "books": [
+      {
+       "title": "St. Paul's Corinth: Texts and Archaeology",
+       "publisher": "Liturgical Press",
+       "year": 2002,
+       "note": "Third edition."
+      }
+     ]
+    },
+    {
+     "name": "John Painter",
+     "books": [
+      {
+       "title": "Just James: The Brother of Jesus in History and Tradition",
+       "publisher": "University of South Carolina Press",
+       "year": 1997
+      }
+     ]
+    },
+    {
+     "name": "Jennifer A. Glancy",
+     "role": "Le Moyne College",
+     "books": [
+      {
+       "title": "Slavery in Early Christianity",
+       "publisher": "Oxford University Press",
+       "year": 2002
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Josephus, Rome and the world of the first century",
+   "authors": [
+    {
+     "name": "Steve Mason",
+     "books": [
+      {
+       "title": "Josephus and the New Testament",
+       "publisher": "Hendrickson",
+       "year": 2003,
+       "note": "Second edition."
+      }
+     ]
+    },
+    {
+     "name": "Martin Goodman",
+     "role": "University of Oxford",
+     "books": [
+      {
+       "title": "Rome and Jerusalem: The Clash of Ancient Civilizations",
+       "publisher": "Allen Lane",
+       "year": 2007
+      }
+     ]
+    },
+    {
+     "name": "Peter Richardson",
+     "role": "University of Toronto",
+     "books": [
+      {
+       "title": "Herod: King of the Jews and Friend of the Romans",
+       "publisher": "University of South Carolina Press",
+       "year": 1996
+      }
+     ]
+    },
+    {
+     "name": "Daniel R. Schwartz",
+     "role": "Hebrew University of Jerusalem",
+     "books": [
+      {
+       "title": "Agrippa I: The Last King of Judaea",
+       "publisher": "Mohr Siebeck",
+       "year": 1990
+      }
+     ]
+    },
+    {
+     "name": "Leonard Victor Rutgers",
+     "role": "Utrecht University",
+     "books": [
+      {
+       "title": "Roman Policy towards the Jews: Expulsions from the City of Rome",
+       "publisher": "Classical Antiquity 13",
+       "year": 1994,
+       "note": "Article."
+      }
+     ]
+    },
+    {
+     "name": "Brent D. Shaw",
+     "role": "Princeton University",
+     "books": [
+      {
+       "title": "The Myth of the Neronian Persecution",
+       "publisher": "Journal of Roman Studies 105",
+       "year": 2015,
+       "note": "Article — and the replies to it."
+      }
+     ]
     }
    ]
   },
   {
    "title": "The Dead Sea Scrolls",
    "authors": [
+    {
+     "name": "James C. VanderKam",
+     "role": "University of Notre Dame",
+     "books": [
+      {
+       "title": "The Dead Sea Scrolls Today",
+       "publisher": "Eerdmans",
+       "year": 1994,
+       "note": "The clearest introduction (revised 2010)."
+      },
+      {
+       "title": "The Meaning of the Dead Sea Scrolls",
+       "publisher": "HarperCollins",
+       "year": 2002,
+       "note": "With Peter Flint.",
+       "authors": "James C. VanderKam and Peter Flint"
+      }
+     ]
+    },
     {
      "name": "Geza Vermes",
      "role": "University of Oxford",
@@ -256,14 +1133,99 @@
      ]
     },
     {
-     "name": "James C. VanderKam",
-     "role": "University of Notre Dame",
+     "name": "Martin Abegg, Peter Flint and Eugene Ulrich",
      "books": [
       {
-       "title": "The Dead Sea Scrolls Today",
-       "publisher": "Eerdmans",
-       "year": 1994,
-       "note": "The clearest introduction (revised 2010)."
+       "title": "The Dead Sea Scrolls Bible",
+       "publisher": "HarperCollins",
+       "year": 1999,
+       "note": "The biblical scrolls translated into English.",
+       "authors": "Martin Abegg, Peter Flint and Eugene Ulrich"
+      }
+     ]
+    },
+    {
+     "name": "Peter W. Flint",
+     "role": "Trinity Western University",
+     "books": [
+      {
+       "title": "The Dead Sea Psalms Scrolls and the Book of Psalms",
+       "publisher": "Brill",
+       "year": 1997
+      }
+     ]
+    },
+    {
+     "name": "James A. Sanders",
+     "role": "Claremont School of Theology",
+     "books": [
+      {
+       "title": "The Psalms Scroll of Qumrân Cave 11 (11QPsa)",
+       "publisher": "Clarendon Press",
+       "year": 1965,
+       "note": "Discoveries in the Judaean Desert IV — includes Psalm 151."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Bible translation",
+   "authors": [
+    {
+     "name": "David Daniell",
+     "role": "University College London",
+     "books": [
+      {
+       "title": "The Bible in English: Its History and Influence",
+       "publisher": "Yale University Press",
+       "year": 2003
+      }
+     ]
+    },
+    {
+     "name": "Gordon D. Fee and Mark L. Strauss",
+     "books": [
+      {
+       "title": "How to Choose a Translation for All Its Worth",
+       "publisher": "Zondervan",
+       "year": 2007,
+       "authors": "Gordon D. Fee and Mark L. Strauss"
+      }
+     ]
+    },
+    {
+     "name": "Leland Ryken",
+     "role": "Wheaton College",
+     "books": [
+      {
+       "title": "The Word of God in English",
+       "publisher": "Crossway",
+       "year": 2002,
+       "note": "The case for word-for-word translation."
+      }
+     ]
+    },
+    {
+     "name": "Eugene A. Nida and Charles R. Taber",
+     "books": [
+      {
+       "title": "The Theory and Practice of Translation",
+       "publisher": "Brill",
+       "year": 1969,
+       "note": "The case for meaning-based translation.",
+       "authors": "Eugene A. Nida and Charles R. Taber"
+      }
+     ]
+    },
+    {
+     "name": "Jason BeDuhn",
+     "role": "Northern Arizona University",
+     "books": [
+      {
+       "title": "Truth in Translation: Accuracy and Bias in English Translations of the New Testament",
+       "publisher": "University Press of America",
+       "year": 2003
       }
      ]
     }

@@ -234,8 +234,9 @@ except OSError: pass
 mr = json.load(open(os.path.join(ROOT, "must-read.json"), encoding="utf-8"))
 def mr_book(b, who):
     q = urllib.parse.quote(f"{b['title']} {b.get('authors') or who}")
-    return (f'<li><a href="https://search.worldcat.org/search?q={q}"><cite>{esc(b["title"])}</cite></a> — '
-            f'{esc((b.get("authors") + ", ") if b.get("authors") else "")}{esc(b["publisher"])}, {b["year"]}'
+    href = b.get("url") or f"https://search.worldcat.org/search?q={q}"
+    return (f'<li><a href="{href}"><cite>{esc(b["title"])}</cite></a> — '
+            f'{esc((b.get("authors") + ", ") if b.get("authors") else "")}{esc(b["publisher"])}{(", " + str(b["year"])) if b.get("year") else ""}'
             + (f'<br><span class="muted">{esc(b["note"])}</span>' if b.get("note") else "") + "</li>")
 f = mr["featured"]
 body = (f"<p>{esc(mr['intro'])}</p><h2>★ {esc(f['name'])}</h2><p><em>{esc(f['role'])}</em></p><p>{esc(f['why'])}</p>"

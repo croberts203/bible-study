@@ -538,5 +538,65 @@
   "bg": "Учените, към които постоянно се връщаме — като се започне с Брент Нонгбри за най-старите християнски ръкописи — и най-добрите им книги.",
   "el": "Οι μελετητές στους οποίους επιστρέφουμε συνεχώς — ξεκινώντας από τον Brent Nongbri για τα αρχαιότερα χριστιανικά χειρόγραφα — με τα καλύτερα βιβλία τους.",
   "ka": "მეცნიერები, რომლებსაც მუდმივად ვუბრუნდებით — ბრენტ ნონგბრიდან დაწყებული უძველეს ქრისტიანულ ხელნაწერებზე — და მათი საუკეთესო წიგნები."
+ },
+ "Archaeology, inscriptions and the ancient Near East": {
+  "es": "Arqueología, inscripciones y el antiguo Oriente Próximo",
+  "ru": "Археология, надписи и древний Ближний Восток",
+  "uk": "Археологія, написи та давній Близький Схід",
+  "ro": "Arheologie, inscripții și Orientul Apropiat antic",
+  "sr": "Археологија, натписи и древни Блиски исток",
+  "bg": "Археология, надписи и древният Близък изток",
+  "el": "Αρχαιολογία, επιγραφές και η αρχαία Εγγύς Ανατολή",
+  "ka": "არქეოლოგია, წარწერები და ძველი ახლო აღმოსავლეთი"
+ },
+ "The Hebrew Bible: history, beliefs and difficult texts": {
+  "es": "La Biblia hebrea: historia, creencias y textos difíciles",
+  "ru": "Еврейская Библия: история, верования и трудные тексты",
+  "uk": "Єврейська Біблія: історія, вірування та складні тексти",
+  "ro": "Biblia ebraică: istorie, credințe și texte dificile",
+  "sr": "Хебрејска Библија: историја, веровања и тешки текстови",
+  "bg": "Еврейската Библия: история, вярвания и трудни текстове",
+  "el": "Η εβραϊκή Βίβλος: ιστορία, πεποιθήσεις και δύσκολα κείμενα",
+  "ka": "ებრაული ბიბლია: ისტორია, რწმენა და რთული ტექსტები"
+ },
+ "Josephus, Rome and the world of the first century": {
+  "es": "Josefo, Roma y el mundo del siglo I",
+  "ru": "Иосиф Флавий, Рим и мир I века",
+  "uk": "Йосип Флавій, Рим і світ I століття",
+  "ro": "Iosif Flavius, Roma și lumea secolului I",
+  "sr": "Јосиф Флавије, Рим и свет првог века",
+  "bg": "Йосиф Флавий, Рим и светът на I век",
+  "el": "Ο Ιώσηπος, η Ρώμη και ο κόσμος του 1ου αιώνα",
+  "ka": "იოსებ ფლავიუსი, რომი და I საუკუნის სამყარო"
+ },
+ "Bible translation": {
+  "es": "Traducción de la Biblia",
+  "ru": "Перевод Библии",
+  "uk": "Переклад Біблії",
+  "ro": "Traducerea Bibliei",
+  "sr": "Превођење Библије",
+  "bg": "Превод на Библията",
+  "el": "Μετάφραση της Βίβλου",
+  "ka": "ბიბლიის თარგმნა"
+ },
+ "Find an author or book…": {
+  "es": "Buscar un autor o libro…",
+  "ru": "Найти автора или книгу…",
+  "uk": "Знайти автора або книгу…",
+  "ro": "Caută un autor sau o carte…",
+  "sr": "Пронађи аутора или књигу…",
+  "bg": "Намери автор или книга…",
+  "el": "Βρείτε συγγραφέα ή βιβλίο…",
+  "ka": "იპოვეთ ავტორი ან წიგნი…"
+ },
+ "Every historian and scholar this site draws on — the books behind it, grouped by subject. Book links open a library catalogue search (WorldCat) so you can borrow a copy near you.": {
+  "es": "Todos los historiadores y estudiosos en los que se basa este sitio — los libros que lo sustentan, agrupados por tema. Los enlaces abren una búsqueda en el catálogo de bibliotecas (WorldCat) para que puedas pedir un ejemplar cerca de ti.",
+  "ru": "Все историки и учёные, на которых опирается этот сайт, — книги, стоящие за ним, по темам. Ссылки открывают поиск в библиотечном каталоге (WorldCat), чтобы взять экземпляр рядом с вами.",
+  "uk": "Усі історики та вчені, на яких спирається цей сайт, — книги, що стоять за ним, за темами. Посилання відкривають пошук у бібліотечному каталозі (WorldCat), щоб узяти примірник поблизу.",
+  "ro": "Toți istoricii și cercetătorii pe care se sprijină acest site — cărțile din spatele lui, grupate pe subiecte. Linkurile deschid o căutare în catalogul bibliotecilor (WorldCat) ca să împrumuți un exemplar aproape de tine.",
+  "sr": "Сви историчари и научници на које се овај сајт ослања — књиге иза њега, по темама. Везе отварају претрагу библиотечког каталога (WorldCat) да позајмите примерак у близини.",
+  "bg": "Всички историци и учени, на които се опира този сайт — книгите зад него, по теми. Връзките отварят търсене в библиотечния каталог (WorldCat), за да вземете екземпляр наблизо.",
+  "el": "Όλοι οι ιστορικοί και μελετητές στους οποίους στηρίζεται αυτός ο ιστότοπος — τα βιβλία πίσω του, ανά θέμα. Οι σύνδεσμοι ανοίγουν αναζήτηση σε κατάλογο βιβλιοθηκών (WorldCat) για να δανειστείτε αντίτυπο κοντά σας.",
+  "ka": "ყველა ისტორიკოსი და მეცნიერი, რომელსაც ეს საიტი ეყრდნობა — მის მიღმა მდგარი წიგნები, თემების მიხედვით. ბმულები ბიბლიოთეკის კატალოგში (WorldCat) ძიებას ხსნის, რომ ახლოს ისესხოთ ეგზემპლარი."
  }
 }
