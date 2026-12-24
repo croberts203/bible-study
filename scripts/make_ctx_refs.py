@@ -34,6 +34,17 @@ FIX = {
     "Swords to ploughshares": "Swords into ploughshares", "Taylor Prism": "Sennacherib's Annals",
     "Twelve spies": "The Twelve Spies", "Valley of Dry Bones": "Vision of the Valley of Dry Bones",
     "Yehud Medinata": "Yehud (Persian province)",
+    # New Testament titles checked Dec 2026
+    "Antithesis of the Law": "Matthew 5", "Babylon (New Testament)": "Whore of Babylon", "Caesarea Philippi": "Banias",
+    "Christ hymn": None, "Early centers of Christianity": "Early Christianity", "Edict of Claudius": "Claudius",
+    "Ekklesia": "Church (congregation)", "Faith and works": "Sola fide", "Herod Agrippa I": "Herod Agrippa",
+    "Herod's Temple": "Second Temple", "Hillel and Shammai": "Houses of Hillel and Shammai",
+    "Imperial cult of ancient Rome": "Roman imperial cult", "Joanna (disciple)": "Joanna, wife of Chuza",
+    "Junia": "Junia (New Testament person)", "Lazarus and Dives": "Rich man and Lazarus", "Markan priority": "Marcan priority",
+    "Mashal": None, "Messianic secret": "Messianic Secret", "Nero redivivus legend": "Nero Redivivus", "Paul's shipwreck": "Acts 27",
+    "Pisidian Antioch": "Antioch of Pisidia", "Raising of Lazarus": "Lazarus of Bethany",
+    "Resurrection appearances of Jesus": "Resurrection of Jesus", "Temple warning inscription": "Temple Warning inscription",
+    "Twelve Apostles": "Apostles in the New Testament",
 }
 
 def links(titles):
