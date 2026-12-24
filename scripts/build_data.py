@@ -288,7 +288,33 @@ def parse_vpl_books(data):
         out[osis] = arr
     return out
 
+def lxx_psalms_to_hebrew(ps, kjv_ps):
+    """Renumber a Psalter that follows the Greek/Slavonic numbering (Synodal: Psalm 50 = Hebrew 51) to the
+    Hebrew/English numbering the rest of the app uses, and fold heading verses into verse 1 so verses line up."""
+    def g(c, a=None, b=None):
+        ch = ps[c - 1] if c - 1 < len(ps) else []
+        return ch[a - 1:b] if a else list(ch)
+    out = []
+    for c in range(1, 151):
+        if c <= 8 or c >= 148: v = g(c)
+        elif c == 9: v = g(9, 1, 21)
+        elif c == 10: v = g(9, 22, 39)
+        elif c <= 113: v = g(c - 1)
+        elif c == 114: v = g(113, 1, 8)
+        elif c == 115: v = g(113, 9, 26)
+        elif c == 116: v = g(114) + g(115)
+        elif c <= 146: v = g(c - 1)
+        else: v = g(146) + g(147)
+        k = len(kjv_ps[c - 1]) if kjv_ps and c - 1 < len(kjv_ps) else 0
+        if k and len(v) > k:
+            n = len(v) - k + 1
+            v = [" ".join(x for x in v[:n] if x)] + v[n:]
+        out.append(v)
+    return out
+
+
 def build_translations(F, out, manifest):
+    kjv_ps = None
     for vid, label, lang, lic, kind, slug in TRANSLATIONS:
         try:
             if kind == "mv":
@@ -300,6 +326,12 @@ def build_translations(F, out, manifest):
                 books = parse_vpl_books(data)
             if len(books) < 20:
                 raise RuntimeError(f"only {len(books)} books parsed")
+            if vid == "kjv":
+                kjv_ps = books.get("Ps")
+            ps = books.get("Ps")
+            if ps and len(ps) >= 10 and len(ps[8]) > 30 and kjv_ps:   # Psalm 9 holds Hebrew 9 and 10: Greek numbering
+                books["Ps"] = lxx_psalms_to_hebrew(ps, kjv_ps)
+                log(f"translation {vid}: Psalms renumbered from the Greek/Slavonic numbering")
             search = []
             for osis, chs in books.items():
                 write_json(os.path.join(out, "texts", vid, f"{osis}.json"), chs)
