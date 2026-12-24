@@ -49,7 +49,7 @@ jobs:
           du -sh site/data
 
       - name: Build the interface languages
-        run: python3 scripts/build_i18n.py && python3 scripts/make_context.py && python3 scripts/make_ctx_refs.py && python3 scripts/make_must_read.py
+        run: pip install --quiet markdown && python3 scripts/build_blog.py && python3 scripts/build_i18n.py && python3 scripts/make_context.py && python3 scripts/make_ctx_refs.py && python3 scripts/make_must_read.py
       - name: Build a page for every entry (for search engines and link previews)
         run: python3 scripts/build_pages.py
 

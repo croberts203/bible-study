@@ -2028,6 +2028,7 @@ function viewSettings() {
   fill(main(), h("h1", {}, "More"),
     h("div", { class: "study-grid more-links" },
       h("a", { class: "card study-card", href: "/tour.html", target: "_blank", rel: "noopener" }, h("div", { class: "study-icon" }, "▶"), h("div", {}, h("strong", {}, "Video tour"), h("p", { class: "small muted" }, "A 9-minute narrated walk-through of every feature."))),
+      h("a", { class: "card study-card", href: "/blog/" }, h("div", { class: "study-icon" }, "📬"), h("div", {}, h("strong", {}, "Blog & free guides"), h("p", { class: "small muted" }, "Articles by email, a free PDF guide to the oldest manuscripts, reader Q&A and early access."))),
       h("a", { class: "card study-card", href: "#/mustread" }, h("div", { class: "study-icon" }, "📖"), h("div", {}, h("strong", {}, "Must read"), h("p", { class: "small muted" }, "Our favorite historians and authors, and where to start."))),
       h("a", { class: "card study-card", href: "#/search" }, h("div", { class: "study-icon" }, "⌕"), h("div", {}, h("strong", {}, "Search"), h("p", { class: "small muted" }, "Words, phrases, Hebrew and Greek words, or Strong's numbers."))),
       h("a", { class: "card study-card", href: "#/plans" }, h("div", { class: "study-icon" }, "🗓"), h("div", {}, h("strong", {}, "Reading plans"), h("p", { class: "small muted" }, "Read through the Bible on a schedule."))),
