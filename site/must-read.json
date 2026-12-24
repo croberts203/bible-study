@@ -1,0 +1,273 @@
+{
+ "intro": "The historians and scholars we keep coming back to — the books behind much of this site. Book links open a library catalogue search (WorldCat) so you can borrow a copy near you.",
+ "featured": {
+  "id": "nongbri",
+  "name": "Brent Nongbri",
+  "role": "Professor of History of Religions at MF Norwegian School of Theology, Religion and Society, Oslo",
+  "why": "Nongbri treats the oldest Christian books as archaeological objects: where they were really found, how they were bought and sold, and how much their famous early dates depend on handwriting alone. His work is behind this site's dating notes on Papyrus 4, 64, 66 and 75.",
+  "site": "https://brentnongbri.com/",
+  "blog": {
+   "label": "Variant Readings — his blog on papyri and manuscripts",
+   "url": "https://brentnongbri.com/"
+  },
+  "seeAlso": [
+   [
+    "#/manuscripts",
+    "Where we use his work: the oldest copies ›"
+   ]
+  ],
+  "books": [
+   {
+    "title": "God's Library: The Archaeology of the Earliest Christian Manuscripts",
+    "publisher": "Yale University Press",
+    "year": 2018,
+    "note": "Winner of the 2019 Biblical Archaeology Society award for best book on the New Testament and the 2019 DeLong Book History Prize. The best place to start."
+   },
+   {
+    "title": "Working with Manuscripts",
+    "authors": "Liv Ingeborg Lied and Brent Nongbri",
+    "publisher": "Yale University Press",
+    "year": 2025,
+    "note": "A practical guide to studying the manuscripts themselves."
+   },
+   {
+    "title": "Before Religion: A History of a Modern Concept",
+    "publisher": "Yale University Press",
+    "year": 2013,
+    "note": "How the idea of 'religion' as a separate part of life is modern — and what that means for reading ancient texts."
+   }
+  ]
+ },
+ "groups": [
+  {
+   "title": "Manuscripts and the text of the Bible",
+   "authors": [
+    {
+     "name": "Emanuel Tov",
+     "role": "Hebrew University of Jerusalem; editor-in-chief of the Dead Sea Scrolls publication",
+     "books": [
+      {
+       "title": "Textual Criticism of the Hebrew Bible",
+       "publisher": "Fortress Press",
+       "year": 1992,
+       "note": "The standard guide to how the Hebrew text came down to us (several revised editions)."
+      }
+     ]
+    },
+    {
+     "name": "Bruce M. Metzger and Bart D. Ehrman",
+     "role": "Princeton Theological Seminary; University of North Carolina",
+     "books": [
+      {
+       "title": "The Text of the New Testament: Its Transmission, Corruption, and Restoration",
+       "publisher": "Oxford University Press",
+       "year": 2005,
+       "note": "Fourth edition of the classic handbook."
+      }
+     ]
+    },
+    {
+     "name": "Larry W. Hurtado",
+     "role": "University of Edinburgh",
+     "books": [
+      {
+       "title": "The Earliest Christian Artifacts: Manuscripts and Christian Origins",
+       "publisher": "Eerdmans",
+       "year": 2006,
+       "note": "What the physical features of early manuscripts reveal."
+      }
+     ]
+    },
+    {
+     "name": "Roger S. Bagnall",
+     "role": "Papyrologist, New York University",
+     "books": [
+      {
+       "title": "Early Christian Books in Egypt",
+       "publisher": "Princeton University Press",
+       "year": 2009,
+       "note": "A short, sharp look at how early Christian papyri are dated."
+      }
+     ]
+    },
+    {
+     "name": "Bart D. Ehrman",
+     "role": "University of North Carolina at Chapel Hill",
+     "site": "https://ehrmanblog.org/",
+     "books": [
+      {
+       "title": "Misquoting Jesus: The Story Behind Who Changed the Bible and Why",
+       "publisher": "HarperSanFrancisco",
+       "year": 2005,
+       "note": "Popular introduction to New Testament textual changes."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Septuagint",
+   "authors": [
+    {
+     "name": "Timothy Michael Law",
+     "role": "Biblical scholar",
+     "books": [
+      {
+       "title": "When God Spoke Greek: The Septuagint and the Making of the Christian Bible",
+       "publisher": "Oxford University Press",
+       "year": 2013,
+       "note": "Readable history of the Greek Bible the New Testament writers used."
+      }
+     ]
+    },
+    {
+     "name": "Jennifer M. Dines",
+     "role": "Biblical scholar",
+     "books": [
+      {
+       "title": "The Septuagint",
+       "publisher": "T&T Clark",
+       "year": 2004,
+       "note": "Compact introduction."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Archaeology and the history of ancient Israel",
+   "authors": [
+    {
+     "name": "Israel Finkelstein and Neil Asher Silberman",
+     "role": "Tel Aviv University; archaeologist and historian",
+     "books": [
+      {
+       "title": "The Bible Unearthed: Archaeology's New Vision of Ancient Israel and the Origin of Its Sacred Texts",
+       "publisher": "Free Press",
+       "year": 2001,
+       "note": "The critical archaeological view."
+      }
+     ]
+    },
+    {
+     "name": "Kenneth A. Kitchen",
+     "role": "Egyptologist, University of Liverpool",
+     "books": [
+      {
+       "title": "On the Reliability of the Old Testament",
+       "publisher": "Eerdmans",
+       "year": 2003,
+       "note": "A conservative case from ancient Near Eastern evidence — read alongside Finkelstein."
+      }
+     ]
+    },
+    {
+     "name": "Mark S. Smith",
+     "role": "Princeton Theological Seminary",
+     "books": [
+      {
+       "title": "The Early History of God: Yahweh and the Other Deities in Ancient Israel",
+       "publisher": "Eerdmans",
+       "year": 2002,
+       "note": "Second edition; how Israel's belief in one God developed."
+      }
+     ]
+    },
+    {
+     "name": "John J. Collins",
+     "role": "Yale Divinity School",
+     "books": [
+      {
+       "title": "Introduction to the Hebrew Bible",
+       "publisher": "Fortress Press",
+       "year": 2004,
+       "note": "Mainstream scholarly introduction, book by book (later editions)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Jesus, Paul and the New Testament",
+   "authors": [
+    {
+     "name": "E. P. Sanders",
+     "role": "Duke University",
+     "books": [
+      {
+       "title": "The Historical Figure of Jesus",
+       "publisher": "Penguin",
+       "year": 1993,
+       "note": "Jesus as a Jew of his time."
+      }
+     ]
+    },
+    {
+     "name": "Paula Fredriksen",
+     "role": "Boston University; Hebrew University of Jerusalem",
+     "books": [
+      {
+       "title": "Paul: The Pagans' Apostle",
+       "publisher": "Yale University Press",
+       "year": 2017,
+       "note": "Paul within first-century Judaism."
+      }
+     ]
+    },
+    {
+     "name": "Raymond E. Brown",
+     "role": "Union Theological Seminary",
+     "books": [
+      {
+       "title": "An Introduction to the New Testament",
+       "publisher": "Doubleday",
+       "year": 1997,
+       "note": "Balanced, detailed, from a Catholic scholar."
+      }
+     ]
+    },
+    {
+     "name": "Richard Bauckham",
+     "role": "University of St Andrews",
+     "books": [
+      {
+       "title": "Jesus and the Eyewitnesses: The Gospels as Eyewitness Testimony",
+       "publisher": "Eerdmans",
+       "year": 2006,
+       "note": "The case for eyewitness sources behind the Gospels."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Dead Sea Scrolls",
+   "authors": [
+    {
+     "name": "Geza Vermes",
+     "role": "University of Oxford",
+     "books": [
+      {
+       "title": "The Complete Dead Sea Scrolls in English",
+       "publisher": "Penguin",
+       "year": 1997,
+       "note": "The scrolls themselves, translated."
+      }
+     ]
+    },
+    {
+     "name": "James C. VanderKam",
+     "role": "University of Notre Dame",
+     "books": [
+      {
+       "title": "The Dead Sea Scrolls Today",
+       "publisher": "Eerdmans",
+       "year": 1994,
+       "note": "The clearest introduction (revised 2010)."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

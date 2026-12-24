@@ -407,12 +407,12 @@ function setupQuickSuggest() {
 
 // ---------------------------------------------------------------- router
 const routes = { read: viewRead, search: viewSearch, differences: viewDifferences, compare: viewCompare, contradictions: viewContradictions, topic: viewTopic, study: viewStudy, hard: viewHard, firsts: viewFirsts, history: viewHistory, prophecy: viewProphecy, prophecycheck: viewProphecyCheck, allquotes: viewAllQuotes, setwritten: viewSetWritten, accuracy: viewAccuracy, discrepancies: viewDiscrepancies, ntcontext: viewNtContext, ask: viewAsk, ancient: viewAncient, books: viewBooks, compare2: viewHebCompare, quotes: viewQuotes, authorship: viewAuthorship, manuscripts: viewManuscripts, quiz: viewQuiz, canon: viewCanon, dc: viewDc, early: viewEarly, septuagint: viewSeptuagint, nthebrew: viewNtHebrew, translations: viewTranslations, colors: viewColors, full: viewFull, plans: viewPlans,
-  saved: viewSaved, settings: viewSettings, about: viewAbout };
+  saved: viewSaved, settings: viewSettings, about: viewAbout, mustread: viewMustRead };
 function route() {
   const [path, query] = location.hash.replace(/^#\/?/, "").split("?");
   const parts = path.split("/").filter(Boolean).map(decodeURIComponent);
   const name = routes[parts[0]] ? parts[0] : "read";
-  const tabOf = { compare: "study", differences: "study", contradictions: "study", topic: "study", hard: "hard", firsts: "firsts", history: "study", prophecy: "study", prophecycheck: "ask", allquotes: "discrepancies", setwritten: "study", ntcontext: "study", ask: "ask", ancient: "study", books: "study", quotes: "study", authorship: "study", manuscripts: "study", early: "study", septuagint: "study", nthebrew: "study", translations: "study", colors: "study", full: "read", about: "settings", search: "settings", plans: "settings", saved: "settings", accuracy: "study", discrepancies: "discrepancies", quiz: "study", canon: "study", dc: "read" };
+  const tabOf = { mustread: "study", compare: "study", differences: "study", contradictions: "study", topic: "study", hard: "hard", firsts: "firsts", history: "study", prophecy: "study", prophecycheck: "ask", allquotes: "discrepancies", setwritten: "study", ntcontext: "study", ask: "ask", ancient: "study", books: "study", quotes: "study", authorship: "study", manuscripts: "study", early: "study", septuagint: "study", nthebrew: "study", translations: "study", colors: "study", full: "read", about: "settings", search: "settings", plans: "settings", saved: "settings", accuracy: "study", discrepancies: "discrepancies", quiz: "study", canon: "study", dc: "read" };
   for (const a of document.querySelectorAll("nav a")) a.classList.toggle("active", a.dataset.r === (tabOf[name] || name));
   closePanel();
   stopSpeech();
@@ -1384,6 +1384,7 @@ function viewStudy(_p, q) {
       ["#/quotes", "⛓", "Quotation chains", "Hebrew → Greek Septuagint → New Testament: which text the New Testament followed."],
       ["#/nthebrew", "✡✝", "Teachings that differ", "God, the Law, the Messiah, Satan and the afterlife in the Hebrew Bible vs the New Testament."]] },
     { title: "Who wrote it, and when?", sub: "What historians have concluded, and the oldest copies that survive.", items: [
+      ["#/mustread", "📖", "Must-read historians and authors", "The scholars we keep coming back to — starting with Brent Nongbri on the oldest Christian manuscripts — with their best books."],
       ["#/books", "📘", "Introductions to the 66 books", "When each book was written, by whom according to tradition and to historians, and why."],
       ["#/authorship", "✍", "Who really wrote it?", `${auth.items.length} studies — the sources of Genesis, the three Isaiahs, Daniel's date, the disputed and forged letters of Paul — with the evidence.`],
       ["#/manuscripts", "📜", "The oldest copies", "The earliest surviving manuscript of every verse — with a timeline you can drag through the centuries."],
@@ -2027,6 +2028,7 @@ function viewSettings() {
   fill(main(), h("h1", {}, "More"),
     h("div", { class: "study-grid more-links" },
       h("a", { class: "card study-card", href: "/tour.html", target: "_blank", rel: "noopener" }, h("div", { class: "study-icon" }, "▶"), h("div", {}, h("strong", {}, "Video tour"), h("p", { class: "small muted" }, "A 9-minute narrated walk-through of every feature."))),
+      h("a", { class: "card study-card", href: "#/mustread" }, h("div", { class: "study-icon" }, "📖"), h("div", {}, h("strong", {}, "Must read"), h("p", { class: "small muted" }, "Our favorite historians and authors, and where to start."))),
       h("a", { class: "card study-card", href: "#/search" }, h("div", { class: "study-icon" }, "⌕"), h("div", {}, h("strong", {}, "Search"), h("p", { class: "small muted" }, "Words, phrases, Hebrew and Greek words, or Strong's numbers."))),
       h("a", { class: "card study-card", href: "#/plans" }, h("div", { class: "study-icon" }, "🗓"), h("div", {}, h("strong", {}, "Reading plans"), h("p", { class: "small muted" }, "Read through the Bible on a schedule."))),
       h("a", { class: "card study-card", href: "#/saved" }, h("div", { class: "study-icon" }, "★"), h("div", {}, h("strong", {}, "Saved"), h("p", { class: "small muted" }, "Your bookmarks, highlights, notes and verdicts.")))),
@@ -2611,6 +2613,7 @@ function viewManuscripts() {
     h("p", { class: "lead" }, mss.intro || ""),
     h("p", {}, "In the reader, tap any verse number to see the earliest copy of that verse; each chapter also lists its oldest copies. ",
       h("a", { href: "#/quiz/mss" }, "🎯 Quiz: which copy is older? ›")),
+    h("p", { class: "notice" }, "📖 Recommended reading: Brent Nongbri, ", h("cite", {}, "God's Library: The Archaeology of the Earliest Christian Manuscripts"), " (Yale, 2018). ", h("a", { href: "#/mustread" }, "Must-read list ›")),
     msTimeline(list),
     h("div", { class: "table-wrap" }, h("table", { class: "xsection" },
       h("thead", {}, h("tr", {}, h("th", {}, "Manuscript"), h("th", {}, "Date"), h("th", {}, "Contains"), h("th", {}, "Held at"), h("th", {}, "Found"))),
@@ -3906,4 +3909,35 @@ async function viewDc(p) {
     b.id === "2ES" ? h("p", { class: "small muted" }, "No Greek text of 4 Ezra survives; the English is translated from the Latin.") : null,
     b.id === "LJE" ? h("p", { class: "small muted" }, "In the World English Bible this is printed as Baruch chapter 6.") : null,
     nav, t ? null : h("p", { class: "small muted" }, "Tip: choose your church in ", h("a", { href: "#/canon" }, "Which books are in the Bible?"), " to list these books in the reader's book menu."));
+}
+
+// ---- Must read: favorite historians and authors (site/must-read.json) ----
+const worldcat = (b, who) => "https://search.worldcat.org/search?q=" + encodeURIComponent(`${b.title} ${b.authors || who}`);
+function bookItem(b, who) {
+  return h("li", { class: "mr-book" },
+    h("a", { href: worldcat(b, who), target: "_blank", rel: "noopener" }, h("cite", {}, b.title)),
+    h("span", { class: "muted small" }, ` — ${b.authors ? b.authors + ", " : ""}${b.publisher}, ${b.year}`),
+    b.note ? h("div", { class: "small" }, b.note) : null);
+}
+async function viewMustRead() {
+  loading();
+  const d = await getJSON("../must-read.json");
+  if (!d) return fill(main(), h("p", {}, "Couldn't load this page right now."));
+  const f = d.featured;
+  fill(main(), h("h1", {}, "Must read"),
+    h("p", { class: "lead" }, d.intro),
+    h("section", { class: "card mr-featured", id: f.id },
+      h("p", { class: "mr-tag" }, "★ Featured historian"),
+      h("h2", {}, f.name), h("p", { class: "muted small" }, f.role),
+      h("p", {}, f.why),
+      h("h3", {}, "Books"), h("ul", { class: "mr-books" }, f.books.map((b) => bookItem(b, f.name))),
+      h("p", { class: "row" }, f.site ? h("a", { class: "btn", href: f.site, target: "_blank", rel: "noopener" }, "His website and blog ›") : null,
+        (f.seeAlso || []).map(([href, label]) => h("a", { class: "btn", href }, label)))),
+    d.groups.map((g) => h("section", {}, h("h2", {}, g.title),
+      h("div", { class: "mr-grid" }, g.authors.map((a) => h("div", { class: "card mr-author" },
+        h("strong", {}, a.name), a.role ? h("p", { class: "muted small" }, a.role) : null,
+        h("ul", { class: "mr-books" }, a.books.map((b) => bookItem(b, a.name))),
+        a.site ? h("p", { class: "small" }, h("a", { href: a.site, target: "_blank", rel: "noopener" }, "Website ›")) : null))))),
+    h("p", { class: "muted small" }, "Book links open a library catalogue search (WorldCat) so you can find a copy near you. These are our picks, from more than one point of view — not endorsements of every conclusion. ",
+      "Suggest a book: ", h("a", { href: "mailto:chris@biblestruth.com?subject=Must-read%20suggestion" }, "chris@biblestruth.com")));
 }

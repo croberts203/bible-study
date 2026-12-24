@@ -50,3 +50,5 @@ The app is a single-page site; its pages are addressed with "#/" links below. Ev
 
 - [Privacy and terms](https://biblestruth.com/privacy.html)
 - [Sitemap](https://biblestruth.com/sitemap.xml)
+
+- Must read: favorite historians and authors (Brent Nongbri and others): https://biblestruth.com/e/must-read.html (data: https://biblestruth.com/must-read.json)

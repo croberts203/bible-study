@@ -229,11 +229,31 @@ with open(os.path.join(ROOT, "e", "index.html"), "w", encoding="utf-8") as f: f.
 try: os.remove(os.path.join(ROOT, "e", "e"))
 except OSError: pass
 
+
+# ---------------------------------------------------------------- must read
+mr = json.load(open(os.path.join(ROOT, "must-read.json"), encoding="utf-8"))
+def mr_book(b, who):
+    q = urllib.parse.quote(f"{b['title']} {b.get('authors') or who}")
+    return (f'<li><a href="https://search.worldcat.org/search?q={q}"><cite>{esc(b["title"])}</cite></a> — '
+            f'{esc((b.get("authors") + ", ") if b.get("authors") else "")}{esc(b["publisher"])}, {b["year"]}'
+            + (f'<br><span class="muted">{esc(b["note"])}</span>' if b.get("note") else "") + "</li>")
+f = mr["featured"]
+body = (f"<p>{esc(mr['intro'])}</p><h2>★ {esc(f['name'])}</h2><p><em>{esc(f['role'])}</em></p><p>{esc(f['why'])}</p>"
+        f"<ul>{''.join(mr_book(b, f['name']) for b in f['books'])}</ul><p><a href=\"{f['site']}\">His website and blog, Variant Readings ›</a></p>")
+for g in mr["groups"]:
+    body += f"<h2>{esc(g['title'])}</h2>"
+    for a in g["authors"]:
+        body += f"<h3>{esc(a['name'])}</h3>" + (f"<p><em>{esc(a['role'])}</em></p>" if a.get("role") else "") + f"<ul>{''.join(mr_book(b, a['name']) for b in a['books'])}</ul>"
+html_mr = page("e", "Bible Sources", "must-read", "Must read: our favorite historians and authors on the Bible",
+               "Brent Nongbri's God's Library and other books by historians of the Bible, its manuscripts, archaeology and the Septuagint.", body, app_href="/app/#/mustread")
+os.makedirs(os.path.join(ROOT, "e"), exist_ok=True)
+with open(os.path.join(ROOT, "e", "must-read.html"), "w", encoding="utf-8") as fh: fh.write(html_mr.replace(f"{SITE}/e/e/must-read.html", f"{SITE}/e/must-read.html").replace('<p class="crumb"><a href="/e/">All entries</a> › <a href="/e/#e">Bible Sources</a></p>', '<p class="crumb"><a href="/">Bible Sources</a> › <a href="/e/">All entries</a></p>').replace("on the Bible — Bible Sources | Bible Sources", "on the Bible | Bible Sources"))
+
 # ---------------------------------------------------------------- sitemap
 sm_path = os.path.join(ROOT, "sitemap.xml"); sm = open(sm_path, encoding="utf-8").read()
 sm = re.sub(r"\s*<url><loc>https://biblestruth\.com/e/[^<]*</loc>.*?</url>", "", sm, flags=re.S)
 today = datetime.date.today().isoformat()
-add = f"\n  <url><loc>{SITE}/e/</loc><lastmod>{today}</lastmod><priority>0.7</priority></url>" + "".join(f"\n  <url><loc>{SITE}/e/{k}/{i}.html</loc><lastmod>{today}</lastmod><priority>0.6</priority></url>" for k, kl, i, t, d in pages)
+add = f"\n  <url><loc>{SITE}/e/must-read.html</loc><lastmod>{today}</lastmod><priority>0.7</priority></url>" + f"\n  <url><loc>{SITE}/e/</loc><lastmod>{today}</lastmod><priority>0.7</priority></url>" + "".join(f"\n  <url><loc>{SITE}/e/{k}/{i}.html</loc><lastmod>{today}</lastmod><priority>0.6</priority></url>" for k, kl, i, t, d in pages)
 sm = sm.replace("</urlset>", add + "\n</urlset>")
 open(sm_path, "w", encoding="utf-8").write(sm)
 print(f"Built {len(pages)} entry pages in {len(groups)} sections")

@@ -549,3 +549,13 @@ p.footnote { border-top: 1px solid var(--line); padding-top: .5rem; margin-top: 
 .dc-row .vn { color: var(--muted); font-size: .8rem; }
 .ps-lxx { margin-top: -.4rem; }
 @media (max-width: 760px) { .dc-row, .dc-text .col-heads { grid-template-columns: 1.6rem 1fr; } .dc-row .greek { grid-column: 2; color: var(--muted); } .dc-text .col-heads span:nth-child(3) { display: none; } }
+
+/* Must read */
+.mr-featured { border-left: 4px solid var(--accent, #c9a227); padding: 1rem 1.2rem; margin: 1rem 0 1.5rem; }
+.mr-tag { color: var(--accent, #c9a227); font-weight: 600; margin: 0; }
+.mr-featured h2 { margin: .2rem 0; }
+.mr-books { padding-left: 1.1rem; margin: .4rem 0; }
+.mr-book { margin: .45rem 0; }
+.mr-book cite { font-style: italic; }
+.mr-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: .8rem; }
+.mr-author { padding: .8rem 1rem; }
