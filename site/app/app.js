@@ -138,12 +138,39 @@ async function loadLibrary() {
 function flattenAO(items) {
   return (items || []).map((it) => typeof it === "string" ? it : it?.text ? it.text : it?.lineBreak ? " " : "").join(" ").replace(/\s+/g, " ").trim();
 }
-async function remoteChapter(id, osis, c) {
-  const b = book(osis);
-  const d = await getJSON(`${AO}/${id.slice(3)}/${b.sil}/${c}.json`);
+async function remoteRaw(id, sil, c) {
+  const d = await getJSON(`${AO}/${id}/${sil}/${c}.json`);
   const arr = [];
   for (const it of d?.chapter?.content || []) if (it.type === "verse" && it.number) arr[it.number - 1] = flattenAO(it.content);
   return Array.from(arr, (x) => x || "");
+}
+// Library Bibles that number the Psalms as the Greek and Slavonic Bibles do (Synodal: Hebrew 51 = Psalm 50).
+const LXX_PSALTER = new Set(["rus_syn"]);
+// Hebrew psalm → [Greek/Slavonic psalm, first verse, last verse] pieces
+function lxxPsalmPieces(c) {
+  if (c <= 8 || c >= 148) return [[c]];
+  if (c === 9) return [[9, 1, 21]];
+  if (c === 10) return [[9, 22, 39]];
+  if (c <= 113) return [[c - 1]];
+  if (c === 114) return [[113, 1, 8]];
+  if (c === 115) return [[113, 9, 26]];
+  if (c === 116) return [[114], [115]];
+  if (c <= 146) return [[c - 1]];
+  if (c === 147) return [[146], [147]];
+}
+async function remoteChapter(id, osis, c) {
+  const b = book(osis), tr = id.slice(3);
+  let arr;
+  if (osis === "Ps" && LXX_PSALTER.has(tr)) {
+    arr = [];
+    for (const [pc, v1, v2] of lxxPsalmPieces(c)) { const a = await remoteRaw(tr, b.sil, pc); arr.push(...(v1 ? a.slice(v1 - 1, v2) : a)); }
+  } else arr = await remoteRaw(tr, b.sil, c);
+  if (osis === "Ps") {
+    // Bibles that count a psalm's heading as verses: fold the extra lines into verse 1 so verses line up with the other columns.
+    const k = (await textBook("kjv", "Ps"))?.[c - 1]?.length || 0;
+    if (k && arr.length > k) arr = [arr.slice(0, arr.length - k + 1).join(" "), ...arr.slice(arr.length - k + 1)];
+  }
+  return arr;
 }
 /** One chapter of any translation (built in or from the online library) as an array of verses. */
 async function chapterOf(id, osis, c) {
