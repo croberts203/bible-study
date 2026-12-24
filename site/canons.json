@@ -1,0 +1,1089 @@
+{
+ "intro": "Every church shares the books of the Hebrew Bible and the 27 books of the New Testament. They differ over the Jewish books that were in the Greek Septuagint but not in the Hebrew canon, and over a few others preserved by individual churches. This table shows each church's position, with the sources behind it.",
+ "statuses": {
+  "c": [
+   "Part of its Bible",
+   "#2e7d32"
+  ],
+  "r": [
+   "Read in church (anagignoskomena)",
+   "#558b2f"
+  ],
+  "n": [
+   "Printed and read; labelled non-canonical",
+   "#9e9d24"
+  ],
+  "a": [
+   "Appendix",
+   "#8d6e63"
+  ],
+  "m": [
+   "In historic editions or manuscripts",
+   "#90a4ae"
+  ],
+  "-": [
+   "Not included",
+   "transparent"
+  ]
+ },
+ "psalmTable": [
+  [
+   "1–8",
+   "1–8"
+  ],
+  [
+   "9",
+   "9–10"
+  ],
+  [
+   "10–112",
+   "11–113"
+  ],
+  [
+   "113",
+   "114–115"
+  ],
+  [
+   "114–115",
+   "116"
+  ],
+  [
+   "116–145",
+   "117–146"
+  ],
+  [
+   "146–147",
+   "147"
+  ],
+  [
+   "148–150",
+   "148–150"
+  ]
+ ],
+ "books": [
+  {
+   "id": "TOB",
+   "name": "Tobit",
+   "aka": "Tobias (Latin)",
+   "what": "A devout exile in Nineveh, his son Tobias, the angel Raphael and the rescue of Sarah — a story about charity, burial of the dead and prayer.",
+   "written": "c. 225–175 BC; Aramaic and Hebrew fragments were found at Qumran",
+   "en": [
+    "TOB",
+    14
+   ],
+   "gr": [
+    "TOB",
+    14
+   ],
+   "wiki": "https://en.wikipedia.org/wiki/Book_of_Tobit"
+  },
+  {
+   "id": "JDT",
+   "name": "Judith",
+   "aka": "",
+   "what": "A widow saves her town by killing the Assyrian general Holofernes; a theological novel rather than history (its kings and dates are deliberately mixed).",
+   "written": "c. 150–100 BC",
+   "en": [
+    "JDT",
+    16
+   ],
+   "gr": [
+    "JDT",
+    16
+   ],
+   "wiki": "https://en.wikipedia.org/wiki/Book_of_Judith"
+  },
+  {
+   "id": "ESG",
+   "name": "Esther (Greek, with the additions)",
+   "aka": "Additions to Esther",
+   "what": "The Greek Esther adds six passages — Mordecai's dream, royal letters and prayers — giving the book the explicit references to God that the Hebrew lacks.",
+   "written": "2nd–1st century BC",
+   "en": [
+    "ESG",
+    10
+   ],
+   "gr": [
+    "ESG",
+    10
+   ],
+   "wiki": "https://en.wikipedia.org/wiki/Additions_to_Esther"
+  },
+  {
+   "id": "WIS",
+   "name": "Wisdom of Solomon",
+   "aka": "Wisdom",
+   "what": "A Greek meditation on wisdom, immortality and God's justice, written in Solomon's name by a Jew of Alexandria.",
+   "written": "1st century BC (some say early 1st century AD)",
+   "en": [
+    "WIS",
+    19
+   ],
+   "gr": [
+    "WIS",
+    19
+   ],
+   "wiki": "https://en.wikipedia.org/wiki/Book_of_Wisdom"
+  },
+  {
+   "id": "SIR",
+   "name": "Sirach",
+   "aka": "Ecclesiasticus; Wisdom of Jesus son of Sirach",
+   "what": "Proverbs and teaching by Jesus ben Sira of Jerusalem, translated into Greek by his grandson. Large parts of the Hebrew original were found in the Cairo Genizah and at Masada.",
+   "written": "c. 180 BC; Greek translation c. 132 BC",
+   "en": [
+    "SIR",
+    51
+   ],
+   "gr": [
+    "SIR",
+    51
+   ],
+   "wiki": "https://en.wikipedia.org/wiki/Sirach"
+  },
+  {
+   "id": "BAR",
+   "name": "Baruch",
+   "aka": "1 Baruch",
+   "what": "Confession, a poem on wisdom and words of comfort, presented as written by Jeremiah's secretary in Babylon.",
+   "written": "2nd–1st century BC",
+   "en": [
+    "BAR",
+    5
+   ],
+   "gr": [
+    "BAR",
+    5
+   ],
+   "wiki": "https://en.wikipedia.org/wiki/Book_of_Baruch"
+  },
+  {
+   "id": "LJE",
+   "name": "Letter of Jeremiah",
+   "aka": "Epistle of Jeremiah; Baruch chapter 6 in Latin and some English Bibles",
+   "what": "A satire on idols, presented as a letter from Jeremiah to the exiles.",
+   "written": "c. 300 BC; a small Greek fragment was found at Qumran (7Q2)",
+   "en": [
+    "BAR",
+    6,
+    6
+   ],
+   "gr": [
+    "LJE",
+    1
+   ],
+   "wiki": "https://en.wikipedia.org/wiki/Letter_of_Jeremiah"
+  },
+  {
+   "id": "DAG",
+   "name": "Daniel (Greek, with the additions)",
+   "aka": "Prayer of Azariah and Song of the Three Young Men; Susanna; Bel and the Dragon",
+   "what": "The Greek Daniel adds a prayer and hymn in the fiery furnace (ch. 3), and the stories of Susanna and of Bel and the Dragon.",
+   "written": "2nd–1st century BC",
+   "en": [
+    "DAG",
+    14
+   ],
+   "gr": [
+    "DAG",
+    12
+   ],
+   "wiki": "https://en.wikipedia.org/wiki/Additions_to_Daniel"
+  },
+  {
+   "id": "1MA",
+   "name": "1 Maccabees",
+   "aka": "",
+   "what": "History of the Jewish revolt against the Seleucid king Antiochus IV and the Hasmonean leaders, 175–134 BC; the main source for the origin of Hanukkah.",
+   "written": "c. 135–103 BC, probably in Hebrew",
+   "en": [
+    "1MA",
+    16
+   ],
+   "gr": [
+    "1MA",
+    16
+   ],
+   "wiki": "https://en.wikipedia.org/wiki/1_Maccabees"
+  },
+  {
+   "id": "2MA",
+   "name": "2 Maccabees",
+   "aka": "",
+   "what": "A separate, more theological account of the revolt's early years, with martyr stories, prayer for the dead (12:43–45) and belief in bodily resurrection.",
+   "written": "c. 150–120 BC, in Greek",
+   "en": [
+    "2MA",
+    15
+   ],
+   "gr": [
+    "2MA",
+    15
+   ],
+   "wiki": "https://en.wikipedia.org/wiki/2_Maccabees"
+  },
+  {
+   "id": "3MA",
+   "name": "3 Maccabees",
+   "aka": "Ptolemaica",
+   "what": "Not about the Maccabees: Ptolemy IV of Egypt tries to have the Jews of Egypt trampled by elephants and is thwarted by God.",
+   "written": "1st century BC, in Greek",
+   "en": [
+    "3MA",
+    7
+   ],
+   "gr": [
+    "3MA",
+    7
+   ],
+   "wiki": "https://en.wikipedia.org/wiki/3_Maccabees"
+  },
+  {
+   "id": "4MA",
+   "name": "4 Maccabees",
+   "aka": "",
+   "what": "A philosophical sermon that devout reason masters the passions, illustrated by the martyrs of 2 Maccabees 6–7.",
+   "written": "1st century AD, in Greek",
+   "en": [
+    "4MA",
+    18
+   ],
+   "gr": [
+    "4MA",
+    18
+   ],
+   "wiki": "https://en.wikipedia.org/wiki/4_Maccabees"
+  },
+  {
+   "id": "1ES",
+   "name": "1 Esdras",
+   "aka": "Esdras A (Greek); 2 Esdras (Slavonic); 3 Esdras (Latin Vulgate appendix)",
+   "what": "A Greek retelling of the end of Chronicles, Ezra and part of Nehemiah, with the added story of the three bodyguards' contest at the Persian court.",
+   "written": "2nd century BC",
+   "en": [
+    "1ES",
+    9
+   ],
+   "gr": [
+    "1ES",
+    9
+   ],
+   "wiki": "https://en.wikipedia.org/wiki/1_Esdras"
+  },
+  {
+   "id": "2ES",
+   "name": "2 Esdras (4 Ezra)",
+   "aka": "3 Esdras (Slavonic); 4 Esdras (Latin); Ezra Sutuel (Ethiopian)",
+   "what": "An apocalypse: Ezra wrestles with God over the destruction of Jerusalem in seven visions (chapters 3–14, written by a Jew); chapters 1–2 and 15–16 are later Christian additions.",
+   "written": "c. AD 100; survives in Latin, Syriac, Ethiopic, Georgian, Armenian and Arabic, not in Greek",
+   "en": [
+    "2ES",
+    16
+   ],
+   "gr": null,
+   "wiki": "https://en.wikipedia.org/wiki/2_Esdras"
+  },
+  {
+   "id": "MAN",
+   "name": "Prayer of Manasseh",
+   "aka": "",
+   "what": "A short prayer of repentance put in the mouth of King Manasseh (compare 2 Chronicles 33:12–13).",
+   "written": "2nd–1st century BC",
+   "en": [
+    "MAN",
+    1
+   ],
+   "gr": [
+    "MAN",
+    1
+   ],
+   "wiki": "https://en.wikipedia.org/wiki/Prayer_of_Manasseh"
+  },
+  {
+   "id": "PS151",
+   "name": "Psalm 151",
+   "aka": "",
+   "what": "A short psalm of David about his anointing and his victory over Goliath. A longer Hebrew form was found in the Great Psalms Scroll from Qumran (11QPsᵃ).",
+   "written": "Hebrew original before the 1st century BC",
+   "en": [
+    "PS2",
+    1
+   ],
+   "gr": [
+    "PSA",
+    1,
+    151
+   ],
+   "wiki": "https://en.wikipedia.org/wiki/Psalm_151"
+  },
+  {
+   "id": "ODES",
+   "name": "Odes",
+   "aka": "Biblical canticles",
+   "what": "Fourteen songs gathered from the Bible (the songs of Moses, Hannah, Habakkuk, Mary and others) and printed after the Psalms in Greek Bibles; the Prayer of Manasseh is among them.",
+   "written": "collection 5th century AD or earlier",
+   "en": null,
+   "gr": null,
+   "wiki": "https://en.wikipedia.org/wiki/Odes_(Bible)"
+  },
+  {
+   "id": "ENO",
+   "name": "1 Enoch",
+   "aka": "Mets'hafe Henok",
+   "what": "Visions of Enoch about fallen angels (the Watchers), the heavens, the calendar and the coming judgment; quoted in Jude 14–15.",
+   "written": "3rd century BC – 1st century AD; Aramaic fragments found at Qumran; complete only in Ge'ez",
+   "en": null,
+   "gr": null,
+   "wiki": "https://en.wikipedia.org/wiki/Book_of_Enoch"
+  },
+  {
+   "id": "JUB",
+   "name": "Jubilees",
+   "aka": "Mets'hafe Kufale",
+   "what": "Genesis and the first half of Exodus retold as revealed to Moses on Sinai, arranged in 'jubilee' periods of 49 years.",
+   "written": "c. 160–150 BC; Hebrew fragments found at Qumran; complete only in Ge'ez",
+   "en": null,
+   "gr": null,
+   "wiki": "https://en.wikipedia.org/wiki/Book_of_Jubilees"
+  },
+  {
+   "id": "MEQ",
+   "name": "1–3 Meqabyan",
+   "aka": "Ethiopian Maccabees",
+   "what": "Three Ethiopian books of martyrdom and exhortation; despite the name, they are different works from 1–4 Maccabees.",
+   "written": "date uncertain; preserved only in Ge'ez",
+   "en": null,
+   "gr": null,
+   "wiki": "https://en.wikipedia.org/wiki/Meqabyan"
+  },
+  {
+   "id": "4BA",
+   "name": "4 Baruch",
+   "aka": "Paralipomena of Jeremiah; Rest of the Words of Baruch",
+   "what": "Jeremiah, Baruch and Abimelech at the fall of Jerusalem and the return from exile.",
+   "written": "early 2nd century AD",
+   "en": null,
+   "gr": null,
+   "wiki": "https://en.wikipedia.org/wiki/Paralipomena_of_Jeremiah"
+  },
+  {
+   "id": "2BA",
+   "name": "2 Baruch",
+   "aka": "Syriac Apocalypse of Baruch",
+   "what": "An apocalypse responding to the destruction of the Temple in AD 70, set at the fall of Jerusalem in 587 BC.",
+   "written": "c. AD 100; preserved complete in one Syriac manuscript (Codex Ambrosianus)",
+   "en": null,
+   "gr": null,
+   "wiki": "https://en.wikipedia.org/wiki/2_Baruch"
+  },
+  {
+   "id": "3CO",
+   "name": "3 Corinthians",
+   "aka": "",
+   "what": "An exchange of letters between Paul and the Corinthians against early Gnostic teaching; part of the 2nd-century Acts of Paul (New Testament).",
+   "written": "late 2nd century AD",
+   "en": null,
+   "gr": null,
+   "wiki": "https://en.wikipedia.org/wiki/Third_Epistle_to_the_Corinthians"
+  }
+ ],
+ "churches": [
+  {
+   "id": "greek",
+   "group": "Eastern Orthodox",
+   "name": "Greek Orthodox",
+   "also": "Ecumenical Patriarchate, Church of Greece, Cyprus, Alexandria, Jerusalem, Antioch (Antiochian) and the Albanian Church",
+   "psalms": "lxx",
+   "bibles": [
+    "ao:grc_bre",
+    "ao:grc_byz",
+    "ao:arb_vdv"
+   ],
+   "status": {
+    "TOB": "r",
+    "JDT": "r",
+    "ESG": "r",
+    "WIS": "r",
+    "SIR": "r",
+    "BAR": "r",
+    "LJE": "r",
+    "DAG": "r",
+    "1MA": "r",
+    "2MA": "r",
+    "3MA": "r",
+    "4MA": "a",
+    "1ES": "r",
+    "2ES": "-",
+    "MAN": "r",
+    "PS151": "r",
+    "ODES": "r",
+    "ENO": "-",
+    "JUB": "-",
+    "MEQ": "-",
+    "4BA": "-",
+    "2BA": "-",
+    "3CO": "-"
+   },
+   "note": "The Synod of Jerusalem (1672) listed the extra books as Scripture. Greek Bibles print them among the other books, with 4 Maccabees in an appendix; Psalm 151 follows Psalm 150 and the Odes follow the Psalter. Orthodox writers usually call them anagignoskomena, 'books to be read'. The Antiochian Church reads the same Bible in Greek and Arabic.",
+   "sources": [
+    "ow",
+    "ceeol",
+    "nrsv"
+   ]
+  },
+  {
+   "id": "russian",
+   "group": "Eastern Orthodox",
+   "name": "Russian Orthodox",
+   "also": "Moscow Patriarchate and the Russian Orthodox Church Outside Russia",
+   "psalms": "lxx",
+   "bibles": [
+    "ao:rus_syn"
+   ],
+   "status": {
+    "TOB": "n",
+    "JDT": "n",
+    "ESG": "n",
+    "WIS": "n",
+    "SIR": "n",
+    "BAR": "n",
+    "LJE": "n",
+    "DAG": "n",
+    "1MA": "n",
+    "2MA": "n",
+    "3MA": "n",
+    "4MA": "-",
+    "1ES": "n",
+    "2ES": "n",
+    "MAN": "n",
+    "PS151": "n",
+    "ODES": "-",
+    "ENO": "-",
+    "JUB": "-",
+    "MEQ": "-",
+    "4BA": "-",
+    "2BA": "-",
+    "3CO": "-"
+   },
+   "note": "The Church Slavonic Elizabeth Bible (1751) and the Russian Synodal Bible (1876) print eleven extra books, and since the 1968 Moscow edition they are marked 'non-canonical' (неканонические) with an asterisk. They are still read in services. Slavonic Bibles number Ezra–Nehemiah as 1 Esdras, so Greek 1 Esdras becomes '2 Esdras' and 4 Ezra becomes '3 Esdras'. The online Russian Synodal text here has the 66 shared books only.",
+   "sources": [
+    "syn",
+    "nrsv",
+    "ceeol"
+   ]
+  },
+  {
+   "id": "ukrainian",
+   "group": "Eastern Orthodox",
+   "name": "Ukrainian Orthodox",
+   "also": "Orthodox Church of Ukraine and the Ukrainian Orthodox Church",
+   "psalms": "lxx",
+   "bibles": [
+    "ao:ukr_pan"
+   ],
+   "status": {
+    "TOB": "n",
+    "JDT": "n",
+    "ESG": "n",
+    "WIS": "n",
+    "SIR": "n",
+    "BAR": "n",
+    "LJE": "n",
+    "DAG": "n",
+    "1MA": "n",
+    "2MA": "n",
+    "3MA": "n",
+    "4MA": "-",
+    "1ES": "n",
+    "2ES": "n",
+    "MAN": "n",
+    "PS151": "n",
+    "ODES": "-",
+    "ENO": "-",
+    "JUB": "-",
+    "MEQ": "-",
+    "4BA": "-",
+    "2BA": "-",
+    "3CO": "-"
+   },
+   "note": "Follows the Church Slavonic Bible tradition, which began with the Ostrog Bible printed in Ukraine in 1580–81. The Ukrainian Bible available here (Kulish–Puluj–Nechuy-Levytsky) contains the 66 shared books.",
+   "sources": [
+    "ostrog",
+    "slav",
+    "nrsv"
+   ]
+  },
+  {
+   "id": "belarusian",
+   "group": "Eastern Orthodox",
+   "name": "Belarusian Orthodox",
+   "also": "Belarusian Exarchate of the Moscow Patriarchate",
+   "psalms": "lxx",
+   "bibles": [
+    "ao:bel_jfc"
+   ],
+   "status": {
+    "TOB": "n",
+    "JDT": "n",
+    "ESG": "n",
+    "WIS": "n",
+    "SIR": "n",
+    "BAR": "n",
+    "LJE": "n",
+    "DAG": "n",
+    "1MA": "n",
+    "2MA": "n",
+    "3MA": "n",
+    "4MA": "-",
+    "1ES": "n",
+    "2ES": "n",
+    "MAN": "n",
+    "PS151": "n",
+    "ODES": "-",
+    "ENO": "-",
+    "JUB": "-",
+    "MEQ": "-",
+    "4BA": "-",
+    "2BA": "-",
+    "3CO": "-"
+   },
+   "note": "Uses the Church Slavonic and Russian Synodal Bibles in church. The Belarusian translation available here has the 66 shared books.",
+   "sources": [
+    "syn",
+    "slav"
+   ]
+  },
+  {
+   "id": "serbian",
+   "group": "Eastern Orthodox",
+   "name": "Serbian Orthodox",
+   "also": "including the Montenegrin and Macedonian Orthodox communities",
+   "psalms": "lxx",
+   "bibles": [
+    "ao:srp_dkc"
+   ],
+   "status": {
+    "TOB": "n",
+    "JDT": "n",
+    "ESG": "n",
+    "WIS": "n",
+    "SIR": "n",
+    "BAR": "n",
+    "LJE": "n",
+    "DAG": "n",
+    "1MA": "n",
+    "2MA": "n",
+    "3MA": "n",
+    "4MA": "-",
+    "1ES": "n",
+    "2ES": "n",
+    "MAN": "n",
+    "PS151": "n",
+    "ODES": "-",
+    "ENO": "-",
+    "JUB": "-",
+    "MEQ": "-",
+    "4BA": "-",
+    "2BA": "-",
+    "3CO": "-"
+   },
+   "note": "Uses the Church Slavonic Bible in services. The classic Serbian translation (Daničić–Karadžić, available here) has the 66 shared books; later church editions add the extra books.",
+   "sources": [
+    "slav",
+    "nrsv"
+   ]
+  },
+  {
+   "id": "bulgarian",
+   "group": "Eastern Orthodox",
+   "name": "Bulgarian Orthodox",
+   "also": "",
+   "psalms": "lxx",
+   "bibles": [],
+   "status": {
+    "TOB": "n",
+    "JDT": "n",
+    "ESG": "n",
+    "WIS": "n",
+    "SIR": "n",
+    "BAR": "n",
+    "LJE": "n",
+    "DAG": "n",
+    "1MA": "n",
+    "2MA": "n",
+    "3MA": "n",
+    "4MA": "-",
+    "1ES": "n",
+    "2ES": "n",
+    "MAN": "n",
+    "PS151": "n",
+    "ODES": "-",
+    "ENO": "-",
+    "JUB": "-",
+    "MEQ": "-",
+    "4BA": "-",
+    "2BA": "-",
+    "3CO": "-"
+   },
+   "note": "Follows the Slavonic tradition; the Synodal Bulgarian Bible includes the extra books. No Bulgarian Bible is available in the online library yet.",
+   "sources": [
+    "slav",
+    "nrsv"
+   ]
+  },
+  {
+   "id": "romanian",
+   "group": "Eastern Orthodox",
+   "name": "Romanian Orthodox",
+   "also": "including Moldova",
+   "psalms": "lxx",
+   "bibles": [
+    "ao:ron_btf"
+   ],
+   "status": {
+    "TOB": "r",
+    "JDT": "r",
+    "ESG": "r",
+    "WIS": "r",
+    "SIR": "r",
+    "BAR": "r",
+    "LJE": "r",
+    "DAG": "r",
+    "1MA": "r",
+    "2MA": "r",
+    "3MA": "r",
+    "4MA": "-",
+    "1ES": "r",
+    "2ES": "-",
+    "MAN": "r",
+    "PS151": "r",
+    "ODES": "-",
+    "ENO": "-",
+    "JUB": "-",
+    "MEQ": "-",
+    "4BA": "-",
+    "2BA": "-",
+    "3CO": "-"
+   },
+   "note": "The Romanian Synod Bible prints the extra books, called 'books good to read'. Romanian scholars count ten books beyond the Hebrew canon — eight shared with Catholics plus 3 Maccabees and 1 Esdras ('3 Ezra') — with the Prayer of Manasseh and Psalm 151 also printed. The Romanian Bible available here (BTF) is not the Orthodox Synod translation, which is not in the online library.",
+   "sources": [
+    "ceeol",
+    "ow"
+   ]
+  },
+  {
+   "id": "georgian",
+   "group": "Eastern Orthodox",
+   "name": "Georgian Orthodox",
+   "also": "",
+   "psalms": "lxx",
+   "bibles": [],
+   "status": {
+    "TOB": "r",
+    "JDT": "r",
+    "ESG": "r",
+    "WIS": "r",
+    "SIR": "r",
+    "BAR": "r",
+    "LJE": "r",
+    "DAG": "r",
+    "1MA": "r",
+    "2MA": "r",
+    "3MA": "r",
+    "4MA": "c",
+    "1ES": "r",
+    "2ES": "m",
+    "MAN": "r",
+    "PS151": "r",
+    "ODES": "r",
+    "ENO": "-",
+    "JUB": "-",
+    "MEQ": "-",
+    "4BA": "-",
+    "2BA": "-",
+    "3CO": "-"
+   },
+   "note": "The first complete printed Georgian Bible (1743) follows the Greek book list; its Maccabees and Sirach were translated from the Russian Bible because the old Georgian versions had been lost. It is the only Orthodox Bible that places 4 Maccabees among the books rather than in an appendix. 4 Ezra survives in old Georgian manuscripts. No Georgian Bible is available in the online library yet.",
+   "sources": [
+    "geo4",
+    "gipp",
+    "ow"
+   ]
+  },
+  {
+   "id": "oldbelievers",
+   "group": "Eastern Orthodox",
+   "name": "Old Believers",
+   "also": "Russian Old Rite communities (priestly and priestless)",
+   "psalms": "lxx",
+   "bibles": [],
+   "status": {
+    "TOB": "n",
+    "JDT": "n",
+    "ESG": "n",
+    "WIS": "n",
+    "SIR": "n",
+    "BAR": "n",
+    "LJE": "n",
+    "DAG": "n",
+    "1MA": "n",
+    "2MA": "n",
+    "3MA": "n",
+    "4MA": "-",
+    "1ES": "n",
+    "2ES": "n",
+    "MAN": "n",
+    "PS151": "n",
+    "ODES": "-",
+    "ENO": "-",
+    "JUB": "-",
+    "MEQ": "-",
+    "4BA": "-",
+    "2BA": "-",
+    "3CO": "-"
+   },
+   "note": "Use the pre-1650s Church Slavonic texts, especially the Ostrog Bible of 1580–81 and its Moscow reprint of 1663, with the same books as the later Slavonic Bible. No Church Slavonic Bible is available in the online library yet.",
+   "sources": [
+    "ostrog",
+    "slav"
+   ]
+  },
+  {
+   "id": "eastcath",
+   "group": "Eastern Catholic",
+   "name": "Eastern Catholic (Byzantine rite)",
+   "also": "Ukrainian Greek Catholic, Ruthenian, Melkite, Romanian Greek Catholic and others",
+   "psalms": "lxx",
+   "bibles": [
+    "ao:ukr_pan"
+   ],
+   "status": {
+    "TOB": "c",
+    "JDT": "c",
+    "ESG": "c",
+    "WIS": "c",
+    "SIR": "c",
+    "BAR": "c",
+    "LJE": "c",
+    "DAG": "c",
+    "1MA": "c",
+    "2MA": "c",
+    "3MA": "-",
+    "4MA": "-",
+    "1ES": "-",
+    "2ES": "-",
+    "MAN": "-",
+    "PS151": "-",
+    "ODES": "-",
+    "ENO": "-",
+    "JUB": "-",
+    "MEQ": "-",
+    "4BA": "-",
+    "2BA": "-",
+    "3CO": "-"
+   },
+   "note": "In communion with Rome, so their Bible is the 73-book Catholic canon, but their worship follows the Byzantine liturgy and its Psalter, numbered in the Greek way.",
+   "sources": [
+    "dc",
+    "psw"
+   ]
+  },
+  {
+   "id": "coptic",
+   "group": "Oriental Orthodox",
+   "name": "Coptic Orthodox",
+   "also": "Egypt and the diaspora",
+   "psalms": "lxx",
+   "bibles": [
+    "ao:arb_vdv",
+    "ao:cop_bhc"
+   ],
+   "status": {
+    "TOB": "c",
+    "JDT": "c",
+    "ESG": "c",
+    "WIS": "c",
+    "SIR": "c",
+    "BAR": "c",
+    "LJE": "c",
+    "DAG": "c",
+    "1MA": "c",
+    "2MA": "c",
+    "3MA": "-",
+    "4MA": "-",
+    "1ES": "-",
+    "2ES": "-",
+    "MAN": "-",
+    "PS151": "c",
+    "ODES": "-",
+    "ENO": "-",
+    "JUB": "-",
+    "MEQ": "-",
+    "4BA": "-",
+    "2BA": "-",
+    "3CO": "-"
+   },
+   "note": "The Coptic Church's list of deuterocanonical books is Tobit, Judith, the additions to Esther and Daniel, Wisdom, Sirach, Baruch, 1–2 Maccabees and Psalm 151. Services use Coptic (Bohairic) and Arabic; the Arabic Van Dyck Bible and the Bohairic New Testament are available here.",
+   "sources": [
+    "copt",
+    "dc"
+   ]
+  },
+  {
+   "id": "ethiopian",
+   "group": "Oriental Orthodox",
+   "name": "Ethiopian & Eritrean Orthodox Tewahedo",
+   "also": "",
+   "psalms": "lxx",
+   "bibles": [
+    "ao:amh_amh"
+   ],
+   "status": {
+    "TOB": "c",
+    "JDT": "c",
+    "ESG": "c",
+    "WIS": "c",
+    "SIR": "c",
+    "BAR": "c",
+    "LJE": "c",
+    "DAG": "c",
+    "1MA": "-",
+    "2MA": "-",
+    "3MA": "-",
+    "4MA": "-",
+    "1ES": "c",
+    "2ES": "c",
+    "MAN": "c",
+    "PS151": "c",
+    "ODES": "-",
+    "ENO": "c",
+    "JUB": "c",
+    "MEQ": "c",
+    "4BA": "c",
+    "2BA": "-",
+    "3CO": "-"
+   },
+   "note": "At 81 books, the largest Bible of any church. It contains the Catholic deuterocanon except 1–2 Maccabees, and adds Enoch, Jubilees, 1–3 Meqabyan and 4 Baruch; a 'broader canon' adds church-order books (Sinodos, Book of the Covenant, Clement, Didascalia) and Josippon. The 1962 Amharic Bible is available here; the extra books are not yet in the online library.",
+   "sources": [
+    "eth",
+    "ethbg"
+   ]
+  },
+  {
+   "id": "armenian",
+   "group": "Oriental Orthodox",
+   "name": "Armenian Apostolic",
+   "also": "",
+   "psalms": "lxx",
+   "bibles": [],
+   "status": {
+    "TOB": "c",
+    "JDT": "c",
+    "ESG": "c",
+    "WIS": "c",
+    "SIR": "c",
+    "BAR": "c",
+    "LJE": "c",
+    "DAG": "c",
+    "1MA": "c",
+    "2MA": "c",
+    "3MA": "c",
+    "4MA": "-",
+    "1ES": "m",
+    "2ES": "m",
+    "MAN": "m",
+    "PS151": "c",
+    "ODES": "-",
+    "ENO": "-",
+    "JUB": "-",
+    "MEQ": "-",
+    "4BA": "-",
+    "2BA": "-",
+    "3CO": "m"
+   },
+   "note": "The Armenian canon grew over centuries and was never fixed by one council. The 1805 Zohrab Bible prints the deuterocanonical books; some manuscripts and canon lists also include 4 Ezra, the Prayer of Manasseh, the Testaments of the Twelve Patriarchs, and 3 Corinthians in the New Testament. No Armenian Bible is available in the online library yet.",
+   "sources": [
+    "arm",
+    "dc"
+   ]
+  },
+  {
+   "id": "syriac",
+   "group": "Oriental Orthodox",
+   "name": "Syriac Orthodox",
+   "also": "and the Assyrian Church of the East, which shares the Peshitta",
+   "psalms": "heb",
+   "bibles": [],
+   "status": {
+    "TOB": "m",
+    "JDT": "c",
+    "ESG": "c",
+    "WIS": "c",
+    "SIR": "c",
+    "BAR": "c",
+    "LJE": "c",
+    "DAG": "c",
+    "1MA": "c",
+    "2MA": "c",
+    "3MA": "m",
+    "4MA": "m",
+    "1ES": "-",
+    "2ES": "m",
+    "MAN": "-",
+    "PS151": "c",
+    "ODES": "-",
+    "ENO": "-",
+    "JUB": "-",
+    "MEQ": "-",
+    "4BA": "-",
+    "2BA": "m",
+    "3CO": "-"
+   },
+   "note": "Reads the Syriac Peshitta. Its 6th-century Codex Ambrosianus also contains 3–4 Maccabees, 4 Ezra, 2 Baruch and Josephus' Jewish War book 7; Tobit entered later. Syriac Psalters add Psalms 151–155. The Peshitta New Testament originally had 22 books, without 2 Peter, 2–3 John, Jude and Revelation. No Syriac Bible is available in the online library yet.",
+   "sources": [
+    "brit",
+    "dc"
+   ]
+  },
+  {
+   "id": "catholic",
+   "group": "For comparison",
+   "name": "Roman Catholic",
+   "also": "",
+   "psalms": "heb",
+   "bibles": [],
+   "status": {
+    "TOB": "c",
+    "JDT": "c",
+    "ESG": "c",
+    "WIS": "c",
+    "SIR": "c",
+    "BAR": "c",
+    "LJE": "c",
+    "DAG": "c",
+    "1MA": "c",
+    "2MA": "c",
+    "3MA": "-",
+    "4MA": "-",
+    "1ES": "-",
+    "2ES": "-",
+    "MAN": "-",
+    "PS151": "-",
+    "ODES": "-",
+    "ENO": "-",
+    "JUB": "-",
+    "MEQ": "-",
+    "4BA": "-",
+    "2BA": "-",
+    "3CO": "-"
+   },
+   "note": "The Council of Trent (1546) fixed a 73-book Bible: 46 Old Testament books including seven deuterocanonical books and the additions to Esther and Daniel.",
+   "sources": [
+    "dc"
+   ]
+  },
+  {
+   "id": "protestant",
+   "group": "For comparison",
+   "name": "Protestant",
+   "also": "",
+   "psalms": "heb",
+   "bibles": [],
+   "status": {
+    "TOB": "-",
+    "JDT": "-",
+    "ESG": "-",
+    "WIS": "-",
+    "SIR": "-",
+    "BAR": "-",
+    "LJE": "-",
+    "DAG": "-",
+    "1MA": "-",
+    "2MA": "-",
+    "3MA": "-",
+    "4MA": "-",
+    "1ES": "-",
+    "2ES": "-",
+    "MAN": "-",
+    "PS151": "-",
+    "ODES": "-",
+    "ENO": "-",
+    "JUB": "-",
+    "MEQ": "-",
+    "4BA": "-",
+    "2BA": "-",
+    "3CO": "-"
+   },
+   "note": "Follows the 39-book Hebrew canon for the Old Testament. Luther, the Anglican and early Reformed Bibles printed the extra books in a separate 'Apocrypha' section between the Testaments, as useful but not Scripture.",
+   "sources": [
+    "dc"
+   ]
+  }
+ ],
+ "sources": {
+  "ow": {
+   "label": "OrthodoxWiki: Old Testament Canon",
+   "url": "https://orthodoxwiki.org/Old_Testament_Canon"
+  },
+  "ceeol": {
+   "label": "'The Orthodox Bible and the Anaginoskomena Books of the Old Testament', Romanian Orthodox Old Testament Studies (Presa Universitară Clujeană)",
+   "url": "https://ceeol.com/search/article-detail?id=953170"
+  },
+  "nrsv": {
+   "label": "NRSV Apocrypha: introduction (which churches recognise which books)",
+   "url": "https://bible.oremus.org/nrsvae/apocrypha-intro.html"
+  },
+  "syn": {
+   "label": "Wikipedia: Russian Synodal Bible (its non-canonical books)",
+   "url": "https://en.wikipedia.org/wiki/Russian_Synodal_Bible"
+  },
+  "slav": {
+   "label": "Wikipedia: Bible translations into Church Slavonic (Gennadian, Ostrog and Elizabeth Bibles)",
+   "url": "https://en.wikipedia.org/wiki/Bible_translations_into_Church_Slavonic"
+  },
+  "ostrog": {
+   "label": "Encyclopedia of Ukraine: Ostroh Bible (1580–81)",
+   "url": "https://www.encyclopediaofukraine.com/pages%5CO%5CS%5COstrohBible.htm"
+  },
+  "eth": {
+   "label": "Wikipedia: Orthodox Tewahedo biblical canon",
+   "url": "https://en.wikipedia.org/wiki/Orthodox_Tewahedo_biblical_canon"
+  },
+  "ethbg": {
+   "label": "Bible Gateway: The Ethiopian Bible — complete list of books",
+   "url": "https://www.biblegateway.com/learn/?p=8571"
+  },
+  "copt": {
+   "label": "Coptic Orthodox Diocese of Los Angeles: The Deuterocanonical Books",
+   "url": "https://www.lacopts.org/orthodoxy/our-faith/the-holy-bible/the-deuterocanonical-books/"
+  },
+  "geo4": {
+   "label": "SBL paper: the Georgian Orthodox Bible and 4 Maccabees",
+   "url": "https://sbl-site.org/Meetings/abstract.aspx?id=51634"
+  },
+  "gipp": {
+   "label": "Jost Gippert, 'Georgian' (on 4 Ezra, Wisdom and Sirach in Georgian manuscripts), Frankfurt 2019",
+   "url": "https://titus.uni-frankfurt.de/personal/jg/pdf/jg2018g.pdf"
+  },
+  "arm": {
+   "label": "Michael E. Stone's 'Armenian Canon Lists' (Harvard Theological Review, 1973–2001), via a canon comparison table",
+   "url": "https://www.bombaxo.com/?p=2120"
+  },
+  "brit": {
+   "label": "Encyclopaedia Britannica: Biblical literature — the Christian canon (Syriac Peshitta, Codex Ambrosianus)",
+   "url": "https://www.britannica.com/topic/biblical-literature/The-Christian-canon"
+  },
+  "dc": {
+   "label": "Wikipedia: Deuterocanonical books",
+   "url": "https://en.wikipedia.org/wiki/Deuterocanonical_books"
+  },
+  "ps": {
+   "label": "Orthodox Church in America: Septuagint numbering of the Psalms",
+   "url": "https://oca.org/liturgics/outlines/septuagint-numbering-psalms"
+  },
+  "psw": {
+   "label": "Wikipedia: Psalms — numbering in the Eastern Orthodox and Eastern Catholic churches",
+   "url": "https://en.wikipedia.org/wiki/Psalms"
+  }
+ }
+}

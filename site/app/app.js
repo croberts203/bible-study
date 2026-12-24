@@ -267,6 +267,7 @@ const TOOLS = [
   ["#/firsts", "🌱", "Good ideas the Bible introduced (and where it disagrees)", "good ideas first firsts sabbath rest slaves poor love neighbour enemies human rights dignity justice peace positive"],
   ["#/setwritten", "🕰", "When it is set vs when it was written", "timeline date written set composed when written author dating"],
   ["#/quiz", "🎯", "Quizzes: test yourself", "quiz test game questions trivia score manuscripts first written"],
+  ["#/canon", "📚", "Which books are in the Bible? Every church's canon", "canon books apocrypha deuterocanonical orthodox catholic ethiopian russian greek coptic armenian maccabees tobit enoch septuagint"],
   ["#/differences", "⚑", "Text differences between manuscripts", "variant textual difference added verse disputed ending mark"],
   ["#/topic", "🔍", "Look up a topic", "topic subject theme"],
   ["#/ask", "💬", "Ask a question (BibleFacts AI)", "ask question ai biblefacts chat help prophecy claim fulfilled came true predicted test"],
@@ -377,13 +378,13 @@ function setupQuickSuggest() {
 }
 
 // ---------------------------------------------------------------- router
-const routes = { read: viewRead, search: viewSearch, differences: viewDifferences, compare: viewCompare, contradictions: viewContradictions, topic: viewTopic, study: viewStudy, hard: viewHard, firsts: viewFirsts, history: viewHistory, prophecy: viewProphecy, prophecycheck: viewProphecyCheck, allquotes: viewAllQuotes, setwritten: viewSetWritten, accuracy: viewAccuracy, discrepancies: viewDiscrepancies, ntcontext: viewNtContext, ask: viewAsk, ancient: viewAncient, books: viewBooks, compare2: viewHebCompare, quotes: viewQuotes, authorship: viewAuthorship, manuscripts: viewManuscripts, quiz: viewQuiz, early: viewEarly, septuagint: viewSeptuagint, nthebrew: viewNtHebrew, translations: viewTranslations, colors: viewColors, full: viewFull, plans: viewPlans,
+const routes = { read: viewRead, search: viewSearch, differences: viewDifferences, compare: viewCompare, contradictions: viewContradictions, topic: viewTopic, study: viewStudy, hard: viewHard, firsts: viewFirsts, history: viewHistory, prophecy: viewProphecy, prophecycheck: viewProphecyCheck, allquotes: viewAllQuotes, setwritten: viewSetWritten, accuracy: viewAccuracy, discrepancies: viewDiscrepancies, ntcontext: viewNtContext, ask: viewAsk, ancient: viewAncient, books: viewBooks, compare2: viewHebCompare, quotes: viewQuotes, authorship: viewAuthorship, manuscripts: viewManuscripts, quiz: viewQuiz, canon: viewCanon, dc: viewDc, early: viewEarly, septuagint: viewSeptuagint, nthebrew: viewNtHebrew, translations: viewTranslations, colors: viewColors, full: viewFull, plans: viewPlans,
   saved: viewSaved, settings: viewSettings, about: viewAbout };
 function route() {
   const [path, query] = location.hash.replace(/^#\/?/, "").split("?");
   const parts = path.split("/").filter(Boolean).map(decodeURIComponent);
   const name = routes[parts[0]] ? parts[0] : "read";
-  const tabOf = { compare: "study", differences: "study", contradictions: "study", topic: "study", hard: "hard", firsts: "firsts", history: "study", prophecy: "study", prophecycheck: "ask", allquotes: "discrepancies", setwritten: "study", ntcontext: "study", ask: "ask", ancient: "study", books: "study", quotes: "study", authorship: "study", manuscripts: "study", early: "study", septuagint: "study", nthebrew: "study", translations: "study", colors: "study", full: "read", about: "settings", search: "settings", plans: "settings", saved: "settings", accuracy: "study", discrepancies: "discrepancies", quiz: "study" };
+  const tabOf = { compare: "study", differences: "study", contradictions: "study", topic: "study", hard: "hard", firsts: "firsts", history: "study", prophecy: "study", prophecycheck: "ask", allquotes: "discrepancies", setwritten: "study", ntcontext: "study", ask: "ask", ancient: "study", books: "study", quotes: "study", authorship: "study", manuscripts: "study", early: "study", septuagint: "study", nthebrew: "study", translations: "study", colors: "study", full: "read", about: "settings", search: "settings", plans: "settings", saved: "settings", accuracy: "study", discrepancies: "discrepancies", quiz: "study", canon: "study", dc: "read" };
   for (const a of document.querySelectorAll("nav a")) a.classList.toggle("active", a.dataset.r === (tabOf[name] || name));
   closePanel();
   stopSpeech();
@@ -538,6 +539,7 @@ async function viewRead([b, c, v]) {
   if (isOT && settings.lxx && !lg) missing.push("Septuagint");
   const chapter = h("div", { id: "chapter", class: `cols-${cols.length}`, style: `--ncols:${cols.length}` },
     h("h1", { class: "ch-title" }, `${bk.name} ${c}`),
+    bk.osis === "Ps" && tradition()?.psalms === "lxx" ? h("p", { class: "small muted ps-lxx" }, `Psalm ${psLxx(c)} in the Greek and Slavonic numbering used by the ${tradition().name} Church`) : null,
     chapterInfo(bk, c),
     chapterContextStrip(bk, c),
     comm?.i ? h("details", { class: "notice chapter-intro" }, h("summary", {}, `About ${bk.name} ${c} — ${ns.name}`), h("p", {}, comm.i)) : null,
@@ -556,6 +558,7 @@ async function viewRead([b, c, v]) {
     notes.size ? footnoteList(bk, c, notes) : null,
     cmp?.extra.length ? extraLxxBlock(cmp.extra) : null,
     split && !cmp ? lxxSplitBlock(lxxCh, lg, le) : null,
+    bk.osis === "Ps" && c === 150 && tradBooks().some((x) => x.id === "PS151") ? h("p", { class: "notice" }, h("a", { href: "#/dc/PS151/1" }, `Psalm 151 — read it next, as in the ${tradition().name} Bible ›`)) : null,
     chapterNav(bk, c),
   );
   $("#chapter").replaceWith(chapter);
@@ -821,7 +824,9 @@ function readerToolbar(bk, c) {
     h("optgroup", { label: "Old Testament" }, BOOKS.filter((b) => b.t === "OT").map((b) =>
       h("option", { value: b.osis, selected: b.osis === bk.osis }, b.name))),
     h("optgroup", { label: "New Testament" }, BOOKS.filter((b) => b.t === "NT").map((b) =>
-      h("option", { value: b.osis, selected: b.osis === bk.osis }, b.name))));
+      h("option", { value: b.osis, selected: b.osis === bk.osis }, b.name))),
+    tradBooks().length ? h("optgroup", { label: `Also in the ${tradition()?.name} Bible` }, tradBooks().map((x) => h("option", { value: "dc:" + x.id }, x.name))) : null);
+  bookSel.onchange = (e) => (location.hash = e.target.value.startsWith("dc:") ? `#/dc/${e.target.value.slice(3)}/1` : `#/read/${e.target.value}/1`);
   const chSel = h("select", { "aria-label": "Chapter", onchange: (e) => (location.hash = `#/read/${bk.osis}/${e.target.value}`) },
     Array.from({ length: bk.ch }, (_, i) => h("option", { value: i + 1, selected: i + 1 === c }, i + 1)));
   const toggle = (key, label, enabled = true, hint = "") => enabled ? h("label", { class: "picker-item" },
@@ -1354,6 +1359,7 @@ function viewStudy(_p, q) {
       ["#/books", "📘", "Introductions to the 66 books", "When each book was written, by whom according to tradition and to historians, and why."],
       ["#/authorship", "✍", "Who really wrote it?", `${auth.items.length} studies — the sources of Genesis, the three Isaiahs, Daniel's date, the disputed and forged letters of Paul — with the evidence.`],
       ["#/manuscripts", "📜", "The oldest copies", "The earliest surviving manuscript of every verse — with a timeline you can drag through the centuries."],
+      ["#/canon", "📚", "Which books are in the Bible?", "Every church's Old Testament — Orthodox, Oriental Orthodox, Catholic, Protestant — and the extra books to read in English and Greek."],
       ["#/quiz", "🎯", "Quizzes: test yourself", "Which copy is older? Was the Bible first? Which was written first? Every answer explains why."],
       ["#/early", "🏺", "Early Christian writings & the Dead Sea Scrolls", `${early.items.length} writings outside the Bible, plus modern forgeries to be aware of.`]] },
     { title: "History and archaeology", sub: "What outside evidence says about the people and events.", items: [
@@ -1995,6 +2001,9 @@ function viewSettings() {
       h("a", { class: "card study-card", href: "#/plans" }, h("div", { class: "study-icon" }, "🗓"), h("div", {}, h("strong", {}, "Reading plans"), h("p", { class: "small muted" }, "Read through the Bible on a schedule."))),
       h("a", { class: "card study-card", href: "#/saved" }, h("div", { class: "study-icon" }, "★"), h("div", {}, h("strong", {}, "Saved"), h("p", { class: "small muted" }, "Your bookmarks, highlights, notes and verdicts.")))),
     h("section", {}, h("h2", {}, "About & sources"), h("p", {}, h("a", { href: "#/about" }, `About ${CONFIG.appName}, translations and data sources ›`)), h("p", {}, h("a", { href: "/privacy.html" }, "Privacy and terms ›"), " · ", h("a", { href: "mailto:chris@biblestruth.com" }, "Contact / report a mistake"))),
+    h("section", {}, h("h2", {}, "Your church tradition"),
+      h("p", { class: "small muted" }, "Shows your church's extra books in the reader's book menu and its Psalm numbering. ", h("a", { href: "#/canon" }, "Compare every church's Bible ›")),
+      tradSelect()),
     h("section", {}, h("h2", {}, "Interface language"),
       h("select", { "aria-label": "Interface language", onchange: async (e) => { settings.uiLang = e.target.value; if (settings.uiLang === "es") { await useSpanish(true); } else { if (settings.pcLang === "es") settings.pcLang = "en"; settings.versionsOT = settings.versionsOT.filter((x) => !x.startsWith("ao:")).length ? settings.versionsOT : ["kjv"]; settings.versionsNT = settings.versionsNT.filter((x) => !x.startsWith("ao:")).length ? settings.versionsNT : ["kjv"]; } saveSettings(); location.reload(); } },
         UI_LANGS.map(([v, l]) => h("option", { value: v, selected: (settings.uiLang || "en") === v }, l))),
@@ -2056,6 +2065,7 @@ async function boot() {
   if (pr) proph = pr; if (sx) lxxd = sx; if (nh) nth = nh; if (tg) tguide = tg;
   const [au, ms, ew] = await Promise.all(["../authorship.json", "../manuscripts.json", "../early-writings.json"].map(getJSON));
   if (au) auth = au; if (ms) mss = ms; if (ew) early = ew;
+  canons = (await getJSON("../canons.json")) || canons;
   bias = (await getJSON("../translation-bias.json")) || bias;
   intros = (await getJSON("../book-intros.json")) || {};
   anc = (await getJSON("../ancient-sources.json")) || anc;
@@ -3753,3 +3763,105 @@ async function viewQuiz(p) {
   render();
 }
 function alertless(msg) { const t = h("div", { class: "toast" }, msg); document.body.append(t); setTimeout(() => t.remove(), 2000); }
+
+// ================================================================ church traditions and canons
+let canons = { books: [], churches: [], statuses: {}, sources: {}, psalmTable: [] };
+const tradition = () => canons.churches.find((x) => x.id === settings.tradition) || null;
+const tradBooks = () => { const t = tradition(); return t ? canons.books.filter((b) => b.en && t.status[b.id] && t.status[b.id] !== "-") : []; };
+/** Hebrew (and most English Bibles') psalm number -> Greek / Slavonic number */
+function psLxx(n) {
+  if (n <= 8 || n >= 148) return String(n);
+  if (n === 9 || n === 10) return "9";
+  if (n <= 113) return String(n - 1);
+  if (n === 114 || n === 115) return "113";
+  if (n === 116) return "114–115";
+  if (n <= 146) return String(n - 1);
+  return "146–147";
+}
+function tradSelect() {
+  const groups = [...new Set(canons.churches.filter((c) => c.group !== "For comparison").map((c) => c.group))];
+  return h("select", { "aria-label": "Church tradition", onchange: (e) => { settings.tradition = e.target.value || ""; saveSettings(); route(); } },
+    h("option", { value: "" }, "— None —"),
+    groups.map((g) => h("optgroup", { label: g }, canons.churches.filter((c) => c.group === g).map((c) => h("option", { value: c.id, selected: settings.tradition === c.id }, c.name)))),
+    h("optgroup", { label: "Western" }, canons.churches.filter((c) => c.group === "For comparison").map((c) => h("option", { value: c.id, selected: settings.tradition === c.id }, c.name))));
+}
+function stBadge(code) {
+  const [label, color] = canons.statuses[code] || ["", "transparent"];
+  return code === "-" ? h("span", { class: "cn-cell cn-none", title: label }, "—") : h("span", { class: "cn-cell", style: `background:${color}`, title: label }, code === "c" ? "✓" : code === "r" ? "R" : code === "n" ? "N" : code === "a" ? "A" : "M");
+}
+function addBible(id) {
+  for (const key of ["versionsOT", "versionsNT"]) if (!settings[key].includes(id)) settings[key] = [...settings[key], id];
+  saveSettings();
+}
+function viewCanon(_p, q) {
+  const sel = q.get("church") || settings.tradition || "";
+  const cols = canons.churches;
+  const libName = (id) => libById.get(id)?.label || id.replace(/^ao:/, "");
+  loadLibrary().then(() => document.querySelectorAll("[data-bible]").forEach((el) => { el.textContent = libName(el.dataset.bible); }));
+  const card = (c) => h("details", { class: `card cn-church${c.id === sel ? " on" : ""}`, id: "c-" + c.id, open: c.id === sel },
+    h("summary", {}, h("strong", {}, c.name), c.also ? h("span", { class: "small muted" }, " — " + c.also) : null, h("span", { class: "tag" }, c.group)),
+    h("p", {}, c.note),
+    h("p", { class: "small" }, h("b", {}, "Psalm numbering: "), c.psalms === "lxx" ? "Greek (Septuagint) numbering — Psalm 50 is the Hebrew Psalm 51." : "Hebrew numbering."),
+    h("p", { class: "small" }, h("b", {}, "Books beyond the Hebrew Bible: "),
+      canons.books.filter((b) => c.status[b.id] !== "-").map((b, i) => [i ? ", " : "", b.en ? h("a", { href: `#/dc/${b.id}/1` }, b.name) : b.name, c.status[b.id] === "c" ? "" : ` (${(canons.statuses[c.status[b.id]] || [""])[0].toLowerCase()})`]),
+      canons.books.some((b) => c.status[b.id] !== "-") ? "" : "none."),
+    c.bibles.length ? h("p", { class: "small" }, h("b", {}, "Read it here: "), c.bibles.map((id, i) => [i ? " · " : "", h("button", { class: "linkish", onclick: (e) => { addBible(id); e.target.textContent += " ✓ added"; } }, h("span", { "data-bible": id }, libName(id)))]),
+      h("span", { class: "muted" }, " — tap to add beside your current Bible")) : null,
+    c.group !== "For comparison" ? h("p", {}, settings.tradition === c.id ? h("span", { class: "small" }, "✓ This is your tradition. ", h("button", { class: "linkish small", onclick: () => { settings.tradition = ""; saveSettings(); route(); } }, "Clear"))
+      : h("button", { class: "btn", onclick: () => { settings.tradition = c.id; saveSettings(); route(); } }, `Use the ${c.name} tradition`)) : null,
+    h("div", { class: "small" }, h("b", {}, "Sources: "), c.sources.map((k, i) => [i ? " · " : "", h("a", { href: canons.sources[k].url, target: "_blank", rel: "noopener" }, canons.sources[k].label)])));
+  fill(main(), h("h1", {}, "Which books are in the Bible?"),
+    h("p", { class: "lead" }, canons.intro),
+    h("p", { class: "trad-pick" }, h("b", {}, "Your tradition: "), tradSelect(), " ", h("span", { class: "small muted" }, "— adds its extra books to the reader's book menu and shows its Psalm numbering.")),
+    h("div", { class: "cn-legend small" }, Object.entries(canons.statuses).map(([k]) => h("span", {}, stBadge(k), " ", canons.statuses[k][0]))),
+    h("div", { class: "cn-wrap" }, h("table", { class: "cn-table" },
+      h("thead", {}, h("tr", {}, h("th", { class: "cn-book" }, "Book"), cols.map((c) => h("th", { class: c.id === sel ? "on" : "" }, h("a", { href: `#/canon?church=${c.id}` }, c.name))))),
+      h("tbody", {}, canons.books.map((b) => h("tr", {},
+        h("th", { class: "cn-book" }, b.en ? h("a", { href: `#/dc/${b.id}/1` }, b.name) : b.name),
+        cols.map((c) => h("td", { class: c.id === sel ? "on" : "" }, stBadge(c.status[b.id])))))))),
+    h("p", { class: "small muted" }, "Scroll sideways to see every church. Tap a book to read it (English and Greek), or a church for its details."),
+    h("h2", {}, "The churches"), cols.map(card),
+    h("h2", {}, "Psalm numbering"),
+    h("p", {}, "Orthodox and Eastern Catholic Bibles number the Psalms as the Greek Septuagint does, one lower than Hebrew and most English Bibles for most of the book. With a tradition chosen, the reader shows both numbers."),
+    h("table", { class: "xsection narrow" }, h("thead", {}, h("tr", {}, h("th", {}, "Greek / Slavonic"), h("th", {}, "Hebrew / most English"))),
+      h("tbody", {}, canons.psalmTable.map(([g, he]) => h("tr", {}, h("td", {}, g), h("td", {}, he))))),
+    h("p", { class: "small" }, h("a", { href: canons.sources.ps.url, target: "_blank", rel: "noopener" }, canons.sources.ps.label)));
+  if (sel) setTimeout(() => document.getElementById("c-" + sel)?.scrollIntoView({ block: "start" }), 60);
+}
+async function viewDc(p) {
+  const b = canons.books.find((x) => x.id === p[0]);
+  if (!b) return viewCanon([], new URLSearchParams());
+  const nCh = b.en ? (b.en[2] ? 1 : b.en[1]) : 0;
+  const c = Math.min(Math.max(parseInt(p[1], 10) || 1, 1), nCh || 1);
+  const t = tradition();
+  const has = canons.churches.filter((x) => x.status[b.id] && x.status[b.id] !== "-" && x.group !== "For comparison");
+  const head = [h("h1", { class: "ch-title" }, `${b.name}${nCh > 1 ? " " + c : ""}`),
+    b.aka ? h("p", { class: "small muted" }, "Also called: " + b.aka) : null,
+    h("p", {}, b.what), h("p", { class: "small" }, h("b", {}, "Written: "), b.written),
+    h("p", { class: "small" }, h("b", {}, "In the Bible of: "), has.length ? has.map((x, i) => [i ? ", " : "", h("a", { href: `#/canon?church=${x.id}` }, x.name)]) : "no church today", ". ",
+      h("a", { href: "#/canon" }, "Compare every church ›"), " · ", h("a", { href: b.wiki, target: "_blank", rel: "noopener" }, "Wikipedia ›"))];
+  if (!b.en) { fill(main(), ...head, h("p", { class: "notice" }, "This book is not yet available to read here."), h("p", {}, h("a", { href: "#/canon" }, "‹ Back to the canons"))); return; }
+  fill(main(), ...head, loading());
+  const get = async (tr, spec) => {
+    if (!spec) return null;
+    const [id, chs, fixed] = spec; const ch = fixed || c;
+    const d = await getJSON(`${AO}/${tr}/${id}/${ch}.json`);
+    const arr = [];
+    for (const it of d?.chapter?.content || []) if (it.type === "verse" && it.number) arr[it.number - 1] = flattenAO(it.content);
+    return Array.from(arr, (x) => x || "");
+  };
+  const [en, gr] = await Promise.all([get("eng_weu", b.en), get("grc_bre", b.gr)]);
+  const n = Math.max(en?.length || 0, gr?.length || 0);
+  const nav = nCh > 1 ? h("div", { class: "chapter-nav" },
+    h("a", { class: "btn", href: `#/dc/${b.id}/${Math.max(1, c - 1)}` }, "‹ Previous"),
+    h("select", { "aria-label": "Chapter", onchange: (e) => (location.hash = `#/dc/${b.id}/${e.target.value}`) }, Array.from({ length: nCh }, (_, i) => h("option", { value: i + 1, selected: i + 1 === c }, i + 1))),
+    h("a", { class: "btn", href: `#/dc/${b.id}/${Math.min(nCh, c + 1)}` }, "Next ›")) : null;
+  fill(main(), ...head, nav,
+    !n ? h("p", { class: "notice" }, "Couldn't load this chapter right now.") :
+      h("div", { class: `dc-text cols-${gr ? 2 : 1}` },
+        h("div", { class: "col-heads" }, h("span", {}), h("span", { class: "col-head" }, "English — World English Bible (public domain)"), gr ? h("span", { class: "col-head" }, "Greek — Septuagint (Brenton edition)") : null),
+        Array.from({ length: n }, (_, i) => h("div", { class: "dc-row" }, h("span", { class: "vn" }, i + 1), h("span", {}, en?.[i] || ""), gr ? h("span", { lang: "grc", class: "greek" }, gr[i] || "") : null))),
+    b.id === "2ES" ? h("p", { class: "small muted" }, "No Greek text of 4 Ezra survives; the English is translated from the Latin.") : null,
+    b.id === "LJE" ? h("p", { class: "small muted" }, "In the World English Bible this is printed as Baruch chapter 6.") : null,
+    nav, t ? null : h("p", { class: "small muted" }, "Tip: choose your church in ", h("a", { href: "#/canon" }, "Which books are in the Bible?"), " to list these books in the reader's book menu."));
+}

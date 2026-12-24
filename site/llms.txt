@@ -24,6 +24,7 @@ The app is a single-page site; its pages are addressed with "#/" links below. Ev
 - [Early Christian writings and the Dead Sea Scrolls](https://biblestruth.com/app/#/early)
 - [Ancient sources outside the Bible](https://biblestruth.com/app/#/ancient)
 - [Ask a question](https://biblestruth.com/app/#/ask): AI answers that cite the site's entries
+- [Which books are in the Bible?](https://biblestruth.com/app/#/canon): the Old Testament canon of every church — Eastern Orthodox (Greek, Russian, Ukrainian, Serbian, Romanian, Georgian, Old Believers…), Oriental Orthodox (Coptic, Ethiopian, Armenian, Syriac), Eastern Catholic, Catholic and Protestant — with the extra books to read in English and Greek
 - [Quizzes](https://biblestruth.com/app/#/quiz)
 - [Video tour](https://biblestruth.com/tour.html)
 
@@ -42,6 +43,7 @@ The app is a single-page site; its pages are addressed with "#/" links below. Ev
 - [chapter-context.json](https://biblestruth.com/chapter-context.json): historical context for every chapter of the Hebrew Bible
 - [book-intros.json](https://biblestruth.com/book-intros.json): introductions to the 66 books
 - [translation-bias.json](https://biblestruth.com/translation-bias.json): hand-checked translation choices in major English Bibles
+- [canons.json](https://biblestruth.com/canons.json): which books each church includes, with status, Psalm numbering and sources
 - [contradictions.json](https://biblestruth.com/contradictions.json): passages that appear to conflict, with explanations
 
 ## Optional

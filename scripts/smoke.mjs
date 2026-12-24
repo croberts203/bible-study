@@ -56,7 +56,7 @@ const routes = ["/", "/tour.html", "/privacy.html",
   "/app/#/read/Gen/1", "/app/#/read/Isa/7", "/app/#/read/John/3", "/app/#/study", "/app/#/discrepancies", "/app/#/allquotes",
   "/app/#/hard", "/app/#/firsts", "/app/#/compare2/Isa/7/14", "/app/#/ask", "/app/#/settings", "/app/#/accuracy",
   "/app/#/authorship", "/app/#/manuscripts", "/app/#/early", "/app/#/ancient", "/app/#/prophecy", "/app/#/septuagint",
-  "/app/#/setwritten", "/app/#/history", "/app/#/quiz", "/app/#/quiz/mixed", "/e/", "/e/manuscripts/P4.html", "/app/#/hard?open=lot-daughters", "/app/?lang=es#/study"];
+  "/app/#/setwritten", "/app/#/history", "/app/#/quiz", "/app/#/quiz/mixed", "/e/", "/e/manuscripts/P4.html", "/app/#/canon", "/app/#/canon?church=ethiopian", "/app/#/hard?open=lot-daughters", "/app/?lang=es#/study"];
 
 const types = { ".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".json": "application/json", ".svg": "image/svg+xml",
   ".webmanifest": "application/manifest+json", ".vtt": "text/vtt", ".jpg": "image/jpeg", ".png": "image/png", ".txt": "text/plain", ".xml": "application/xml" };
