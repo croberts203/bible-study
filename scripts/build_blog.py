@@ -31,6 +31,8 @@ CSS += """
 .subbox .ok{color:#2c6e2f;font-weight:600}.subbox .err{color:#a33}.hp{position:absolute;left:-5000px}
 .tag{display:inline-block;background:#efe9dc;border-radius:12px;padding:0 .55rem;margin-right:.3rem;font:13px system-ui,sans-serif;color:#5a4d2e}
 blockquote{border-left:3px solid #c9a227;margin:1rem 0;padding:.1rem 1rem;color:#3b4660;background:#fffdf6}
+@media (prefers-color-scheme:dark){.subbox{background:#1d2230;border-color:#343b4d}.subbox input[type=email],.subbox textarea,.subbox input[type=text]{background:#12151c;color:#e6e6e6;border-color:#3a4256}
+.subbox button{background:#c9a227;color:#14171f}.post-list h2 a{color:#e6e6e6}.post-meta{color:#9aa3b5}.post-list article{border-color:#2a3040}.tag{background:#2a2f3c;color:#d9c48a}blockquote{background:#1b1f2a;color:#c8cfdd}.subbox .ok{color:#7fd38a}}
 """
 FN = "https://rkxzfzzjzrnkiyopbdke.supabase.co/functions/v1/subscribe"
 
