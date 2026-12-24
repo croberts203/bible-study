@@ -50,7 +50,7 @@ try{const r=await fetch('https://rkxzfzzjzrnkiyopbdke.supabase.co/functions/v1/s
 if(j.ok){f.style.display='none';m.className='msg small ok';m.innerHTML=okHtml}else{m.className='msg small err';m.textContent=j.error||'Something went wrong.'}}
 catch(e){m.className='msg small err';m.textContent='Could not connect. Please try again.'}return false}
 function bsSub(e){e.preventDefault();const f=e.target;return bsPost(f,{action:'subscribe',email:f.email.value,website:f.website.value,lang:(navigator.language||'en').slice(0,2),interests:['digest','guides','qa','early']},
-'✓ You\'re subscribed. Here is your first free guide: <a href="/guides/oldest-manuscripts.pdf">The Oldest Bible Manuscripts: A Field Guide (PDF)</a>')}
+'✓ Almost done: check your inbox and click the link to confirm. Meanwhile, here is your first free guide: <a href="/guides/oldest-manuscripts.pdf">The Oldest Bible Manuscripts: A Field Guide (PDF)</a>')}
 function bsAsk(e){e.preventDefault();const f=e.target;return bsPost(f,{action:'question',question:f.question.value,name:f.name.value,email:f.email.value,website:f.website.value,lang:(navigator.language||'en').slice(0,2)},
 '✓ Thank you — your question is in the mailbag.')}
 </script></body></html>

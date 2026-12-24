@@ -8,6 +8,13 @@ const cors = (o: string | null) => ({ "Access-Control-Allow-Origin": o && ORIGIN
 const clean = (v: unknown, max: number) => (typeof v === "string" ? v.replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f]/g, "").trim().slice(0, max) : "");
 const EMAIL = /^[^\s@]{1,64}@[^\s@]{1,190}\.[a-z]{2,24}$/i;
 const INTERESTS = ["digest", "guides", "qa", "early"];
+// Ask the newsletter function to email (confirmation or mailbag alert). Fire-and-forget; failures never block the visitor.
+async function notify(db: ReturnType<typeof createClient>, action: string, id: number) {
+  try {
+    const { data } = await db.from("app_config").select("value").eq("key", "cron_secret").maybeSingle();
+    if (data) await fetch(Deno.env.get("SUPABASE_URL") + "/functions/v1/bible-newsletter", { method: "POST", headers: { "content-type": "application/json", "x-cron-secret": data.value }, body: JSON.stringify({ action, id }) });
+  } catch (_) { /* ignore */ }
+}
 async function sha(s: string) {
   const b = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(s + "bible-sources-salt"));
   return [...new Uint8Array(b)].map((x) => x.toString(16).padStart(2, "0")).join("").slice(0, 32);
@@ -33,9 +40,10 @@ Deno.serve(async (req) => {
     const { count } = await db.from("subscribers").select("id", { count: "exact", head: true }).eq("ip_hash", ip_hash).gte("created_at", since);
     if ((count ?? 0) >= 5) return out({ error: "Too many sign-ups from here; please try again later." }, 429);
     const interests = Array.isArray(body.interests) ? body.interests.map((x) => clean(x, 20)).filter((x) => INTERESTS.includes(x)) : INTERESTS;
-    const { error } = await db.from("subscribers").upsert({ email, site: "biblestruth", lang: clean(body.lang, 10) || null, interests, early_access: interests.includes("early"), ip_hash, unsubscribed_at: null },
-      { onConflict: "email,site" });
+    const { data: row, error } = await db.from("subscribers").upsert({ email, site: "biblestruth", lang: clean(body.lang, 10) || null, interests, early_access: interests.includes("early"), ip_hash, unsubscribed_at: null },
+      { onConflict: "email,site" }).select("id").single();
     if (error) return out({ error: "Could not save right now." }, 500);
+    if (row) await notify(db, "confirm-email", row.id);
     return out({ ok: true });
   }
   if (action === "question") {
@@ -44,8 +52,9 @@ Deno.serve(async (req) => {
     const { count } = await db.from("reader_questions").select("id", { count: "exact", head: true }).eq("ip_hash", ip_hash).gte("created_at", since);
     if ((count ?? 0) >= 5) return out({ error: "Thanks! You've sent several questions; please try again in an hour." }, 429);
     const email = clean(body.email, 254).toLowerCase();
-    const { error } = await db.from("reader_questions").insert({ question, name: clean(body.name, 120) || null, email: EMAIL.test(email) ? email : null, lang: clean(body.lang, 10) || null, ip_hash });
+    const { data: row, error } = await db.from("reader_questions").insert({ question, name: clean(body.name, 120) || null, email: EMAIL.test(email) ? email : null, lang: clean(body.lang, 10) || null, ip_hash }).select("id").single();
     if (error) return out({ error: "Could not save right now." }, 500);
+    if (row) await notify(db, "question-alert", row.id);
     return out({ ok: true });
   }
   if (action === "unsubscribe") {

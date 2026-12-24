@@ -61,7 +61,7 @@ try{{const r=await fetch('{FN}',{{method:'POST',headers:{{'content-type':'applic
 if(j.ok){{f.style.display='none';m.className='msg small ok';m.innerHTML=okHtml}}else{{m.className='msg small err';m.textContent=j.error||'Something went wrong.'}}}}
 catch(e){{m.className='msg small err';m.textContent='Could not connect. Please try again.'}}return false}}
 function bsSub(e){{e.preventDefault();const f=e.target;return bsPost(f,{{action:'subscribe',email:f.email.value,website:f.website.value,lang:(navigator.language||'en').slice(0,2),interests:['digest','guides','qa','early']}},
-'✓ You\\'re subscribed. Here is your first free guide: <a href="/guides/oldest-manuscripts.pdf">The Oldest Bible Manuscripts: A Field Guide (PDF)</a>')}}
+'✓ Almost done: check your inbox and click the link to confirm. Meanwhile, here is your first free guide: <a href="/guides/oldest-manuscripts.pdf">The Oldest Bible Manuscripts: A Field Guide (PDF)</a>')}}
 function bsAsk(e){{e.preventDefault();const f=e.target;return bsPost(f,{{action:'question',question:f.question.value,name:f.name.value,email:f.email.value,website:f.website.value,lang:(navigator.language||'en').slice(0,2)}},
 '✓ Thank you — your question is in the mailbag.')}}
 </script>"""
@@ -124,6 +124,10 @@ def main():
     for p in pub: open(os.path.join(OUT, p["slug"] + ".html"), "w", encoding="utf-8").write(post_page(p))
     open(os.path.join(OUT, "index.html"), "w", encoding="utf-8").write(index_page(pub))
     open(os.path.join(OUT, "feed.xml"), "w", encoding="utf-8").write(feed(pub))
+    for name, title, msg in [("confirmed", "You're subscribed", '<p>Thank you for confirming. Your welcome email with the free PDF guide is on its way. You can also <a href="/guides/oldest-manuscripts.pdf">download the guide now</a>.</p><p>Next: browse <a href="/blog/">the blog</a>, our <a href="/app/#/mustread">must-read historians</a>, or <a href="/blog/#ask">send a question to the Reader Mailbag</a>.</p>'),
+                             ("unsubscribed", "You're unsubscribed", '<p>You won\'t get any more emails from Bible Sources. If that was a mistake, you can <a href="/blog/#subscribe">subscribe again</a> any time.</p>')]:
+        page = shell(title + " · Bible Sources", title, SITE + "/blog/" + name + ".html", "<h1>" + title + "</h1>" + msg)
+        open(os.path.join(OUT, name + ".html"), "w", encoding="utf-8").write(page.replace("<head>", '<head><meta name="robots" content="noindex">', 1))
     sm_path = os.path.join(ROOT, "site", "sitemap.xml"); sm = open(sm_path, encoding="utf-8").read()
     sm = re.sub(r"\s*<url><loc>https://biblestruth\.com/blog/[^<]*</loc>.*?</url>", "", sm, flags=re.S)
     add = f"\n  <url><loc>{SITE}/blog/</loc><priority>0.7</priority></url>" + "".join(f"\n  <url><loc>{SITE}/blog/{p['slug']}.html</loc><lastmod>{p['date']}</lastmod><priority>0.6</priority></url>" for p in pub)
