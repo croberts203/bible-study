@@ -2438,6 +2438,7 @@ function nthPanel(x) {
     h("h3", {}, "✝ New Testament"), h("p", {}, x.nt.says),
     x.nt.refs.map((r) => h("details", {}, h("summary", {}, fmtRef(r)), passageBox(r, [r]))),
     h("h3", {}, "Why they don't agree"), h("p", { class: "def" }, x.why),
+    orthodoxBlock(x.orthodox, nth.orthodoxSources),
     refsBlock(x.sources),
     h("h3", {}, "Learn more"), h("ul", { class: "ext-list" }, wikiLinks(x.wiki)),
     learnMore(x.title, [...x.hebrew.refs, ...x.nt.refs], [], "contradiction").slice(1));

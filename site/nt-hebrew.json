@@ -58,7 +58,8 @@
      "url": "https://search.worldcat.org/search?q=Levine%20Brettler%20The%20Bible%20With%20and%20Without%20Jesus",
      "kind": "scholarship"
     }
-   ]
+   ],
+   "orthodox": "Orthodox Christians confess the Nicene–Constantinopolitan Creed of 381 without the later Western 'and the Son' (filioque). They stress that the Father is the one source of the Son and the Spirit, which they see as how the Trinity keeps the Shema's 'one God'."
   },
   {
    "id": "food",
@@ -106,7 +107,8 @@
      "url": "https://search.worldcat.org/search?q=Levine%20Brettler%20The%20Bible%20With%20and%20Without%20Jesus",
      "kind": "scholarship"
     }
-   ]
+   ],
+   "orthodox": "Orthodox Christians keep no kosher laws, but fast from meat, dairy, fish, wine and oil on many days of the year. The Apostolic Canons (canon 63) still forbid eating blood or strangled animals, following Acts 15."
   },
   {
    "id": "sabbath",
@@ -156,7 +158,8 @@
      "url": "https://search.worldcat.org/search?q=Levine%20Brettler%20The%20Bible%20With%20and%20Without%20Jesus",
      "kind": "scholarship"
     }
-   ]
+   ],
+   "orthodox": "Sunday is the Lord's Day, but the Orthodox Church still honours Saturday: the Apostolic Canons (canon 66) forbid fasting on Saturdays except Holy Saturday, and Saturday is the day for remembering the dead."
   },
   {
    "id": "circumcision",
@@ -204,7 +207,8 @@
      "url": "https://search.worldcat.org/search?q=Levine%20Brettler%20The%20Bible%20With%20and%20Without%20Jesus",
      "kind": "scholarship"
     }
-   ]
+   ],
+   "orthodox": "The Orthodox Church keeps the Circumcision of Christ as a feast on 1 January, but teaches that baptism replaces circumcision for Christians."
   },
   {
    "id": "new-covenant",
@@ -305,7 +309,8 @@
      "url": "https://search.worldcat.org/search?q=Levine%20Brettler%20The%20Bible%20With%20and%20Without%20Jesus",
      "kind": "scholarship"
     }
-   ]
+   ],
+   "orthodox": "Orthodox teaching speaks less of paying a penalty and more of Christ's victory over death and of healing human nature, so that people can share in God's life (theosis). Repentance and confession remain central."
   },
   {
    "id": "messiah-job",
@@ -461,7 +466,8 @@
      "url": "https://search.worldcat.org/search?q=Levine%20Brettler%20The%20Bible%20With%20and%20Without%20Jesus",
      "kind": "scholarship"
     }
-   ]
+   ],
+   "orthodox": "Orthodox teaching speaks of Hades as a waiting state before the Last Judgement, prays for the dead, and celebrates Christ's descent into Hades in the Easter icon (the Anastasis), where he raises Adam and Eve."
   },
   {
    "id": "seed",
@@ -603,7 +609,8 @@
      "url": "https://search.worldcat.org/search?q=Levine%20Brettler%20The%20Bible%20With%20and%20Without%20Jesus",
      "kind": "scholarship"
     }
-   ]
+   ],
+   "orthodox": "Orthodox Bibles include books such as Wisdom and Sirach, so some 'unknown' allusions are in their Old Testament. Jude's quotation of 1 Enoch is scripture only in the Ethiopian Orthodox Church."
   },
   {
    "id": "mark-1-2",
@@ -832,6 +839,16 @@
      "kind": "scholarship"
     }
    ]
+  }
+ ],
+ "orthodoxSources": [
+  {
+   "label": "Timothy (Kallistos) Ware, The Orthodox Church (Penguin, new edition 2015)",
+   "url": "https://www.penguin.co.uk/books/14395/the-orthodox-church-by-ware-timothy/9780141980638"
+  },
+  {
+   "label": "Eugen J. Pentiuc, The Old Testament in Eastern Orthodox Tradition (Oxford University Press, 2014)",
+   "url": "https://global.oup.com/academic/product/the-old-testament-in-eastern-orthodox-tradition-9780195331233"
   }
  ]
 }

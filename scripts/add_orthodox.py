@@ -14,6 +14,8 @@ SRC = {
           "url": "https://global.oup.com/academic/product/the-old-testament-in-eastern-orthodox-tradition-9780195331233"},
     "S": {"label": "Mikhail G. Seleznev, Debates over the Place of the Septuagint in the Orthodox Tradition (HSE working paper, 2021)",
           "url": "https://publications.hse.ru/pubs/share/direct/528747512.pdf"},
+    "W": {"label": "Timothy (Kallistos) Ware, The Orthodox Church (Penguin, new edition 2015)",
+          "url": "https://www.penguin.co.uk/books/14395/the-orthodox-church-by-ware-timothy/9780141980638"},
     "E": {"label": "John F. Elwolde, Relationships among the Russian Synodal Bible, the Slavonic Text and the Septuagint (Folia Orientalia 47, 2010)",
           "url": "https://journals.pan.pl/Content/125584/PDF/13_FOLIA_ORIENTALIA_47_2010_Elwolde_Relationships.pdf"},
 }
@@ -85,17 +87,34 @@ PROPH = {
     "seventy-weeks": "Orthodox commentators, from Hippolytus onward, generally counted the weeks to Christ, though the Fathers disagreed on the dates.",
 }
 
-def merge(path, notes, key="id"):
+NTH = {
+    "shema": "Orthodox Christians confess the Nicene–Constantinopolitan Creed of 381 without the later Western 'and the Son' (filioque). "
+             "They stress that the Father is the one source of the Son and the Spirit, which they see as how the Trinity keeps the Shema's 'one God'.",
+    "food": "Orthodox Christians keep no kosher laws, but fast from meat, dairy, fish, wine and oil on many days of the year. "
+            "The Apostolic Canons (canon 63) still forbid eating blood or strangled animals, following Acts 15.",
+    "sabbath": "Sunday is the Lord's Day, but the Orthodox Church still honours Saturday: the Apostolic Canons (canon 66) forbid fasting on Saturdays "
+               "except Holy Saturday, and Saturday is the day for remembering the dead.",
+    "circumcision": "The Orthodox Church keeps the Circumcision of Christ as a feast on 1 January, but teaches that baptism replaces circumcision for Christians.",
+    "atonement": "Orthodox teaching speaks less of paying a penalty and more of Christ's victory over death and of healing human nature, "
+                 "so that people can share in God's life (theosis). Repentance and confession remain central.",
+    "afterlife": "Orthodox teaching speaks of Hades as a waiting state before the Last Judgement, prays for the dead, and celebrates Christ's descent into Hades "
+                 "in the Easter icon (the Anastasis), where he raises Adam and Eve.",
+    "unknown-quotes": "Orthodox Bibles include books such as Wisdom and Sirach, so some 'unknown' allusions are in their Old Testament. "
+                      "Jude's quotation of 1 Enoch is scripture only in the Ethiopian Orthodox Church.",
+}
+
+def merge(path, notes, key="id", srcs=None):
     d = json.load(open(path, encoding="utf-8"))
     n = 0
     for x in d["items"]:
         if x[key] in notes:
             x["orthodox"] = notes[x[key]]; n += 1
-    d["orthodoxSources"] = [SRC[k] for k in INTRO_SRC]
-    d["orthodoxIntro"] = INTRO
+    d["orthodoxSources"] = [SRC[k] for k in (srcs or INTRO_SRC)]
+    if not srcs: d["orthodoxIntro"] = INTRO
     json.dump(d, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     missing = set(notes) - {x[key] for x in d["items"]}
     print(path, n, "notes", "missing:" if missing else "", missing or "")
 
 merge(os.path.join(ROOT, "site", "septuagint.json"), LXX)
 merge(os.path.join(ROOT, "site", "prophecies.json"), PROPH)
+merge(os.path.join(ROOT, "site", "nt-hebrew.json"), NTH, srcs=["W", "P"])
