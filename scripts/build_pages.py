@@ -164,7 +164,7 @@ for x in proph["items"]:
     body = tags(st.get("label"), proph["categories"].get(x["cat"])) + f'<p class="meta">Prophecy: {refs_html(x.get("prophecy"))}' + \
         (f' · Fulfilment claimed in: {refs_html(x.get("fulfil"))}' if x.get("fulfil") else "") + "</p>" + \
         para("What it says", x.get("says")) + para("Who spoke it", c.get("who")) + para("When", c.get("when")) + para("The setting", c.get("setting")) + \
-        para("What happened", x.get("happened")) + para("What believers say", x.get("believers")) + para("What critics say", x.get("critics")) + sources_html(None, x.get("wiki"))
+        para("What happened", x.get("happened")) + para("What believers say", x.get("believers")) + para("What critics say", x.get("critics")) + para("Eastern Orthodox reading", x.get("orthodox")) + sources_html(None, x.get("wiki"))
     emit("prophecy", "Prophecies in context", x["id"], x["title"], short(f'{st.get("label", "")}. {x.get("says") or ""}'), body)
 
 auth = J("authorship.json")
@@ -207,7 +207,7 @@ lxx = J("septuagint.json")
 for x in lxx["items"]:
     ty = (lxx["types"].get(x.get("type")) or {}).get("label")
     body = tags(ty) + f'<p class="meta">{ref_link(x["ref"])}' + (f' · Used in: {refs_html(x.get("nt"))}' if x.get("nt") else "") + "</p>" + \
-        para("The Hebrew", x.get("hebrew")) + para("The Greek", x.get("greek")) + para("Effect", x.get("effect")) + para("Note", x.get("note")) + sources_html(x.get("refs"))
+        para("The Hebrew", x.get("hebrew")) + para("The Greek", x.get("greek")) + para("Effect", x.get("effect")) + para("Note", x.get("note")) + para("Eastern Orthodox reading", x.get("orthodox")) + sources_html(x.get("refs"))
     emit("septuagint", "Septuagint vs Hebrew", x["id"], f'{fmt_ref(x["ref"])}: {x["title"]}', short(f'{ty or ""}. Hebrew: {x.get("hebrew") or ""}'), body)
 
 con = J("contradictions.json")

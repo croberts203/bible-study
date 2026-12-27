@@ -2320,7 +2320,8 @@ function prophecyPanel(x) {
     fold("⚖ Two ways to read it", true,
       h("div", { class: "two-views" },
         h("div", {}, h("h4", {}, "Believers"), h("p", { class: "small" }, x.believers)),
-        h("div", {}, h("h4", {}, "Historians & Jewish readers"), h("p", { class: "small" }, x.critics)))),
+        h("div", {}, h("h4", {}, "Historians & Jewish readers"), h("p", { class: "small" }, x.critics))),
+      orthodoxBlock(x.orthodox, proph.orthodoxSources)),
     fold("🗝 Evidence and sources", false,
       ancHit.length ? [h("h4", {}, "Ancient sources outside the Bible"), h("ul", {}, ancHit.map((a) => h("li", {}, h("button", { class: "linkish", onclick: () => ancientPanel(a) }, a.title), " ", statusChip(anc.relations[a.rel]), " ", textChip(a.text?.status))))] : null,
       x.fulfil?.length ? [h("h4", {}, "Passages said to fulfil it"), x.fulfil.map((r) => h("details", {}, h("summary", {}, fmtRef(r)), passageBox(r, [r])))] : null,
@@ -2342,6 +2343,7 @@ function viewSeptuagint(_p, q) {
   fill(main(),
     h("h1", {}, "Where the Septuagint departs from the Hebrew"),
     h("p", { class: "lead" }, lxxd.intro || ""),
+    lxxd.orthodoxIntro ? orthodoxBlock(lxxd.orthodoxIntro + " Each entry below gives the Orthodox reading.", lxxd.orthodoxSources) : null,
     h("ul", { class: "ext-list small" }, (lxxd.history || []).map((l) => h("li", {}, extLink(l.url, l.label)))),
     h("div", { class: "chips" }, h("a", { class: `chip${!ty ? " on" : ""}`, href: "#/septuagint" }, `All (${lxxd.items.length})`),
       legendChips(lxxd.types, (k) => `#/septuagint?type=${k}`, ty)),
@@ -2357,6 +2359,15 @@ function viewSeptuagint(_p, q) {
       h("a", { class: "btn", href: "#/compare/Gen" }, "Scan any book verse by verse ›")));
 }
 /** Sources for an entry: primary texts first, then scholarship. */
+/** The Eastern Orthodox reading of an entry: the Septuagint is that Church's Old Testament. Opened by default for Orthodox traditions. */
+const isOrthodoxTrad = () => /Orthodox|Eastern Catholic/.test(tradition()?.group || "");
+function orthodoxBlock(text, srcs) {
+  if (!text) return null;
+  return h("details", { class: "orthodox-note", open: isOrthodoxTrad() || null },
+    h("summary", {}, h("strong", {}, "☦ Eastern Orthodox reading")),
+    h("p", { class: "small" }, text),
+    srcs?.length ? h("p", { class: "tiny muted" }, "Sources: ", srcs.map((x, i) => [i ? "; " : "", extLink(x.url, x.label)])) : null);
+}
 function refsBlock(refs) {
   if (!refs?.length) return null;
   const prim = refs.filter((r) => r.kind === "primary"), sch = refs.filter((r) => r.kind !== "primary");
@@ -2374,6 +2385,7 @@ function lxxPanel(x) {
       h("tr", {}, h("th", {}, "Greek (Septuagint)"), h("td", {}, x.greek)),
       h("tr", {}, h("th", {}, "Effect"), h("td", {}, x.effect))),
     x.note ? h("p", { class: "def" }, x.note) : null,
+    orthodoxBlock(x.orthodox, lxxd.orthodoxSources),
     refsBlock(x.refs),
     h("h3", {}, "The Hebrew verse in context"), passageBox(widen(x.ref), [x.ref]),
     x.nt?.length ? [h("h3", {}, "Where the New Testament uses it"), x.nt.map((r) => [h("h4", {}, refLink(r)), passageBox(r, [r])])] : null,

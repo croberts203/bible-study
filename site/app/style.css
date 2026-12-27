@@ -559,3 +559,5 @@ p.footnote { border-top: 1px solid var(--line); padding-top: .5rem; margin-top: 
 .mr-book cite { font-style: italic; }
 .mr-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: .8rem; }
 .mr-author { padding: .8rem 1rem; }
+.orthodox-note{border-left:3px solid #b8860b;background:color-mix(in srgb,#b8860b 8%,transparent);padding:.4rem .7rem;margin:.7rem 0;border-radius:4px}
+.orthodox-note summary{cursor:pointer}

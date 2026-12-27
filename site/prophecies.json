@@ -865,7 +865,8 @@
     ],
     "who": "Isaiah son of Amoz, prophet in Jerusalem, speaking to King Ahaz of Judah and his court.",
     "why": "To persuade Ahaz to trust God instead of paying Assyria for protection (which he did anyway, 2 Kgs 16:7–8)."
-   }
+   },
+   "orthodox": "Orthodox Bibles read 'the virgin', and the passage is read in the Nativity services. The Orthodox reading takes the sign as fulfilled in Christ's birth from the Theotokos, while Orthodox scholars also accept that it first addressed Ahaz."
   },
   {
    "id": "hos-11-1",
@@ -1059,7 +1060,8 @@
     ],
     "who": "An anonymous prophet of the exile ('Second Isaiah'), to the Jewish exiles in Babylon.",
     "why": "To explain the meaning of Israel's suffering in exile and promise its vindication before the nations."
-   }
+   },
+   "orthodox": "Isaiah 52:13–54:1 is read on Great and Holy Friday as the Church's prophecy of the Passion."
   },
   {
    "id": "ps-16-10",
@@ -1093,7 +1095,8 @@
     ],
     "who": "A psalmist (heading: 'of David') praying in the Temple.",
     "why": "To express trust that God will protect his faithful worshipper from death."
-   }
+   },
+   "orthodox": "Read in the Septuagint form, 'You will not give your holy one to see corruption', as a prophecy of Christ's incorrupt body in the tomb."
   },
   {
    "id": "ps-22",
@@ -1132,7 +1135,8 @@
     ],
     "who": "A psalmist (heading: 'of David'), used as a prayer by anyone in deep distress.",
     "why": "To cry out to God in suffering and then praise him for rescue in the congregation."
-   }
+   },
+   "orthodox": "Read in the Great and Holy Friday services; the Septuagint reading 'they pierced my hands and feet' is the Orthodox text."
   },
   {
    "id": "mic-5-2",
@@ -1173,7 +1177,8 @@
     ],
     "who": "Micah of Moresheth, a country prophet in Judah, to Jerusalem under Assyrian threat.",
     "why": "To promise that God will raise a new David to defeat Assyria and protect his people."
-   }
+   },
+   "orthodox": "Read in the Nativity services; the Orthodox text says his goings forth are 'from the beginning, from the days of eternity'."
   },
   {
    "id": "ps-2-7",
@@ -1213,7 +1218,8 @@
     ],
     "who": "A Temple singer speaking for the newly crowned king of Judah ('the LORD said to me').",
     "why": "To warn subject nations not to rebel, because God backs his king."
-   }
+   },
+   "orthodox": "Read of the eternal Son by the Fathers, who took 'today' as God's eternal present."
   },
   {
    "id": "2sam-7-14",
@@ -1289,7 +1295,8 @@
     ],
     "who": "The narrator of Genesis, reporting God's words to the serpent in Eden.",
     "why": "To explain the human condition: why snakes crawl and are feared, why childbirth is painful, why farming is hard."
-   }
+   },
+   "orthodox": "Called the 'first Gospel' (protoevangelium) by the Fathers. Orthodox reading applies 'he' to Christ, born of the Virgin, rather than to Mary."
   },
   {
    "id": "deut-18-15",
@@ -1363,7 +1370,8 @@
     ],
     "who": "Isaiah of Jerusalem, to Judah and the conquered northern regions.",
     "why": "To promise light and a righteous Davidic king to lands Assyria had just devastated."
-   }
+   },
+   "orthodox": "In the Septuagint the name is 'Angel of Great Counsel'. Orthodox worship sings these verses at Christmas Great Compline ('God is with us')."
   },
   {
    "id": "ps-110",
@@ -1402,7 +1410,8 @@
     ],
     "who": "A court prophet or Temple singer addressing the king of Judah ('my lord').",
     "why": "To assure the king of God's backing in battle and confirm his priestly-royal status."
-   }
+   },
+   "orthodox": "Psalm 109 in the Septuagint numbering. Its verse 3, 'before the morning star I begot you', is read as the eternal birth of the Son and sung at Christmas Matins."
   },
   {
    "id": "zech-11-12",
@@ -1503,7 +1512,8 @@
     ],
     "who": "Hosea quotes the people's own song of repentance, then gives God's reply.",
     "why": "To expose shallow repentance: God wants steadfast love and knowledge of him, not quick rituals."
-   }
+   },
+   "orthodox": "Orthodox commentary, following the Fathers, reads it as a prophecy of the Resurrection on the third day."
   },
   {
    "id": "isa-61-1",
@@ -1921,7 +1931,8 @@
     ],
     "who": "The angel Gabriel speaking to Daniel in the story; the author writes for Jews persecuted under Antiochus IV.",
     "why": "To reassure the persecuted that the end of their suffering is fixed by God and near."
-   }
+   },
+   "orthodox": "Orthodox commentators, from Hippolytus onward, generally counted the weeks to Christ, though the Fathers disagreed on the dates."
   },
   {
    "id": "temple-stones",
@@ -2687,5 +2698,20 @@
     ]
    }
   }
- ]
+ ],
+ "orthodoxSources": [
+  {
+   "label": "Eugen J. Pentiuc, The Old Testament in Eastern Orthodox Tradition (Oxford University Press, 2014)",
+   "url": "https://global.oup.com/academic/product/the-old-testament-in-eastern-orthodox-tradition-9780195331233"
+  },
+  {
+   "label": "Mikhail G. Seleznev, Debates over the Place of the Septuagint in the Orthodox Tradition (HSE working paper, 2021)",
+   "url": "https://publications.hse.ru/pubs/share/direct/528747512.pdf"
+  },
+  {
+   "label": "John F. Elwolde, Relationships among the Russian Synodal Bible, the Slavonic Text and the Septuagint (Folia Orientalia 47, 2010)",
+   "url": "https://journals.pan.pl/Content/125584/PDF/13_FOLIA_ORIENTALIA_47_2010_Elwolde_Relationships.pdf"
+  }
+ ],
+ "orthodoxIntro": "For Eastern Orthodox Christians the Septuagint is not a 'departure' from scripture: it is the Church's own Old Testament, used in Greek services and translated into Church Slavonic, Romanian, Georgian and other liturgical languages. No council has made it the only authority, and Orthodox scholars have always consulted the Hebrew too, but it remains the default text. The Russian Synodal Bible (1876) is the exception most readers meet: its Old Testament was translated mainly from the Hebrew, with many Septuagint and Slavonic readings added in square brackets."
 }
