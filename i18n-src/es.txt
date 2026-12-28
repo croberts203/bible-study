@@ -14,7 +14,7 @@
 13|(cronología tradicional)
 14|Clave de colores ›
 15|Las 85 mayores diferencias entre el Nuevo Testamento y la Biblia hebrea
-16|Un recorrido narrado de 9 minutos por todas las funciones (en inglés).
+16|Un recorrido narrado de 10 minutos por todas las funciones, en español.
 17|Un tema (en inglés), p. ej. tempt, divorce, Sabbath, faith, Satan…
 18|Una línea de tiempo de cada parte de la Biblia hebrea: la fecha de su relato junto a la fecha en que los estudiosos creen que se escribió.
 19|Abreviaturas:
@@ -275,8 +275,8 @@
 274|③ El Nuevo Testamento —
 275|■ Detener
 276|▶ Leer en voz alta
-277|▶ Ver el video de 9 minutos (en inglés)
-278|▶ Ver el video (en inglés)
+277|▶ Ver el video de 10 minutos
+278|▶ Ver el video
 279|⚙ Vista y notas ▾
 280|⚠ Pasajes difíciles
 281|⚠ Este capítulo contiene:
@@ -289,7 +289,7 @@
 288|💬 ¿Crees que una profecía se cumplió? Pregunta
 289|📜 En su contexto original —
 290|🗝 Fuentes antiguas fuera de la Biblia
-291|Video (en inglés)
+291|Video
 292|Traducciones
 293|Vista y notas
 294|Bienvenido a Bible Sources
@@ -357,7 +357,7 @@
 356|Cerrar
 357|Profecías fallidas
 358|La Biblia vs el registro histórico
-359|Video (9 minutos, en inglés)
+359|Video (10 minutos)
 360|Hablar en vez de escribir
 361|Micrófono bloqueado: permítelo en la configuración del sitio de tu navegador (el icono a la izquierda de la barra de direcciones).
 362|Septuaginta (griego)
