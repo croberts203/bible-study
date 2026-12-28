@@ -172,7 +172,7 @@ GROUPS = [
  ]),
 ]
 
-out = {"intro": "Every historian and scholar this site draws on — the books behind it, grouped by subject. Book links open a library catalogue search (WorldCat) so you can borrow a copy near you.",
+out = {"intro": "Every historian and scholar this site draws on — the books behind it, grouped by subject. Book links open a library catalogue search (WorldCat) so you can borrow a copy near you. Amazon links are paid links.",
        "featured": FEATURED,
        "groups": [{"title": t, "authors": [{"name": n, **({"role": r} if r else {}), "books": bs} for n, r, bs in authors]} for t, authors in GROUPS]}
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))

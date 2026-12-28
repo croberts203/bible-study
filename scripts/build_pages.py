@@ -235,8 +235,11 @@ mr = json.load(open(os.path.join(ROOT, "must-read.json"), encoding="utf-8"))
 def mr_book(b, who):
     q = urllib.parse.quote(f"{b['title']} {b.get('authors') or who}")
     href = b.get("url") or f"https://search.worldcat.org/search?q={q}"
+    art = b.get("url") or (b.get("note") or "").lower().startswith("article")
+    aq = urllib.parse.quote(f"{b['title'].split(':')[0]} {re.split(' and |,', b.get('authors') or who)[0]}")
+    amz = '' if art else f' · <a href="https://www.amazon.com/s?i=stripbooks&amp;k={aq}&amp;tag=cdrstudios-20" rel="noopener sponsored nofollow">Amazon (paid link)</a>'
     return (f'<li><a href="{href}"><cite>{esc(b["title"])}</cite></a> — '
-            f'{esc((b.get("authors") + ", ") if b.get("authors") else "")}{esc(b["publisher"])}{(", " + str(b["year"])) if b.get("year") else ""}'
+            f'{esc((b.get("authors") + ", ") if b.get("authors") else "")}{esc(b["publisher"])}{(", " + str(b["year"])) if b.get("year") else ""}' + amz
             + (f'<br><span class="muted">{esc(b["note"])}</span>' if b.get("note") else "") + "</li>")
 f = mr["featured"]
 body = (f"<p>{esc(mr['intro'])}</p><h2>★ {esc(f['name'])}</h2><p><em>{esc(f['role'])}</em></p><p>{esc(f['why'])}</p>"

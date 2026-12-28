@@ -3927,10 +3927,15 @@ async function viewDc(p) {
 
 // ---- Must read: favorite historians and authors (site/must-read.json) ----
 const worldcat = (b, who) => "https://search.worldcat.org/search?q=" + encodeURIComponent(`${b.title} ${b.authors || who}`);
+// App-store builds open Amazon without the ID: Amazon only credits apps it has approved.
+const STORE_APP = (()=>{const n=!!window.ReactNativeWebView;try{if(/^(android-app:\/\/(org\.flytyingrecipes|com\.grainandkerf)\.|app-info:)/.test(document.referrer))sessionStorage.setItem("store_app","1");return n||sessionStorage.getItem("store_app")==="1"}catch(e){return n}})();
+const amazonBook = (t, who) => "https://www.amazon.com/s?i=stripbooks&k=" + encodeURIComponent(`${t} ${who}`) + (STORE_APP ? "" : "&tag=cdrstudios-20");
+const isArticle = (b) => !!b.url || /^article/i.test(b.note || "");
 function bookItem(b, who) {
   return h("li", { class: "mr-book" },
     h("a", { href: b.url || worldcat(b, who), target: "_blank", rel: "noopener" }, h("cite", {}, b.title)),
     h("span", { class: "muted small" }, ` — ${b.authors ? b.authors + ", " : ""}${b.publisher}${b.year ? ", " + b.year : ""}`),
+    isArticle(b) ? null : [" · ", h("a", { class: "small", href: amazonBook(b.title.split(":")[0], (b.authors || who).split(/ and |,/)[0]), target: "_blank", rel: "noopener sponsored nofollow" }, "Amazon")],
     b.note ? h("div", { class: "small" }, b.note) : null);
 }
 async function viewMustRead() {
@@ -3956,6 +3961,6 @@ async function viewMustRead() {
         h("strong", {}, a.name), a.role ? h("p", { class: "muted small" }, a.role) : null,
         h("ul", { class: "mr-books" }, a.books.map((b) => bookItem(b, a.name))),
         a.site ? h("p", { class: "small" }, h("a", { href: a.site, target: "_blank", rel: "noopener" }, "Website ›")) : null))))),
-    h("p", { class: "muted small" }, "Book links open a library catalogue search (WorldCat) so you can find a copy near you. These are our picks, from more than one point of view — not endorsements of every conclusion. ",
+    h("p", { class: "muted small" }, "Book links open a library catalogue search (WorldCat) so you can find a copy near you. Amazon links are paid links: as an Amazon Associate I earn from qualifying purchases. These are our picks, from more than one point of view — not endorsements of every conclusion. ",
       "Suggest a book: ", h("a", { href: "mailto:chris@biblestruth.com?subject=Must-read%20suggestion" }, "chris@biblestruth.com")));
 }
