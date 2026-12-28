@@ -111,7 +111,7 @@ def page(kind, kind_label, x_id, title, desc, body, img=None, img_caption=None, 
 {fig}
 <p><a class="btn" href="{esc(app_href)}">Open in the Bible Sources app ›</a><a class="btn alt" href="{esc(mail)}">Suggest a correction</a></p>
 <p class="small">Bible Sources is a free study site: the Hebrew Bible, Greek New Testament and Septuagint beside English, with what historians and scholars say about each passage. <a href="/">About the site</a> · <a href="/tour.html">Video tour</a></p>
-</main><footer><div>© Bible Sources · <a href="mailto:chris@biblestruth.com">chris@biblestruth.com</a> · <a href="/privacy.html">Privacy</a></div></footer></body></html>
+</main><footer><div>© Bible Sources · <a href="mailto:chris@biblestruth.com">chris@biblestruth.com</a> · <a href="/privacy.html">Privacy</a></div><p data-amazon-disclosure style="margin:14px auto 0;padding:0 16px;text-align:center;font-size:14px">As an Amazon Associate I earn from qualifying purchases.</p></footer></body></html>
 """
 
 def tags(*xs): return "<p>" + "".join(f'<span class="tag">{esc(x)}</span>' for x in xs if x) + "</p>"

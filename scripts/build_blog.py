@@ -77,7 +77,7 @@ def shell(title, desc, url, body, ld=None, og=None):
 <meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{og}">
 <meta name="twitter:card" content="summary_large_image"><link rel="icon" href="/icon.svg">{ldj}<style>{CSS}</style></head>
 <body><header><div><a href="/">📖 Bible Sources</a> <span class="small" style="color:#c9d2e6">· <a href="/blog/">Blog</a> · <a href="/app/">Open the app</a></span></div></header>
-<main>{body}</main><footer><div>© Bible Sources · <a href="/blog/feed.xml">RSS</a> · <a href="mailto:chris@biblestruth.com">chris@biblestruth.com</a> · <a href="/privacy.html">Privacy</a></div></footer>{SCRIPT}</body></html>
+<main>{body}</main><footer><div>© Bible Sources · <a href="/blog/feed.xml">RSS</a> · <a href="mailto:chris@biblestruth.com">chris@biblestruth.com</a> · <a href="/privacy.html">Privacy</a></div><p data-amazon-disclosure style="margin:14px auto 0;padding:0 16px;text-align:center;font-size:14px">As an Amazon Associate I earn from qualifying purchases.</p></footer>{SCRIPT}</body></html>
 """
 
 def load():
