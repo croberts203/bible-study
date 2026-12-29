@@ -2029,6 +2029,7 @@ function viewSettings() {
     h("div", { class: "study-grid more-links" },
       h("a", { class: "card study-card", href: "/tour.html", target: "_blank", rel: "noopener" }, h("div", { class: "study-icon" }, "▶"), h("div", {}, h("strong", {}, "Video tour"), h("p", { class: "small muted" }, "A 9-minute narrated walk-through of every feature."))),
       h("a", { class: "card study-card", href: "/blog/" }, h("div", { class: "study-icon" }, "📬"), h("div", {}, h("strong", {}, "Blog & free guides"), h("p", { class: "small muted" }, "Articles by email, a free PDF guide to the oldest manuscripts, reader Q&A and early access."))),
+      h("a", { class: "card study-card", href: "/hebrew-bible-nt-quran.html" }, h("div", { class: "study-icon" }, "⚖"), h("div", {}, h("strong", {}, "Hebrew Bible vs New Testament vs Quran"), h("p", { class: "small muted" }, "33 topics in one table: same, partly or different."))),
       h("a", { class: "card study-card", href: "#/mustread" }, h("div", { class: "study-icon" }, "📖"), h("div", {}, h("strong", {}, "Must read"), h("p", { class: "small muted" }, "Our favorite historians and authors, and where to start."))),
       h("a", { class: "card study-card", href: "#/search" }, h("div", { class: "study-icon" }, "⌕"), h("div", {}, h("strong", {}, "Search"), h("p", { class: "small muted" }, "Words, phrases, Hebrew and Greek words, or Strong's numbers."))),
       h("a", { class: "card study-card", href: "#/plans" }, h("div", { class: "study-icon" }, "🗓"), h("div", {}, h("strong", {}, "Reading plans"), h("p", { class: "small muted" }, "Read through the Bible on a schedule."))),
@@ -2408,6 +2409,7 @@ function viewNtHebrew(_p, q) {
   const show = (k) => !cat || cat === k;
   fill(main(),
     h("h1", {}, "New Testament vs the Hebrew Bible"),
+    h("a", { class: "notice three-way", href: "/hebrew-bible-nt-quran.html" }, h("strong", {}, "⚖ One table: where the New Testament and the Quran differ from the Hebrew Bible"), h("span", { class: "small" }, " 33 topics side by side, each marked Same, Partly or Different, with every verse linked ›")),
     h("p", { class: "lead" }, "Where the New Testament says something the Hebrew Bible doesn't, quotes it differently, or reads a passage in a way its original context doesn't support — and why. Each entry gives the Hebrew text in context, the New Testament use, and the explanations from Jewish, Christian and critical scholars."),
     h("div", { class: "chips" }, h("a", { class: `chip${!cat ? " on" : ""}`, href: "#/nthebrew" }, "All"),
       Object.entries(C).map(([k, l]) => h("a", { class: `chip${cat === k ? " on" : ""}`, href: `#/nthebrew?cat=${k}` }, l))),

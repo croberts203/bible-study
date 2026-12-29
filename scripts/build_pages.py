@@ -257,7 +257,7 @@ with open(os.path.join(ROOT, "e", "must-read.html"), "w", encoding="utf-8") as f
 sm_path = os.path.join(ROOT, "sitemap.xml"); sm = open(sm_path, encoding="utf-8").read()
 sm = re.sub(r"\s*<url><loc>https://biblestruth\.com/e/[^<]*</loc>.*?</url>", "", sm, flags=re.S)
 today = datetime.date.today().isoformat()
-add = f"\n  <url><loc>{SITE}/e/must-read.html</loc><lastmod>{today}</lastmod><priority>0.7</priority></url>" + f"\n  <url><loc>{SITE}/e/</loc><lastmod>{today}</lastmod><priority>0.7</priority></url>" + "".join(f"\n  <url><loc>{SITE}/e/{k}/{i}.html</loc><lastmod>{today}</lastmod><priority>0.6</priority></url>" for k, kl, i, t, d in pages)
+add = f"\n  <url><loc>{SITE}/hebrew-bible-nt-quran.html</loc><lastmod>{today}</lastmod><priority>0.8</priority></url>" + f"\n  <url><loc>{SITE}/e/must-read.html</loc><lastmod>{today}</lastmod><priority>0.7</priority></url>" + f"\n  <url><loc>{SITE}/e/</loc><lastmod>{today}</lastmod><priority>0.7</priority></url>" + "".join(f"\n  <url><loc>{SITE}/e/{k}/{i}.html</loc><lastmod>{today}</lastmod><priority>0.6</priority></url>" for k, kl, i, t, d in pages)
 sm = sm.replace("</urlset>", add + "\n</urlset>")
 open(sm_path, "w", encoding="utf-8").write(sm)
 print(f"Built {len(pages)} entry pages in {len(groups)} sections")

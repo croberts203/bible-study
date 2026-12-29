@@ -561,3 +561,6 @@ p.footnote { border-top: 1px solid var(--line); padding-top: .5rem; margin-top: 
 .mr-author { padding: .8rem 1rem; }
 .orthodox-note{border-left:3px solid #b8860b;background:color-mix(in srgb,#b8860b 8%,transparent);padding:.4rem .7rem;margin:.7rem 0;border-radius:4px}
 .orthodox-note summary{cursor:pointer}
+
+.three-way{display:block;text-decoration:none;color:inherit;border-left:5px solid #b3261e;margin:.6rem 0 1rem}
+.three-way strong{color:#b3261e}
