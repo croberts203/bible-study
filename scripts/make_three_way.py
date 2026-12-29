@@ -190,17 +190,66 @@ def cell(v, text, lst, f, who):
     return (f'<td class="v-{v}" data-label="{who}"><span class="tag t-{v}">{icon} {lab}</span>'
             f'<p>{html.escape(text)}</p>{refs(lst, f)}</td>')
 
+ORDER = "Gen Exod Lev Num Deut Josh Judg Ruth 1Sam 2Sam 1Kgs 2Kgs 1Chr 2Chr Ezra Neh Esth Job Ps Prov Eccl Song Isa Jer Lam Ezek Dan Hos Joel Amos Obad Jonah Mic Nah Hab Zeph Hag Zech Mal".split()
+FULL = {"Gen": "Genesis", "Exod": "Exodus", "Lev": "Leviticus", "Num": "Numbers", "Deut": "Deuteronomy", "2Sam": "2 Samuel", "1Kgs": "1 Kings", "Job": "Job", "Ps": "Psalms",
+        "Eccl": "Ecclesiastes", "Isa": "Isaiah", "Jer": "Jeremiah", "Ezek": "Ezekiel", "Dan": "Daniel", "Zech": "Zechariah"}
+
+# The full entries on each site, with Jewish, Christian, Muslim and academic views: (biblestruth NT-vs-Hebrew id, quransources Quran-and-Bible id)
+ENTRY = {"Is God one?": ("shema", "trinity"), "Does God have a son?": (None, "son-of-god"), "Did God rest on the seventh day?": (None, "god-rests"),
+ "Are humans made in God's image?": (None, "image"), "Who is the Messiah?": ("messiah-job", "messiah"), "Is the Messiah born of a virgin?": (None, "virgin-birth"),
+ "Was Jesus crucified?": (None, "crucifixion"), "Can someone die for another person's sins?": ("atonement", "atonement"), "Is everyone born with Adam's sin?": (None, "original-sin"),
+ "Will Jesus return?": (None, "return"), "Is the Law of Moses for ever?": ("new-covenant", None), "Keep the Sabbath?": ("sabbath", "sabbath"),
+ "Food laws (pork and other animals)": ("food", "food"), "Circumcision": ("circumcision", None), "An eye for an eye": (None, "eye-for-eye"),
+ "Divorce and remarriage": (None, "divorce"), "How many wives?": (None, "polygyny"), "Lending at interest": (None, "interest"), "Wine": (None, "wine"),
+ "Do daughters inherit?": (None, "daughters-inherit"), "Which son did Abraham offer?": (None, "which-son"), "Did Abraham build the Kaaba in Mecca?": (None, "kaaba"),
+ "Ishmael": (None, "ishmael"), "Who made the golden calf?": (None, "calf"), "Was all of Noah's family saved?": (None, "noah-family"),
+ "Who adopted baby Moses?": (None, "moses-adopted"), "Pharaoh at the sea": (None, "pharaoh-drowns"), "Solomon": (None, "solomon"),
+ "Do prophets sin?": (None, "sinless-prophets"), "What happens after death?": ("afterlife", "paradise"), "Who is Satan?": ("satan", None),
+ "What is 'the Gospel'?": (None, "injil"), "A chosen people?": (None, "chosen")}
+
+def entry_links(q):
+    b, k = ENTRY.get(q, (None, None)); out = []
+    if b: out.append(f'<a href="https://biblestruth.com/app/#/nthebrew?open={b}" target="_blank" rel="noopener">Bible Sources entry</a>')
+    if k: out.append(f'<a href="https://quransources.com/app/#/t/quranbible?q={k}" target="_blank" rel="noopener">Quran Sources entry</a>')
+    return ('<span class="more">Jewish, Christian, Muslim and scholars\' views: ' + " · ".join(out) + "</span>") if out else ""
+
+def slug(q): return re.sub(r"[^a-z0-9]+", "-", q.lower()).strip("-")[:48]
+
+def bible_pos(hbr):
+    """Where a topic first appears in the Hebrew Bible, in the standard (Genesis to Malachi) order."""
+    best = None
+    for r in hbr:
+        b, cv = r.split(" "); c, v = cv.split(":")
+        k = (ORDER.index(b), int(c), int(v.split("-")[0]))
+        best = k if best is None or k < best else best
+    return best
+
+def row_html(r, rid):
+    cat, q, hb, hbr, nt, qu = r
+    key = ("nt " if nt[0] in (D, P) else "") + ("qu " if qu[0] in (D, P) else "") + ("both" if nt[0] == D and qu[0] == D else "")
+    pos = bible_pos(hbr)
+    first = f'<span class="first">First in {FULL.get(ORDER[pos[0]], ORDER[pos[0]])}</span>' if hbr else '<span class="first">Not in the Hebrew Bible</span>'
+    return (f'<tr data-k="{key}" id="{rid}"><th scope="row"><a class="anchor" href="#{rid}" title="Link to this topic">{html.escape(q)}</a>{first}{entry_links(q)}</th>'
+            f'<td class="hb" data-label="Hebrew Bible"><span class="tag t-base">◆ Hebrew Bible</span><p>{html.escape(hb)}</p>{refs(hbr, bref)}</td>'
+            + cell(nt[0], nt[1], nt[2], bref, "New Testament") + cell(qu[0], qu[1], qu[2], qref, "Quran") + "</tr>")
+
 def page():
-    cats, body = [], []
     nt_d = sum(1 for r in ROWS if r[4][0] in (D, P)); q_d = sum(1 for r in ROWS if r[5][0] in (D, P))
     both = sum(1 for r in ROWS if r[4][0] == D and r[5][0] == D)
-    for cat, q, hb, hbr, nt, qu in ROWS:
-        if cat not in cats:
-            cats.append(cat); body.append(f'<tr class="cat"><th colspan="4">{html.escape(cat)}</th></tr>')
-        key = ("nt " if nt[0] in (D, P) else "") + ("qu " if qu[0] in (D, P) else "") + ("both" if nt[0] == D and qu[0] == D else "")
-        body.append(f'<tr data-k="{key}"><th scope="row">{html.escape(q)}</th>'
-                    f'<td class="hb" data-label="Hebrew Bible"><span class="tag t-base">◆ Hebrew Bible</span><p>{html.escape(hb)}</p>{refs(hbr, bref)}</td>'
-                    + cell(nt[0], nt[1], nt[2], bref, "New Testament") + cell(qu[0], qu[1], qu[2], qref, "Quran") + "</tr>")
+    # Standard order: Genesis to Malachi, by where each topic first appears; topics the Hebrew Bible never raises come last.
+    std, last = [], None
+    for r in sorted(ROWS, key=lambda r: bible_pos(r[3]) or (99,)):
+        pos = bible_pos(r[3]); sec = FULL.get(ORDER[pos[0]], ORDER[pos[0]]) if pos else "Not in the Hebrew Bible"
+        if sec != last:
+            std.append(f'<tr class="cat"><th colspan="4">{html.escape(sec)}</th></tr>'); last = sec
+        std.append(row_html(r, slug(r[1])))
+    bytopic, cats = [], []
+    for r in ROWS:
+        if r[0] not in cats:
+            cats.append(r[0]); bytopic.append(f'<tr class="cat"><th colspan="4">{html.escape(r[0])}</th></tr>')
+        bytopic.append(row_html(r, "t-" + slug(r[1])))
+    body = "".join(std)
+    body_topic = "".join(bytopic)
     src = "".join(f"<li>{html.escape(a)}, <i>{html.escape(t)}</i> ({html.escape(p)})</li>" for a, t, p in SOURCES)
     return f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -230,6 +279,10 @@ tr.cat th{{background:var(--silb);color:var(--ink);text-align:left;padding:8px 1
 .t-same{{background:var(--sameb);color:var(--same)}} .t-partly{{background:var(--partb);color:var(--part)}} .t-differs{{background:var(--diffb);color:var(--diff)}} .t-silent,.t-none{{background:var(--silb);color:var(--sil)}}
 td.v-differs{{background:linear-gradient(90deg,var(--diffb),transparent 40%)}} td.v-differs{{border-left:5px solid var(--diff)}}
 td.v-partly{{border-left:5px solid var(--part)}} td.v-same{{border-left:5px solid var(--same)}} td.v-silent,td.v-none{{border-left:5px solid var(--line)}} td.hb{{border-left:5px solid var(--gold)}}
+.more{{display:block;font:400 .74rem system-ui;color:var(--muted);margin-top:6px}} .more a{{color:inherit}}
+.first{{display:block;font:500 .75rem system-ui;color:var(--muted);margin-top:4px}} a.anchor{{color:inherit;text-decoration:none}} a.anchor:hover{{text-decoration:underline}}
+tr.hit th,tr.hit td{{box-shadow:inset 0 0 0 9999px color-mix(in srgb,var(--gold) 12%,transparent)}}
+@media print{{header{{background:none;color:#000}} header a,.filters,.how{{display:none}} .lead{{color:#000}} thead th{{position:static;background:#eee;color:#000}} td.v-differs{{background:none}} body{{font-size:11pt}} tr{{break-inside:avoid}} .big div{{border:1px solid #999}}}}
 .refs{{font-size:.84rem;color:var(--muted)}} .refs a{{color:inherit}} footer{{max-width:1180px;margin:0 auto;padding:6px 18px 40px;font-size:.9rem;color:var(--muted)}}
 @media (max-width:820px){{thead{{display:none}} table,tbody,tr,td,th{{display:block;width:100%!important}} tr{{border-top:6px solid var(--bg)}} th[scope=row]{{font-size:1.1rem}}
  td.hb .tag{{display:none}} td::before{{content:attr(data-label);display:block;font:700 .8rem system-ui;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;margin-bottom:2px}}}}
@@ -249,26 +302,39 @@ td.v-partly{{border-left:5px solid var(--part)}} td.v-same{{border-left:5px soli
  <div><span class="tag t-partly">≈ Partly</span><br>Keeps part of it and changes part.</div>
  <div><span class="tag t-differs">✘ Different</span><br>Says something the Hebrew Bible does not, or the opposite.</div>
 </div>
-<div class="filters" role="group" aria-label="Show">
+<div class="filters" role="group" aria-label="Order">
+ <button aria-pressed="true" data-o="std">Standard Bible order (Genesis → Malachi)</button>
+ <button aria-pressed="false" data-o="topic">Grouped by topic</button>
+ <button data-print onclick="print()">🖨 Print or save as PDF</button>
+</div>
+<div class="filters" role="group" aria-label="Show" id="show">
  <button aria-pressed="true" data-f="">All {len(ROWS)} topics</button>
  <button aria-pressed="false" data-f="nt">Where the New Testament differs</button>
  <button aria-pressed="false" data-f="qu">Where the Quran differs</button>
  <button aria-pressed="false" data-f="both">Where both differ</button>
 </div>
-<table><thead><tr><th>Topic</th><th>◆ Hebrew Bible (the baseline)</th><th>New Testament</th><th>Quran</th></tr></thead><tbody>
-{''.join(body)}
+<table id="tbl"><thead><tr><th>Topic</th><th>◆ Hebrew Bible (the baseline)</th><th>New Testament</th><th>Quran</th></tr></thead><tbody id="std">
+{body}
+</tbody><tbody id="topic" hidden>
+{body_topic}
 </tbody></table>
 <p class="refs" style="margin-top:12px">This table describes what each text says, not which one is right. Believers read many of these passages differently: Jews, Christians and Muslims each have long traditions of interpretation, and the entries on <a href="https://biblestruth.com/app/#/nthebrew">biblestruth.com</a> and <a href="https://quransources.com/app/#/t/quranbible">quransources.com</a> give those views with sources.</p>
 </main>
 <footer><h2 style="font-size:1rem;color:var(--ink)">Academic sources</h2><ul>{src}</ul>
 <p>Part of <a href="https://biblestruth.com">Bible Sources</a> and <a href="https://quransources.com">Quran Sources</a>. Found a mistake? <a href="mailto:chris@biblestruth.com">chris@biblestruth.com</a></p></footer>
 <script>
-document.querySelectorAll(".filters button").forEach(b=>b.onclick=()=>{{
- document.querySelectorAll(".filters button").forEach(x=>x.setAttribute("aria-pressed",x===b));
- const f=b.dataset.f; let cat=null;
+let F="";
+const apply=()=>{{ let cat=null;
  document.querySelectorAll("tbody tr").forEach(tr=>{{ if(tr.classList.contains("cat")){{cat=tr;tr.hidden=true;return;}}
-  const show=!f||tr.dataset.k.split(" ").includes(f); tr.hidden=!show; if(show&&cat)cat.hidden=false; }});
-}});
+  const show=!F||tr.dataset.k.split(" ").includes(F); tr.hidden=!show; if(show&&cat)cat.hidden=false; }}); }};
+document.querySelectorAll("#show button").forEach(b=>b.onclick=()=>{{
+ document.querySelectorAll("#show button").forEach(x=>x.setAttribute("aria-pressed",x===b)); F=b.dataset.f; apply(); }});
+document.querySelectorAll("[data-o]").forEach(b=>b.onclick=()=>{{
+ document.querySelectorAll("[data-o]").forEach(x=>x.setAttribute("aria-pressed",x===b));
+ document.getElementById("std").hidden=b.dataset.o!=="std"; document.getElementById("topic").hidden=b.dataset.o==="std"; }});
+// A link to one topic opens it in the order it was shared from, and highlights it.
+const h=location.hash.slice(1); if(h){{ if(h.startsWith("t-")) document.querySelector('[data-o=topic]').click();
+ const el=document.getElementById(h); if(el){{ el.classList.add("hit"); el.scrollIntoView({{block:"center"}}); }} }}
 </script></body></html>"""
 
 out = page()

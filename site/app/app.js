@@ -2403,6 +2403,7 @@ function widen(ref) {
 // ================================================================ New Testament vs Hebrew Bible
 function viewNtHebrew(_p, q) {
   const cat = q.get("cat") || "";
+  const openId = q.get("open"); if (openId) setTimeout(() => { const x = nth.items.find((i) => i.id === openId); if (x) nthPanel(x); }, 0);
   const reapplied = proph.items.filter((x) => x.status === "reapplied");
   const textual = diffs.items.filter((d) => d.nt?.length && d.cat !== "mt-lxx");
   const C = { ...nth.categories, reapplied: "Prophecies the New Testament reads in a new way", text: "Quotations worded differently from the Hebrew" };
