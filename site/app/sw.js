@@ -1,6 +1,6 @@
 // Offline support: the app shell is cached on install; Bible data is cached
 // as you read it, so chapters you've opened work without a connection.
-const VERSION = "v50";
+const VERSION = "v51";
 const SHELL = `shell-${VERSION}`;
 const DATA = `data-${VERSION}`;
 const SHELL_FILES = ["./", "index.html", "app.js", "refs.js", "store.js", "i18n.js", "morph.js", "compare.js", "hebrew.js", "speech.js", "config.js", "style.css",
@@ -31,7 +31,7 @@ self.addEventListener("fetch", (e) => {
   } else {
     // network-first, revalidating with the server so a new deploy is never hidden by the browser cache
     e.respondWith(fetch(e.request, { cache: "no-cache" }).then((res) => {
-      if (res.ok) caches.open(isData ? DATA : SHELL).then((c) => c.put(e.request, res.clone()));
+      if (res.ok) { const copy = res.clone(); caches.open(isData ? DATA : SHELL).then((c) => c.put(e.request, copy)); }
       return res;
     }).catch(() => caches.match(e.request, { ignoreSearch: true })));
   }
