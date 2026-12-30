@@ -1,0 +1,17 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.biblestruth.app",
+      "sha256_cert_fingerprints": [
+        "E7:B9:18:55:67:AA:88:1E:AF:3C:FE:85:22:E8:03:59:CF:55:A8:11:DE:D6:40:1D:A6:14:A3:31:9F:CB:B0:8D",
+        "FE:0D:9E:99:28:A7:C4:87:17:DC:50:C9:E0:2B:8C:62:92:B4:80:D1:03:15:A6:CE:53:91:F7:52:AA:58:41:BD",
+        "0A:9A:6B:CF:22:D6:64:7D:42:B8:DA:F4:56:59:B1:F5:DC:56:58:82:69:B5:FF:B1:A3:B9:E3:49:F0:00:8C:D0",
+        "AF:AC:B5:DB:49:4C:18:07:08:97:A1:45:C0:F4:43:15:F3:5F:74:F0:82:FD:71:14:EC:75:2A:7C:60:DC:F3:63"
+      ]
+    }
+  }
+]

@@ -3931,7 +3931,7 @@ async function viewDc(p) {
 // ---- Must read: favorite historians and authors (site/must-read.json) ----
 const worldcat = (b, who) => "https://search.worldcat.org/search?q=" + encodeURIComponent(`${b.title} ${b.authors || who}`);
 // App-store builds open Amazon without the ID: Amazon only credits apps it has approved.
-const STORE_APP = (()=>{const n=!!window.ReactNativeWebView;try{if(/^(android-app:\/\/(org\.flytyingrecipes|com\.grainandkerf)\.|app-info:)/.test(document.referrer))sessionStorage.setItem("store_app","1");return n||sessionStorage.getItem("store_app")==="1"}catch(e){return n}})();
+const STORE_APP = (()=>{const n=!!window.ReactNativeWebView;try{if(/^(android-app:\/\/(org\.flytyingrecipes|com\.grainandkerf|com\.biblestruth)\.|app-info:)/.test(document.referrer))sessionStorage.setItem("store_app","1");return n||sessionStorage.getItem("store_app")==="1"}catch(e){return n}})();
 const amazonBook = (t, who) => "https://www.amazon.com/s?i=stripbooks&k=" + encodeURIComponent(`${t} ${who}`) + (STORE_APP ? "" : "&tag=cdrstudios-20");
 const isArticle = (b) => !!b.url || /^article/i.test(b.note || "");
 function bookItem(b, who) {
