@@ -8,6 +8,10 @@ The app is a single-page site; its pages are addressed with "#/" links below. Ev
 
 ## Main pages
 
+- [Who wrote the Bible, and when?](https://biblestruth.com/who-wrote-the-bible.html): all 66 books, the traditional author beside what historians conclude, with dates and evidence
+- [Bible contradictions, side by side](https://biblestruth.com/bible-contradictions.html): 49 apparent contradictions with the explanations offered
+- [Septuagint vs Masoretic Text](https://biblestruth.com/septuagint-vs-masoretic-text.html): what each is and where the Greek and Hebrew differ
+- [The Apocrypha and lost books](https://biblestruth.com/apocrypha-and-lost-books.html): which church reads which books, and early writings outside every Bible
 - [Every entry, one page each](https://biblestruth.com/e/): plain pages for all difficult passages, good ideas, manuscripts, prophecies, authorship studies, early writings, ancient sources, Septuagint differences and apparent contradictions
 - [Home](https://biblestruth.com/): what the site does
 - [Reader](https://biblestruth.com/app/#/read/Gen/1): any chapter in English beside the Hebrew or Greek, word by word

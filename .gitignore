@@ -4,3 +4,8 @@ __pycache__/
 .DS_Store
 node_modules/
 site/e/
+# built by scripts/topics.py on every deploy
+site/who-wrote-the-bible.html
+site/bible-contradictions.html
+site/septuagint-vs-masoretic-text.html
+site/apocrypha-and-lost-books.html

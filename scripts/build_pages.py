@@ -5,10 +5,11 @@ Why: the app lives at /app/#/..., and search engines and link previews treat eve
 homepage. These pages give each entry its own address, title, description and preview picture, with the
 full text readable without JavaScript, and a button that opens the same entry in the app.
 
-Output: site/e/<kind>/<id>.html, site/e/index.html, and the entries added to site/sitemap.xml.
+Output: site/e/<kind>/<id>.html, site/e/index.html, the whole-topic pages in topics.py, and all of them added to site/sitemap.xml.
 Run: python3 scripts/build_pages.py   (the deploy workflow runs it on every build)
 """
 import json, os, re, html, urllib.parse, datetime
+import topics
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "site")
 SITE = "https://biblestruth.com"
@@ -51,18 +52,19 @@ def items_list(label, xs):
     xs = [x for x in (xs or []) if x]
     return f"<h2>{esc(label)}</h2><ul>" + "".join(f"<li>{esc(x)}</li>" for x in xs) + "</ul>" if xs else ""
 
+VERIFY = " (please verify)"
 def sources_html(sources, wiki=None, links=None, label="Sources"):
     out = []
     for s in sources or []:
-        if isinstance(s, dict) and s.get("url"): out.append(f'<li><a href="{esc(s["url"])}" rel="noopener">{esc(s.get("label") or s["url"])}</a></li>')
+        if isinstance(s, dict) and s.get("url"): out.append(f'<li><a href="{esc(s["url"])}" rel="noopener">{esc(s.get("label") or s["url"])}</a>{VERIFY if "wikipedia.org" in s["url"] else ""}</li>')
         elif isinstance(s, dict): out.append(f"<li>{esc(s.get('label') or s.get('name'))}</li>")
         elif isinstance(s, str) and s.startswith("http"): out.append(f'<li><a href="{esc(s)}" rel="noopener">{esc(s)}</a></li>')
         elif s: out.append(f"<li>{esc(s)}</li>")
     for l in links or []:
-        if isinstance(l, dict): out.append(f'<li><a href="{esc(l.get("url"))}" rel="noopener">{esc(l.get("label") or l.get("url"))}</a></li>')
-        elif l: out.append(f'<li><a href="{esc(l)}" rel="noopener">{esc(urllib.parse.unquote(l.rsplit("/", 1)[-1]).replace("_", " "))}</a></li>')
+        if isinstance(l, dict): out.append(f'<li><a href="{esc(l.get("url"))}" rel="noopener">{esc(l.get("label") or l.get("url"))}</a>{VERIFY if "wikipedia.org" in (l.get("url") or "") else ""}</li>')
+        elif l: out.append(f'<li><a href="{esc(l)}" rel="noopener">{"Wikipedia: " if "wikipedia.org" in l else ""}{esc(urllib.parse.unquote(l.rsplit("/", 1)[-1]).replace("_", " "))}</a>{VERIFY if "wikipedia.org" in l else ""}</li>')
     for w in wiki or []:
-        out.append(f'<li><a href="{esc(w)}" rel="noopener">Wikipedia: {esc(urllib.parse.unquote(w.rsplit("/", 1)[-1]).replace("_", " "))}</a></li>')
+        out.append(f'<li><a href="{esc(w)}" rel="noopener">Wikipedia: {esc(urllib.parse.unquote(w.rsplit("/", 1)[-1]).replace("_", " "))}</a>{VERIFY}</li>')
     return f"<h2>{esc(label)}</h2><ul class=src>" + "".join(out) + "</ul>" if out else ""
 
 def short(s, n=158):
@@ -90,6 +92,8 @@ def page(kind, kind_label, x_id, title, desc, body, img=None, img_caption=None, 
           "inLanguage": "en", "isAccessibleForFree": True, "publisher": {"@type": "Organization", "name": "Bible Sources", "url": SITE + "/"},
           "isPartOf": {"@type": "CollectionPage", "name": kind_label, "url": f"{SITE}/e/#{kind}"}}
     fig = f'<figure><img src="{esc(commons_img({"file": img_caption[0]}, 900))}" alt="{esc(title)}" loading="lazy"><figcaption>{esc(img_caption[1])} — <a href="https://commons.wikimedia.org/wiki/File:{esc(urllib.parse.quote(img_caption[0].replace(" ", "_")))}" rel="noopener">photo on Wikimedia Commons</a></figcaption></figure>' if img_caption else ""
+    tp = topics.KIND_TOPIC.get(kind)
+    see = f'<p>Part of: <a href="/{tp}.html"><b>{esc(topics.TOPICS[tp][0])}</b></a></p>' if tp else ""
     mail = "mailto:chris@biblestruth.com?subject=" + urllib.parse.quote("Correction: " + title) + "&body=" + urllib.parse.quote("\n\nPage: " + url)
     return f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -109,6 +113,7 @@ def page(kind, kind_label, x_id, title, desc, body, img=None, img_caption=None, 
 <h1>{esc(title)}</h1>
 {body}
 {fig}
+{see}
 <p><a class="btn" href="{esc(app_href)}">Open in the Bible Sources app ›</a><a class="btn alt" href="{esc(mail)}">Suggest a correction</a></p>
 <p class="small">Bible Sources is a free study site: the Hebrew Bible, Greek New Testament and Septuagint beside English, with what historians and scholars say about each passage. <a href="/">About the site</a> · <a href="/tour.html">Video tour</a></p>
 </main><footer><div>© Bible Sources · <a href="mailto:chris@biblestruth.com">chris@biblestruth.com</a> · <a href="/privacy.html">Privacy</a></div><p data-amazon-disclosure style="margin:14px auto 0;padding:0 16px;text-align:center;font-size:14px">As an Amazon Associate I earn from qualifying purchases.</p></footer></body></html>
@@ -217,12 +222,16 @@ for x in con["items"]:
         para("Note", x.get("note")) + sources_html(x.get("sources"), x.get("wiki"))
     emit("contradictions", "Apparent contradictions", x["id"], x["title"], short("; ".join(f'{fmt_ref(p["ref"])}: {p.get("says")}' for p in x.get("passages") or [])), body)
 
+# ---------------------------------------------------------------- whole-topic pages (topics.py)
+topic_pages = topics.build(ROOT, J, globals())
+
 # ---------------------------------------------------------------- index page
 groups = {}
 for k, kl, i, t, d in pages: groups.setdefault((k, kl), []).append((i, t))
 idx = "".join(f'<h2 id="{k}">{esc(kl)} <span class="small">({len(v)})</span></h2><ul class="grid">' + "".join(f'<li><a href="/e/{k}/{i}.html">{esc(t)}</a></li>' for i, t in sorted(v, key=lambda z: z[1].lower())) + "</ul>" for (k, kl), v in groups.items())
+big = "".join(f'<li><a href="/{f}">{esc(l)}</a></li>' for f, l in topic_pages)
 html_idx = page("e", "Bible Sources", "index", "Every entry on Bible Sources", f"All {len(pages)} entries: difficult passages, good ideas the Bible introduced, the oldest manuscripts, prophecies in context, authorship, early writings, ancient sources, the Septuagint and apparent contradictions.",
-                f"<p>Each entry is also available inside the app, with links to the verses in Hebrew, Greek and English.</p>{idx}", app_href="/app/#/study")
+                f"<p>Each entry is also available inside the app, with links to the verses in Hebrew, Greek and English.</p><h2>Start with a big question</h2><ul>{big}<li><a href='/hebrew-bible-nt-quran.html'>Where the New Testament and the Quran differ from the Hebrew Bible</a></li></ul>{idx}", app_href="/app/#/study")
 html_idx = html_idx.replace("<title>Every entry on Bible Sources — Bible Sources | Bible Sources", "<title>Every entry — difficult passages, manuscripts, prophecies and more | Bible Sources")
 html_idx = html_idx.replace(f"{SITE}/e/e/index.html", f"{SITE}/e/").replace('<p class="crumb"><a href="/e/">All entries</a> › <a href="/e/#e">Bible Sources</a></p>', "")
 with open(os.path.join(ROOT, "e", "index.html"), "w", encoding="utf-8") as f: f.write(html_idx)
@@ -255,9 +264,10 @@ with open(os.path.join(ROOT, "e", "must-read.html"), "w", encoding="utf-8") as f
 
 # ---------------------------------------------------------------- sitemap
 sm_path = os.path.join(ROOT, "sitemap.xml"); sm = open(sm_path, encoding="utf-8").read()
-sm = re.sub(r"\s*<url><loc>https://biblestruth\.com/e/[^<]*</loc>.*?</url>", "", sm, flags=re.S)
+own = "|".join(["e/[^<]*", r"hebrew-bible-nt-quran\.html"] + [re.escape(f) for f, _ in topic_pages])  # everything added below
+sm = re.sub(rf"\s*<url><loc>https://biblestruth\.com/(?:{own})</loc>.*?</url>", "", sm, flags=re.S)
 today = datetime.date.today().isoformat()
-add = f"\n  <url><loc>{SITE}/hebrew-bible-nt-quran.html</loc><lastmod>{today}</lastmod><priority>0.8</priority></url>" + f"\n  <url><loc>{SITE}/e/must-read.html</loc><lastmod>{today}</lastmod><priority>0.7</priority></url>" + f"\n  <url><loc>{SITE}/e/</loc><lastmod>{today}</lastmod><priority>0.7</priority></url>" + "".join(f"\n  <url><loc>{SITE}/e/{k}/{i}.html</loc><lastmod>{today}</lastmod><priority>0.6</priority></url>" for k, kl, i, t, d in pages)
+add = "".join(f"\n  <url><loc>{SITE}/{f}</loc><lastmod>{today}</lastmod><priority>0.9</priority></url>" for f, _ in topic_pages) + f"\n  <url><loc>{SITE}/hebrew-bible-nt-quran.html</loc><lastmod>{today}</lastmod><priority>0.8</priority></url>" + f"\n  <url><loc>{SITE}/e/must-read.html</loc><lastmod>{today}</lastmod><priority>0.7</priority></url>" + f"\n  <url><loc>{SITE}/e/</loc><lastmod>{today}</lastmod><priority>0.7</priority></url>" + "".join(f"\n  <url><loc>{SITE}/e/{k}/{i}.html</loc><lastmod>{today}</lastmod><priority>0.6</priority></url>" for k, kl, i, t, d in pages)
 sm = sm.replace("</urlset>", add + "\n</urlset>")
 open(sm_path, "w", encoding="utf-8").write(sm)
 print(f"Built {len(pages)} entry pages in {len(groups)} sections")

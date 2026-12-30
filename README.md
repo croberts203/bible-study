@@ -23,7 +23,7 @@ The tabs are Read, Study (the research tools), Search, Plans, Saved and More. On
 - **Tap a verse number:** cross references (OpenBible.info, ranked by votes), highlight, bookmark, note, copy.
 - **Differences:** a cross-section table of places where the Hebrew (MT), the Septuagint and New Testament quotations differ. Each entry has a factual summary, Dead Sea Scroll evidence where relevant, and the actual texts. You can record your own verdict on each one. Entries live in `site/differences.json`, so you can add more.
 - **Hebrew ↔ Septuagint highlighting:** every Old Testament verse is compared automatically, with words only in the Hebrew shown in orange and words only in the Septuagint in green. Each verse gets a rating (major or smaller difference, not in the Septuagint), and Septuagint-only verses are listed. "Scan whole book" ranks every difference in a book. The comparison runs through two literal English translations (KJV from the Hebrew, Brenton from the Greek), because the Septuagint data isn't word-tagged, so a few highlights are only word choices.
-- **Contradictions:** 33 passages that appear to conflict (Samuel/Kings vs Chronicles numbers, Gospel parallels, Genesis, Acts). Each shows the passages side by side with the differing words highlighted, plus common explanations and manuscript evidence, and you can record your verdict. Entries live in `site/contradictions.json`.
+- **Contradictions:** 49 passages that appear to conflict (Samuel/Kings vs Chronicles numbers, Gospel parallels, Genesis, Acts). Each shows the passages side by side with the differing words highlighted, plus common explanations and manuscript evidence, and you can record your verdict. Entries live in `site/contradictions.json`.
 - **Hard passages:** 53 entries in seven groups: sexual violence, mass killing, violence against children and child sacrifice, slavery, harsh laws, treatment of women, and texts later used to justify harm. Each says what happens without graphic detail, whether the text commands, approves, condemns or only reports it, and how readers interpret it. Verses are marked in red in the reader, with a chapter warning; a toggle turns this off. Cross references into them are flagged too. Entries live in `site/hard-passages.json`.
 - **Cross-reference problems:** each cross reference is checked and flagged if it's a weak link (few votes), touches a known difference or contradiction, lands where the Septuagint differs or is missing, or points to a verse that doesn't exist in the chosen translation. "Compare wording" highlights how the two passages differ.
 - **Search:** words, phrases in "quotes", references (`John 3:16`), or Strong's numbers (`H7225`, `G26`).
@@ -77,6 +77,10 @@ Add a `CNAME` file inside `site/` containing your domain, and point the domain's
 3. Put your project URL and anon (publishable) key in `site/app/config.js`, then commit.
 
 Without step 3, everything is saved in the browser only. Saved → Download backup lets you move it.
+
+## Pages for search engines
+
+`scripts/build_pages.py` runs on every deploy and writes one page per entry (`site/e/`). It also calls `scripts/topics.py`, which gathers the data files into whole-topic pages for the questions people search: `/who-wrote-the-bible.html`, `/bible-contradictions.html`, `/septuagint-vs-masoretic-text.html` and `/apocrypha-and-lost-books.html`. These pages are not kept in git: change the wording in `topics.py` and the facts in the JSON files. Entry pages link back to their topic page, and the sitemap is updated in the same step.
 
 ## Testing locally without downloading data
 

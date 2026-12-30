@@ -35,7 +35,7 @@
 {"label":"Song of Songs","ref":"Song.1","set":[-970,-930],"trad":true,"setNote":"Credited to Solomon","w":[-500,-250]},
 {"label":"Chronicles","ref":"1Chr.1","set":[-1010,-538],"w":[-400,-300],"wNote":"Rewrites Samuel–Kings"},
 {"label":"Zechariah 9–14","ref":"Zech.9","set":null,"setNote":"Undated","w":[-450,-300]},
-{"label":"Ecclesiastes","ref":"Eccl.1","set":[-970,-930],"trad":true,"setNote":"Presented as Solomon","w":[-275,-200]},
+{"label":"Ecclesiastes","ref":"Eccl.1","set":[-970,-930],"trad":true,"setNote":"Presented as Solomon","w":[-450,-250],"wNote":"Late Hebrew with Persian loanwords; Persian to early Greek period"},
 {"label":"Esther","ref":"Esth.1","set":[-486,-465],"w":[-350,-200]},
 {"label":"Daniel 1–6","ref":"Dan.1","set":[-605,-536],"w":[-350,-200],"wNote":"Court tales"},
 {"label":"Daniel 7–12","ref":"Dan.7","set":[-553,-536],"w":[-167,-164],"wNote":"During Antiochus IV's persecution"}
